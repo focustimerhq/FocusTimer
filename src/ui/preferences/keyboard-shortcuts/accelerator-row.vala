@@ -28,8 +28,6 @@ namespace Ft
             }
         }
 
-        public string description { get; set; }
-
         [GtkChild]
         private unowned Gtk.Label accelerator_label;
 
