@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 17:22+0100\n"
+"POT-Creation-Date: 2026-11-29 11:35+0100\n"
 "PO-Revision-Date: 2025-04-16 13:24+0200\n"
 "Last-Translator: Philipp Kiemle <l10n@prly.mozmail.com>\n"
 "Language-Team: German\n"
@@ -23,7 +23,7 @@ msgstr ""
 "X-Generator: Poedit 3.4.2\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
-#. translators: Consider "Concentration Timer" as an alternative.
+#. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
@@ -117,7 +117,7 @@ msgid "Start or Stop"
 msgstr "Starten oder Stoppen"
 
 #: src/application.vala:213 src/application.vala:701
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:66
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
 #, fuzzy
 msgid "Start, Pause or Resume"
 msgstr "Starten, Pausieren oder Fortsetzen"
@@ -147,14 +147,14 @@ msgstr ""
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:75
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
 msgstr "Start"
 
 #: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
 #: src/plugins/sni/indicator-provider.vala:264
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:81
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 #, fuzzy
 msgid "Stop"
 msgstr "Stopp"
@@ -162,20 +162,20 @@ msgstr "Stopp"
 #: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
 #: src/plugins/sni/indicator-provider.vala:255
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:87
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "Pause"
 
 #: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
 #: src/plugins/sni/indicator-provider.vala:258
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 #, fuzzy
 msgid "Resume"
 msgstr "Fortsetzen"
 
 #: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:99
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 msgid "Skip"
 msgstr "Überspringen"
 
@@ -228,8 +228,9 @@ msgstr ""
 msgid "Bugs may be reported at: %s"
 msgstr ""
 
+#. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:118
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
 #, fuzzy
 msgid "Bring to Focus"
 msgstr "In den Fokus rücken"
@@ -291,7 +292,7 @@ msgid "Program \"%s\" not found"
 msgstr "Programm \"%s\" nicht gefunden"
 
 #: src/core/event.vala:180
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:72
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
 msgid "Actions"
 msgstr "Aktionen"
 
@@ -346,20 +347,22 @@ msgid "Rewind action has been used. It adds a pause in the past."
 msgstr ""
 "Zurückspulen wurde verwendet. Es fügt eine Pause in der Vergangenheit hinzu."
 
-#: src/core/event.vala:317
+#. translators: Description of the Reset event: the user discarded the ongoing session.
+#: src/core/event.vala:318
 #, fuzzy
 msgid "Manually cleared the session"
 msgstr "Sitzung manuell geleert"
 
 #. Countdown
-#: src/core/event.vala:325
+#. translators: Whether the timer has finished countdown, followed by Yes/No.
+#: src/core/event.vala:326
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
-#: src/ui/preferences/automation/action/condition-widget.vala:120
+#: src/ui/preferences/automation/action/condition-widget.vala:125
 #, fuzzy
 msgid "Finished"
 msgstr "Beendet"
 
-#: src/core/event.vala:326
+#: src/core/event.vala:327
 #, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
@@ -368,65 +371,70 @@ msgstr ""
 "Der Countdown ist beendet. Falls auf eine Bestätigung gewartet wird, kann "
 "die Dauer des Zeitblocks noch geändert werden."
 
-#: src/core/event.vala:333
+#. translators: Event name. Past tense of "change".
+#: src/core/event.vala:335
 #, fuzzy
 msgid "Changed"
 msgstr "Geändert"
 
-#: src/core/event.vala:334
+#: src/core/event.vala:336
 #, fuzzy
 msgid "Triggered on any change related to the countdown"
 msgstr "Wird bei jeder Änderung am Countdown ausgelöst"
 
 #. Session
-#: src/core/event.vala:342
+#: src/core/event.vala:344
 #, fuzzy
 msgid "Confirm Advancement"
 msgstr "Fortschritt bestätigen"
 
-#: src/core/event.vala:343
+#: src/core/event.vala:345
 #, fuzzy
 msgid "A manual confirmation is required to start next time-block"
 msgstr ""
 "Eine manuelle Bestätigung ist nötig, um den nächsten Zeitblock zu starten"
 
-#: src/core/event.vala:350
+#. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
+#: src/core/event.vala:353
 #, fuzzy
 msgid "Advanced"
 msgstr "Fortgeschritten"
 
-#: src/core/event.vala:351
+#: src/core/event.vala:354
 #, fuzzy
 msgid "Transitioned or skipped to a next time-block"
 msgstr "Zum nächsten Zeitblock gewechselt oder gesprungen"
 
-#: src/core/event.vala:358
+#. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
+#: src/core/event.vala:362
 #, fuzzy
 msgid "State Changed"
 msgstr "Status geändert"
 
-#: src/core/event.vala:359
+#. translators: Relabelled: a short break turns into a long break, or the reverse.
+#: src/core/event.vala:364
 #, fuzzy
 msgid "Transitioned to a next time-block or when a break gets relabelled"
 msgstr "Zum nächsten Zeitblock gewechselt oder eine Pause wurde neu benannt"
 
-#: src/core/event.vala:366
+#. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
+#: src/core/event.vala:372
 #, fuzzy
 msgid "Rescheduled"
 msgstr "Neu geplant"
 
-#. translators: Change of plan
-#: src/core/event.vala:367
+#: src/core/event.vala:373
 #, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "Wird ausgelöst, wenn geplante Zeitblöcke geändert wurden"
 
-#: src/core/event.vala:374
+#. translators: Event name. The session was reset after inactivity. Use a form that works as a label (noun or participle).
+#: src/core/event.vala:381
 #, fuzzy
 msgid "Expired"
 msgstr "Abgelaufen"
 
-#: src/core/event.vala:375
+#: src/core/event.vala:382
 #, fuzzy
 msgid "Triggered when session is about to be reset due to inactivity"
 msgstr "Wird ausgelöst, wenn die Sitzung wegen Inaktivität zurückgesetzt wird"
@@ -439,7 +447,7 @@ msgstr "Wird ausgelöst, wenn die Sitzung wegen Inaktivität zurückgesetzt wird
 #: src/ui/main/stats/stats-month-page.vala:43
 #: src/ui/main/stats/stats-week-page.ui:39
 #: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
-#: src/ui/preferences/automation/action/condition-widget.ui:53
+#: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "Pomodoro"
 
@@ -538,13 +546,13 @@ msgid "File type not supported"
 msgstr "Dateityp nicht unterstützt"
 
 #: src/core/state.vala:75
-#: src/ui/preferences/automation/action/condition-widget.ui:55
+#: src/ui/preferences/automation/action/condition-widget.ui:58
 #, fuzzy
 msgid "Stopped"
 msgstr "Gestoppt"
 
 #: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:276
-#: src/ui/preferences/automation/action/condition-widget.ui:54
+#: src/ui/preferences/automation/action/condition-widget.ui:57
 msgid "Break"
 msgstr "Pause"
 
@@ -556,13 +564,13 @@ msgstr "Kurze Pause"
 msgid "Long Break"
 msgstr "Lange Pause"
 
-#. translators: Short form for number of hours
+#. translators: Short form for number of hours. Use your language's standard unit abbreviation.
 #: src/core/timestamp.vala:117
 #, fuzzy, c-format
 msgid "%uh"
 msgstr "%uh"
 
-#. translators: Short form for number of minutes
+#. translators: Short form for number of minutes. Use your language's standard unit abbreviation.
 #: src/core/timestamp.vala:126
 #, fuzzy, c-format
 msgid "%um"
@@ -662,7 +670,7 @@ msgid "Time when the countdown has started."
 msgstr "Zeitpunkt, an dem der Countdown gestartet wurde."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
-#: src/plugins/gnome/preferences-window-extension.vala:171
+#: src/plugins/gnome/preferences-window-extension.vala:172
 #, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell Erweiterung"
@@ -733,7 +741,7 @@ msgid "_Not Now"
 msgstr "Jetzt _nicht"
 
 #: src/plugins/gnome/install-extension-dialog.ui:317
-#: src/plugins/gnome/preferences-window-extension.vala:402
+#: src/plugins/gnome/preferences-window-extension.vala:404
 #, fuzzy
 msgid "Something went wrong"
 msgstr "Etwas ist schiefgelaufen"
@@ -756,19 +764,19 @@ msgid "_Abort"
 msgstr "_Abbrechen"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
-#: src/plugins/gnome/preferences-window-extension.vala:390
+#: src/plugins/gnome/preferences-window-extension.vala:392
 #, fuzzy
 msgid "Time-out reached"
 msgstr "Zeitüberschreitung erreicht"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
-#: src/plugins/gnome/preferences-window-extension.vala:394
+#: src/plugins/gnome/preferences-window-extension.vala:396
 #, fuzzy
 msgid "Installing extensions is not allowed"
 msgstr "Installation von Erweiterungen ist nicht erlaubt"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
-#: src/plugins/gnome/preferences-window-extension.vala:398
+#: src/plugins/gnome/preferences-window-extension.vala:400
 #, fuzzy
 msgid "Failed to download the extension"
 msgstr "Herunterladen der Erweiterung fehlgeschlagen"
@@ -790,11 +798,12 @@ msgstr ""
 msgid "Display As"
 msgstr ""
 
+#. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
 #: src/plugins/sni/indicator-provider.vala:299
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:33
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
 #, fuzzy
 msgid "Screen Overlay"
 msgstr "Bildschirmüberlagerung"
@@ -827,16 +836,18 @@ msgstr ""
 msgid "Log out to finish the update"
 msgstr ""
 
-#: src/plugins/gnome/preferences-window-extension.vala:158
+#. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
+#: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
 msgstr ""
 
-#: src/plugins/gnome/preferences-window-extension.vala:177
+#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
+#: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
 msgstr ""
 
-#: src/plugins/gnome/preferences-window-extension.vala:178
+#: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
 msgstr ""
@@ -885,14 +896,16 @@ msgstr ""
 msgid "Pauses during breaks, resumes at the next Pomodoro"
 msgstr ""
 
-#: src/plugins/portal/global-shortcuts-provider.vala:372
+#. translators: A placeholder for a keyboard shortcut that is no longer in use.
+#: src/plugins/portal/global-shortcuts-provider.vala:373
 #, fuzzy
 msgid "Unused"
 msgstr "Unbenutzt"
 
+#. translators: The countdown of the current time-block has ended
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
-#: src/ui/main/timer/timer-view.vala:130
+#: src/ui/main/timer/timer-view.vala:131
 #, fuzzy
 msgid "Finished!"
 msgstr "Fertig!"
@@ -908,7 +921,7 @@ msgid "Stats"
 msgstr "Statistiken"
 
 #: src/plugins/sni/indicator-provider.vala:312 src/ui/main/window.vala:355
-#: src/ui/main/window.vala:411
+#: src/ui/main/window.vala:412
 msgid "Quit"
 msgstr "Beenden"
 
@@ -940,8 +953,9 @@ msgstr "Einträge erscheinen hier, sobald Sie den Timer starten"
 msgid "Context"
 msgstr "Kontext"
 
+#. translators: Shell command
 #: src/ui/log/log-window.ui:191
-#: src/ui/preferences/automation/action/action-edit-window.ui:186
+#: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
 msgstr "Befehl"
 
@@ -1096,7 +1110,7 @@ msgstr "_Pause"
 msgid "Open screen overlay"
 msgstr "Bildschirmüberlagerung öffnen"
 
-#: src/ui/main/timer/timer-view.vala:300
+#: src/ui/main/timer/timer-view.vala:301
 #, fuzzy
 msgid "Session has expired"
 msgstr "Sitzung ist abgelaufen"
@@ -1154,33 +1168,34 @@ msgid ""
 "shortcuts will still work."
 msgstr ""
 
-#: src/ui/main/window.vala:359
+#. translators: Keep the app running in background.
+#: src/ui/main/window.vala:360
 msgid "Run in Background"
 msgstr ""
 
-#: src/ui/main/window.vala:364
+#: src/ui/main/window.vala:365
 msgid "Minimize Window"
 msgstr ""
 
-#: src/ui/main/window.vala:403
+#: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
 msgstr ""
 
-#: src/ui/main/window.vala:404
+#: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "app’s permissions in system settings."
 msgstr ""
 
-#: src/ui/main/window.vala:408
+#: src/ui/main/window.vala:409
 msgid "Cancel"
 msgstr ""
 
-#: src/ui/main/window.vala:501
+#: src/ui/main/window.vala:502
 msgid "Sounds turned on"
 msgstr ""
 
-#: src/ui/main/window.vala:501
+#: src/ui/main/window.vala:502
 msgid "Sounds turned off"
 msgstr ""
 
@@ -1189,7 +1204,7 @@ msgid "It's time to take a break"
 msgstr "Es ist Zeit, eine Pause einzulegen"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:115
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
 #, fuzzy
 msgid "Main Window"
 msgstr "Hauptfenster"
@@ -1214,14 +1229,16 @@ msgstr ""
 msgid "Open in Compact Mode"
 msgstr ""
 
+#. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
-#: src/ui/preferences/automation/action/condition-widget.vala:117
+#: src/ui/preferences/automation/action/condition-widget.vala:119
 #, fuzzy
 msgid "Started"
 msgstr "Gestartet"
 
+#. translators: Whether the timer is paused, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:16
-#: src/ui/preferences/automation/action/condition-widget.vala:118
+#: src/ui/preferences/automation/action/condition-widget.vala:121
 msgid "Paused"
 msgstr "Angehalten"
 
@@ -1258,8 +1275,9 @@ msgstr "Ereignis"
 msgid "Execute command after an event"
 msgstr "Befehl nach einem Ereignis ausführen"
 
+#. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
-#: src/ui/preferences/automation/action/action-edit-window.ui:174
+#: src/ui/preferences/automation/action/action-edit-window.ui:175
 #, fuzzy
 msgid "Condition"
 msgstr "Bedingung"
@@ -1293,63 +1311,67 @@ msgstr "_Filtern"
 msgid "Filter"
 msgstr "Filter"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:191
+#. translators: A toggle for running the command using shell syntax or to run as a program
+#: src/ui/preferences/automation/action/action-edit-window.ui:194
 #, fuzzy
 msgid "Shell Command"
 msgstr "Shell-Befehl"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:199
+#: src/ui/preferences/automation/action/action-edit-window.ui:202
 #, fuzzy
 msgid "Commands"
 msgstr "Befehle"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:204
+#. translators: Command run when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:208
 #, fuzzy
 msgid "Condition Met Command"
 msgstr "Befehl bei erfüllter Bedingung"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:210
+#. translators: Command run when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:215
 #, fuzzy
 msgid "Condition Not Met Command"
 msgstr "Befehl bei nicht erfüllter Bedingung"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:221
+#: src/ui/preferences/automation/action/action-edit-window.ui:226
 #, fuzzy
 msgid "Working Directory"
 msgstr "Arbeitsverzeichnis"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:236
+#: src/ui/preferences/automation/action/action-edit-window.ui:241
 #, fuzzy
 msgid "Use Subshell"
 msgstr "Subshell verwenden"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:237
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 #, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "Programm aus einer Subshell wie sh -c '' ausführen"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
+#. translators: Toggle for passing JSON when running a shell command
+#: src/ui/preferences/automation/action/action-edit-window.ui:248
 #, fuzzy
 msgid "Pass Input Data"
 msgstr "Eingabedaten übergeben"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:243
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
 #, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
 msgstr "Statt Variablen zu übergeben, können Sie ein JSON-Objekt verarbeiten"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
+#: src/ui/preferences/automation/action/action-edit-window.ui:254
 #, fuzzy
 msgid "Wait For Completion"
 msgstr "Auf Beendigung warten"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:249
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 #, fuzzy
 msgid "Block execution of other commands until the command completes"
 msgstr ""
 "Ausführung anderer Befehle blockieren, bis der Befehl abgeschlossen ist"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:259
+#: src/ui/preferences/automation/action/action-edit-window.ui:265
 #, fuzzy
 msgid "_Delete Action"
 msgstr "Aktion _löschen"
@@ -1394,82 +1416,90 @@ msgstr "Bedingung hinzufügen"
 msgid "Add Group"
 msgstr "Gruppe hinzufügen"
 
-#: src/ui/preferences/automation/action/condition-group-widget.vala:344
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:345
 #, fuzzy
 msgid "AND"
 msgstr "UND"
 
-#: src/ui/preferences/automation/action/condition-group-widget.vala:345
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:347
 #, fuzzy
 msgid "OR"
 msgstr "ODER"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:26
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:27
 #, fuzzy
 msgid "Is"
 msgstr "Ist"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:27
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:29
 #, fuzzy
 msgid "Is Not"
 msgstr "Ist nicht"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:39
+#. translators: Comparison operator for numbers.
+#: src/ui/preferences/automation/action/condition-widget.ui:42
 #, fuzzy
 msgid "Equals"
 msgstr "Gleicht"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:40
+#: src/ui/preferences/automation/action/condition-widget.ui:43
 #, fuzzy
 msgid "Greater Than"
 msgstr "Größer als"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:41
+#: src/ui/preferences/automation/action/condition-widget.ui:44
 #, fuzzy
 msgid "Less Than"
 msgstr "Kleiner als"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:67
+#: src/ui/preferences/automation/action/condition-widget.ui:70
 #, fuzzy
 msgid "Yes"
 msgstr "Ja"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:68
+#: src/ui/preferences/automation/action/condition-widget.ui:71
 #, fuzzy
 msgid "No"
 msgstr "Nein"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:95
+#: src/ui/preferences/automation/action/condition-widget.ui:98
 #, fuzzy
 msgid "Minutes"
 msgstr "Minuten"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:96
+#: src/ui/preferences/automation/action/condition-widget.ui:99
 #, fuzzy
 msgid "Seconds"
 msgstr "Sekunden"
 
-#: src/ui/preferences/automation/action/condition-widget.ui:97
+#: src/ui/preferences/automation/action/condition-widget.ui:100
 #, fuzzy
 msgid "Hours"
 msgstr "Stunden"
 
-#. translators: No field selected when defining a condition.
+#. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
 #, fuzzy
 msgid "Select Field…"
 msgstr "Feld wählen …"
 
-#: src/ui/preferences/automation/action/condition-widget.vala:116
+#. translators: Session state / phase (pomodoro, break, stopped).
+#: src/ui/preferences/automation/action/condition-widget.vala:117
 msgid "State"
 msgstr "Status"
 
-#: src/ui/preferences/automation/action/condition-widget.vala:119
+#. translators: Whether the timer is running, followed by Yes/No.
+#: src/ui/preferences/automation/action/condition-widget.vala:123
 #, fuzzy
 msgid "Running"
 msgstr "Läuft"
 
-#: src/ui/preferences/automation/action/condition-widget.vala:121
+#. translators: Timer duration, followed by a value.
+#: src/ui/preferences/automation/action/condition-widget.vala:127
 #, fuzzy
 msgid "Duration"
 msgstr "Dauer"
@@ -1549,7 +1579,7 @@ msgid ""
 "and keyboard shortcuts."
 msgstr ""
 
-#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:50
+#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 #, fuzzy
 msgid "Disabled"
 msgstr "Deaktiviert"
@@ -1575,90 +1605,46 @@ msgstr "App-Einstellungen öffnen, um globale Tastenkürzel zu bearbeiten"
 msgid "_Edit"
 msgstr "_Bearbeiten"
 
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:61
-#, fuzzy
-msgid "Enter new shortcut for starting or stopping the timer"
-msgstr "Neues Tastenkürzel zum Starten oder Stoppen des Timers eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:67
-#, fuzzy
-msgid "Enter new shortcut to start/pause/resume the timer"
-msgstr ""
-"Neues Tastenkürzel zum Starten/Pausieren/Fortsetzen des Timers eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:76
-#, fuzzy
-msgid "Enter new shortcut for starting the timer"
-msgstr "Neues Tastenkürzel zum Starten des Timers eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:82
-#, fuzzy
-msgid "Enter new shortcut for stopping the timer"
-msgstr "Neues Tastenkürzel zum Stoppen des Timers eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
-#, fuzzy
-msgid "Enter new shortcut for pausing the timer"
-msgstr "Neues Tastenkürzel zum Pausieren des Timers eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:94
-#, fuzzy
-msgid "Enter new shortcut for resuming the timer"
-msgstr "Neues Tastenkürzel zum Fortsetzen des Timers eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:100
-#, fuzzy
-msgid "Enter new shortcut for skipping"
-msgstr "Neues Tastenkürzel zum Überspringen eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:105
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
 #, fuzzy
 msgid "Rewind One Minute"
 msgstr "Eine Minute zurückspulen"
 
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:106
-#, fuzzy
-msgid "Enter new shortcut for rewinding"
-msgstr "Neues Tastenkürzel zum Zurückspulen eingeben"
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:119
-#, fuzzy
-msgid "Enter new shortcut for bringing window to focus"
-msgstr "Neues Tastenkürzel eingeben, um das Fenster in den Fokus zu rücken"
-
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:17
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 #, fuzzy
 msgid "Announcements"
 msgstr "Ankündigungen"
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:20
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:25
+#. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:34
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:42
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
 #, fuzzy
 msgid "Lock Delay"
 msgstr "Sperrverzögerung"
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:43
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
 #, fuzzy
 msgid "Period of inactivity to lock the screen"
 msgstr "Zeitraum der Inaktivität, nach dem der Bildschirm gesperrt wird"
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:48
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
 #, fuzzy
 msgid "Reopen Delay"
 msgstr "Wiederöffnungsverzögerung"
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:49
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
 #, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
 msgstr ""
@@ -1823,6 +1809,43 @@ msgstr "Anwenden"
 msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "Seitenleiste"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for starting or stopping the timer"
+#~ msgstr "Neues Tastenkürzel zum Starten oder Stoppen des Timers eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut to start/pause/resume the timer"
+#~ msgstr ""
+#~ "Neues Tastenkürzel zum Starten/Pausieren/Fortsetzen des Timers eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for starting the timer"
+#~ msgstr "Neues Tastenkürzel zum Starten des Timers eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for stopping the timer"
+#~ msgstr "Neues Tastenkürzel zum Stoppen des Timers eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for pausing the timer"
+#~ msgstr "Neues Tastenkürzel zum Pausieren des Timers eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for resuming the timer"
+#~ msgstr "Neues Tastenkürzel zum Fortsetzen des Timers eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for skipping"
+#~ msgstr "Neues Tastenkürzel zum Überspringen eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for rewinding"
+#~ msgstr "Neues Tastenkürzel zum Zurückspulen eingeben"
+
+#, fuzzy
+#~ msgid "Enter new shortcut for bringing window to focus"
+#~ msgstr "Neues Tastenkürzel eingeben, um das Fenster in den Fokus zu rücken"
 
 #, fuzzy
 #~ msgid "Keep timer running?"

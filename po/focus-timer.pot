@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 17:22+0100\n"
+"POT-Creation-Date: 2026-11-29 11:35+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#. translators: Consider "Concentration Timer" as an alternative.
+#. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
@@ -105,7 +105,7 @@ msgid "Start or Stop"
 msgstr ""
 
 #: src/application.vala:213 src/application.vala:701
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:66
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
 msgid "Start, Pause or Resume"
 msgstr ""
 
@@ -134,33 +134,33 @@ msgstr ""
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:75
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
 msgstr ""
 
 #: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
 #: src/plugins/sni/indicator-provider.vala:264
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:81
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
 msgstr ""
 
 #: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
 #: src/plugins/sni/indicator-provider.vala:255
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:87
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr ""
 
 #: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
 #: src/plugins/sni/indicator-provider.vala:258
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
 msgstr ""
 
 #: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:99
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 msgid "Skip"
 msgstr ""
 
@@ -211,8 +211,9 @@ msgstr ""
 msgid "Bugs may be reported at: %s"
 msgstr ""
 
+#. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:118
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
 msgid "Bring to Focus"
 msgstr ""
 
@@ -268,7 +269,7 @@ msgid "Program \"%s\" not found"
 msgstr ""
 
 #: src/core/event.vala:180
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:72
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
 msgid "Actions"
 msgstr ""
 
@@ -311,70 +312,77 @@ msgstr ""
 msgid "Rewind action has been used. It adds a pause in the past."
 msgstr ""
 
-#: src/core/event.vala:317
+#. translators: Description of the Reset event: the user discarded the ongoing session.
+#: src/core/event.vala:318
 msgid "Manually cleared the session"
 msgstr ""
 
 #. Countdown
-#: src/core/event.vala:325
+#. translators: Whether the timer has finished countdown, followed by Yes/No.
+#: src/core/event.vala:326
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
-#: src/ui/preferences/automation/action/condition-widget.vala:120
+#: src/ui/preferences/automation/action/condition-widget.vala:125
 msgid "Finished"
 msgstr ""
 
-#: src/core/event.vala:326
+#: src/core/event.vala:327
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block still may be altered."
 msgstr ""
 
-#: src/core/event.vala:333
+#. translators: Event name. Past tense of "change".
+#: src/core/event.vala:335
 msgid "Changed"
 msgstr ""
 
-#: src/core/event.vala:334
+#: src/core/event.vala:336
 msgid "Triggered on any change related to the countdown"
 msgstr ""
 
 #. Session
-#: src/core/event.vala:342
+#: src/core/event.vala:344
 msgid "Confirm Advancement"
 msgstr ""
 
-#: src/core/event.vala:343
+#: src/core/event.vala:345
 msgid "A manual confirmation is required to start next time-block"
 msgstr ""
 
-#: src/core/event.vala:350
+#. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
+#: src/core/event.vala:353
 msgid "Advanced"
 msgstr ""
 
-#: src/core/event.vala:351
+#: src/core/event.vala:354
 msgid "Transitioned or skipped to a next time-block"
 msgstr ""
 
-#: src/core/event.vala:358
+#. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
+#: src/core/event.vala:362
 msgid "State Changed"
 msgstr ""
 
-#: src/core/event.vala:359
+#. translators: Relabelled: a short break turns into a long break, or the reverse.
+#: src/core/event.vala:364
 msgid "Transitioned to a next time-block or when a break gets relabelled"
 msgstr ""
 
-#: src/core/event.vala:366
+#. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
+#: src/core/event.vala:372
 msgid "Rescheduled"
 msgstr ""
 
-#. translators: Change of plan
-#: src/core/event.vala:367
+#: src/core/event.vala:373
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr ""
 
-#: src/core/event.vala:374
+#. translators: Event name. The session was reset after inactivity. Use a form that works as a label (noun or participle).
+#: src/core/event.vala:381
 msgid "Expired"
 msgstr ""
 
-#: src/core/event.vala:375
+#: src/core/event.vala:382
 msgid "Triggered when session is about to be reset due to inactivity"
 msgstr ""
 
@@ -386,7 +394,7 @@ msgstr ""
 #: src/ui/main/stats/stats-month-page.vala:43
 #: src/ui/main/stats/stats-week-page.ui:39
 #: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
-#: src/ui/preferences/automation/action/condition-widget.ui:53
+#: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr ""
 
@@ -474,12 +482,12 @@ msgid "File type not supported"
 msgstr ""
 
 #: src/core/state.vala:75
-#: src/ui/preferences/automation/action/condition-widget.ui:55
+#: src/ui/preferences/automation/action/condition-widget.ui:58
 msgid "Stopped"
 msgstr ""
 
 #: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:276
-#: src/ui/preferences/automation/action/condition-widget.ui:54
+#: src/ui/preferences/automation/action/condition-widget.ui:57
 msgid "Break"
 msgstr ""
 
@@ -491,13 +499,13 @@ msgstr ""
 msgid "Long Break"
 msgstr ""
 
-#. translators: Short form for number of hours
+#. translators: Short form for number of hours. Use your language's standard unit abbreviation.
 #: src/core/timestamp.vala:117
 #, c-format
 msgid "%uh"
 msgstr ""
 
-#. translators: Short form for number of minutes
+#. translators: Short form for number of minutes. Use your language's standard unit abbreviation.
 #: src/core/timestamp.vala:126
 #, c-format
 msgid "%um"
@@ -580,7 +588,7 @@ msgid "Time when the countdown has started."
 msgstr ""
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
-#: src/plugins/gnome/preferences-window-extension.vala:171
+#: src/plugins/gnome/preferences-window-extension.vala:172
 msgid "GNOME Shell Extension"
 msgstr ""
 
@@ -635,7 +643,7 @@ msgid "_Not Now"
 msgstr ""
 
 #: src/plugins/gnome/install-extension-dialog.ui:317
-#: src/plugins/gnome/preferences-window-extension.vala:402
+#: src/plugins/gnome/preferences-window-extension.vala:404
 msgid "Something went wrong"
 msgstr ""
 
@@ -654,17 +662,17 @@ msgid "_Abort"
 msgstr ""
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
-#: src/plugins/gnome/preferences-window-extension.vala:390
+#: src/plugins/gnome/preferences-window-extension.vala:392
 msgid "Time-out reached"
 msgstr ""
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
-#: src/plugins/gnome/preferences-window-extension.vala:394
+#: src/plugins/gnome/preferences-window-extension.vala:396
 msgid "Installing extensions is not allowed"
 msgstr ""
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
-#: src/plugins/gnome/preferences-window-extension.vala:398
+#: src/plugins/gnome/preferences-window-extension.vala:400
 msgid "Failed to download the extension"
 msgstr ""
 
@@ -685,11 +693,12 @@ msgstr ""
 msgid "Display As"
 msgstr ""
 
+#. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
 #: src/plugins/sni/indicator-provider.vala:299
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:33
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
 msgid "Screen Overlay"
 msgstr ""
 
@@ -721,16 +730,18 @@ msgstr ""
 msgid "Log out to finish the update"
 msgstr ""
 
-#: src/plugins/gnome/preferences-window-extension.vala:158
+#. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
+#: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
 msgstr ""
 
-#: src/plugins/gnome/preferences-window-extension.vala:177
+#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
+#: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
 msgstr ""
 
-#: src/plugins/gnome/preferences-window-extension.vala:178
+#: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
 msgstr ""
@@ -779,13 +790,15 @@ msgstr ""
 msgid "Pauses during breaks, resumes at the next Pomodoro"
 msgstr ""
 
-#: src/plugins/portal/global-shortcuts-provider.vala:372
+#. translators: A placeholder for a keyboard shortcut that is no longer in use.
+#: src/plugins/portal/global-shortcuts-provider.vala:373
 msgid "Unused"
 msgstr ""
 
+#. translators: The countdown of the current time-block has ended
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
-#: src/ui/main/timer/timer-view.vala:130
+#: src/ui/main/timer/timer-view.vala:131
 msgid "Finished!"
 msgstr ""
 
@@ -800,7 +813,7 @@ msgid "Stats"
 msgstr ""
 
 #: src/plugins/sni/indicator-provider.vala:312 src/ui/main/window.vala:355
-#: src/ui/main/window.vala:411
+#: src/ui/main/window.vala:412
 msgid "Quit"
 msgstr ""
 
@@ -828,8 +841,9 @@ msgstr ""
 msgid "Context"
 msgstr ""
 
+#. translators: Shell command
 #: src/ui/log/log-window.ui:191
-#: src/ui/preferences/automation/action/action-edit-window.ui:186
+#: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
 msgstr ""
 
@@ -968,7 +982,7 @@ msgstr ""
 msgid "Open screen overlay"
 msgstr ""
 
-#: src/ui/main/timer/timer-view.vala:300
+#: src/ui/main/timer/timer-view.vala:301
 msgid "Session has expired"
 msgstr ""
 
@@ -1023,33 +1037,34 @@ msgid ""
 "shortcuts will still work."
 msgstr ""
 
-#: src/ui/main/window.vala:359
+#. translators: Keep the app running in background.
+#: src/ui/main/window.vala:360
 msgid "Run in Background"
 msgstr ""
 
-#: src/ui/main/window.vala:364
+#: src/ui/main/window.vala:365
 msgid "Minimize Window"
 msgstr ""
 
-#: src/ui/main/window.vala:403
+#: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
 msgstr ""
 
-#: src/ui/main/window.vala:404
+#: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "app’s permissions in system settings."
 msgstr ""
 
-#: src/ui/main/window.vala:408
+#: src/ui/main/window.vala:409
 msgid "Cancel"
 msgstr ""
 
-#: src/ui/main/window.vala:501
+#: src/ui/main/window.vala:502
 msgid "Sounds turned on"
 msgstr ""
 
-#: src/ui/main/window.vala:501
+#: src/ui/main/window.vala:502
 msgid "Sounds turned off"
 msgstr ""
 
@@ -1058,7 +1073,7 @@ msgid "It's time to take a break"
 msgstr ""
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:115
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
 msgid "Main Window"
 msgstr ""
 
@@ -1082,13 +1097,15 @@ msgstr ""
 msgid "Open in Compact Mode"
 msgstr ""
 
+#. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
-#: src/ui/preferences/automation/action/condition-widget.vala:117
+#: src/ui/preferences/automation/action/condition-widget.vala:119
 msgid "Started"
 msgstr ""
 
+#. translators: Whether the timer is paused, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:16
-#: src/ui/preferences/automation/action/condition-widget.vala:118
+#: src/ui/preferences/automation/action/condition-widget.vala:121
 msgid "Paused"
 msgstr ""
 
@@ -1120,8 +1137,9 @@ msgstr ""
 msgid "Execute command after an event"
 msgstr ""
 
+#. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
-#: src/ui/preferences/automation/action/action-edit-window.ui:174
+#: src/ui/preferences/automation/action/action-edit-window.ui:175
 msgid "Condition"
 msgstr ""
 
@@ -1147,51 +1165,55 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:191
+#. translators: A toggle for running the command using shell syntax or to run as a program
+#: src/ui/preferences/automation/action/action-edit-window.ui:194
 msgid "Shell Command"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:199
+#: src/ui/preferences/automation/action/action-edit-window.ui:202
 msgid "Commands"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:204
+#. translators: Command run when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:208
 msgid "Condition Met Command"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:210
+#. translators: Command run when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:215
 msgid "Condition Not Met Command"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:221
+#: src/ui/preferences/automation/action/action-edit-window.ui:226
 msgid "Working Directory"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:236
+#: src/ui/preferences/automation/action/action-edit-window.ui:241
 msgid "Use Subshell"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:237
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
+#. translators: Toggle for passing JSON when running a shell command
+#: src/ui/preferences/automation/action/action-edit-window.ui:248
 msgid "Pass Input Data"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:243
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
 msgid "Instead of passing variables you can process a JSON object"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
+#: src/ui/preferences/automation/action/action-edit-window.ui:254
 msgid "Wait For Completion"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:249
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 msgid "Block execution of other commands until the command completes"
 msgstr ""
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:259
+#: src/ui/preferences/automation/action/action-edit-window.ui:265
 msgid "_Delete Action"
 msgstr ""
 
@@ -1228,68 +1250,76 @@ msgstr ""
 msgid "Add Group"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-group-widget.vala:344
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:345
 msgid "AND"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-group-widget.vala:345
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:347
 msgid "OR"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:26
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:27
 msgid "Is"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:27
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:29
 msgid "Is Not"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:39
+#. translators: Comparison operator for numbers.
+#: src/ui/preferences/automation/action/condition-widget.ui:42
 msgid "Equals"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:40
+#: src/ui/preferences/automation/action/condition-widget.ui:43
 msgid "Greater Than"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:41
+#: src/ui/preferences/automation/action/condition-widget.ui:44
 msgid "Less Than"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:67
+#: src/ui/preferences/automation/action/condition-widget.ui:70
 msgid "Yes"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:68
+#: src/ui/preferences/automation/action/condition-widget.ui:71
 msgid "No"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:95
+#: src/ui/preferences/automation/action/condition-widget.ui:98
 msgid "Minutes"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:96
+#: src/ui/preferences/automation/action/condition-widget.ui:99
 msgid "Seconds"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.ui:97
+#: src/ui/preferences/automation/action/condition-widget.ui:100
 msgid "Hours"
 msgstr ""
 
-#. translators: No field selected when defining a condition.
+#. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
 msgid "Select Field…"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.vala:116
+#. translators: Session state / phase (pomodoro, break, stopped).
+#: src/ui/preferences/automation/action/condition-widget.vala:117
 msgid "State"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.vala:119
+#. translators: Whether the timer is running, followed by Yes/No.
+#: src/ui/preferences/automation/action/condition-widget.vala:123
 msgid "Running"
 msgstr ""
 
-#: src/ui/preferences/automation/action/condition-widget.vala:121
+#. translators: Timer duration, followed by a value.
+#: src/ui/preferences/automation/action/condition-widget.vala:127
 msgid "Duration"
 msgstr ""
 
@@ -1363,7 +1393,7 @@ msgid ""
 "and keyboard shortcuts."
 msgstr ""
 
-#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:50
+#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
 msgstr ""
 
@@ -1383,75 +1413,41 @@ msgstr ""
 msgid "_Edit"
 msgstr ""
 
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:61
-msgid "Enter new shortcut for starting or stopping the timer"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:67
-msgid "Enter new shortcut to start/pause/resume the timer"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:76
-msgid "Enter new shortcut for starting the timer"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:82
-msgid "Enter new shortcut for stopping the timer"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
-msgid "Enter new shortcut for pausing the timer"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:94
-msgid "Enter new shortcut for resuming the timer"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:100
-msgid "Enter new shortcut for skipping"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:105
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
 msgid "Rewind One Minute"
 msgstr ""
 
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:106
-msgid "Enter new shortcut for rewinding"
-msgstr ""
-
-#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:119
-msgid "Enter new shortcut for bringing window to focus"
-msgstr ""
-
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:17
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 msgid "Announcements"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:20
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:25
+#. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:34
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:42
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
 msgid "Lock Delay"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:43
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
 msgid "Period of inactivity to lock the screen"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:48
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
 msgid "Reopen Delay"
 msgstr ""
 
-#: src/ui/preferences/notifications/preferences-panel-notifications.ui:49
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
 msgstr ""
 
