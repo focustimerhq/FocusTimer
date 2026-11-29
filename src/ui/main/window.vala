@@ -356,6 +356,7 @@ namespace Ft
             dialog.set_response_appearance ("quit", Adw.ResponseAppearance.DEFAULT);
 
             if (this.background_manager.background_allowed) {
+                // translators: Keep the app running in background.
                 dialog.add_response ("run-in-background", _("Run in Background"));
                 dialog.set_response_appearance ("run-in-background", Adw.ResponseAppearance.SUGGESTED);
                 dialog.set_default_response ("run-in-background");

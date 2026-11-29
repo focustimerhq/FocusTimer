@@ -107,6 +107,7 @@
                     <property name="title" translatable="yes">Main Window</property>
                     <child>
                       <object class="FtAcceleratorRow" id="toggle_window_row">
+                        <!-- translators: Raise the app's main window and give it keyboard focus. -->
                         <property name="title" translatable="yes">Bring to Focus</property>
                       </object>
                     </child>

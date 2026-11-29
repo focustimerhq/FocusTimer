@@ -369,6 +369,7 @@ namespace Portal
 
             return Portal.Shortcut () {
                 id                  = @"unused-$(timestamp)",
+                // translators: A placeholder for a keyboard shortcut that is no longer in use.
                 description         = _("Unused"),
                 preferred_trigger   = "",
                 trigger_description = "",

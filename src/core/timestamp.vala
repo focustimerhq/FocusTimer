@@ -113,7 +113,7 @@ namespace Ft.Interval
         }
 
         if (show_hours) {
-            /* translators: Short form for number of hours */
+            // translators: Short form for number of hours. Use your language's standard unit abbreviation.
             result.append_printf (_("%uh"), hours);
         }
 
@@ -122,7 +122,7 @@ namespace Ft.Interval
         }
 
         if (show_minutes) {
-            /* translators: Short form for number of minutes */
+            // translators: Short form for number of minutes. Use your language's standard unit abbreviation.
             result.append_printf (_("%um"), minutes);
         }
 

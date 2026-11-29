@@ -314,6 +314,7 @@ namespace Ft
 
         event_spec = new Ft.EventSpec ("reset",
                                        _("Reset"),
+                                       // translators: Description of the Reset event: the user discarded the ongoing session.
                                        _("Manually cleared the session"),
                                        Ft.EventCategory.ACTIONS);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_ADVANCED,
@@ -330,6 +331,7 @@ namespace Ft
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("change",
+                                       // translators: Event name. Past tense of "change".
                                        _("Changed"),
                                        _("Triggered on any change related to the countdown"),
                                        Ft.EventCategory.COUNTDOWN);
@@ -347,6 +349,7 @@ namespace Ft
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("advance",
+                                       // translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
                                        _("Advanced"),
                                        _("Transitioned or skipped to a next time-block"),
                                        Ft.EventCategory.SESSION);
@@ -355,7 +358,9 @@ namespace Ft
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("state-change",
+                                       // translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
                                        _("State Changed"),
+                                       // translators: Relabelled: a short break turns into a long break, or the reverse.
                                        _("Transitioned to a next time-block or when a break gets relabelled"),
                                        Ft.EventCategory.SESSION);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_NOTIFY_CURRENT_STATE,
@@ -363,7 +368,8 @@ namespace Ft
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("reschedule",
-                                       _("Rescheduled"),  // translators: Change of plan
+                                       // translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
+                                       _("Rescheduled"),
                                        _("Triggered when scheduled time-blocks have changed"),
                                        Ft.EventCategory.SESSION);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_SESSION_RESCHEDULED,
@@ -371,6 +377,7 @@ namespace Ft
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("expire",
+                                       // translators: Event name. The session was reset after inactivity. Use a form that works as a label (noun or participle).
                                        _("Expired"),
                                        _("Triggered when session is about to be reset due to inactivity"),
                                        Ft.EventCategory.SESSION);

@@ -91,15 +91,42 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
 3. Fill translations using your preferred editor. To get a first draft from an LLM, use this prompt:
 
     ```markdown
-    Fill-in missing translations and update fuzzy translations for the given gettext file. Translations are for a desktop Pomodoro timer app. Use terms consistently:
-    - "pause": the timer action
-    - "break": taking a break from work
-    - "session": all pomodoros and breaks until a long break
-    - "cycle": a pomodoro followed by a break
-    - "interruption": a distraction
-    - "rewind": the timer action
+    Fill in missing translations and update fuzzy translations in the given gettext .po file. The app is a desktop Pomodoro timer (GNOME/GTK4). Mark every entry you add or change as `fuzzy`. Output the full updated .po file for download, without truncating it.
 
-    Translations do not need to be exact, but they must keep the same meaning and sound natural. Keep C-format placeholders (such as `%s` and `%d`) and GTK mnemonics unchanged. Follow the GNOME Human Interface Guidelines (https://developer.gnome.org/hig/guidelines/writing-style.html) for capitalization (sentence case vs. label case). Mark modified entries as `fuzzy`. Output the full updated `.po` file for download, without truncating it.
+    Terminology (use one consistent term per concept in the target language):
+    - pause: pauses the countdown; can be resumed
+    - resume: continues from a pause
+    - break: a break from work
+    - rewind: timer action that undoes one minute of elapsed time
+    - stop: stops and zeroes the timer
+    - reset: discards the ongoing session
+    - skip: jumps to the next time-block
+    - session: all pomodoros and breaks until a long break completes
+    - cycle: a pomodoro followed by a break
+    - time-block: one pomodoro or one break
+    - countdown: the timer running, counting down the current time-block
+    - timer: the app's timekeeping device. Use one word everywhere
+    - interruption: a distraction
+    - break ratio: pomodoro-to-break ratio
+    - "Pomodoro": keep as a loanword; decide one capitalization and use it everywhere
+    - App name "Focus Timer": follow the translator comment on that string and use the same form in every message that mentions it
+
+    Translation rules:
+    1. Sound natural. Prefer phrasing a native speaker would use over a literal rendering. Restructure sentences, merge or split clauses and replace idioms freely, as long as the meaning and all the information are preserved. Do not add or drop information.
+    2. Context. Messages come in groups (event names, settings, shortcuts, menu items). Read neighbouring messages and translator comments (#.) to understand what a string is and where it appears. A comment may describe a related message rather than the one it sits on.
+    3. Capitalization: mirror the source. Header Case in the source gives the target's equivalent capitalization of each significant word, even if the language normally uses sentence case. Sentence case stays sentence case.
+    4. Placeholders and markup: the set of placeholders and their types must stay the same (%s stays %s, %u stays %u, %% stays %%). Their order may change when the target grammar needs it; in that case use positional syntax (e.g. %2$s … %1$s). Keep markup tags (<b>, <tt>, <a href=…>) balanced and unchanged. Provide every plural form the language needs.
+    5. GTK mnemonics: keep exactly one "_" in any message that has one. Choose a letter that is unique among items shown together (the same menu, dialog or button row).
+    6. Standard platform terms (Quit, Settings, Sidebar, Follow System, Do Not Disturb, etc.): reuse the wording from GNOME's own translations in the target language (GTK, libadwaita, GNOME Shell).
+    7. Follow the GNOME HIG writing style. Use one quote style throughout.
+    8. Compact formats such as "%uh" stay compact. Use the target language's standard unit abbreviation.
+    9. Desktop search keywords: translate or replace each term with the common search word in the target language, and keep the list ending with a semicolon.
+    10. translator-credits (libadwaita AboutDialog format): one person per line, as "Name", "Name <email>" or "Name https://website". Keep existing lines. If the string is empty, use the name from the Last-Translator header. Never invent an email address or website.
+
+    Workflow:
+    - Before translating, read the whole file, including comments and groups of related strings, and collect strings whose meaning or context is unclear (for example, what a short label refers to, or whether a word is a noun or a verb).
+    - If there are any, ask the person you are working with in one concise batch, with each question naming the string and the readings you are considering. Wait for their answers before writing the file. Do not guess silently, and do not pass open questions on to the developer. If nothing is unclear, proceed without asking.
+    - When the file is done, validate it as a final check: run `msgfmt -c --statistics` on it, and confirm that placeholders and mnemonics are valid and that no entry is left untranslated. Fix any problems found before presenting the file.
     ```
 
     An LLM doesn't know where each text appears in the app, so please check that the translations fit their context.

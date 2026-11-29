@@ -341,7 +341,9 @@ namespace Ft
         private void update_operator_label ()
         {
             this.operator_button.label = this.operator == Ft.Operator.AND
+                    // translators: Logical operator joining conditions. Short, shown uppercase.
                     ? _("AND")
+                    // translators: Logical operator joining conditions. Short, shown uppercase.
                     : _("OR");
         }
 

@@ -155,6 +155,7 @@ namespace Gnome
                         }
                     });
 
+                // translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
                 var outdated_button = new Gtk.Button.with_label (_("Outdated"));
                 outdated_button.sensitive = false;
 
@@ -174,6 +175,7 @@ namespace Gnome
                 desktop_group.add (extension_row);
 
                 var manage_notifications_row = new Adw.SwitchRow ();
+                // translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
                 manage_notifications_row.title = _("Do Not Disturb");
                 manage_notifications_row.subtitle = _("Hide non-critical notifications while using the timer");
                 desktop_group.add (manage_notifications_row);

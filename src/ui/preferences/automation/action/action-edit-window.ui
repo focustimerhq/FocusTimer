@@ -171,6 +171,7 @@
                 </child>
                 <child>
                   <object class="AdwPreferencesGroup">
+                    <!-- translators: User-defined rule -->
                     <property name="title" translatable="yes">Condition</property>
                     <property name="sensitive" bind-source="enabled_switch" bind-property="active" bind-flags="sync-create"/>
                     <property name="visible" bind-source="condition_radio" bind-property="active" bind-flags="sync-create"/>
@@ -183,11 +184,13 @@
                 </child>
                 <child>
                   <object class="AdwPreferencesGroup">
+                    <!-- translators: Shell command -->
                     <property name="title" translatable="yes">Command</property>
                     <property name="sensitive" bind-source="enabled_switch" bind-property="active" bind-flags="sync-create"/>
                     <property name="visible" bind-source="event_radio" bind-property="active" bind-flags="sync-create"/>
                     <child>
                       <object class="FtCommandEntryRow" id="command_entryrow">
+                        <!-- translators: A toggle for running the command using shell syntax or to run as a program -->
                         <property name="title" translatable="yes">Shell Command</property>
                         <property name="use-subshell" bind-source="use_subshell_switchrow" bind-property="active" bind-flags="sync-create"/>
                       </object>
@@ -201,12 +204,14 @@
                     <property name="visible" bind-source="condition_radio" bind-property="active" bind-flags="sync-create"/>
                     <child>
                       <object class="FtCommandEntryRow" id="enter_command_entryrow">
+                        <!-- translators: Command run when the condition becomes true. -->
                         <property name="title" translatable="yes">Condition Met Command</property>
                         <property name="use-subshell" bind-source="use_subshell_switchrow" bind-property="active" bind-flags="sync-create"/>
                       </object>
                     </child>
                     <child>
                       <object class="FtCommandEntryRow" id="exit_command_entryrow">
+                        <!-- translators: Command run when the condition stops being true. -->
                         <property name="title" translatable="yes">Condition Not Met Command</property>
                         <property name="use-subshell" bind-source="use_subshell_switchrow" bind-property="active" bind-flags="sync-create"/>
                       </object>
@@ -239,6 +244,7 @@
                     </child>
                     <child>
                       <object class="AdwSwitchRow" id="pass_input_switchrow">
+                        <!-- translators: Toggle for passing JSON when running a shell command -->
                         <property name="title" translatable="yes">Pass Input Data</property>
                         <property name="subtitle" translatable="yes">Instead of passing variables you can process a JSON object</property>
                       </object>

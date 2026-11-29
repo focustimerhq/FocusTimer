@@ -23,7 +23,9 @@
             <property name="model">
               <object class="GtkStringList">
                 <items>
+                  <!-- translators: Comparison operator for enums. -->
                   <item translatable="yes">Is</item>
+                  <!-- translators: Comparison operator for enums. -->
                   <item translatable="yes">Is Not</item>
                 </items>
               </object>
@@ -36,6 +38,7 @@
             <property name="model">
               <object class="GtkStringList">
                 <items>
+                  <!-- translators: Comparison operator for numbers. -->
                   <item translatable="yes">Equals</item>
                   <item translatable="yes">Greater Than</item>
                   <item translatable="yes">Less Than</item>

@@ -111,13 +111,19 @@ namespace Ft
         {
             var fields_list = new GLib.ListStore (typeof (FieldItem));
             fields_list.splice (0, 0, {
-                /* translators: No field selected when defining a condition. */
+                // translators: Placeholder label for defining a condition.
                 new FieldItem ("", _("Select Field…")),
+                // translators: Session state / phase (pomodoro, break, stopped).
                 new FieldItem ("state", _("State")),
+                // translators: Whether the timer is started, followed by Yes/No.
                 new FieldItem ("is-started", _("Started")),
+                // translators: Whether the timer is paused, followed by Yes/No.
                 new FieldItem ("is-paused", _("Paused")),
+                // translators: Whether the timer is running, followed by Yes/No.
                 new FieldItem ("is-running", _("Running")),
+                // translators: Whether the timer has finished countdown, followed by Yes/No.
                 new FieldItem ("is-finished", _("Finished")),
+                // translators: Timer duration, followed by a value.
                 new FieldItem ("duration", _("Duration")),
                 // TODO: status, elapsed, remaining, offset?
             });

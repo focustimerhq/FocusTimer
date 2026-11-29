@@ -127,6 +127,7 @@ namespace Ft
         {
             this.state_menubutton.label = !this.timer.is_finished ()
                     ? this.get_state_label ()
+                    // translators: The countdown of the current time-block has ended
                     : _("Finished!");
         }
 

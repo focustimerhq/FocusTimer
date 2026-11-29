@@ -14,6 +14,7 @@
           <object class="AdwPreferencesPage" id="page">
             <child>
               <object class="AdwPreferencesGroup">
+                <!-- translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. -->
                 <property name="title" translatable="yes">Announcements</property>
                 <child>
                   <object class="AdwSwitchRow" id="announce_about_to_end_switchrow">
@@ -22,6 +23,7 @@
                 </child>
                 <child>
                   <object class="AdwComboRow" id="announcement_lead_time_comborow">
+                    <!-- translators: Duration setting: how long before the end the notification is shown. Think "lead time". -->
                     <property name="title" translatable="yes">Early Notice</property>
                     <property name="sensitive" bind-source="announce_about_to_end_switchrow" bind-property="active" bind-flags="sync-create"/>
                   </object>
@@ -30,6 +32,7 @@
             </child>
             <child>
               <object class="AdwPreferencesGroup">
+                <!-- translators: Full-screen notification during breaks. -->
                 <property name="title" translatable="yes">Screen Overlay</property>
                 <property name="description" translatable="yes">Full-screen notification to help you step away from the computer</property>
                 <child>
