@@ -4,21 +4,21 @@
 #
 # Authors:
 # Sebastien Zurfluh <sebastien.zurfluh@gmail.com>, 2019.
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 11:35+0100\n"
-"PO-Revision-Date: 2023-03-24 15:42+0100\n"
+"PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: Sebastien Zurfluh <sebastien.zurfluh@gmail.com>\n"
-"Language-Team: Esperanto\n"
+"Language-Team: Esperanto <https://hosted.weblate.org/projects/focus-timer/"
+"focus-timer/eo/>\n"
 "Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.1.1\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
@@ -1904,3 +1904,7 @@ msgstr ""
 
 #~ msgid "Upgrade"
 #~ msgstr "Ĝisdati"
+
+msgctxt "1"
+msgid "Pause"
+msgstr "Pause"
