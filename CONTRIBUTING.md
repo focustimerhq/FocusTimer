@@ -170,7 +170,7 @@ or run unit tests through your IDE.
 
 ### Useful Resources
 
-* [Vala Documentation](https://docs.vala.dev/tutorials/programming-language/main.html)
+* [Vala Documentation](https://docs.vala.dev/tutorials/main.html)
 * [Vala Bindings](https://valadoc.org/index.htm)
 * [Adwaita Documentation](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/index.html)
 * [Meson Reference Manual](https://mesonbuild.com/Reference-manual.html)
