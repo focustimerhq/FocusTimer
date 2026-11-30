@@ -4,15 +4,14 @@
   <img src="data/icons/256x256/io.github.focustimerhq.FocusTimer.png" width="256" height="256">
 </p>
 
-[Focus Timer](https://focustimerhq.github.io) (formerly gnome-pomodoro) is a time-management app built around the [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique), helping you maintain focus and prevent burnout through structured work and break intervals.
+[Focus Timer](https://focustimerhq.github.io) (formerly gnome-pomodoro) is a time-management app built around the [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique). It stays out of your way while you work, asks for little interaction, and helps you step away from the computer when it's time for a break. Short focus intervals make it easier to get started, and regular breaks keep your mind fresh throughout the day.
 
-**Key features:**
-* Customizable work session and break lengths
+**Features:**
 * Screen overlay during breaks
 * System tray icon
-* Hotkeys (global shortcuts)
+* Keyboard shortcuts to control the timer
 * Daily, weekly, and monthly statistics
-* Extensible via custom shell commands, D-Bus, and CLI
+* Run custom commands on timer events, or script it via CLI and D-Bus
 * [GNOME Shell extension](https://github.com/focustimerhq/gnome-shell-extension-focus-timer) for deeper desktop integration
 
 <p align="center">

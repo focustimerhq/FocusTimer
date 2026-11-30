@@ -8,18 +8,17 @@
   <summary>Work better with regular breaks</summary>
   <description>
     <p>
-      A productivity timer that helps you work more effectively by alternating focused work sessions with short breaks. By default, work for 25 minutes, then take a 5-minute break to stay focused and prevent burnout.
+      A Pomodoro timer that stays out of your way while you work. It asks for little interaction, and helps you step away from the computer when it's time for a break. Short focus intervals make it easier to get started, and regular breaks keep your mind fresh throughout the day.
     </p>
     <p>
-      Key features:
+      Features:
     </p>
     <ul>
-      <li>Customizable work session and break lengths</li>
       <li>Screen overlay during breaks</li>
       <li>System tray icon</li>
-      <li>Hotkeys (global shortcuts)</li>
+      <li>Keyboard shortcuts to control the timer</li>
       <li>Daily, weekly, and monthly statistics</li>
-      <li>Extensible via custom shell commands, D-Bus, and CLI</li>
+      <li>Run custom commands on timer events, or script it via CLI and D-Bus</li>
       <li>GNOME Shell extension for deeper desktop integration</li>
     </ul>
   </description>
