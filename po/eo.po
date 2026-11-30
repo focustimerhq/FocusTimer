@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 11:35+0100\n"
+"POT-Creation-Date: 2026-11-30 12:12+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: Sebastien Zurfluh <sebastien.zurfluh@gmail.com>\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/focus-timer/"
@@ -38,66 +38,63 @@ msgstr ""
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:10
 msgid ""
-"A productivity timer that helps you work more effectively by alternating "
-"focused work sessions with short breaks. By default, work for 25 minutes, "
-"then take a 5-minute break to stay focused and prevent burnout."
+"A Pomodoro timer that stays out of your way while you work. It asks for "
+"little interaction, and helps you step away from the computer when it's time "
+"for a break. Short focus intervals make it easier to get started, and "
+"regular breaks keep your mind fresh throughout the day."
 msgstr ""
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:13
-msgid "Key features:"
+msgid "Features:"
 msgstr ""
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:17
-msgid "Customizable work session and break lengths"
-msgstr ""
-
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:18
 msgid "Screen overlay during breaks"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:18
 msgid "System tray icon"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:20
-msgid "Hotkeys (global shortcuts)"
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+msgid "Keyboard shortcuts to control the timer"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:21
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:20
 msgid "Daily, weekly, and monthly statistics"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:22
-msgid "Extensible via custom shell commands, D-Bus, and CLI"
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:21
+msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:22
 msgid "GNOME Shell extension for deeper desktop integration"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:67
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:66
 #: src/plugins/sni/indicator-provider.vala:306 src/ui/main/window.ui:89
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
 #: src/ui/preferences/preferences-window.vala:30
 msgid "Timer"
 msgstr "Tempilo"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:71
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:70
 msgid "Daily stats"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:75
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:74
 msgid "Monthly stats"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:79
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:78
 #: src/plugins/sni/indicator-provider.vala:302
 #: src/plugins/sni/indicator-provider.vala:308
 #: src/ui/preferences/preferences-window.ui:6
 msgid "Preferences"
 msgstr "Agordoj"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:83
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:82
 msgid "Screen overlay"
 msgstr ""
 
@@ -511,13 +508,13 @@ msgstr "Paŭzeto"
 msgid "Long Break"
 msgstr "Paŭzego"
 
-#. translators: Short form for number of hours. Use your language's standard unit abbreviation.
+#. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
 #, c-format
 msgid "%uh"
 msgstr ""
 
-#. translators: Short form for number of minutes. Use your language's standard unit abbreviation.
+#. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
 #, c-format
 msgid "%um"
@@ -1905,6 +1902,6 @@ msgstr ""
 #~ msgid "Upgrade"
 #~ msgstr "Ĝisdati"
 
-msgctxt "1"
-msgid "Pause"
-msgstr "Pause"
+#~ msgctxt "1"
+#~ msgid "Pause"
+#~ msgstr "Pause"

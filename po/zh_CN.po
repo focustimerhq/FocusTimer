@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.1.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 11:35+0100\n"
+"POT-Creation-Date: 2026-11-30 12:12+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: Bo Li (bocai991)\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -39,68 +39,63 @@ msgstr "番茄钟;计时器;效率;时间记录;时间管理;pomodoro;timer;"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:10
 msgid ""
-"A productivity timer that helps you work more effectively by alternating "
-"focused work sessions with short breaks. By default, work for 25 minutes, "
-"then take a 5-minute break to stay focused and prevent burnout."
+"A Pomodoro timer that stays out of your way while you work. It asks for "
+"little interaction, and helps you step away from the computer when it's time "
+"for a break. Short focus intervals make it easier to get started, and "
+"regular breaks keep your mind fresh throughout the day."
 msgstr ""
-"通过交替安排专注工作和短暂休息，帮助您提高效率。默认专注 25 分钟后休息 5 分"
-"钟，让您保持专注，避免过度疲劳。"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:13
-msgid "Key features:"
-msgstr "主要功能："
+msgid "Features:"
+msgstr ""
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:17
-msgid "Customizable work session and break lengths"
-msgstr "可自定义专注与休息时长"
-
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:18
 msgid "Screen overlay during breaks"
 msgstr "休息时显示全屏提醒"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:18
 msgid "System tray icon"
 msgstr "系统托盘图标"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:20
-msgid "Hotkeys (global shortcuts)"
-msgstr "全局快捷键"
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+msgid "Keyboard shortcuts to control the timer"
+msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:21
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:20
 msgid "Daily, weekly, and monthly statistics"
 msgstr "每日、每周和每月统计"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:22
-msgid "Extensible via custom shell commands, D-Bus, and CLI"
-msgstr "可通过自定义 Shell 命令、D-Bus 和命令行扩展功能"
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:21
+msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
+msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:22
 msgid "GNOME Shell extension for deeper desktop integration"
 msgstr "通过 GNOME Shell 扩展与桌面进一步集成"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:67
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:66
 #: src/plugins/sni/indicator-provider.vala:306 src/ui/main/window.ui:89
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
 #: src/ui/preferences/preferences-window.vala:30
 msgid "Timer"
 msgstr "计时器"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:71
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:70
 msgid "Daily stats"
 msgstr "每日统计"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:75
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:74
 msgid "Monthly stats"
 msgstr "每月统计"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:79
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:78
 #: src/plugins/sni/indicator-provider.vala:302
 #: src/plugins/sni/indicator-provider.vala:308
 #: src/ui/preferences/preferences-window.ui:6
 msgid "Preferences"
 msgstr "设置"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:83
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:82
 msgid "Screen overlay"
 msgstr "全屏休息提醒"
 
@@ -504,13 +499,13 @@ msgstr "短休息"
 msgid "Long Break"
 msgstr "长休息"
 
-#. translators: Short form for number of hours. Use your language's standard unit abbreviation.
+#. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
 #, c-format
 msgid "%uh"
 msgstr "%u小时"
 
-#. translators: Short form for number of minutes. Use your language's standard unit abbreviation.
+#. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
 #, c-format
 msgid "%um"
@@ -1603,6 +1598,26 @@ msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "侧边栏"
 
+#~ msgid ""
+#~ "A productivity timer that helps you work more effectively by alternating "
+#~ "focused work sessions with short breaks. By default, work for 25 minutes, "
+#~ "then take a 5-minute break to stay focused and prevent burnout."
+#~ msgstr ""
+#~ "通过交替安排专注工作和短暂休息，帮助您提高效率。默认专注 25 分钟后休息 5 "
+#~ "分钟，让您保持专注，避免过度疲劳。"
+
+#~ msgid "Key features:"
+#~ msgstr "主要功能："
+
+#~ msgid "Customizable work session and break lengths"
+#~ msgstr "可自定义专注与休息时长"
+
+#~ msgid "Hotkeys (global shortcuts)"
+#~ msgstr "全局快捷键"
+
+#~ msgid "Extensible via custom shell commands, D-Bus, and CLI"
+#~ msgstr "可通过自定义 Shell 命令、D-Bus 和命令行扩展功能"
+
 #~ msgid "Enter new shortcut for starting or stopping the timer"
 #~ msgstr "输入用于启动或停止计时器的新快捷键"
 
@@ -2134,6 +2149,6 @@ msgstr "侧边栏"
 #~ msgid "Upgrade"
 #~ msgstr "升级"
 
-msgctxt "1"
-msgid "Pause"
-msgstr "Pause"
+#~ msgctxt "1"
+#~ msgid "Pause"
+#~ msgstr "Pause"
