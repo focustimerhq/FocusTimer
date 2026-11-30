@@ -112,7 +112,12 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
     - App name "Focus Timer": follow the translator comment on that string and use the same form in every message that mentions it
 
     Translation rules:
-    1. Sound natural. Prefer phrasing a native speaker would use over a literal rendering. Restructure sentences, merge or split clauses and replace idioms freely, as long as the meaning and all the information are preserved. Do not add or drop information.
+    1. Sound natural. Write each message the way a native speaker would phrase it in the interface of well-localized software, not as a rendering of the English. Work from the meaning: read the English, decide what the user needs to understand, then say that in the language's own words and structure. While doing this, avoid these common signs of translated text:
+       - Word-for-word order and phrasing: restructure, merge or split clauses, and change the part of speech (noun for verb, passive for active) when the language prefers it.
+       - English idioms and metaphors carried over literally (e.g. "get the best experience", "within reach", "stay on track"): replace them with an expression that works in the target language, or with a plain statement.
+       - English-only constructions: "allows you to…", "lets you…", "you can…", stacked noun phrases ("system tray icon settings"), and "please". Use the form native UI text uses instead, including whether to address the user directly at all.
+       - Articles, pronouns, and politeness or formality levels the language wouldn't use here.
+       Keep the meaning and all the information; do not add or drop information. Do not change a translation that is already natural just to differ from the source.
     2. Context. Messages come in groups (event names, settings, shortcuts, menu items). Read neighbouring messages and translator comments (#.) to understand what a string is and where it appears. A comment may describe a related message rather than the one it sits on.
     3. Capitalization: mirror the source. Header Case in the source gives the target's equivalent capitalization of each significant word, even if the language normally uses sentence case. Sentence case stays sentence case.
     4. Placeholders and markup: the set of placeholders and their types must stay the same (%s stays %s, %u stays %u, %% stays %%). Their order may change when the target grammar needs it; in that case use positional syntax (e.g. %2$s … %1$s). Keep markup tags (<b>, <tt>, <a href=…>) balanced and unchanged. Provide every plural form the language needs.
@@ -126,6 +131,7 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
     Workflow:
     - Before translating, read the whole file, including comments and groups of related strings, and collect strings whose meaning or context is unclear (for example, what a short label refers to, or whether a word is a noun or a verb).
     - If there are any, ask the person you are working with in one concise batch, with each question naming the string and the readings you are considering. Wait for their answers before writing the file. Do not guess silently, and do not pass open questions on to the developer. If nothing is unclear, proceed without asking.
+    - Translate all entries following the rules above.
     - When the file is done, validate it as a final check: run `msgfmt -c --statistics` on it, and confirm that placeholders and mnemonics are valid and that no entry is left untranslated. Fix any problems found before presenting the file.
     ```
 
