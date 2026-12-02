@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 12:12+0100\n"
-"PO-Revision-Date: 2026-11-28 17:58+0000\n"
+"PO-Revision-Date: 2026-12-02 16:08+0000\n"
 "Last-Translator: Milo Ivir <milotype@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/focus-timer/"
 "focus-timer/hr/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
@@ -332,7 +332,6 @@ msgstr "Sesija je ručno očišćena"
 #: src/core/event.vala:326
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
-#, fuzzy
 msgid "Finished"
 msgstr "Završeno"
 
@@ -347,25 +346,21 @@ msgstr ""
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:335
-#, fuzzy
 msgid "Changed"
 msgstr "Promijenjeno"
 
 #: src/core/event.vala:336
-#, fuzzy
 msgid "Triggered on any change related to the countdown"
 msgstr "Aktivira se kod bilo koje promjene vezane uz odbrojavanje"
 
 #. Session
 #: src/core/event.vala:344
-#, fuzzy
 msgid "Confirm Advancement"
-msgstr "Potvrda napredovanja"
+msgstr "Potvrdi napredovanje"
 
 #: src/core/event.vala:345
-#, fuzzy
 msgid "A manual confirmation is required to start next time-block"
-msgstr "Potrebna je ručna potvrda za početak sljedećeg vremenskog bloka"
+msgstr "Potrebna je ručna potvrda za pokretanje sljedećeg vremenskog bloka"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:353
@@ -386,9 +381,10 @@ msgstr "Stanje promijenjeno"
 
 #. translators: Relabelled: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:364
-#, fuzzy
 msgid "Transitioned to a next time-block or when a break gets relabelled"
-msgstr "Prelazak na sljedeći vremenski blok ili kod promjene naziva pauze"
+msgstr ""
+"Prelazak na sljedeći vremenski blok ili kada se pauza označi s jednom drugom "
+"oznakom"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:372
