@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 12:12+0100\n"
+"POT-Creation-Date: 2026-12-04 09:08+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: root <dayeon.dev@gmail.com>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/focus-timer/focus-"
@@ -36,7 +36,13 @@ msgstr ""
 msgid "pomodoro;timer;productivity;time tracker;time management;"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:10
+#. translators: App description shown in software centers. "Stays out of your way"
+#. and "asks for little interaction" mean that the app does not distract and needs
+#. little manual control: it runs in the background and, for example, pauses
+#. the countdown when the screen is locked and resumes it on return.
+#. "Short focus intervals" are the pomodoros (not whole sessions).
+#. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
 msgid ""
 "A Pomodoro timer that stays out of your way while you work. It asks for "
 "little interaction, and helps you step away from the computer when it's time "
@@ -44,60 +50,60 @@ msgid ""
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:13
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:17
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 #, fuzzy
 msgid "Screen overlay during breaks"
 msgstr "휴식 시간 중 화면 오버레이"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:18
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:20
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:21
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:22
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
 msgstr ""
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:66
-#: src/plugins/sni/indicator-provider.vala:306 src/ui/main/window.ui:89
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
+#: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
 #: src/ui/preferences/preferences-window.vala:30
 msgid "Timer"
 msgstr "타이머"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:70
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
 #, fuzzy
 msgid "Daily stats"
 msgstr "일일 통계"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:74
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
 #, fuzzy
 msgid "Monthly stats"
 msgstr "월간 통계"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:78
-#: src/plugins/sni/indicator-provider.vala:302
-#: src/plugins/sni/indicator-provider.vala:308
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:84
+#: src/plugins/sni/indicator-provider.vala:303
+#: src/plugins/sni/indicator-provider.vala:309
 #: src/ui/preferences/preferences-window.ui:6
 msgid "Preferences"
 msgstr "환경설정"
 
-#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:82
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
 #, fuzzy
 msgid "Screen overlay"
 msgstr "화면 오버레이"
@@ -116,9 +122,9 @@ msgstr "시작, 일시 정지 또는 재개"
 
 #: src/application.vala:216 src/core/notification-manager.vala:392
 #: src/core/notification-manager.vala:485
-#: src/plugins/sni/indicator-provider.vala:252
-#: src/plugins/sni/indicator-provider.vala:367
-#: src/plugins/sni/indicator-provider.vala:434
+#: src/plugins/sni/indicator-provider.vala:253
+#: src/plugins/sni/indicator-provider.vala:368
+#: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:69
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:239
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
@@ -144,21 +150,21 @@ msgid "Start"
 msgstr "시작"
 
 #: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
-#: src/plugins/sni/indicator-provider.vala:264
+#: src/plugins/sni/indicator-provider.vala:265
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
 msgstr "정지"
 
 #: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
-#: src/plugins/sni/indicator-provider.vala:255
+#: src/plugins/sni/indicator-provider.vala:256
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "일시 정지"
 
 #: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
-#: src/plugins/sni/indicator-provider.vala:258
+#: src/plugins/sni/indicator-provider.vala:259
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
@@ -169,7 +175,8 @@ msgstr "재개"
 msgid "Skip"
 msgstr "건너뛰기"
 
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:308
+#. translators: Rewind the timer by 1 minute.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
 #, fuzzy
 msgid "Rewind"
 msgstr "감기"
@@ -179,11 +186,11 @@ msgid "SECONDS"
 msgstr ""
 
 #: src/application.vala:246
-msgid "Extend current pomodoro or break"
+msgid "Extend current Pomodoro or break"
 msgstr "현재 포모도로 또는 휴식 연장"
 
-#: src/application.vala:249 src/core/event.vala:316
-#: src/plugins/sni/indicator-provider.vala:270
+#: src/application.vala:249 src/core/event.vala:317
+#: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
 msgid "Reset"
 msgstr "초기화"
@@ -326,106 +333,106 @@ msgstr "카운트다운이 수동으로 재개되었습니다"
 
 #: src/core/event.vala:301
 #, fuzzy
-msgid "Jumped to a next time-block before the countdown has finished"
+msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "카운트다운이 끝나기 전에 다음 시간 블록으로 이동했습니다"
 
-#: src/core/event.vala:309
+#: src/core/event.vala:310
 #, fuzzy
-msgid "Rewind action has been used. It adds a pause in the past."
+msgid "The rewind action has been used. It adds a pause in the past."
 msgstr "감기 동작이 사용되었습니다. 과거 기록에 일시 정지를 추가합니다."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
-#: src/core/event.vala:318
+#: src/core/event.vala:319
 #, fuzzy
 msgid "Manually cleared the session"
 msgstr "세션을 수동으로 지웠습니다"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
-#: src/core/event.vala:326
+#: src/core/event.vala:327
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
 msgid "Finished"
 msgstr "종료됨"
 
-#: src/core/event.vala:327
+#: src/core/event.vala:328
 #, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
-"time-block still may be altered."
+"time-block may still be altered."
 msgstr ""
 "카운트다운이 종료되었습니다. 확인을 기다리는 중이라면 시간 블록의 길이를 여전"
 "히 변경할 수 있습니다."
 
 #. translators: Event name. Past tense of "change".
-#: src/core/event.vala:335
+#: src/core/event.vala:336
 #, fuzzy
 msgid "Changed"
 msgstr "변경됨"
 
-#: src/core/event.vala:336
+#: src/core/event.vala:337
 #, fuzzy
 msgid "Triggered on any change related to the countdown"
 msgstr "카운트다운과 관련된 변경 사항이 있을 때 트리거됩니다"
 
 #. Session
-#: src/core/event.vala:344
+#: src/core/event.vala:345
 #, fuzzy
 msgid "Confirm Advancement"
 msgstr "진행 확인"
 
-#: src/core/event.vala:345
+#: src/core/event.vala:346
 #, fuzzy
-msgid "A manual confirmation is required to start next time-block"
+msgid "Manual confirmation is required to start the next time-block"
 msgstr "다음 시간 블록을 시작하려면 수동 확인이 필요합니다"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
-#: src/core/event.vala:353
+#: src/core/event.vala:354
 #, fuzzy
 msgid "Advanced"
 msgstr "진행됨"
 
-#: src/core/event.vala:354
+#: src/core/event.vala:355
 #, fuzzy
-msgid "Transitioned or skipped to a next time-block"
+msgid "Transitioned or skipped to the next time-block"
 msgstr "다음 시간 블록으로 전환되거나 건너뛰었습니다"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
-#: src/core/event.vala:362
+#: src/core/event.vala:363
 #, fuzzy
 msgid "State Changed"
 msgstr "상태 변경됨"
 
-#. translators: Relabelled: a short break turns into a long break, or the reverse.
-#: src/core/event.vala:364
+#. translators: Break type change: a short break turns into a long break, or the reverse.
+#: src/core/event.vala:365
 #, fuzzy
-msgid "Transitioned to a next time-block or when a break gets relabelled"
+msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "다음 시간 블록으로 전환되거나 휴식 라벨이 변경될 때 발생합니다"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
-#: src/core/event.vala:372
+#: src/core/event.vala:373
 #, fuzzy
 msgid "Rescheduled"
 msgstr "재일정됨"
 
-#: src/core/event.vala:373
+#: src/core/event.vala:374
 #, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "예정된 시간 블록이 변경되었을 때 트리거됩니다"
 
-#. translators: Event name. The session was reset after inactivity. Use a form that works as a label (noun or participle).
-#: src/core/event.vala:381
+#. translators: Event name. Use a form that works as a label (noun or participle).
+#: src/core/event.vala:382
 #, fuzzy
 msgid "Expired"
 msgstr "만료됨"
 
-#: src/core/event.vala:382
+#: src/core/event.vala:383
 #, fuzzy
-msgid "Triggered when session is about to be reset due to inactivity"
+msgid "Triggered when the session was reset after inactivity"
 msgstr "활동이 없어 세션이 초기화되기 직전에 트리거됩니다"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
-#: src/plugins/sni/indicator-provider.vala:273
+#: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
 #: src/ui/main/stats/stats-day-page.vala:87
 #: src/ui/main/stats/stats-month-page.ui:35
@@ -458,8 +465,8 @@ msgstr "포모도로가 곧 끝납니다"
 #: src/core/notification-manager.vala:490
 #: src/core/notification-manager.vala:495
 #: src/core/notification-manager.vala:500
-#: src/plugins/sni/indicator-provider.vala:371
-#: src/plugins/sni/indicator-provider.vala:434
+#: src/plugins/sni/indicator-provider.vala:372
+#: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
 #, fuzzy
 msgid "Take a Break"
@@ -511,7 +518,7 @@ msgid "Confirm the start of a long break…"
 msgstr "긴 휴식 시작 확인…"
 
 #: src/core/notification-manager.vala:512
-#: src/plugins/sni/indicator-provider.vala:368
+#: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
 msgstr "휴식 건너뛰기"
 
@@ -536,16 +543,16 @@ msgstr "지원되지 않는 파일 형식"
 msgid "Stopped"
 msgstr "중지됨"
 
-#: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:276
+#: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
 #: src/ui/preferences/automation/action/condition-widget.ui:57
 msgid "Break"
 msgstr "휴식"
 
-#: src/core/state.vala:84 src/plugins/sni/indicator-provider.vala:274
+#: src/core/state.vala:84 src/plugins/sni/indicator-provider.vala:275
 msgid "Short Break"
 msgstr "짧은 휴식"
 
-#: src/core/state.vala:87 src/plugins/sni/indicator-provider.vala:275
+#: src/core/state.vala:87 src/plugins/sni/indicator-provider.vala:276
 msgid "Long Break"
 msgstr "긴 휴식"
 
@@ -604,17 +611,17 @@ msgstr ""
 
 #: src/core/variables.vala:131
 #, fuzzy
-msgid "A flag indicating whether countdown has begun."
+msgid "A flag indicating whether the countdown has begun."
 msgstr "카운트다운이 시작되었는지 나타내는 플래그입니다."
 
 #: src/core/variables.vala:136
 #, fuzzy
-msgid "A flag indicating whether countdown is paused."
+msgid "A flag indicating whether the countdown is paused."
 msgstr "카운트다운이 일시 정지되었는지 나타내는 플래그입니다."
 
 #: src/core/variables.vala:141
 #, fuzzy
-msgid "A flag indicating whether countdown has finished."
+msgid "A flag indicating whether the countdown has finished."
 msgstr "카운트다운이 완료되었는지 나타내는 플래그입니다."
 
 #: src/core/variables.vala:146
@@ -673,68 +680,70 @@ msgstr "언제 어디서나 간편하게"
 
 #: src/plugins/gnome/install-extension-dialog.ui:106
 #, fuzzy
-msgid "Control timer directly from the top bar without opening the app"
+msgid "Control the timer directly from the top bar without opening the app"
 msgstr "앱을 열지 않고도 상단 바에서 직접 타이머를 제어하세요"
 
 #: src/plugins/gnome/install-extension-dialog.ui:132
 #, fuzzy
-msgid "Less distractions"
+msgid "Fewer distractions"
 msgstr "집중력 향상"
 
-#: src/plugins/gnome/install-extension-dialog.ui:143
+#. translators: "timer is running" here means the timer is in use, it may be paused
+#: src/plugins/gnome/install-extension-dialog.ui:144
 msgid ""
-"Let <b>Focus Timer</b> manage system notifications while the timer is running"
+"Let <b>Focus Timer</b> silence system notifications while the timer is "
+"running"
 msgstr ""
 
-#: src/plugins/gnome/install-extension-dialog.ui:170
+#: src/plugins/gnome/install-extension-dialog.ui:171
 #, fuzzy
 msgid "Refined break reminders"
 msgstr "세련된 휴식 알림"
 
-#: src/plugins/gnome/install-extension-dialog.ui:181
+#: src/plugins/gnome/install-extension-dialog.ui:182
 #, fuzzy
 msgid ""
-"Elegant full-screen overlay that make taking breaks a more pleasant "
+"Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
 msgstr "우아한 전체 화면 오버레이로 더욱 쾌적하게 휴식을 취하세요"
 
 #. translators: "It" refers to installing GNOME Shell extension
-#: src/plugins/gnome/install-extension-dialog.ui:195
+#: src/plugins/gnome/install-extension-dialog.ui:196
 #, fuzzy
 msgid "Ready to try it?"
 msgstr "사용해 보시겠습니까?"
 
-#: src/plugins/gnome/install-extension-dialog.ui:219
-#: src/plugins/gnome/install-extension-dialog.ui:252
+#: src/plugins/gnome/install-extension-dialog.ui:220
+#: src/plugins/gnome/install-extension-dialog.ui:253
 #, fuzzy
 msgid "_Install Extension"
 msgstr "확장 설치(_I)"
 
-#: src/plugins/gnome/install-extension-dialog.ui:229
-#: src/plugins/gnome/install-extension-dialog.ui:245
+#: src/plugins/gnome/install-extension-dialog.ui:230
+#: src/plugins/gnome/install-extension-dialog.ui:246
 #, fuzzy
 msgid "_Not Now"
 msgstr "나중에(_N)"
 
-#: src/plugins/gnome/install-extension-dialog.ui:317
+#: src/plugins/gnome/install-extension-dialog.ui:318
 #: src/plugins/gnome/preferences-window-extension.vala:404
 #, fuzzy
 msgid "Something went wrong"
 msgstr "문제가 발생했습니다"
 
-#: src/plugins/gnome/install-extension-dialog.ui:364
+#: src/plugins/gnome/install-extension-dialog.ui:365
 #, fuzzy
 msgid "Copy to clipboard"
 msgstr "클립보드에 복사"
 
-#: src/plugins/gnome/install-extension-dialog.ui:383
-#: src/plugins/gnome/install-extension-dialog.ui:416
+#: src/plugins/gnome/install-extension-dialog.ui:384
+#: src/plugins/gnome/install-extension-dialog.ui:417
 #, fuzzy
 msgid "_Try Again"
 msgstr "다시 시도(_T)"
 
-#: src/plugins/gnome/install-extension-dialog.ui:393
-#: src/plugins/gnome/install-extension-dialog.ui:409
+#: src/plugins/gnome/install-extension-dialog.ui:394
+#: src/plugins/gnome/install-extension-dialog.ui:410
 #, fuzzy
 msgid "_Abort"
 msgstr "중단(_A)"
@@ -776,7 +785,7 @@ msgstr ""
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
-#: src/plugins/sni/indicator-provider.vala:299
+#: src/plugins/sni/indicator-provider.vala:300
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
@@ -885,17 +894,18 @@ msgstr "사용되지 않음"
 msgid "Finished!"
 msgstr "완료되었습니다!"
 
-#: src/plugins/sni/indicator-provider.vala:42
+#. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
+#: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
 msgstr ""
 
-#: src/plugins/sni/indicator-provider.vala:303
-#: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:106
+#: src/plugins/sni/indicator-provider.vala:304
+#: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
 msgid "Stats"
 msgstr "통계"
 
-#: src/plugins/sni/indicator-provider.vala:312 src/ui/main/window.vala:355
+#: src/plugins/sni/indicator-provider.vala:313 src/ui/main/window.vala:355
 #: src/ui/main/window.vala:412
 msgid "Quit"
 msgstr "종료"
@@ -1152,7 +1162,7 @@ msgstr ""
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
-"app’s permissions in system settings."
+"the app’s permissions in the system settings."
 msgstr ""
 
 #: src/ui/main/window.vala:409
@@ -1240,7 +1250,7 @@ msgstr "이벤트"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
 #, fuzzy
-msgid "Execute command after an event"
+msgid "Execute a command after an event"
 msgstr "이벤트 발생 후 명령을 실행합니다"
 
 #. translators: User-defined rule
@@ -1538,7 +1548,7 @@ msgstr ""
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
-"The app will start in the background. You'll be able to use the indicator "
+"The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
 
