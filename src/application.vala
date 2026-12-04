@@ -243,7 +243,7 @@ namespace Ft
                 new Option ("timer.rewind", '\0', N_("Rewind"),
                             GLib.OptionArg.INT, N_("SECONDS"),
                             "timer.rewind-by", null),
-                new Option ("timer.extend", '\0', N_("Extend current pomodoro or break"),
+                new Option ("timer.extend", '\0', N_("Extend current Pomodoro or break"),
                             GLib.OptionArg.INT, N_("SECONDS"),
                             "timer.extend-by", null),
                 new Option ("timer.reset", '\0', N_("Reset"),

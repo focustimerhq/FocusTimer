@@ -39,6 +39,7 @@ namespace Sni
             state == Ft.State.POMODORO || state == Ft.State.SHORT_BREAK))
         {
             var state_label = state.get_label ();
+            // translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
             var cycle_label = _("%u of %u").printf (cycle_number, cycle_count);
 
             return @"$(state_label) ($(cycle_label))";

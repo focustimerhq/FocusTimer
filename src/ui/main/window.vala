@@ -402,7 +402,7 @@ namespace Ft
 
             var dialog = new Adw.AlertDialog (
                 _("Can’t Run in Background"),
-                _("Focus Timer isn’t allowed to run in the background. To change this, check app’s permissions in system settings.")
+                _("Focus Timer isn’t allowed to run in the background. To change this, check the app’s permissions in the system settings.")
             );
             dialog.prefer_wide_layout = true;
 

@@ -7,6 +7,12 @@
   <name>Focus Timer</name>
   <summary>Work better with regular breaks</summary>
   <description>
+    <!-- translators: App description shown in software centers. "Stays out of your way"
+         and "asks for little interaction" mean that the app does not distract and needs
+         little manual control: it runs in the background and, for example, pauses
+         the countdown when the screen is locked and resumes it on return.
+         "Short focus intervals" are the pomodoros (not whole sessions).
+         Avoid literal renderings of idioms such as "get started" and "keep your mind fresh". -->
     <p>
       A Pomodoro timer that stays out of your way while you work. It asks for little interaction, and helps you step away from the computer when it's time for a break. Short focus intervals make it easier to get started, and regular breaks keep your mind fresh throughout the day.
     </p>

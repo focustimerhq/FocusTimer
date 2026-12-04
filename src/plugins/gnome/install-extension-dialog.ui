@@ -103,7 +103,7 @@
                             </child>
                             <child>
                               <object class="GtkLabel">
-                                <property name="label" translatable="yes">Control timer directly from the top bar without opening the app</property>
+                                <property name="label" translatable="yes">Control the timer directly from the top bar without opening the app</property>
                                 <property name="wrap">true</property>
                                 <property name="justify">center</property>
                                 <property name="max-width-chars">50</property>
@@ -129,7 +129,7 @@
                             </child>
                             <child>
                               <object class="GtkLabel">
-                                <property name="label" translatable="yes">Less distractions</property>
+                                <property name="label" translatable="yes">Fewer distractions</property>
                                 <property name="wrap">true</property>
                                 <property name="justify">center</property>
                                 <style>
@@ -140,7 +140,8 @@
                             </child>
                             <child>
                               <object class="GtkLabel">
-                                <property name="label" translatable="yes"><![CDATA[Let <b>Focus Timer</b> manage system notifications while the timer is running]]></property>
+                                <!-- translators: "timer is running" here means the timer is in use, it may be paused -->
+                                <property name="label" translatable="yes"><![CDATA[Let <b>Focus Timer</b> silence system notifications while the timer is running]]></property>
                                 <property name="use-markup">true</property>
                                 <property name="wrap">true</property>
                                 <property name="justify">center</property>
@@ -178,7 +179,7 @@
                             </child>
                             <child>
                               <object class="GtkLabel">
-                                <property name="label" translatable="yes">Elegant full-screen overlay that make taking breaks a more pleasant experience</property>
+                                <property name="label" translatable="yes">Elegant full-screen overlay that makes taking breaks a more pleasant experience</property>
                                 <property name="wrap">true</property>
                                 <property name="justify">center</property>
                                 <property name="max-width-chars">50</property>

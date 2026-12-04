@@ -78,7 +78,7 @@
                     <child>
                       <object class="AdwActionRow">
                         <property name="title" translatable="yes">Event</property>
-                        <property name="subtitle" translatable="yes">Execute command after an event</property>
+                        <property name="subtitle" translatable="yes">Execute a command after an event</property>
                         <property name="activatable">true</property>
                         <property name="activatable-widget">event_radio</property>
                         <child type="prefix">

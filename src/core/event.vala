@@ -298,15 +298,16 @@ namespace Ft
 
         event_spec = new Ft.EventSpec ("skip",
                                        _("Skip"),
-                                       _("Jumped to a next time-block before the countdown has finished"),
+                                       _("Jumped to the next time-block before the countdown has finished"),
                                        Ft.EventCategory.ACTIONS);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_ADVANCED,
                                 (Ft.TriggerFunc) trigger_skip_event);
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("rewind",
+                                       // translators: Rewind the timer by 1 minute.
                                        _("Rewind"),
-                                       _("Rewind action has been used. It adds a pause in the past."),
+                                       _("The rewind action has been used. It adds a pause in the past."),
                                        Ft.EventCategory.ACTIONS);
         event_spec.add_trigger (Ft.TriggerHook.TIMER_STATE_CHANGED,
                                 (Ft.TriggerFunc) trigger_rewind_event);
@@ -324,7 +325,7 @@ namespace Ft
         // Countdown
         event_spec = new Ft.EventSpec ("finish",
                                        _("Finished"),
-                                       _("The countdown has finished. If waiting for confirmation, the duration of the time-block still may be altered."),
+                                       _("The countdown has finished. If waiting for confirmation, the duration of the time-block may still be altered."),
                                        Ft.EventCategory.COUNTDOWN);
         event_spec.add_trigger (Ft.TriggerHook.TIMER_STATE_CHANGED,
                                 (Ft.TriggerFunc) trigger_finish_event);
@@ -342,7 +343,7 @@ namespace Ft
         // Session
         event_spec = new Ft.EventSpec ("confirm-advancement",
                                        _("Confirm Advancement"),
-                                       _("A manual confirmation is required to start next time-block"),
+                                       _("Manual confirmation is required to start the next time-block"),
                                        Ft.EventCategory.SESSION);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_CONFIRM_ADVANCEMENT,
                                 (Ft.TriggerFunc) trigger_confirm_advancement_event);
@@ -351,7 +352,7 @@ namespace Ft
         event_spec = new Ft.EventSpec ("advance",
                                        // translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
                                        _("Advanced"),
-                                       _("Transitioned or skipped to a next time-block"),
+                                       _("Transitioned or skipped to the next time-block"),
                                        Ft.EventCategory.SESSION);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_ADVANCED,
                                 (Ft.TriggerFunc) trigger_advance_event);
@@ -360,8 +361,8 @@ namespace Ft
         event_spec = new Ft.EventSpec ("state-change",
                                        // translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
                                        _("State Changed"),
-                                       // translators: Relabelled: a short break turns into a long break, or the reverse.
-                                       _("Transitioned to a next time-block or when a break gets relabelled"),
+                                       // translators: Break type change: a short break turns into a long break, or the reverse.
+                                       _("Transitioned to the next time-block or when a break type changed"),
                                        Ft.EventCategory.SESSION);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_NOTIFY_CURRENT_STATE,
                                 (Ft.TriggerFunc) trigger_state_change_event);
@@ -377,9 +378,9 @@ namespace Ft
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("expire",
-                                       // translators: Event name. The session was reset after inactivity. Use a form that works as a label (noun or participle).
+                                       // translators: Event name. Use a form that works as a label (noun or participle).
                                        _("Expired"),
-                                       _("Triggered when session is about to be reset due to inactivity"),
+                                       _("Triggered when the session was reset after inactivity"),
                                        Ft.EventCategory.SESSION);
         event_spec.add_trigger (Ft.TriggerHook.SESSION_MANAGER_SESSION_EXPIRED,
                                 (Ft.TriggerFunc) trigger_expire_event);

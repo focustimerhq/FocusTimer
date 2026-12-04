@@ -128,17 +128,17 @@ namespace Ft
                                      get_status));
             Ft.install_variable (
                 new Ft.VariableSpec ("is-started",
-                                     _("A flag indicating whether countdown has begun."),
+                                     _("A flag indicating whether the countdown has begun."),
                                      typeof (Ft.BooleanValue),
                                      get_is_started));
             Ft.install_variable (
                 new Ft.VariableSpec ("is-paused",
-                                     _("A flag indicating whether countdown is paused."),
+                                     _("A flag indicating whether the countdown is paused."),
                                      typeof (Ft.BooleanValue),
                                      get_is_paused));
             Ft.install_variable (
                 new Ft.VariableSpec ("is-finished",
-                                     _("A flag indicating whether countdown has finished."),
+                                     _("A flag indicating whether the countdown has finished."),
                                      typeof (Ft.BooleanValue),
                                      get_is_finished));
             Ft.install_variable (

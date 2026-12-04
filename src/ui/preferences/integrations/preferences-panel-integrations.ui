@@ -22,7 +22,7 @@
                 </child>
                 <child>
                   <object class="GtkLabel" id="autostart_label">
-                    <property name="label" translatable="yes">The app will start in the background. You'll be able to use the indicator and keyboard shortcuts.</property>
+                    <property name="label" translatable="yes">The app will start in the background. You'll be able to use the tray icon and keyboard shortcuts.</property>
                     <property name="use-markup">false</property>
                     <property name="wrap">true</property>
                     <property name="xalign">0.0</property>
