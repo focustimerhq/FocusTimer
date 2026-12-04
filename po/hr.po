@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 09:08+0100\n"
-"PO-Revision-Date: 2026-12-02 16:08+0000\n"
+"PO-Revision-Date: 2026-12-04 08:43+0000\n"
 "Last-Translator: Milo Ivir <milotype@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/focus-timer/"
 "focus-timer/hr/>\n"
@@ -53,22 +53,26 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Pomodoro timer koji vam ne odvlači pažnju dok radite. Zahtijeva minimalnu "
+"interakciju i pomaže vam da se odmaknete od računala kada je vrijeme za "
+"pauzu. Kratki intervali koncentriranog rada olakšavaju početak, a redovite "
+"pauze održavaju vaš um svježim i bistrim tijekom cijelog dana."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Značajke:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
-msgstr "Prekrivanje ekrana tijekom pauza"
+msgstr "Prekrivanje zaslona tijekom pauza"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "Ikona u traci sustava"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Tipkovni prečaci za upravljanje timerom"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
@@ -77,6 +81,8 @@ msgstr "Dnevne, tjedne i mjesečne statistike"
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Pokrenite prilagođene naredbe pri događajima timera ili napišite skripta "
+"putem CLI-ja i D-Bus-a"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
@@ -106,7 +112,7 @@ msgstr "Postavke"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
 msgid "Screen overlay"
-msgstr "Prekrivanje ekrana"
+msgstr "Prekrivanje zaslona"
 
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
@@ -194,7 +200,7 @@ msgstr "Resetiraj"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr "Ispis stanje timera"
+msgstr "Ispiši stanje timera"
 
 #: src/application.vala:257
 msgid "Show preferences"
@@ -224,20 +230,21 @@ msgstr "Greške se mogu prijaviti na: %s"
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
-#, fuzzy
 msgid "Bring to Focus"
-msgstr "Stavi u fokus"
+msgstr "Prikaži ispred svih prozora"
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/application.vala:924 src/core/notification-manager.vala:134
 #: src/plugins/sni/indicator-provider.vala:25
-#, fuzzy, c-format
+#, c-format
 msgid "%s remaining"
 msgstr "preostalo %s"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
+"Neispravna upotreba. Za upravljanje timerom istodobno proslijedite samo "
+"jednu zastavicu."
 
 #: src/core/action-manager.vala:113
 #, c-format
@@ -245,9 +252,8 @@ msgid "Custom action \"%s\" has failed"
 msgstr "Prilagođena radnja „%s” nije uspjela"
 
 #: src/core/command.vala:379
-#, fuzzy
 msgid "Reached timeout"
-msgstr "Vrijeme je isteklo"
+msgstr "Vrijeme izvršavanja je isteklo"
 
 #: src/core/command.vala:408
 msgid "Failed to execute command"
@@ -273,7 +279,7 @@ msgstr "Nepoznata varijabla „%s”"
 #: src/core/command.vala:546 src/core/expression.vala:236
 #, c-format
 msgid "Unknown format \"%s\""
-msgstr "Nepoznat format „%s”"
+msgstr "Nepoznati format „%s”"
 
 #: src/core/command.vala:619
 #, c-format
@@ -319,20 +325,17 @@ msgid "The countdown has been manually resumed"
 msgstr "Odbrojavanje je ručno nastavljeno"
 
 #: src/core/event.vala:301
-#, fuzzy
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "Prebačeno na sljedeći vremenski blok prije završetka odbrojavanja"
 
 #: src/core/event.vala:310
-#, fuzzy
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr "Upotrijebljena je radnja vraćanja unatrag. Dodaje pauzu u prošlosti."
+msgstr "Korištena je radnja vraćanja unatrag. Dodaje pauzu u prošlosti."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:319
-#, fuzzy
 msgid "Manually cleared the session"
-msgstr "Sesija je ručno očišćena"
+msgstr "Sesija je ručno prekinuta"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
@@ -343,13 +346,12 @@ msgid "Finished"
 msgstr "Završeno"
 
 #: src/core/event.vala:328
-#, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr ""
-"Odbrojavanje je završilo. Ako se čeka potvrda, trajanje vremenskog bloka još "
-"uvijek se može promijeniti."
+"Odbrojavanje je završilo. Ako se čeka potvrda, trajanje vremenskog bloka se "
+"još uvijek može promijeniti."
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:336
@@ -371,20 +373,17 @@ msgstr "Potrebna je ručna potvrda za pokretanje sljedećeg vremenskog bloka"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:354
-#, fuzzy
 msgid "Advanced"
 msgstr "Napredovalo"
 
 #: src/core/event.vala:355
-#, fuzzy
 msgid "Transitioned or skipped to the next time-block"
-msgstr "Prebačeno ili preskočeno na sljedeći vremenski blok"
+msgstr "Prelazak ili preskakanje na sljedeći vremenski blok"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:363
-#, fuzzy
 msgid "State Changed"
-msgstr "Stanje promijenjeno"
+msgstr "Stanje je promijenjeno"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:365
@@ -395,25 +394,21 @@ msgstr ""
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:373
-#, fuzzy
 msgid "Rescheduled"
-msgstr "Ponovno zakazano"
+msgstr "Ponovo zakazano"
 
 #: src/core/event.vala:374
-#, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "Aktivira se kada se zakazani vremenski blokovi promijene"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
 #: src/core/event.vala:382
-#, fuzzy
 msgid "Expired"
 msgstr "Isteklo"
 
 #: src/core/event.vala:383
-#, fuzzy
 msgid "Triggered when the session was reset after inactivity"
-msgstr "Aktivira se kada se sesija treba ponovno postaviti zbog neaktivnosti"
+msgstr "Aktivira se kada će se sesija resetirati zbog neaktivnosti"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -431,15 +426,15 @@ msgstr "Pomodoro"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
-msgstr "Uzmite pauzu"
+msgstr "Odmori se"
 
 #: src/core/notification-manager.vala:321
 msgid "Take a short break"
-msgstr "Napravite kratku pauzu"
+msgstr "Odmori se nakratko"
 
 #: src/core/notification-manager.vala:325
 msgid "Take a long break"
-msgstr "Napravite dugu pauzu"
+msgstr "Odmori se dugo"
 
 #: src/core/notification-manager.vala:384
 msgid "Pomodoro is about to end"
@@ -452,16 +447,14 @@ msgstr "Pomodoro će uskoro završiti"
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
-#, fuzzy
 msgid "Take a Break"
-msgstr "Uzmite pauzu"
+msgstr "Odmori se"
 
 #: src/core/notification-manager.vala:391
 msgid "Break is about to end"
 msgstr "Pauza će uskoro završiti"
 
 #: src/core/notification-manager.vala:402
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 minuta"
 
@@ -471,35 +464,29 @@ msgstr "Pripremi se…"
 
 #: src/core/notification-manager.vala:429
 #: src/core/notification-manager.vala:468
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "Pomodoro je gotov!"
 
 #: src/core/notification-manager.vala:435
 #: src/core/notification-manager.vala:474
-#, fuzzy
 msgid "Break is over!"
 msgstr "Pauza je gotova!"
 
 #: src/core/notification-manager.vala:484
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
-msgstr "Potvrdite početak Pomodora…"
+msgstr "Potvrdi početak Pomodora…"
 
 #: src/core/notification-manager.vala:489
-#, fuzzy
 msgid "Confirm the start of a break…"
-msgstr "Potvrdite početak pauze…"
+msgstr "Potvrdi početak pauze…"
 
 #: src/core/notification-manager.vala:494
-#, fuzzy
 msgid "Confirm the start of a short break…"
-msgstr "Potvrdite početak kratke pauze…"
+msgstr "Potvrdi početak kratke pauze…"
 
 #: src/core/notification-manager.vala:499
-#, fuzzy
 msgid "Confirm the start of a long break…"
-msgstr "Potvrdite početak duge pauze…"
+msgstr "Potvrdi početak duge pauze…"
 
 #: src/core/notification-manager.vala:512
 #: src/plugins/sni/indicator-provider.vala:369
@@ -507,25 +494,21 @@ msgid "Skip Break"
 msgstr "Preskoči pauzu"
 
 #: src/core/sound-player.vala:101
-#, fuzzy
 msgid "Failed to initialize playback"
 msgstr "Neuspjelo pokretanje reprodukcije"
 
 #: src/core/sounds.vala:112
-#, fuzzy
 msgid "File not found"
 msgstr "Datoteka nije pronađena"
 
 #: src/core/sounds.vala:116
-#, fuzzy
 msgid "File type not supported"
 msgstr "Vrsta datoteke nije podržana"
 
 #: src/core/state.vala:75
 #: src/ui/preferences/automation/action/condition-widget.ui:58
-#, fuzzy
 msgid "Stopped"
-msgstr "Zaustavljeno"
+msgstr "Prekinuto"
 
 #: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
 #: src/ui/preferences/automation/action/condition-widget.ui:57
@@ -542,18 +525,18 @@ msgstr "Duga pauza"
 
 #. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
-#, fuzzy, c-format
+#, c-format
 msgid "%uh"
-msgstr "%uh"
+msgstr "%u h"
 
 #. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
-#, fuzzy, c-format
+#, c-format
 msgid "%um"
-msgstr "%um"
+msgstr "%u min"
 
 #: src/core/utils.vala:72
-#, fuzzy, c-format
+#, c-format
 msgid "%u hour"
 msgid_plural "%u hours"
 msgstr[0] "%u sat"
@@ -561,7 +544,7 @@ msgstr[1] "%u sata"
 msgstr[2] "%u sati"
 
 #: src/core/utils.vala:81
-#, fuzzy, c-format
+#, c-format
 msgid "%u minute"
 msgid_plural "%u minutes"
 msgstr[0] "%u minuta"
@@ -569,7 +552,7 @@ msgstr[1] "%u minute"
 msgstr[2] "%u minuta"
 
 #: src/core/utils.vala:90
-#, fuzzy, c-format
+#, c-format
 msgid "%u second"
 msgid_plural "%u seconds"
 msgstr[0] "%u sekunda"
@@ -577,96 +560,80 @@ msgstr[1] "%u sekunde"
 msgstr[2] "%u sekundi"
 
 #: src/core/variables.vala:116
-#, fuzzy
 msgid "The exact time of the current event."
-msgstr "Točno vrijeme trenutnog događaja."
+msgstr "Točno vrijeme trenutačnog događaja."
 
 #: src/core/variables.vala:121
-#, fuzzy
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"Trenutna faza Pomodoro ciklusa. Moguće vrijednosti: <tt>stopped</tt>, "
+"Trenutačna faza Pomodoro ciklusa. Moguće vrijednosti su: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 
 #: src/core/variables.vala:126
-#, fuzzy
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 msgstr ""
-"Status trenutnog vremenskog bloka. Moguće vrijednosti: <tt>scheduled</tt>, "
-"<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+"Status trenutačnog vremenskog bloka. Moguće vrijednosti su: <tt>scheduled</"
+"tt>, <tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 
 #: src/core/variables.vala:131
-#, fuzzy
 msgid "A flag indicating whether the countdown has begun."
 msgstr "Zastavica koja pokazuje je li odbrojavanje započelo."
 
 #: src/core/variables.vala:136
-#, fuzzy
 msgid "A flag indicating whether the countdown is paused."
 msgstr "Zastavica koja pokazuje je li odbrojavanje zaustavljeno."
 
 #: src/core/variables.vala:141
-#, fuzzy
 msgid "A flag indicating whether the countdown has finished."
 msgstr "Zastavica koja pokazuje je li odbrojavanje završilo."
 
 #: src/core/variables.vala:146
-#, fuzzy
 msgid "A flag indicating whether the timer is actively counting down."
 msgstr "Zastavica koja pokazuje odbrojava li timer aktivno."
 
 #: src/core/variables.vala:151
-#, fuzzy
 msgid "Duration of the current countdown."
-msgstr "Trajanje trenutnog odbrojavanja."
+msgstr "Trajanje trenutačnog odbrojavanja."
 
 #. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
-#, fuzzy
 msgid "Discrepancy between elapsed time and the time passed."
 msgstr "Nesklad između proteklog vremena i stvarnog vremena."
 
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
-#, fuzzy
 msgid "The amount of time spent on the countdown."
-msgstr "Količina vremena provedena u odbrojavanju."
+msgstr "Vrijeme provedeno u odbrojavanju."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
-#, fuzzy
 msgid "The amount of time left before the countdown ends."
-msgstr "Preostalo vrijeme do kraja odbrojavanja."
+msgstr "Preostalo vrijeme do završetka odbrojavanja."
 
 #: src/core/variables.vala:174
-#, fuzzy
 msgid "Time when the countdown has started."
 msgstr "Vrijeme kada je odbrojavanje započelo."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
 #: src/plugins/gnome/preferences-window-extension.vala:172
-#, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell proširenje"
 
 #: src/plugins/gnome/install-extension-dialog.ui:57
-#, fuzzy
 msgid "Get the best experience!"
 msgstr "Osigurajte si najbolje iskustvo!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:68
-#, fuzzy
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr ""
-"Omogućite <b>proširenje za GNOME Shell</b> za besprijekornu integraciju s "
+"Omogućite <b>GNOME Shell proširenje</b> za besprijekornu integraciju s "
 "radnom površinom"
 
 #: src/plugins/gnome/install-extension-dialog.ui:95
-#, fuzzy
 msgid "Always within reach"
 msgstr "Uvijek nadohvat ruke"
 
@@ -675,7 +642,6 @@ msgid "Control the timer directly from the top bar without opening the app"
 msgstr "Upravljajte timerom izravno iz gornje trake bez otvaranja aplikacije"
 
 #: src/plugins/gnome/install-extension-dialog.ui:132
-#, fuzzy
 msgid "Fewer distractions"
 msgstr "Manje ometanja"
 
@@ -685,14 +651,13 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"Neka <b>Focus Timer</b> upravlja obavijestima sustava dok je timer pokrenut"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
-#, fuzzy
 msgid "Refined break reminders"
-msgstr "Profinjeni podsjetnici za pauzu"
+msgstr "Profinjeni podsjetnici za pauze"
 
 #: src/plugins/gnome/install-extension-dialog.ui:182
-#, fuzzy
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
@@ -702,79 +667,69 @@ msgstr ""
 
 #. translators: "It" refers to installing GNOME Shell extension
 #: src/plugins/gnome/install-extension-dialog.ui:196
-#, fuzzy
 msgid "Ready to try it?"
-msgstr "Spremni isprobati?"
+msgstr "Jeste li spremni ga isprobati?"
 
 #: src/plugins/gnome/install-extension-dialog.ui:220
 #: src/plugins/gnome/install-extension-dialog.ui:253
-#, fuzzy
 msgid "_Install Extension"
 msgstr "_Instaliraj proširenje"
 
 #: src/plugins/gnome/install-extension-dialog.ui:230
 #: src/plugins/gnome/install-extension-dialog.ui:246
-#, fuzzy
 msgid "_Not Now"
 msgstr "_Ne sada"
 
 #: src/plugins/gnome/install-extension-dialog.ui:318
 #: src/plugins/gnome/preferences-window-extension.vala:404
-#, fuzzy
 msgid "Something went wrong"
-msgstr "Nešto je pošlo po zlu"
+msgstr "Dogodila se greška"
 
 #: src/plugins/gnome/install-extension-dialog.ui:365
-#, fuzzy
 msgid "Copy to clipboard"
 msgstr "Kopiraj u međuspremnik"
 
 #: src/plugins/gnome/install-extension-dialog.ui:384
 #: src/plugins/gnome/install-extension-dialog.ui:417
-#, fuzzy
 msgid "_Try Again"
-msgstr "_Pokušaj ponovno"
+msgstr "_Pokušaj ponovo"
 
 #: src/plugins/gnome/install-extension-dialog.ui:394
 #: src/plugins/gnome/install-extension-dialog.ui:410
-#, fuzzy
 msgid "_Abort"
-msgstr "_Prekini"
+msgstr "P_rekini"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
 #: src/plugins/gnome/preferences-window-extension.vala:392
-#, fuzzy
 msgid "Time-out reached"
 msgstr "Vrijeme je isteklo"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
 #: src/plugins/gnome/preferences-window-extension.vala:396
-#, fuzzy
 msgid "Installing extensions is not allowed"
-msgstr "Instaliranje proširenja nije dopušteno"
+msgstr "Instaliranje proširenja nije dozvoljeno"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
 #: src/plugins/gnome/preferences-window-extension.vala:400
-#, fuzzy
 msgid "Failed to download the extension"
 msgstr "Preuzimanje proširenja nije uspjelo"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ikona u traci"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "Ikona"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "Tekst"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "Prikaži kao"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -782,19 +737,18 @@ msgstr ""
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
-#, fuzzy
 msgid "Screen Overlay"
 msgstr "Prekrivanje zaslona"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "Efekt zamućenja"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Odbaci gestu"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -803,49 +757,49 @@ msgstr "Radna površina"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "Instaliraj"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "Ažuriraj"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Odjavite se kako biste dovršili ažuriranje"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
-msgstr ""
+msgstr "Zastarjelo"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Ne smetaj"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Sakrij nevažne obavijesti tijekom korištenja timera"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "Prekrivanje zaslona je otvoreno"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Isprobajte GNOME proširenje"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "Detalji"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "GNOME proširenje je onemogućeno"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -854,37 +808,37 @@ msgstr "Aktiviraj"
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "Otvori postavke"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"Za pouzdane podsjetnike za pauze dopustite obavijesti ove aplikacije tijekom "
+"načina rada „Ne smetaj” i onemogućite povijest njezinih obavijesti"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "Reprodukcija medija"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Automatski pauziraj medij"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Zaustavlja tijekom pauza, nastavlja pri sljedećem Pomodoru"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
-#, fuzzy
 msgid "Unused"
-msgstr "Neiskorišteno"
+msgstr "Nekorišteno"
 
 #. translators: The countdown of the current time-block has ended
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
 #: src/ui/main/timer/timer-view.vala:131
-#, fuzzy
 msgid "Finished!"
 msgstr "Završeno!"
 
@@ -892,12 +846,12 @@ msgstr "Završeno!"
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u od %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
 msgid "Stats"
-msgstr "Statistika"
+msgstr "Statistike"
 
 #: src/plugins/sni/indicator-provider.vala:313 src/ui/main/window.vala:355
 #: src/ui/main/window.vala:412
@@ -906,29 +860,25 @@ msgstr "Zatvori program"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Prikaži ikonu u traci"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "Zatvaranjem prozora aplikacija nastavlja raditi u pozadini"
 
 #: src/ui/log/log-window.ui:6
-#, fuzzy
 msgid "Log"
 msgstr "Zapisnik"
 
 #: src/ui/log/log-window.ui:38
-#, fuzzy
 msgid "Empty Log"
 msgstr "Prazan zapisnik"
 
 #: src/ui/log/log-window.ui:39
-#, fuzzy
 msgid "Entries will show up here once you start the timer"
-msgstr "Unosi će se ovdje pojaviti čim pokrenete timer"
+msgstr "Unosi će se pojaviti ovdje kada pokrenete timer"
 
 #: src/ui/log/log-window.ui:166
-#, fuzzy
 msgid "Context"
 msgstr "Kontekst"
 
@@ -939,22 +889,18 @@ msgid "Command"
 msgstr "Naredba"
 
 #: src/ui/log/log-window.ui:215
-#, fuzzy
 msgid "Output"
-msgstr "Izlaz"
+msgstr "Rezultat"
 
 #: src/ui/log/log-window.ui:239
-#, fuzzy
 msgid "Error"
-msgstr "Pogreška"
+msgstr "Greška"
 
 #: src/ui/log/log-window.ui:268
-#, fuzzy
 msgid "Exit Code:"
-msgstr "Izlazni kod:"
+msgstr "Kod za zatvaranje:"
 
 #: src/ui/log/log-window.ui:279
-#, fuzzy
 msgid "Execution Time:"
 msgstr "Vrijeme izvršavanja:"
 
@@ -964,9 +910,8 @@ msgid "translator-credits"
 msgstr "Milo Ivir <mail@milotype.de>"
 
 #: src/ui/main/dialogs/about-dialog.vala:36
-#, fuzzy
 msgid "Donate"
-msgstr "Donirajte"
+msgstr "Doniraj"
 
 #: src/ui/main/stats/stats-day-page.ui:105
 #: src/ui/main/stats/stats-day-page.vala:92
@@ -974,7 +919,6 @@ msgstr "Donirajte"
 #: src/ui/main/stats/stats-month-page.vala:48
 #: src/ui/main/stats/stats-week-page.ui:46
 #: src/ui/main/stats/stats-week-page.vala:46
-#, fuzzy
 msgid "Breaks"
 msgstr "Pauze"
 
@@ -983,14 +927,12 @@ msgstr "Pauze"
 #: src/ui/main/stats/stats-month-page.vala:53
 #: src/ui/main/stats/stats-week-page.ui:53
 #: src/ui/main/stats/stats-week-page.vala:51
-#, fuzzy
 msgid "Interruptions"
 msgstr "Prekidi"
 
 #: src/ui/main/stats/stats-day-page.ui:119
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
-#, fuzzy
 msgid "Break Ratio"
 msgstr "Omjer pauza"
 
@@ -1010,38 +952,36 @@ msgid "Month"
 msgstr "Mjesec"
 
 #: src/ui/main/stats/stats-view.ui:39
-#, fuzzy
 msgid "Nothing to see here yet"
 msgstr "Ovdje još nema ničega"
 
 #: src/ui/main/stats/stats-view.ui:40
-#, fuzzy
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "Završite nekoliko Pomodora kako biste popunili ovo!"
+msgstr "Završite nekoliko Pomodora kako biste ovo ispunili!"
 
 #: src/ui/main/stats/stats-view.vala:831
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
-msgstr[0] "Preskočen %u dan"
-msgstr[1] "Preskočena %u dana"
-msgstr[2] "Preskočeno %u dana"
+msgstr[0] "Preskočen je %u dan"
+msgstr[1] "Preskočena su %u dana"
+msgstr[2] "Preskočeno je %u dana"
 
 #: src/ui/main/stats/stats-view.vala:837
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
-msgstr[0] "Preskočen %u tjedan"
-msgstr[1] "Preskočena %u tjedna"
-msgstr[2] "Preskočeno %u tjedana"
+msgstr[0] "Preskočen je %u tjedan"
+msgstr[1] "Preskočena su %u tjedna"
+msgstr[2] "Preskočeno je %u tjedana"
 
 #: src/ui/main/stats/stats-view.vala:843
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
-msgstr[0] "Preskočen %u mjesec"
-msgstr[1] "Preskočena %u mjeseca"
-msgstr[2] "Preskočeno %u mjeseci"
+msgstr[0] "Preskočen je %u mjesec"
+msgstr[1] "Preskočena su %u mjeseca"
+msgstr[2] "Preskočeno je %u mjeseci"
 
 #: src/ui/main/stats/stats-view.vala:1041
 msgid "Today"
@@ -1083,7 +1023,6 @@ msgid "_Break"
 msgstr "_Pauza"
 
 #: src/ui/main/timer/timer-view.ui:24
-#, fuzzy
 msgid "Open screen overlay"
 msgstr "Otvori prekrivanje zaslona"
 
@@ -1114,7 +1053,7 @@ msgstr "Napusti _kompaktni modus"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "P_rekrivanje zaslona"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
@@ -1134,90 +1073,91 @@ msgstr "Glavni izbornik"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "Želite li da timer nastavi raditi?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Možete ga ostaviti da radi u pozadini. Obavijesti i tipkovni prečaci će i "
+"dalje raditi."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "Pokreći u pozadini"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "Smanji prozor"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "Ne može raditi u pozadini"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer ne smije raditi u pozadini. Da biste to promijenili, provjerite "
+"dozvole aplikacije u postavkama sustava."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "Odustani"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Zvukovi su uključeni"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Zvukovi su isključeni"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
-msgstr "Vrijeme je za pauzu"
+msgstr "Vrijeme je da se odmoriš"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
-#, fuzzy
 msgid "Main Window"
 msgstr "Glavni prozor"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "Stil"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "Prati sustav"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "Svijetli"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "Tamni"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Otvori u kompaktnom načinu rada"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
 #: src/ui/preferences/automation/action/condition-widget.vala:119
-#, fuzzy
 msgid "Started"
-msgstr "Pokrenuto"
+msgstr "Pokrenut"
 
 #. translators: Whether the timer is paused, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:16
 #: src/ui/preferences/automation/action/condition-widget.vala:121
 msgid "Paused"
-msgstr "Zaustavljeno"
+msgstr "Zaustavljen"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:26
-#, fuzzy
 msgid "Edit Custom Action"
 msgstr "Uredi prilagođenu radnju"
 
@@ -1226,7 +1166,6 @@ msgid "_Cancel"
 msgstr "_Odustani"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:46
-#, fuzzy
 msgid "_Save"
 msgstr "_Spremi"
 
@@ -1235,135 +1174,110 @@ msgid "Name"
 msgstr "Ime"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:76
-#, fuzzy
 msgid "Trigger"
-msgstr "Okidač"
+msgstr "Pokretač"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:80
-#, fuzzy
 msgid "Event"
 msgstr "Događaj"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
-#, fuzzy
 msgid "Execute a command after an event"
-msgstr "Izvrši naredbu nakon događaja"
+msgstr "Izvrši naredbu nakon jednog događaja"
 
 #. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
 #: src/ui/preferences/automation/action/action-edit-window.ui:175
-#, fuzzy
 msgid "Condition"
 msgstr "Uvjet"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
-#, fuzzy
 msgid "Ensure execution of a second command once condition is no longer met"
 msgstr "Osiguraj izvršenje druge naredbe kada uvjet više nije ispunjen"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
-#, fuzzy
 msgid "Events"
 msgstr "Događaji"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:125
-#, fuzzy
 msgid "Add _Event"
-msgstr "Dodaj _događaj"
+msgstr "_Dodaj događaj"
 
 #. translators: Filter (verb)
 #: src/ui/preferences/automation/action/action-edit-window.ui:140
-#, fuzzy
 msgid "_Filter"
 msgstr "_Filtriraj"
 
 #. translators: Filter (noun)
 #: src/ui/preferences/automation/action/action-edit-window.ui:160
-#, fuzzy
 msgid "Filter"
-msgstr "Filter"
+msgstr "Filtar"
 
 #. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
-#, fuzzy
 msgid "Shell Command"
 msgstr "Naredba ljuske"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:202
-#, fuzzy
 msgid "Commands"
 msgstr "Naredbe"
 
 #. translators: Command run when the condition becomes true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:208
-#, fuzzy
 msgid "Condition Met Command"
-msgstr "Naredba kad je uvjet ispunjen"
+msgstr "Naredba pri ispunjenju uvjeta"
 
 #. translators: Command run when the condition stops being true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:215
-#, fuzzy
 msgid "Condition Not Met Command"
-msgstr "Naredba kad uvjet nije ispunjen"
+msgstr "Naredba pri neispunjenju uvjeta"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:226
-#, fuzzy
 msgid "Working Directory"
 msgstr "Radni direktorij"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:241
-#, fuzzy
 msgid "Use Subshell"
 msgstr "Koristi podljusku"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:242
-#, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "Pokreni program iz podljuske kao što je sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
 #: src/ui/preferences/automation/action/action-edit-window.ui:248
-#, fuzzy
 msgid "Pass Input Data"
 msgstr "Proslijedi ulazne podatke"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
-#, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
 msgstr "Umjesto prosljeđivanja varijabli možete obraditi JSON objekt"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:254
-#, fuzzy
 msgid "Wait For Completion"
-msgstr "Čekaj na dovršetak"
+msgstr "Čekaj na završetak"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:255
-#, fuzzy
 msgid "Block execution of other commands until the command completes"
 msgstr "Blokiraj izvršavanje drugih naredbi dok se naredba ne dovrši"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:265
-#, fuzzy
 msgid "_Delete Action"
-msgstr "_Obriši radnju"
+msgstr "_Izbriši radnju"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:230
-#, fuzzy
 msgid "No events specified yet."
-msgstr "Nijedan događaj još nije naveden."
+msgstr "Nijedan događaj još nije određen."
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:248
-#, fuzzy
 msgid "Add Custom Action"
 msgstr "Dodaj prilagođenu radnju"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:249
-#, fuzzy
 msgid "_Add"
 msgstr "_Dodaj"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:438
-#, fuzzy
 msgid "Select Working Directory"
 msgstr "Odaberi radni direktorij"
 
@@ -1373,88 +1287,72 @@ msgid "_Select"
 msgstr "Oda_beri"
 
 #: src/ui/preferences/automation/action/action-listboxrow.vala:67
-#, fuzzy
 msgid "Untitled action"
 msgstr "Radnja bez naslova"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:28
-#, fuzzy
 msgid "Add Condition"
 msgstr "Dodaj uvjet"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:45
-#, fuzzy
 msgid "Add Group"
 msgstr "Dodaj grupu"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:345
-#, fuzzy
 msgid "AND"
 msgstr "I"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:347
-#, fuzzy
 msgid "OR"
 msgstr "ILI"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
-#, fuzzy
 msgid "Is"
 msgstr "Je"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
-#, fuzzy
 msgid "Is Not"
 msgstr "Nije"
 
 #. translators: Comparison operator for numbers.
 #: src/ui/preferences/automation/action/condition-widget.ui:42
-#, fuzzy
 msgid "Equals"
-msgstr "Jednako je"
+msgstr "Jednako"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:43
-#, fuzzy
 msgid "Greater Than"
 msgstr "Veće od"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:44
-#, fuzzy
 msgid "Less Than"
 msgstr "Manje od"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:70
-#, fuzzy
 msgid "Yes"
 msgstr "Da"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:71
-#, fuzzy
 msgid "No"
 msgstr "Ne"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:98
-#, fuzzy
 msgid "Minutes"
 msgstr "Minute"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:99
-#, fuzzy
 msgid "Seconds"
 msgstr "Sekunde"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:100
-#, fuzzy
 msgid "Hours"
 msgstr "Sati"
 
 #. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
-#, fuzzy
 msgid "Select Field…"
 msgstr "Odaberi polje…"
 
@@ -1465,24 +1363,20 @@ msgstr "Stanje"
 
 #. translators: Whether the timer is running, followed by Yes/No.
 #: src/ui/preferences/automation/action/condition-widget.vala:123
-#, fuzzy
 msgid "Running"
-msgstr "Radi"
+msgstr "Pokreće se"
 
 #. translators: Timer duration, followed by a value.
 #: src/ui/preferences/automation/action/condition-widget.vala:127
-#, fuzzy
 msgid "Duration"
 msgstr "Trajanje"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:19
 #: src/ui/preferences/automation/action/variable-popover.ui:161
-#, fuzzy
 msgid "Insert Variable"
 msgstr "Umetni varijablu"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:132
-#, fuzzy
 msgid "Format"
 msgstr "Format"
 
@@ -1490,7 +1384,7 @@ msgstr "Format"
 #: src/ui/preferences/automation/permissions-dialog.ui:30
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Za izvršavanje naredbi su potrebne dodatne dozvole"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:41
 msgid ""
@@ -1498,132 +1392,128 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Prilagođene radnje izvršavaju naredbe ljuske (shell), što zahtijeva pristup "
+"izvan Flatpak okruženja. Dopustite to samo ako razumijete naredbe i ako "
+"vjerujete aplikaciji Focus Timer – omogućuje izvršavanje proizvoljnih "
+"naredbi."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:52
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"U <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a>, pod odjeljkom <b>Session Bus</b>, dodajte:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:90
 msgid "or via terminal:"
-msgstr ""
+msgstr "ili putem terminala:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:127
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "Ponovo pokrenite Focus Timer da bi promjena stupila na snagu."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "Kopirano"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
-#, fuzzy
 msgid "_Log"
 msgstr "_Zapisnik"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:15
-#, fuzzy
 msgid "Show execution log"
 msgstr "Prikaži zapisnik izvršavanja"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:28
-#, fuzzy
 msgid "Learn More"
 msgstr "Saznajte više"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
-msgstr ""
+msgstr "Automatski pokreni naredbe ljuske pri događajima ili uvjetima timera"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "Automatsko pokretanje"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Automatsko pokretanje aplikacije kada se prijavite"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"Aplikacija će se pokrenuti u pozadini. Moći ćete koristiti indikator "
+"aplikacije i tipkovne prečace."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
-#, fuzzy
 msgid "Disabled"
 msgstr "Onemogućeno"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
-#, fuzzy
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
 msgstr ""
 "Globalni prečaci omogućuju vam upravljanje aplikacijom čak i kad nije na "
-"zaslonu. Rade sve dok je aplikacija pokrenuta u pozadini."
+"zaslonu. Prečaci rade sve dok se aplikacija pokreće u pozadini."
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
-#, fuzzy
 msgid "Open app settings for editing global shortcuts"
 msgstr "Otvorite postavke aplikacije za uređivanje globalnih prečaca"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
-#, fuzzy
 msgid "_Edit"
 msgstr "_Uredi"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
-#, fuzzy
 msgid "Rewind One Minute"
 msgstr "Vrati jednu minutu unatrag"
 
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
-#, fuzzy
 msgid "Announcements"
 msgstr "Objave"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "Obavijest o skorom završetku"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "Rana obavijest"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
 msgstr ""
+"Obavijest preko cijelog zaslona koja će vam pomoći da se odmaknete od "
+"računala"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
-#, fuzzy
 msgid "Lock Delay"
 msgstr "Odgoda zaključavanja"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
-#, fuzzy
 msgid "Period of inactivity to lock the screen"
-msgstr "Razdoblje neaktivnosti nakon kojeg se zaslon zaključava"
+msgstr "Vrijeme neaktivnosti nakon kojeg se zaslon zaključava"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
-#, fuzzy
 msgid "Reopen Delay"
 msgstr "Odgoda ponovnog otvaranja"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
-#, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
 msgstr ""
-"Razdoblje neaktivnosti nakon kojeg se prekrivanje ponovno otvara nakon što "
-"se odbaci"
+"Vrijeme neaktivnosti nakon kojeg se prekrivanje ponovo otvara nakon što se "
+"odbaci"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
-#, fuzzy
 msgid "Never"
 msgstr "Nikada"
 
@@ -1632,7 +1522,6 @@ msgid "Notifications"
 msgstr "Obavijesti"
 
 #: src/ui/preferences/preferences-window.vala:44
-#, fuzzy
 msgid "Sounds"
 msgstr "Zvukovi"
 
@@ -1641,37 +1530,31 @@ msgid "Appearance"
 msgstr "Izgled"
 
 #: src/ui/preferences/preferences-window.vala:58
-#, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Tipkovni prečaci"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "Integracije"
 
 #: src/ui/preferences/preferences-window.vala:78
-#, fuzzy
 msgid "Automation"
 msgstr "Automatizacija"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
-#, fuzzy
 msgid "Alert Sounds"
 msgstr "Zvukovi upozorenja"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
-#, fuzzy
 msgid "Pomodoro Finished Sound"
 msgstr "Zvuk završetka Pomodora"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
-#, fuzzy
 msgid "Break Finished Sound"
 msgstr "Zvuk završetka pauze"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
-#, fuzzy
 msgid "Background Sound"
 msgstr "Pozadinski zvuk"
 
@@ -1689,15 +1572,14 @@ msgstr "Otkucavanje sata"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "Metronom"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "Smeđi šum"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
-#, fuzzy
 msgid "None"
 msgstr "Ništa"
 
@@ -1710,71 +1592,61 @@ msgid "Select Custom Sound"
 msgstr "Odaberi prilagođeni zvuk"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
-#, fuzzy
 msgid "Pomodoro Duration"
 msgstr "Trajanje Pomodora"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
-#, fuzzy
 msgid "Short Break Duration"
 msgstr "Trajanje kratke pauze"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:44
-#, fuzzy
 msgid "Long Break Duration"
 msgstr "Trajanje duge pauze"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:56
-#, fuzzy
 msgid "Number of Cycles"
 msgstr "Broj ciklusa"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:95
-#, fuzzy
 msgid "Behavior"
 msgstr "Ponašanje"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Zaustavi prilikom zaključavanja zaslona"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
-#, fuzzy
 msgid "Confirm Starting a Break"
 msgstr "Potvrdi početak pauze"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
-#, fuzzy
 msgid "Confirm Starting a Pomodoro"
 msgstr "Potvrdi početak Pomodora"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
-#, fuzzy, c-format
+#, c-format
 msgid "A single session will take <b>%s</b>"
 msgstr "Pojedinačna sesija će trajati <b>%s</b>"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:123
-#, fuzzy, c-format
+#, c-format
 msgid "<b>%u%%</b> of the time will be allocated for breaks"
 msgstr "<b>%u%%</b> vremena bit će dodijeljeno za pauze"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
-#, fuzzy
 msgid "Apply changes to ongoing Pomodoro?"
-msgstr "Primijeniti promjene na trenutni Pomodoro?"
+msgstr "Primijeniti promjene na aktivni Pomodoro?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
-#, fuzzy
 msgid "Apply changes to ongoing break?"
-msgstr "Primijeniti promjene na trenutnu pauzu?"
+msgstr "Primijeniti promjene na aktivnu pauzu?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
 msgid "Apply"
 msgstr "Primijeni"
 
 #: src/ui/preferences/widgets/preferences-sidebar.vala:73
-#, fuzzy
 msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "Bočna traka"
