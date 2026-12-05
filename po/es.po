@@ -1,17 +1,18 @@
 # Spanish translation for focus-timer
-# Copyright (c) 2012 - 2025 focus-timer contributors
+# Copyright (c) 2012 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # juanmah <juanmah@gmail.com>, 2012.
 # Juan Campos Zambrana <juan.camposzambrana@gmail.com>, 2016.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: focus-timer 1.0-alpha\n"
+"Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 09:08+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
-"Last-Translator: Juan Campos Zambrana <juan.camposzambrana@gmail.com>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/focus-timer/"
 "focus-timer/es/>\n"
 "Language: es\n"
@@ -25,17 +26,19 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr ""
+msgstr "Temporizador de concentración"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "Trabaja mejor con descansos regulares"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
 msgstr ""
+"pomodoro;temporizador;productividad;seguimiento del tiempo;gestión del "
+"tiempo;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -50,35 +53,42 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Un temporizador Pomodoro que no se interpone mientras trabajas y apenas "
+"requiere interacción. Te ayuda a apartarte del ordenador cuando toca hacer "
+"un descanso. Los periodos cortos de concentración facilitan ponerse a "
+"trabajar, y los descansos regulares mantienen la mente despejada a lo largo "
+"del día."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Características:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
-#, fuzzy
 msgid "Screen overlay during breaks"
 msgstr "Superposición de pantalla durante los descansos"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "Icono en la bandeja del sistema"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Atajos del teclado para controlar el temporizador"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "Estadísticas diarias, semanales y mensuales"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Ejecutar comandos personalizados ante eventos del temporizador o crear "
+"scripts mediante CLI y D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
 msgstr ""
+"Extensión de GNOME Shell para una integración más profunda con el escritorio"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -88,12 +98,10 @@ msgid "Timer"
 msgstr "Temporizador"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
-#, fuzzy
 msgid "Daily stats"
 msgstr "Estadísticas diarias"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
-#, fuzzy
 msgid "Monthly stats"
 msgstr "Estadísticas mensuales"
 
@@ -105,21 +113,18 @@ msgid "Preferences"
 msgstr "Preferencias"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
-#, fuzzy
 msgid "Screen overlay"
 msgstr "Superposición de pantalla"
 
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
-#, fuzzy
 msgid "Start or Stop"
-msgstr "Comenzar o Detener"
+msgstr "Iniciar o Detener"
 
 #: src/application.vala:213 src/application.vala:701
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
-#, fuzzy
 msgid "Start, Pause or Resume"
-msgstr "Comenzar, Pausar o Continuar"
+msgstr "Iniciar, Pausar o Reanudar"
 
 #: src/application.vala:216 src/core/notification-manager.vala:392
 #: src/core/notification-manager.vala:485
@@ -130,25 +135,25 @@ msgstr "Comenzar, Pausar o Continuar"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:239
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Start Pomodoro"
-msgstr "Comenzar un Pomodoro"
+msgstr "Iniciar Pomodoro"
 
 #: src/application.vala:219
 msgid "Start break"
-msgstr ""
+msgstr "Iniciar descanso"
 
 #: src/application.vala:222
 msgid "Start short break"
-msgstr ""
+msgstr "Iniciar descanso corto"
 
 #: src/application.vala:225
 msgid "Start long break"
-msgstr ""
+msgstr "Iniciar descanso largo"
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
-msgstr "Comenzar"
+msgstr "Iniciar"
 
 #: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
 #: src/plugins/sni/indicator-provider.vala:265
@@ -169,7 +174,7 @@ msgstr "Pausar"
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
-msgstr "Continuar"
+msgstr "Reanudar"
 
 #: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
@@ -178,28 +183,26 @@ msgstr "Omitir"
 
 #. translators: Rewind the timer by 1 minute.
 #: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
-#, fuzzy
 msgid "Rewind"
 msgstr "Retroceder"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
-msgstr ""
+msgstr "SEGUNDOS"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
-msgstr "Extender el pomodoro o descanso actual"
+msgstr "Extender el Pomodoro o descanso actual"
 
 #: src/application.vala:249 src/core/event.vala:317
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
-#, fuzzy
 msgid "Reset"
 msgstr "Restablecer"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr ""
+msgstr "Mostrar el estado del temporizador"
 
 #: src/application.vala:257
 msgid "Show preferences"
@@ -211,83 +214,80 @@ msgstr "Salir de la aplicación"
 
 #: src/application.vala:264
 msgid "Print version information and exit"
-msgstr "Imprimir información de la versión y salir"
+msgstr "Mostrar información de la versión y salir"
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr ""
+msgstr "Opciones del temporizador:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
-msgstr ""
+msgstr "Mostrar opciones para controlar el temporizador"
 
 #: src/application.vala:326
 #, c-format
 msgid "Bugs may be reported at: %s"
-msgstr ""
+msgstr "Los errores se pueden notificar en: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
-#, fuzzy
 msgid "Bring to Focus"
 msgstr "Traer al frente"
 
+# Review: When %s starts with "1", it should display: "Queda 1 minuto".
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/application.vala:924 src/core/notification-manager.vala:134
 #: src/plugins/sni/indicator-provider.vala:25
-#, fuzzy, c-format
+#, c-format
 msgid "%s remaining"
 msgstr "Quedan %s"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
+"Uso no válido. Indica solo una opción a la vez para controlar el "
+"temporizador."
 
 #: src/core/action-manager.vala:113
-#, fuzzy, c-format
+#, c-format
 msgid "Custom action \"%s\" has failed"
-msgstr "La acción personalizada \"%s\" ha fallado"
+msgstr "La acción personalizada «%s» ha fallado"
 
 #: src/core/command.vala:379
-#, fuzzy
 msgid "Reached timeout"
 msgstr "Tiempo de espera agotado"
 
 #: src/core/command.vala:408
-#, fuzzy
 msgid "Failed to execute command"
 msgstr "Error al ejecutar el comando"
 
 #: src/core/command.vala:491 src/core/command.vala:506
-#, fuzzy
 msgid "Command is empty"
 msgstr "El comando está vacío"
 
 #: src/core/command.vala:510
-#, fuzzy
 msgid "Unclosed quotation mark"
 msgstr "Comilla sin cerrar"
 
 #: src/core/command.vala:515
-#, fuzzy
 msgid "Invalid command"
 msgstr "Comando no válido"
 
 #: src/core/command.vala:540 src/core/expression.vala:859
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown variable \"%s\""
-msgstr "Variable desconocida \"%s\""
+msgstr "Variable desconocida «%s»"
 
 #: src/core/command.vala:546 src/core/expression.vala:236
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown format \"%s\""
-msgstr "Formato desconocido \"%s\""
+msgstr "Formato desconocido «%s»"
 
 #: src/core/command.vala:619
-#, fuzzy, c-format
+#, c-format
 msgid "Program \"%s\" not found"
-msgstr "Programa \"%s\" no encontrado"
+msgstr "No se encontró el programa «%s»"
 
 #: src/core/event.vala:180
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
@@ -295,151 +295,124 @@ msgid "Actions"
 msgstr "Acciones"
 
 #: src/core/event.vala:183
-#, fuzzy
 msgid "Countdown"
-msgstr "Cuenta regresiva"
+msgstr "Cuenta atrás"
 
 #: src/core/event.vala:186
 #: src/ui/preferences/timer/preferences-panel-timer.ui:17
-#, fuzzy
 msgid "Session"
 msgstr "Sesión"
 
 #: src/core/event.vala:189
-#, fuzzy
 msgid "Other"
 msgstr "Otros"
 
 #: src/core/event.vala:269
-#, fuzzy
 msgid "Started the timer"
 msgstr "Temporizador iniciado"
 
 #: src/core/event.vala:277
-#, fuzzy
 msgid "Stopped the timer manually"
 msgstr "Temporizador detenido manualmente"
 
 #: src/core/event.vala:285
-#, fuzzy
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
 msgstr ""
-"La cuenta regresiva se ha pausado manualmente. No se activa al bloquear la "
-"pantalla o suspender el sistema."
+"La cuenta atrás se ha pausado manualmente. No se activa al bloquear la "
+"pantalla ni al suspender el sistema."
 
 #: src/core/event.vala:293
-#, fuzzy
 msgid "The countdown has been manually resumed"
-msgstr "La cuenta regresiva se ha reanudado manualmente"
+msgstr "La cuenta atrás se ha reanudado manualmente"
 
 #: src/core/event.vala:301
-#, fuzzy
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr ""
-"Se saltó al siguiente bloque de tiempo antes de terminar la cuenta regresiva"
+"Se saltó al siguiente bloque de tiempo antes de que finalizara la cuenta atrás"
 
 #: src/core/event.vala:310
-#, fuzzy
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr ""
-"Se ha usado la acción de retroceder. Añade una pausa en el tiempo pasado."
+msgstr "Se ha usado la acción de retroceder. Añade una pausa en el pasado."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:319
-#, fuzzy
 msgid "Manually cleared the session"
-msgstr "Sesión limpiada manualmente"
+msgstr "Sesión descartada manualmente"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
 #: src/core/event.vala:327
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
-#, fuzzy
 msgid "Finished"
 msgstr "Finalizado"
 
 #: src/core/event.vala:328
-#, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr ""
-"La cuenta regresiva ha terminado. Si se espera confirmación, la duración del "
-"bloque de tiempo aún puede alterarse."
+"La cuenta atrás ha terminado. Si se espera confirmación, aún puede "
+"modificarse la duración del bloque de tiempo."
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:336
-#, fuzzy
 msgid "Changed"
 msgstr "Cambiado"
 
 #: src/core/event.vala:337
-#, fuzzy
 msgid "Triggered on any change related to the countdown"
-msgstr "Activado por cualquier cambio relacionado con la cuenta regresiva"
+msgstr "Se activa con cualquier cambio relacionado con la cuenta atrás"
 
 #. Session
 #: src/core/event.vala:345
-#, fuzzy
 msgid "Confirm Advancement"
 msgstr "Confirmar avance"
 
 #: src/core/event.vala:346
-#, fuzzy
 msgid "Manual confirmation is required to start the next time-block"
 msgstr ""
 "Se requiere confirmación manual para iniciar el siguiente bloque de tiempo"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:354
-#, fuzzy
 msgid "Advanced"
-msgstr "Avanzado"
+msgstr "Avance"
 
 #: src/core/event.vala:355
-#, fuzzy
 msgid "Transitioned or skipped to the next time-block"
-msgstr "Transición o salto al siguiente bloque de tiempo"
+msgstr "Se avanzó o se saltó al siguiente bloque de tiempo"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:363
-#, fuzzy
 msgid "State Changed"
 msgstr "Estado cambiado"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:365
-#, fuzzy
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr ""
-"Transición al siguiente bloque de tiempo o cuando un descanso cambia de "
-"etiqueta"
+msgstr "Paso al siguiente bloque de tiempo o cambio del tipo de descanso"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:373
-#, fuzzy
 msgid "Rescheduled"
 msgstr "Reprogramado"
 
 #: src/core/event.vala:374
-#, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
-msgstr "Activado cuando los bloques de tiempo programados han cambiado"
+msgstr "Se activa cuando cambian los bloques de tiempo programados"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
 #: src/core/event.vala:382
-#, fuzzy
 msgid "Expired"
 msgstr "Expirado"
 
 #: src/core/event.vala:383
-#, fuzzy
 msgid "Triggered when the session was reset after inactivity"
 msgstr ""
-"Activado cuando la sesión está a punto de restablecerse por inactividad"
+"Se activa cuando la sesión se reinicia por inactividad"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -457,15 +430,15 @@ msgstr "Pomodoro"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
-msgstr "Toma un descanso"
+msgstr "Tomar un descanso"
 
 #: src/core/notification-manager.vala:321
 msgid "Take a short break"
-msgstr "Tomar un breve descanso"
+msgstr "Tomar un descanso corto"
 
 #: src/core/notification-manager.vala:325
 msgid "Take a long break"
-msgstr "Tomar un largo descanso"
+msgstr "Tomar un descanso largo"
 
 #: src/core/notification-manager.vala:384
 msgid "Pomodoro is about to end"
@@ -478,16 +451,14 @@ msgstr "El Pomodoro está a punto de terminar"
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
-#, fuzzy
 msgid "Take a Break"
-msgstr "Tómate un descanso"
+msgstr "Tomar un descanso"
 
 #: src/core/notification-manager.vala:391
 msgid "Break is about to end"
 msgstr "El descanso está a punto de terminar"
 
 #: src/core/notification-manager.vala:402
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 minuto"
 
@@ -497,33 +468,27 @@ msgstr "Prepárate…"
 
 #: src/core/notification-manager.vala:429
 #: src/core/notification-manager.vala:468
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "¡El Pomodoro ha terminado!"
 
 #: src/core/notification-manager.vala:435
 #: src/core/notification-manager.vala:474
-#, fuzzy
 msgid "Break is over!"
 msgstr "¡El descanso ha terminado!"
 
 #: src/core/notification-manager.vala:484
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Confirma el inicio de un Pomodoro…"
 
 #: src/core/notification-manager.vala:489
-#, fuzzy
 msgid "Confirm the start of a break…"
 msgstr "Confirma el inicio de un descanso…"
 
 #: src/core/notification-manager.vala:494
-#, fuzzy
 msgid "Confirm the start of a short break…"
 msgstr "Confirma el inicio de un descanso corto…"
 
 #: src/core/notification-manager.vala:499
-#, fuzzy
 msgid "Confirm the start of a long break…"
 msgstr "Confirma el inicio de un descanso largo…"
 
@@ -533,23 +498,19 @@ msgid "Skip Break"
 msgstr "Omitir descanso"
 
 #: src/core/sound-player.vala:101
-#, fuzzy
 msgid "Failed to initialize playback"
-msgstr "Error al inicializar la reproducción"
+msgstr "No se pudo inicializar la reproducción"
 
 #: src/core/sounds.vala:112
-#, fuzzy
 msgid "File not found"
 msgstr "Archivo no encontrado"
 
 #: src/core/sounds.vala:116
-#, fuzzy
 msgid "File type not supported"
-msgstr "Tipo de archivo no soportado"
+msgstr "Tipo de archivo no admitido"
 
 #: src/core/state.vala:75
 #: src/ui/preferences/automation/action/condition-widget.ui:58
-#, fuzzy
 msgid "Stopped"
 msgstr "Detenido"
 
@@ -568,44 +529,42 @@ msgstr "Descanso largo"
 
 #. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
-#, fuzzy, c-format
+#, c-format
 msgid "%uh"
 msgstr "%uh"
 
 #. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
-#, fuzzy, c-format
+#, c-format
 msgid "%um"
 msgstr "%um"
 
 #: src/core/utils.vala:72
-#, fuzzy, c-format
+#, c-format
 msgid "%u hour"
 msgid_plural "%u hours"
 msgstr[0] "%u hora"
 msgstr[1] "%u horas"
 
 #: src/core/utils.vala:81
-#, fuzzy, c-format
+#, c-format
 msgid "%u minute"
 msgid_plural "%u minutes"
 msgstr[0] "%u minuto"
 msgstr[1] "%u minutos"
 
 #: src/core/utils.vala:90
-#, fuzzy, c-format
+#, c-format
 msgid "%u second"
 msgid_plural "%u seconds"
 msgstr[0] "%u segundo"
 msgstr[1] "%u segundos"
 
 #: src/core/variables.vala:116
-#, fuzzy
 msgid "The exact time of the current event."
 msgstr "La hora exacta del evento actual."
 
 #: src/core/variables.vala:121
-#, fuzzy
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
@@ -615,7 +574,6 @@ msgstr ""
 "tt> (descanso corto), <tt>long-break</tt> (descanso largo)."
 
 #: src/core/variables.vala:126
-#, fuzzy
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
@@ -625,83 +583,68 @@ msgstr ""
 "(completado), <tt>uncompleted</tt> (no completado)."
 
 #: src/core/variables.vala:131
-#, fuzzy
 msgid "A flag indicating whether the countdown has begun."
-msgstr "Indicador de si la cuenta regresiva ha comenzado."
+msgstr "Indica si la cuenta atrás se ha iniciado."
 
 #: src/core/variables.vala:136
-#, fuzzy
 msgid "A flag indicating whether the countdown is paused."
-msgstr "Indicador de si la cuenta regresiva está pausada."
+msgstr "Indica si la cuenta atrás está pausada."
 
 #: src/core/variables.vala:141
-#, fuzzy
 msgid "A flag indicating whether the countdown has finished."
-msgstr "Indicador de si la cuenta regresiva ha finalizado."
+msgstr "Indica si la cuenta atrás ha terminado."
 
 #: src/core/variables.vala:146
-#, fuzzy
 msgid "A flag indicating whether the timer is actively counting down."
-msgstr "Indicador de si el temporizador está contando activamente."
+msgstr "Indica si el temporizador está haciendo la cuenta atrás en este momento."
 
 #: src/core/variables.vala:151
-#, fuzzy
 msgid "Duration of the current countdown."
-msgstr "Duración de la cuenta regresiva actual."
+msgstr "Duración de la cuenta atrás actual."
 
 #. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
-#, fuzzy
 msgid "Discrepancy between elapsed time and the time passed."
-msgstr "Discrepancia entre el tiempo transcurrido y el tiempo real pasado."
+msgstr "Diferencia entre el tiempo transcurrido y el tiempo real."
 
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
-#, fuzzy
 msgid "The amount of time spent on the countdown."
-msgstr "Cantidad de tiempo invertido en la cuenta regresiva."
+msgstr "Tiempo dedicado a la cuenta atrás."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
-#, fuzzy
 msgid "The amount of time left before the countdown ends."
-msgstr "Cantidad de tiempo restante antes de que termine la cuenta regresiva."
+msgstr "Tiempo que queda antes de que termine la cuenta atrás."
 
 #: src/core/variables.vala:174
-#, fuzzy
 msgid "Time when the countdown has started."
-msgstr "Hora en que se inició la cuenta regresiva."
+msgstr "Hora de inicio de la cuenta atrás."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
 #: src/plugins/gnome/preferences-window-extension.vala:172
-#, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "Extensión de GNOME Shell"
 
 #: src/plugins/gnome/install-extension-dialog.ui:57
-#, fuzzy
 msgid "Get the best experience!"
-msgstr "¡Obtén la mejor experiencia!"
+msgstr "¡Mejora tu experiencia!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:68
-#, fuzzy
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr ""
-"Activa la <b>extensión de GNOME Shell</b> para una integración perfecta"
+"Activa la <b>extensión de GNOME Shell</b> para una integración fluida"
 
 #: src/plugins/gnome/install-extension-dialog.ui:95
-#, fuzzy
 msgid "Always within reach"
 msgstr "Siempre a mano"
 
 #: src/plugins/gnome/install-extension-dialog.ui:106
-#, fuzzy
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr ""
-"Controla el temporizador desde la barra superior sin abrir la aplicación"
+"Controla el temporizador desde la barra superior sin abrir la app"
 
 #: src/plugins/gnome/install-extension-dialog.ui:132
-#, fuzzy
 msgid "Fewer distractions"
 msgstr "Menos distracciones"
 
@@ -711,14 +654,14 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"Deja que <b>Temporizador de concentración</b> silencie las notificaciones "
+"del sistema mientras lo usas"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
-#, fuzzy
 msgid "Refined break reminders"
-msgstr "Recordatorios de descanso refinados"
+msgstr "Recordatorios de descanso mejorados"
 
 #: src/plugins/gnome/install-extension-dialog.ui:182
-#, fuzzy
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
@@ -726,81 +669,71 @@ msgstr ""
 "Elegante superposición a pantalla completa para que descansar sea más "
 "agradable"
 
-#. translators: "It" refers to installing GNOME Shell extension
+#. translators: "It" refers to installing GNOME Shell extension. Consider "Want to try it?" to avoid gendered verb.
 #: src/plugins/gnome/install-extension-dialog.ui:196
-#, fuzzy
 msgid "Ready to try it?"
-msgstr "¿Listo para probarlo?"
+msgstr "¿Quieres probarla?"
 
 #: src/plugins/gnome/install-extension-dialog.ui:220
 #: src/plugins/gnome/install-extension-dialog.ui:253
-#, fuzzy
 msgid "_Install Extension"
 msgstr "_Instalar extensión"
 
 #: src/plugins/gnome/install-extension-dialog.ui:230
 #: src/plugins/gnome/install-extension-dialog.ui:246
-#, fuzzy
 msgid "_Not Now"
 msgstr "_Ahora no"
 
 #: src/plugins/gnome/install-extension-dialog.ui:318
 #: src/plugins/gnome/preferences-window-extension.vala:404
-#, fuzzy
 msgid "Something went wrong"
-msgstr "Algo salió mal"
+msgstr "Algo ha salido mal"
 
 #: src/plugins/gnome/install-extension-dialog.ui:365
-#, fuzzy
 msgid "Copy to clipboard"
 msgstr "Copiar al portapapeles"
 
 #: src/plugins/gnome/install-extension-dialog.ui:384
 #: src/plugins/gnome/install-extension-dialog.ui:417
-#, fuzzy
 msgid "_Try Again"
-msgstr "_Intentar de nuevo"
+msgstr "_Reintentar"
 
 #: src/plugins/gnome/install-extension-dialog.ui:394
 #: src/plugins/gnome/install-extension-dialog.ui:410
-#, fuzzy
 msgid "_Abort"
 msgstr "_Abortar"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
 #: src/plugins/gnome/preferences-window-extension.vala:392
-#, fuzzy
 msgid "Time-out reached"
-msgstr "Se alcanzó el tiempo límite"
+msgstr "Tiempo de espera agotado"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
 #: src/plugins/gnome/preferences-window-extension.vala:396
-#, fuzzy
 msgid "Installing extensions is not allowed"
 msgstr "No se permite instalar extensiones"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
 #: src/plugins/gnome/preferences-window-extension.vala:400
-#, fuzzy
 msgid "Failed to download the extension"
-msgstr "Error al descargar la extensión"
+msgstr "No se pudo descargar la extensión"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "Icono de la bandeja"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "Icono"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "Texto"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "Mostrar como"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -814,12 +747,12 @@ msgstr "Superposición de pantalla"
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "Efecto de desenfoque"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Gesto para descartar"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -828,49 +761,49 @@ msgstr "Escritorio"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "Instalar"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "Actualizar"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Cierra la sesión para terminar la actualización"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
-msgstr ""
+msgstr "Desactualizada"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "No molestar"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Oculta las notificaciones no críticas mientras usas el temporizador"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "La superposición de pantalla está abierta"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Prueba la extensión de GNOME"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "Detalles"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "La extensión de GNOME está desactivada"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -879,29 +812,31 @@ msgstr "Activar"
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "Configuración"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"Para que los recordatorios de descanso sean fiables, permite las "
+"notificaciones de esta aplicación en el modo No molestar y desactiva su "
+"historial"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "Reproducción multimedia"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Pausa automática de multimedia"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Se pausa durante los descansos y se reanuda en el siguiente Pomodoro"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
-#, fuzzy
 msgid "Unused"
 msgstr "Sin usar"
 
@@ -909,7 +844,6 @@ msgstr "Sin usar"
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
 #: src/ui/main/timer/timer-view.vala:131
-#, fuzzy
 msgid "Finished!"
 msgstr "¡Finalizado!"
 
@@ -917,7 +851,7 @@ msgstr "¡Finalizado!"
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u de %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -931,29 +865,26 @@ msgstr "Salir"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Mostrar icono de la bandeja"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
 msgstr ""
+"Al cerrar la ventana, la aplicación sigue ejecutándose en segundo plano"
 
 #: src/ui/log/log-window.ui:6
-#, fuzzy
 msgid "Log"
 msgstr "Registro"
 
 #: src/ui/log/log-window.ui:38
-#, fuzzy
 msgid "Empty Log"
 msgstr "Registro vacío"
 
 #: src/ui/log/log-window.ui:39
-#, fuzzy
 msgid "Entries will show up here once you start the timer"
-msgstr "Las entradas aparecerán aquí una vez que inicies el temporizador"
+msgstr "Las entradas aparecerán aquí cuando inicies el temporizador"
 
 #: src/ui/log/log-window.ui:166
-#, fuzzy
 msgid "Context"
 msgstr "Contexto"
 
@@ -964,22 +895,18 @@ msgid "Command"
 msgstr "Comando"
 
 #: src/ui/log/log-window.ui:215
-#, fuzzy
 msgid "Output"
 msgstr "Salida"
 
 #: src/ui/log/log-window.ui:239
-#, fuzzy
 msgid "Error"
 msgstr "Error"
 
 #: src/ui/log/log-window.ui:268
-#, fuzzy
 msgid "Exit Code:"
 msgstr "Código de salida:"
 
 #: src/ui/log/log-window.ui:279
-#, fuzzy
 msgid "Execution Time:"
 msgstr "Tiempo de ejecución:"
 
@@ -991,7 +918,6 @@ msgstr ""
 "Juan Campos Zambrana <juan.camposzambrana@gmail.com>, 2016"
 
 #: src/ui/main/dialogs/about-dialog.vala:36
-#, fuzzy
 msgid "Donate"
 msgstr "Donar"
 
@@ -1001,7 +927,6 @@ msgstr "Donar"
 #: src/ui/main/stats/stats-month-page.vala:48
 #: src/ui/main/stats/stats-week-page.ui:46
 #: src/ui/main/stats/stats-week-page.vala:46
-#, fuzzy
 msgid "Breaks"
 msgstr "Descansos"
 
@@ -1010,14 +935,12 @@ msgstr "Descansos"
 #: src/ui/main/stats/stats-month-page.vala:53
 #: src/ui/main/stats/stats-week-page.ui:53
 #: src/ui/main/stats/stats-week-page.vala:51
-#, fuzzy
 msgid "Interruptions"
 msgstr "Interrupciones"
 
 #: src/ui/main/stats/stats-day-page.ui:119
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
-#, fuzzy
 msgid "Break Ratio"
 msgstr "Ratio de descanso"
 
@@ -1037,35 +960,33 @@ msgid "Month"
 msgstr "Mes"
 
 #: src/ui/main/stats/stats-view.ui:39
-#, fuzzy
 msgid "Nothing to see here yet"
-msgstr "No hay nada que ver todavía"
+msgstr "Aún no hay nada que ver"
 
 #: src/ui/main/stats/stats-view.ui:40
-#, fuzzy
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "¡Completa unos cuantos Pomodoros para llenar esto!"
 
 #: src/ui/main/stats/stats-view.vala:831
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
-msgstr[0] "Saltado %u día"
-msgstr[1] "Saltados %u días"
+msgstr[0] "%u día omitido"
+msgstr[1] "%u días omitidos"
 
 #: src/ui/main/stats/stats-view.vala:837
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
-msgstr[0] "Saltada %u semana"
-msgstr[1] "Saltadas %u semanas"
+msgstr[0] "%u semana omitida"
+msgstr[1] "%u semanas omitidas"
 
 #: src/ui/main/stats/stats-view.vala:843
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
-msgstr[0] "Saltado %u mes"
-msgstr[1] "Saltados %u meses"
+msgstr[0] "%u mes omitido"
+msgstr[1] "%u meses omitidos"
 
 #: src/ui/main/stats/stats-view.vala:1041
 msgid "Today"
@@ -1080,12 +1001,12 @@ msgid "This week"
 msgstr "Esta semana"
 
 #: src/ui/main/stats/stats-view.vala:1087
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u"
 msgstr "Semana %u"
 
 #: src/ui/main/stats/stats-view.vala:1088
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u of %u"
 msgstr "Semana %u de %u"
 
@@ -1103,45 +1024,41 @@ msgid "_Long Break"
 msgstr "Descanso _largo"
 
 #: src/ui/main/timer/menus.ui:26
-#, fuzzy
 msgid "_Break"
 msgstr "_Descanso"
 
 #: src/ui/main/timer/timer-view.ui:24
-#, fuzzy
 msgid "Open screen overlay"
 msgstr "Abrir superposición de pantalla"
 
 #: src/ui/main/timer/timer-view.vala:301
-#, fuzzy
 msgid "Session has expired"
 msgstr "La sesión ha expirado"
 
 #: src/ui/main/timer/widgets/session-progress-bar.vala:1496
-#, fuzzy, c-format
+#, c-format
 msgid "Long break due in <b>%s</b>"
 msgstr "Descanso largo en <b>%s</b>"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:25
-#, fuzzy
 msgid "Rewind one minute"
 msgstr "Retroceder un minuto"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "Omitir descanso"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
-msgstr ""
+msgstr "Modo _compacto"
 
 #: src/ui/main/window.ui:14
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "Salir del modo _compacto"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "S_uperposición de pantalla"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
@@ -1149,104 +1066,104 @@ msgstr "_Preferencias"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "_Acerca de Temporizador de concentración"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
 msgstr "_Salir"
 
 #: src/ui/main/window.ui:75
-#, fuzzy
 msgid "Primary Menu"
 msgstr "Menú principal"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "¿Mantener el temporizador en marcha?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Puedes mantenerlo en marcha en segundo plano. Las notificaciones y los "
+"atajos de teclado seguirán funcionando."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "Ejecutar en segundo plano"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "Minimizar ventana"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "No se puede ejecutar en segundo plano"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Temporizador de concentración no tiene permiso para ejecutarse en segundo "
+"plano. Para cambiarlo, revisa los permisos de la aplicación en la "
+"configuración del sistema."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Sonidos activados"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Sonidos desactivados"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
-msgstr "¡Es la hora de tomar un descanso!"
+msgstr "¡Es hora de tomar un descanso!"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
-#, fuzzy
 msgid "Main Window"
 msgstr "Ventana principal"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "Estilo"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "Seguir el sistema"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "Claro"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "Oscuro"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Abrir en modo compacto"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
 #: src/ui/preferences/automation/action/condition-widget.vala:119
-#, fuzzy
 msgid "Started"
 msgstr "Iniciado"
 
 #. translators: Whether the timer is paused, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:16
 #: src/ui/preferences/automation/action/condition-widget.vala:121
-#, fuzzy
 msgid "Paused"
 msgstr "Pausado"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:26
-#, fuzzy
 msgid "Edit Custom Action"
 msgstr "Editar acción personalizada"
 
@@ -1255,7 +1172,6 @@ msgid "_Cancel"
 msgstr "_Cancelar"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:46
-#, fuzzy
 msgid "_Save"
 msgstr "_Guardar"
 
@@ -1264,137 +1180,112 @@ msgid "Name"
 msgstr "Nombre"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:76
-#, fuzzy
 msgid "Trigger"
 msgstr "Activador"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:80
-#, fuzzy
 msgid "Event"
 msgstr "Evento"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
-#, fuzzy
 msgid "Execute a command after an event"
-msgstr "Ejecutar comando después de un evento"
+msgstr "Ejecutar un comando después de un evento"
 
 #. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
 #: src/ui/preferences/automation/action/action-edit-window.ui:175
-#, fuzzy
 msgid "Condition"
 msgstr "Condición"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
-#, fuzzy
 msgid "Ensure execution of a second command once condition is no longer met"
 msgstr ""
-"Asegura la ejecución de un segundo comando cuando ya no se cumpla la "
+"Garantiza la ejecución de un segundo comando cuando deja de cumplirse la "
 "condición"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
-#, fuzzy
 msgid "Events"
 msgstr "Eventos"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:125
-#, fuzzy
 msgid "Add _Event"
 msgstr "Añadir _evento"
 
 #. translators: Filter (verb)
 #: src/ui/preferences/automation/action/action-edit-window.ui:140
-#, fuzzy
 msgid "_Filter"
 msgstr "_Filtrar"
 
 #. translators: Filter (noun)
 #: src/ui/preferences/automation/action/action-edit-window.ui:160
-#, fuzzy
 msgid "Filter"
 msgstr "Filtro"
 
 #. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
-#, fuzzy
 msgid "Shell Command"
-msgstr "Comando de terminal"
+msgstr "Comando de shell"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:202
-#, fuzzy
 msgid "Commands"
 msgstr "Comandos"
 
 #. translators: Command run when the condition becomes true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:208
-#, fuzzy
 msgid "Condition Met Command"
-msgstr "Comando si se cumple la condición"
+msgstr "Comando al cumplirse la condición"
 
 #. translators: Command run when the condition stops being true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:215
-#, fuzzy
 msgid "Condition Not Met Command"
-msgstr "Comando si no se cumple la condición"
+msgstr "Comando al dejar de cumplirse la condición"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:226
-#, fuzzy
 msgid "Working Directory"
 msgstr "Directorio de trabajo"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:241
-#, fuzzy
 msgid "Use Subshell"
 msgstr "Usar subshell"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:242
-#, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
-msgstr "Ejecuta el programa desde una subshell como sh -c ''"
+msgstr "Ejecuta el programa desde una subshell, como sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
 #: src/ui/preferences/automation/action/action-edit-window.ui:248
-#, fuzzy
 msgid "Pass Input Data"
 msgstr "Pasar datos de entrada"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
-#, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
-msgstr "En lugar de pasar variables puedes procesar un objeto JSON"
+msgstr "En lugar de pasar variables, puedes procesar un objeto JSON"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:254
-#, fuzzy
 msgid "Wait For Completion"
-msgstr "Esperar finalización"
+msgstr "Esperar a que termine"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:255
-#, fuzzy
 msgid "Block execution of other commands until the command completes"
-msgstr "Bloquea la ejecución de otros comandos hasta que el comando finalice"
+msgstr "Bloquea la ejecución de otros comandos hasta que este termine"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:265
-#, fuzzy
 msgid "_Delete Action"
-msgstr "_Borrar acción"
+msgstr "_Eliminar acción"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:230
-#, fuzzy
 msgid "No events specified yet."
 msgstr "Aún no se han especificado eventos."
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:248
-#, fuzzy
 msgid "Add Custom Action"
 msgstr "Añadir acción personalizada"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:249
-#, fuzzy
 msgid "_Add"
 msgstr "_Añadir"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:438
-#, fuzzy
 msgid "Select Working Directory"
 msgstr "Seleccionar directorio de trabajo"
 
@@ -1404,17 +1295,14 @@ msgid "_Select"
 msgstr "_Seleccionar"
 
 #: src/ui/preferences/automation/action/action-listboxrow.vala:67
-#, fuzzy
 msgid "Untitled action"
 msgstr "Acción sin título"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:28
-#, fuzzy
 msgid "Add Condition"
 msgstr "Añadir condición"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:45
-#, fuzzy
 msgid "Add Group"
 msgstr "Añadir grupo"
 
@@ -1430,29 +1318,24 @@ msgstr "O"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
-#, fuzzy
 msgid "Is"
 msgstr "Es"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
-#, fuzzy
 msgid "Is Not"
 msgstr "No es"
 
 #. translators: Comparison operator for numbers.
 #: src/ui/preferences/automation/action/condition-widget.ui:42
-#, fuzzy
 msgid "Equals"
 msgstr "Igual a"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:43
-#, fuzzy
 msgid "Greater Than"
 msgstr "Mayor que"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:44
-#, fuzzy
 msgid "Less Than"
 msgstr "Menor que"
 
@@ -1465,23 +1348,19 @@ msgid "No"
 msgstr "No"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:98
-#, fuzzy
 msgid "Minutes"
 msgstr "Minutos"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:99
-#, fuzzy
 msgid "Seconds"
 msgstr "Segundos"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:100
-#, fuzzy
 msgid "Hours"
 msgstr "Horas"
 
 #. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
-#, fuzzy
 msgid "Select Field…"
 msgstr "Seleccionar campo…"
 
@@ -1492,24 +1371,20 @@ msgstr "Estado"
 
 #. translators: Whether the timer is running, followed by Yes/No.
 #: src/ui/preferences/automation/action/condition-widget.vala:123
-#, fuzzy
 msgid "Running"
 msgstr "En ejecución"
 
 #. translators: Timer duration, followed by a value.
 #: src/ui/preferences/automation/action/condition-widget.vala:127
-#, fuzzy
 msgid "Duration"
 msgstr "Duración"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:19
 #: src/ui/preferences/automation/action/variable-popover.ui:161
-#, fuzzy
 msgid "Insert Variable"
 msgstr "Insertar variable"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:132
-#, fuzzy
 msgid "Format"
 msgstr "Formato"
 
@@ -1517,7 +1392,7 @@ msgstr "Formato"
 #: src/ui/preferences/automation/permissions-dialog.ui:30
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Se necesitan permisos adicionales para ejecutar comandos"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:41
 msgid ""
@@ -1525,128 +1400,128 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Las acciones personalizadas ejecutan comandos de shell, lo que requiere "
+"acceso fuera del espacio aislado de Flatpak. Concédelo solo si entiendes tus "
+"comandos y confías en Temporizador de concentración: permite ejecutar "
+"comandos arbitrarios."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:52
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"En <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a>, añade en la sección <b>Bus de sesión</b>:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:90
 msgid "or via terminal:"
-msgstr ""
+msgstr "o desde la terminal:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:127
 msgid "Restart Focus Timer for the change to take effect."
 msgstr ""
+"Reinicia Temporizador de concentración para que el cambio surta efecto."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "Copiado"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
 msgid "_Log"
 msgstr "_Registro"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:15
-#, fuzzy
 msgid "Show execution log"
-msgstr "Mostrar registro de ejecución"
+msgstr "Mostrar el registro de ejecución"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:28
-#, fuzzy
 msgid "Learn More"
-msgstr "Saber más"
+msgstr "Más información"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
+"Ejecuta comandos de shell automáticamente según los eventos o condiciones "
+"del temporizador"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "Inicio automático"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Abre la aplicación automáticamente al iniciar sesión"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"La aplicación se iniciará en segundo plano. Podrás usar el icono de la "
+"bandeja y los atajos del teclado."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
 msgstr "Desactivado"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
-#, fuzzy
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
 msgstr ""
 "Los atajos globales permiten controlar la aplicación incluso si no está en "
-"pantalla. Funcionan siempre que la aplicación esté en segundo plano."
+"pantalla. Funcionan siempre que la aplicación se esté ejecutando en segundo "
+"plano."
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
-#, fuzzy
 msgid "Open app settings for editing global shortcuts"
-msgstr "Abre la configuración para editar atajos globales"
+msgstr "Abre la configuración de la aplicación para editar los atajos globales"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
-#, fuzzy
 msgid "_Edit"
 msgstr "_Editar"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
-#, fuzzy
 msgid "Rewind One Minute"
 msgstr "Retroceder un minuto"
 
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
-#, fuzzy
 msgid "Announcements"
 msgstr "Avisos"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "Notificación de fin inminente"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "Antelación del aviso"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "Notificación a pantalla completa que ayuda a apartarse del ordenador"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
-#, fuzzy
 msgid "Lock Delay"
 msgstr "Retraso de bloqueo"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
-#, fuzzy
 msgid "Period of inactivity to lock the screen"
 msgstr "Periodo de inactividad para bloquear la pantalla"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
-#, fuzzy
 msgid "Reopen Delay"
 msgstr "Retraso de reapertura"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
-#, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
 msgstr "Periodo de inactividad para reabrir la superposición tras descartarla"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
-#, fuzzy
 msgid "Never"
 msgstr "Nunca"
 
@@ -1659,42 +1534,35 @@ msgid "Sounds"
 msgstr "Sonidos"
 
 #: src/ui/preferences/preferences-window.vala:51
-#, fuzzy
 msgid "Appearance"
 msgstr "Apariencia"
 
 #: src/ui/preferences/preferences-window.vala:58
-#, fuzzy
 msgid "Keyboard Shortcuts"
-msgstr "Atajos de teclado"
+msgstr "Atajos del teclado"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "Integraciones"
 
 #: src/ui/preferences/preferences-window.vala:78
-#, fuzzy
 msgid "Automation"
 msgstr "Automatización"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
-#, fuzzy
 msgid "Alert Sounds"
 msgstr "Sonidos de alerta"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
-#, fuzzy
 msgid "Pomodoro Finished Sound"
 msgstr "Sonido de Pomodoro finalizado"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
-#, fuzzy
 msgid "Break Finished Sound"
 msgstr "Sonido de descanso finalizado"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
-#, fuzzy
 msgid "Background Sound"
 msgstr "Sonido de fondo"
 
@@ -1712,11 +1580,11 @@ msgstr "Tic-tac del reloj"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "Metrónomo"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "Ruido marrón"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
@@ -1732,72 +1600,61 @@ msgid "Select Custom Sound"
 msgstr "Seleccionar sonido personalizado"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
-#, fuzzy
 msgid "Pomodoro Duration"
 msgstr "Duración del Pomodoro"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
-#, fuzzy
 msgid "Short Break Duration"
-msgstr "Duración de la pausa corta"
+msgstr "Duración del descanso corto"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:44
-#, fuzzy
 msgid "Long Break Duration"
-msgstr "Duración de la pausa larga"
+msgstr "Duración del descanso largo"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:56
-#, fuzzy
 msgid "Number of Cycles"
 msgstr "Número de ciclos"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:95
-#, fuzzy
 msgid "Behavior"
 msgstr "Comportamiento"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Pausar al bloquear la pantalla"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
-#, fuzzy
 msgid "Confirm Starting a Break"
-msgstr "Confirmar inicio de un descanso"
+msgstr "Confirmar el inicio de un descanso"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
-#, fuzzy
 msgid "Confirm Starting a Pomodoro"
-msgstr "Confirmar inicio de un Pomodoro"
+msgstr "Confirmar el inicio de un Pomodoro"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
-#, fuzzy, c-format
+#, c-format
 msgid "A single session will take <b>%s</b>"
-msgstr "Una sesión individual durará <b>%s</b>"
+msgstr "Una sola sesión durará <b>%s</b>"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:123
-#, fuzzy, c-format
+#, c-format
 msgid "<b>%u%%</b> of the time will be allocated for breaks"
-msgstr "El <b>%u%%</b> del tiempo se asignará a descansos"
+msgstr "El <b>%u%%</b> del tiempo se dedicará a descansos"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
-#, fuzzy
 msgid "Apply changes to ongoing Pomodoro?"
-msgstr "¿Aplicar cambios al Pomodoro en curso?"
+msgstr "¿Aplicar los cambios al Pomodoro en curso?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
-#, fuzzy
 msgid "Apply changes to ongoing break?"
-msgstr "¿Aplicar cambios al descanso en curso?"
+msgstr "¿Aplicar los cambios al descanso en curso?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
-#, fuzzy
 msgid "Apply"
 msgstr "Aplicar"
 
 #: src/ui/preferences/widgets/preferences-sidebar.vala:73
-#, fuzzy
 msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "Barra lateral"
@@ -1923,9 +1780,6 @@ msgstr "Barra lateral"
 #~ "Ejecuta comandos de terminal automáticamente según eventos o condiciones. "
 #~ "<a href=\"\">Saber más.</a>"
 
-#~ msgid "Kamil Prusko"
-#~ msgstr "Kamil Prusko"
-
 #, fuzzy
 #~ msgid "Set Shortcut"
 #~ msgstr "Establecer atajo"
@@ -1950,10 +1804,6 @@ msgstr "Barra lateral"
 #~ msgstr "Mantén la concentración tomando descansos frecuentes"
 
 #, fuzzy
-#~ msgid "Visual and audio notifications"
-#~ msgstr "Notificaciones visuales y sonoras"
-
-#, fuzzy
 #~ msgid "Time tracking and statistics"
 #~ msgstr "Seguimiento del tiempo y estadísticas"
 
@@ -1970,130 +1820,11 @@ msgstr "Barra lateral"
 #~ msgstr "Temporizador compacto"
 
 #, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.1"
-#~ msgstr "Resumen de cambios en gnome-pomodoro 0.28.1"
-
-#, fuzzy
-#~ msgid "Added Tamil translation (thanks @omeritzics)"
-#~ msgstr "Añadida traducción al tamil (gracias @omeritzics)"
-
-#, fuzzy
-#~ msgid "Added Hebrew translation (thanks @Killersparrow1)"
-#~ msgstr "Añadida traducción al hebreo (gracias @Killersparrow1)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.0"
-#~ msgstr "Resumen de cambios en gnome-pomodoro 0.28.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 49 (thanks @aleasto)"
-#~ msgstr "Soporte para GNOME Shell 49 (gracias @aleasto)"
-
-#, fuzzy
-#~ msgid "Updated German translation (thanks @daPhipz)"
-#~ msgstr "Traducción al alemán actualizada (gracias @daPhipz)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.27.0"
-#~ msgstr "Resumen de cambios en gnome-pomodoro 0.27.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 48"
-#~ msgstr "Soporte para GNOME Shell 48"
-
-#, fuzzy
-#~ msgid "Split time spent across midnight"
-#~ msgstr "Dividir el tiempo transcurrido a medianoche"
-
-#, fuzzy
-#~ msgid "Added Telugu translation (thanks @SpaciousCoder78)"
-#~ msgstr "Añadida traducción al telugu (gracias @SpaciousCoder78)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.26.0"
-#~ msgstr "Resumen de cambios en gnome-pomodoro 0.26.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 47"
-#~ msgstr "Soporte para GNOME Shell 47"
-
-#, fuzzy
-#~ msgid "Allow to dismiss screen overlay by gesture when a video is playing"
-#~ msgstr ""
-#~ "Permitir descartar la superposición de pantalla mediante gestos al "
-#~ "reproducir vídeo"
-
-#, fuzzy
-#~ msgid "Added Georgian translation (thanks @NorwayFun)"
-#~ msgstr "Añadida traducción al georgiano (gracias @NorwayFun)"
-
-#, fuzzy
-#~ msgid "Adjusted translations in appdata (thanks @yakushabb)"
-#~ msgstr "Traducciones ajustadas en appdata (gracias @yakushabb)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.2"
-#~ msgstr "Resumen de cambios en gnome-pomodoro 0.25.2"
-
-#, fuzzy
-#~ msgid "Fix keeping notification after extending Pomodoro"
-#~ msgstr "Corrección: la notificación permanecía tras extender el Pomodoro"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.1"
-#~ msgstr "Resumen de cambios en gnome-pomodoro 0.25.1"
-
-#, fuzzy
-#~ msgid "Fixes for GNOME Shell 46"
-#~ msgstr "Correcciones para GNOME Shell 46"
-
-#, fuzzy
-#~ msgid "Drop support for GNOME Shell 45"
-#~ msgstr "Fin del soporte para GNOME Shell 45"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.0"
-#~ msgstr "Resumen de cambios en gnome-pomodoro 0.25.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 46"
-#~ msgstr "Soporte para GNOME Shell 46"
-
-#, fuzzy
-#~ msgid "Adjust build script to meson 0.59.0 (thanks @mattst88)"
-#~ msgstr ""
-#~ "Ajuste del script de construcción para meson 0.59.0 (gracias @mattst88)"
-
-#, fuzzy
 #~ msgid ""
 #~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
 #~ msgstr ""
 #~ "Deja que <b>Pomodoro</b> gestione las notificaciones mientras el "
 #~ "temporizador corre"
-
-#, fuzzy
-#~ msgid "15 seconds"
-#~ msgstr "15 segundos"
-
-#, fuzzy
-#~ msgid "30 seconds"
-#~ msgstr "30 segundos"
-
-#, fuzzy
-#~ msgid "1 minute"
-#~ msgstr "1 minuto"
-
-#, fuzzy
-#~ msgid "2 minutes"
-#~ msgstr "2 minutos"
-
-#, fuzzy
-#~ msgid "3 minutes"
-#~ msgstr "3 minutos"
-
-#, fuzzy
-#~ msgid "5 minutes"
-#~ msgstr "5 minutos"
 
 #~ msgid "Timer Ticking"
 #~ msgstr "Tic-tac del temporizador"
@@ -2101,12 +1832,6 @@ msgstr "Barra lateral"
 #, fuzzy
 #~ msgid "Birds"
 #~ msgstr "Pájaros"
-
-#~ msgid "@APPLICATION_NAME@"
-#~ msgstr "@APPLICATION_NAME@"
-
-#~ msgid "timer;"
-#~ msgstr "temporizador;cronómetro;pomodoro;"
 
 #~ msgid "Start/Stop"
 #~ msgstr "Iniciar/Detener"
@@ -2159,21 +1884,6 @@ msgstr "Barra lateral"
 
 #~ msgid "Timer window"
 #~ msgstr "Ventana del temporizador"
-
-#~ msgid "Indicator for GNOME Shell"
-#~ msgstr "Indicador para GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 4.0"
-#~ msgstr "Indicador para GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.36"
-#~ msgstr "Indicador para GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.34 only"
-#~ msgstr "Indicador para GNOME Shell"
 
 #~ msgid "_Timer"
 #~ msgstr "_Temporizador"
@@ -2351,17 +2061,6 @@ msgstr "Barra lateral"
 #~ msgid "Looks like gnome-pomodoro is not installed"
 #~ msgstr "Parece que gnome-pomodoro no está instalado"
 
-#~ msgid ""
-#~ "This program is free software: you can  redistribute it and/or modify it "
-#~ "under the terms of the GNU General Public License as published by the "
-#~ "Free Software Foundation; either version 3 of the License, or (at your "
-#~ "option) any later version."
-#~ msgstr ""
-#~ "Este programa es software libre: puede redistribuirlo y/o modificarlo "
-#~ "bajo los términos de la Licencia General Pública de GNU publicada por la "
-#~ "Free Software Foundation, ya sea la versión 3 de la Licencia, o (a su "
-#~ "elección) cualquier versión posterior."
-
 #~ msgid "Remind to take a break"
 #~ msgstr "Recordatorio para tomar un descanso"
 
@@ -2528,7 +2227,3 @@ msgstr "Barra lateral"
 
 #~ msgid "Timer toggle key"
 #~ msgstr "Tecla de conmutación del temporizador"
-
-#~ msgctxt "1"
-#~ msgid "Pause"
-#~ msgstr "Pause"
