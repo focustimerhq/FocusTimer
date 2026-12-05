@@ -50,10 +50,14 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Minutnik Pomodoro, który nie wymaga częstej obsługi. Działa w tle, "
+"wstrzymuje odliczanie przy zablokowaniu ekranu i wznawia je po powrocie. "
+"Krótkie odcinki pracy ułatwiają rozpoczęcie, a regularne przerwy pozwalają "
+"zachować jasność umysłu przez cały dzień."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Funkcje:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
@@ -65,7 +69,7 @@ msgstr "Ikona w zasobniku systemowym"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Skróty klawiszowe do sterowania minutnikiem"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
@@ -74,10 +78,12 @@ msgstr "Statystyki dzienne, tygodniowe i miesięczne"
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Uruchamianie własnych poleceń przy zdarzeniach minutnika oraz sterowanie "
+"przez CLI i D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr "Rozszerzenie GNOME Shell dla głębszej integracji z pulpitem"
+msgstr "Rozszerzenie GNOME Shell zapewniające ściślejszą integrację z pulpitem"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -181,7 +187,7 @@ msgstr "SEKUNDY"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
-msgstr "Przedłuż obecne pomodoro lub przerwę"
+msgstr "Przedłuż bieżące Pomodoro lub przerwę"
 
 #: src/application.vala:249 src/core/event.vala:317
 #: src/plugins/sni/indicator-provider.vala:271
@@ -216,7 +222,7 @@ msgstr "Wyświetla opcje sterowania minutnikiem"
 #: src/application.vala:326
 #, c-format
 msgid "Bugs may be reported at: %s"
-msgstr "Błędy można zgłaszać na: %s"
+msgstr "Błędy można zgłaszać pod adresem: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
@@ -320,12 +326,12 @@ msgstr "Przejście do następnego bloku czasu przed zakończeniem odliczania"
 
 #: src/core/event.vala:310
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr "Użyto akcji cofnięcia, która symul wstrzymania w przeszłości."
+msgstr "Użyto akcji cofnięcia, która odpowiada wstrzymaniu w przeszłości."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:319
 msgid "Manually cleared the session"
-msgstr "Porzucono sesję na życzenie"
+msgstr "Ręcznie porzucono sesję"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
@@ -368,7 +374,7 @@ msgstr "Przejście Dalej"
 
 #: src/core/event.vala:355
 msgid "Transitioned or skipped to the next time-block"
-msgstr "Przejście do następnego bloku czasu, w tym przez pominięcie"
+msgstr "Przejście lub przeskoczenie do następnego bloku czasu"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:363
@@ -383,7 +389,7 @@ msgstr "Przejście do następnego bloku czasu lub zmiana rodzaju przerwy"
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:373
 msgid "Rescheduled"
-msgstr "Zmiana planu"
+msgstr "Zmiana Planu"
 
 #: src/core/event.vala:374
 msgid "Triggered when scheduled time-blocks have changed"
@@ -396,7 +402,7 @@ msgstr "Wygaśnięcie"
 
 #: src/core/event.vala:383
 msgid "Triggered when the session was reset after inactivity"
-msgstr "Wywołane przy wygaśnięciu sesji spowodowane brakiem aktywności"
+msgstr "Wywoływane po wygaśnięciu sesji z powodu braku aktywności"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -462,7 +468,7 @@ msgstr "Koniec przerwy!"
 
 #: src/core/notification-manager.vala:484
 msgid "Confirm the start of a Pomodoro…"
-msgstr "Potwierdź rozpoczęcie pomodoro…"
+msgstr "Potwierdź rozpoczęcie Pomodoro…"
 
 #: src/core/notification-manager.vala:489
 msgid "Confirm the start of a break…"
@@ -596,12 +602,12 @@ msgstr ""
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
 msgid "The amount of time spent on the countdown."
-msgstr "Wartość czasu od rozpoczęcia odliczania."
+msgstr "Czas od rozpoczęcia odliczania."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
 msgid "The amount of time left before the countdown ends."
-msgstr "Wartość czasu do końca odliczania."
+msgstr "Czas pozostały do końca odliczania."
 
 #: src/core/variables.vala:174
 msgid "Time when the countdown has started."
@@ -614,7 +620,7 @@ msgstr "Rozszerzenie GNOME Shell"
 
 #: src/plugins/gnome/install-extension-dialog.ui:57
 msgid "Get the best experience!"
-msgstr "Uzyskaj najlepsze doświadczenie!"
+msgstr "Korzystaj z pełni możliwości!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:68
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
@@ -624,7 +630,7 @@ msgstr ""
 
 #: src/plugins/gnome/install-extension-dialog.ui:95
 msgid "Always within reach"
-msgstr "Zawsze w zasięgu ręki"
+msgstr "Zawsze pod ręką"
 
 #: src/plugins/gnome/install-extension-dialog.ui:106
 msgid "Control the timer directly from the top bar without opening the app"
@@ -641,8 +647,8 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
-"Pozwól by <b>Minutnik Koncentracji</b> zarządzał powiadomieniami systemowymi "
-"w trakcie działania"
+"Pozwól, by <b>Minutnik Koncentracji</b> uciszał powiadomienia "
+"systemowe w trakcie działania"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
 msgid "Refined break reminders"
@@ -657,7 +663,7 @@ msgstr "Elegancka nakładka ekranowa, dzięki której przerwy są przyjemniejsze
 #. translators: "It" refers to installing GNOME Shell extension
 #: src/plugins/gnome/install-extension-dialog.ui:196
 msgid "Ready to try it?"
-msgstr "Gotowy aby wypróbować?"
+msgstr "Chcesz wypróbować?"
 
 #: src/plugins/gnome/install-extension-dialog.ui:220
 #: src/plugins/gnome/install-extension-dialog.ui:253
@@ -760,7 +766,7 @@ msgstr "Wyloguj się, aby dokończyć aktualizację"
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
-msgstr "Brak Wsparcia"
+msgstr "Nieaktualne"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
@@ -853,7 +859,7 @@ msgstr "Pokaż Ikonę w Zasobniku"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr "Zamknięcie okna sprawia, że aplikacja nadal działa w tle"
+msgstr "Po zamknięciu okna, aplikacja będzie dziać w tle"
 
 #: src/ui/log/log-window.ui:6
 msgid "Log"
@@ -923,7 +929,7 @@ msgstr "Rozproszenia"
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
 msgid "Break Ratio"
-msgstr "Proporcja Przerw"
+msgstr "Stosunek Przerw"
 
 #: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
 #: src/ui/main/stats/widgets/stats-date-popover.ui:22
@@ -946,7 +952,7 @@ msgstr "Nic tu jeszcze nie ma"
 
 #: src/ui/main/stats/stats-view.ui:40
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "Ukończ kilka pomodoro, aby zobaczyć podsumowanie!"
+msgstr "Ukończ kilka Pomodoro, aby zobaczyć podsumowanie!"
 
 #: src/ui/main/stats/stats-view.vala:831
 #, c-format
@@ -1182,8 +1188,7 @@ msgstr "Warunek"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
 msgid "Ensure execution of a second command once condition is no longer met"
-msgstr ""
-"Zapewnij wykonanie drugiego polecenia, gdy warunek przestanie być spełniony"
+msgstr "Wykonaj drugie polecenie, gdy warunek przestanie być spełniony"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
 msgid "Events"
@@ -1224,7 +1229,7 @@ msgstr "Polecenie dla Niespełnionego Warunku"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:226
 msgid "Working Directory"
-msgstr "Katalog Roboczy"
+msgstr "Ścieżka Robocza"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:241
 msgid "Use Subshell"
@@ -1232,7 +1237,7 @@ msgstr "Użyj Podpowłoki"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:242
 msgid "Run the program from a subshell such as sh -c ''"
-msgstr "Odpal polecenie używając podpowłoki np. sh -c ''"
+msgstr "Uruchom program w podpowłoce, np. sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
 #: src/ui/preferences/automation/action/action-edit-window.ui:248
@@ -1242,7 +1247,7 @@ msgstr "Przekaż Dane Wejściowe"
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
 msgid "Instead of passing variables you can process a JSON object"
 msgstr ""
-"Zamiast przekazywać argumenty dla polecenia, możesz przekazać obiekt JSON"
+"Zamiast przekazywania zmiennych w argumentach, możesz przekazać obiekt JSON"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:254
 msgid "Wait For Completion"
@@ -1422,7 +1427,9 @@ msgstr "Czytaj Więcej"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
-msgstr "Odpalaj polecenia powłoki według zdarzeń lub warunków minutnika"
+msgstr ""
+"Uruchamiaj polecenia powłoki przy zdarzeniach minutnika lub "
+"spełnieniu warunków"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
@@ -1430,15 +1437,15 @@ msgstr "Automatyczne Uruchamianie"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr "Odpal aplikację przy starcie systemu"
+msgstr "Uruchamiaj aplikację automatycznie po zalogowaniu"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
-"Aplikacja uruchomi się w tle. Możesz używać ikony zasobnika i skrótów "
-"klawiszowych."
+"Aplikacja uruchomi się w tle. Będziesz mieć dostęp do ikony zasobnika i "
+"skrótów klawiszowych."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1625,11 +1632,11 @@ msgstr "<b>%u%%</b> czasu zostanie przeznaczone na przerwy"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
 msgid "Apply changes to ongoing Pomodoro?"
-msgstr "Zastosować zmiany dla obecnego pomodoro?"
+msgstr "Zastosować zmiany dla bieżącego Pomodoro?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
 msgid "Apply changes to ongoing break?"
-msgstr "Zastosować zmiany dla obecnej przerwy?"
+msgstr "Zastosować zmiany dla bieżącej przerwy?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
 msgid "Apply"
