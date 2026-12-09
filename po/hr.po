@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 09:08+0100\n"
-"PO-Revision-Date: 2026-12-04 08:43+0000\n"
+"PO-Revision-Date: 2026-12-05 19:19+0000\n"
 "Last-Translator: Milo Ivir <milotype@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/focus-timer/"
 "focus-timer/hr/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
@@ -190,7 +190,7 @@ msgstr "SEKUNDE"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
-msgstr "Produžite trenutni pomodoro ili pauzu"
+msgstr "Produžite trenutačni pomodoro ili pauzu"
 
 #: src/application.vala:249 src/core/event.vala:317
 #: src/plugins/sni/indicator-provider.vala:271
@@ -1118,7 +1118,7 @@ msgstr "Zvukovi su isključeni"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
-msgstr "Vrijeme je da se odmoriš"
+msgstr "Vrijeme je za odmor"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
