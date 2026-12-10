@@ -55,19 +55,25 @@ namespace Portal
             }
         }
 
-        private bool                                 _background_allowed = false;
-        private bool                                 _autostart_allowed = false;
-        private GLib.DBusConnection?                 connection = null;
-        private Portal.Background?                   proxy = null;
-        private GLib.Cancellable?                    cancellable = null;
-        private uint                                 dbus_watcher_id = 0U;
+        private bool                    _background_allowed = false;
+        private bool                    _autostart_allowed = false;
+        private GLib.DBusConnection?    connection = null;
+        private Portal.Background?      proxy = null;
+        private GLib.Cancellable?       cancellable = null;
+        private uint                    dbus_watcher_id = 0U;
 
         private void on_name_appeared (GLib.DBusConnection connection,
                                        string              name,
                                        string              name_owner)
         {
-            this.available = true;
-            this.connection = connection;
+            if (has_dbus_interface (connection,
+                                    name,
+                                    "/org/freedesktop/portal/desktop",
+                                    "org.freedesktop.portal.Background"))
+            {
+                this.available = true;
+                this.connection = connection;
+            }
         }
 
         private void on_name_vanished (GLib.DBusConnection? connection,

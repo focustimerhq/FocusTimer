@@ -60,7 +60,7 @@ Exec=focus-timer --gapplication-service
 
         public override async void initialize (GLib.Cancellable? cancellable) throws GLib.Error
         {
-            this.available = !Ft.is_flatpak ();
+            this.available = true;
         }
 
         public override async void enable (GLib.Cancellable? cancellable) throws GLib.Error
@@ -68,18 +68,21 @@ Exec=focus-timer --gapplication-service
             var autostart_file = this.get_autostart_file ();
             var autostart_allowed = false;
 
-            try {
-                yield autostart_file.query_info_async (
-                        GLib.FileAttribute.STANDARD_TYPE,
-                        GLib.FileQueryInfoFlags.NONE,
-                        GLib.Priority.DEFAULT,
-                        cancellable);
-                autostart_allowed = true;
-            }
-            catch (GLib.IOError.NOT_FOUND error) {
-            }
-            catch (GLib.Error error) {
-                GLib.warning ("Failed to query autostart file: %s", error.message);
+            if (!Ft.is_flatpak ())
+            {
+                try {
+                    yield autostart_file.query_info_async (
+                            GLib.FileAttribute.STANDARD_TYPE,
+                            GLib.FileQueryInfoFlags.NONE,
+                            GLib.Priority.DEFAULT,
+                            cancellable);
+                    autostart_allowed = true;
+                }
+                catch (GLib.IOError.NOT_FOUND error) {
+                }
+                catch (GLib.Error error) {
+                    GLib.warning ("Failed to query autostart file: %s", error.message);
+                }
             }
 
             this._autostart_allowed = autostart_allowed;
@@ -98,6 +101,10 @@ Exec=focus-timer --gapplication-service
                                               string            parent_window,
                                               GLib.Cancellable? cancellable)
         {
+            if (Ft.is_flatpak ()) {
+                return true;
+            }
+
             var autostart_file = this.get_autostart_file ();
             var autostart_contents = AUTOSTART_TEMPLATE.replace (
                     "${APPLICATION_ID}",
