@@ -130,6 +130,7 @@ namespace Ft
             var seconds = Ft.Timestamp.to_seconds (time_block.calculate_remaining (timestamp));
             var seconds_uint = (uint) Ft.round_seconds (seconds);
 
+            // TODO: use ngettext, pass first formatted number
             // translators: time remaining eg. "3 minutes 50 seconds remaining"
             return _("%s remaining").printf (Ft.format_time (seconds_uint));
         }

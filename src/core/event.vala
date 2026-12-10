@@ -186,6 +186,7 @@ namespace Ft
                     return _("Session");
 
                 case OTHER:
+                    // translators: Plural. List of events without a category.
                     return _("Other");
 
                 default:
@@ -305,8 +306,10 @@ namespace Ft
         producer.install_event (event_spec);
 
         event_spec = new Ft.EventSpec ("rewind",
-                                       // translators: Rewind the timer by 1 minute.
+                                       // translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
                                        _("Rewind"),
+                                       // TODO change to "It pauses the timer retroactively"
+                                       // translators: It works by inserting a pause retroactively.
                                        _("The rewind action has been used. It adds a pause in the past."),
                                        Ft.EventCategory.ACTIONS);
         event_spec.add_trigger (Ft.TriggerHook.TIMER_STATE_CHANGED,

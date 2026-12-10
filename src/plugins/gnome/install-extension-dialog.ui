@@ -54,6 +54,7 @@
                             </child>
                             <child>
                               <object class="GtkLabel">
+                                <!-- translators: Consider "Get most out of the app" -->
                                 <property name="label" translatable="yes">Get the best experience!</property>
                                 <property name="wrap">true</property>
                                 <property name="justify">center</property>
@@ -192,7 +193,7 @@
                         </child>
                         <child>
                           <object class="GtkLabel">
-                            <!-- translators: "It" refers to installing GNOME Shell extension -->
+                            <!-- translators: "It" refers to GNOME Shell extension. Consider "Want to try it?". -->
                             <property name="label" translatable="yes">Ready to try it?</property>
                             <property name="wrap">true</property>
                             <property name="justify">center</property>

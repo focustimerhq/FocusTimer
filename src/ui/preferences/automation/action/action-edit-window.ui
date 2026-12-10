@@ -184,7 +184,7 @@
                 </child>
                 <child>
                   <object class="AdwPreferencesGroup">
-                    <!-- translators: Shell command -->
+                    <!-- translators: Shell command heading -->
                     <property name="title" translatable="yes">Command</property>
                     <property name="sensitive" bind-source="enabled_switch" bind-property="active" bind-flags="sync-create"/>
                     <property name="visible" bind-source="event_radio" bind-property="active" bind-flags="sync-create"/>
@@ -199,19 +199,20 @@
                 </child>
                 <child>
                   <object class="AdwPreferencesGroup">
+                    <!-- translators: Shell commands group heading -->
                     <property name="title" translatable="yes">Commands</property>
                     <property name="sensitive" bind-source="enabled_switch" bind-property="active" bind-flags="sync-create"/>
                     <property name="visible" bind-source="condition_radio" bind-property="active" bind-flags="sync-create"/>
                     <child>
                       <object class="FtCommandEntryRow" id="enter_command_entryrow">
-                        <!-- translators: Command run when the condition becomes true. -->
+                        <!-- translators: Shell command ran when the condition becomes true. -->
                         <property name="title" translatable="yes">Condition Met Command</property>
                         <property name="use-subshell" bind-source="use_subshell_switchrow" bind-property="active" bind-flags="sync-create"/>
                       </object>
                     </child>
                     <child>
                       <object class="FtCommandEntryRow" id="exit_command_entryrow">
-                        <!-- translators: Command run when the condition stops being true. -->
+                        <!-- translators: Shell command ran when the condition stops being true. -->
                         <property name="title" translatable="yes">Condition Not Met Command</property>
                         <property name="use-subshell" bind-source="use_subshell_switchrow" bind-property="active" bind-flags="sync-create"/>
                       </object>

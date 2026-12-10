@@ -14,7 +14,7 @@
           <object class="AdwPreferencesPage" id="page">
             <child>
               <object class="AdwPreferencesGroup">
-                <!-- translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. -->
+                <!-- translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad. -->
                 <property name="title" translatable="yes">Announcements</property>
                 <child>
                   <object class="AdwSwitchRow" id="announce_about_to_end_switchrow">
