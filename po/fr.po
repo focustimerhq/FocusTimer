@@ -27,7 +27,7 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr "Minuteur de concentration"
+msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
@@ -653,7 +653,7 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
-"Laissez <b>Minuteur de concentration</b> masquer les notifications système "
+"Laissez <b>Focus Timer</b> masquer les notifications système "
 "pendant que le minuteur est actif"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
@@ -1065,7 +1065,7 @@ msgstr "_Préférences"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr "À pr_opos de Minuteur de concentration"
+msgstr "À pr_opos de Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
@@ -1105,7 +1105,7 @@ msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
-"Minuteur de concentration n'est pas autorisé à s'exécuter en arrière-plan. "
+"Focus Timer n'est pas autorisé à s'exécuter en arrière-plan. "
 "Pour modifier ce comportement, vérifiez les autorisations de l'application "
 "dans les paramètres système."
 
@@ -1420,7 +1420,7 @@ msgstr "ou depuis un terminal :"
 #: src/ui/preferences/automation/permissions-dialog.ui:127
 msgid "Restart Focus Timer for the change to take effect."
 msgstr ""
-"Redémarrez Minuteur de concentration pour que la modification prenne effet."
+"Redémarrez Focus Timer pour que la modification prenne effet."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"

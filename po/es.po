@@ -26,7 +26,7 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr "Temporizador de concentración"
+msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
@@ -654,7 +654,7 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
-"Deja que <b>Temporizador de concentración</b> silencie las notificaciones "
+"Deja que <b>Focus Timer</b> silencie las notificaciones "
 "del sistema mientras lo usas"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
@@ -1066,7 +1066,7 @@ msgstr "_Preferencias"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr "_Acerca de Temporizador de concentración"
+msgstr "_Acerca de Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
@@ -1106,7 +1106,7 @@ msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
-"Temporizador de concentración no tiene permiso para ejecutarse en segundo "
+"Focus Timer no tiene permiso para ejecutarse en segundo "
 "plano. Para cambiarlo, revisa los permisos de la aplicación en la "
 "configuración del sistema."
 
@@ -1402,7 +1402,7 @@ msgid ""
 msgstr ""
 "Las acciones personalizadas ejecutan comandos de shell, lo que requiere "
 "acceso fuera del espacio aislado de Flatpak. Concédelo solo si entiendes tus "
-"comandos y confías en Temporizador de concentración: permite ejecutar "
+"comandos y confías en Focus Timer: permite ejecutar "
 "comandos arbitrarios."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:52
@@ -1420,7 +1420,7 @@ msgstr "o desde la terminal:"
 #: src/ui/preferences/automation/permissions-dialog.ui:127
 msgid "Restart Focus Timer for the change to take effect."
 msgstr ""
-"Reinicia Temporizador de concentración para que el cambio surta efecto."
+"Reinicia Focus Timer para que el cambio surta efecto."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
