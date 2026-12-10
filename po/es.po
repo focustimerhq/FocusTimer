@@ -119,12 +119,12 @@ msgstr "Superposición de pantalla"
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
 msgid "Start or Stop"
-msgstr "Iniciar o Detener"
+msgstr "Iniciar o detener"
 
 #: src/application.vala:213 src/application.vala:701
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
 msgid "Start, Pause or Resume"
-msgstr "Iniciar, Pausar o Reanudar"
+msgstr "Iniciar, pausar o reanudar"
 
 #: src/application.vala:216 src/core/notification-manager.vala:392
 #: src/core/notification-manager.vala:485
@@ -135,7 +135,7 @@ msgstr "Iniciar, Pausar o Reanudar"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:239
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Start Pomodoro"
-msgstr "Iniciar Pomodoro"
+msgstr "Iniciar pomodoro"
 
 #: src/application.vala:219
 msgid "Start break"
@@ -192,7 +192,7 @@ msgstr "SEGUNDOS"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
-msgstr "Extender el Pomodoro o descanso actual"
+msgstr "Extender el pomodoro o descanso actual"
 
 #: src/application.vala:249 src/core/event.vala:317
 #: src/plugins/sni/indicator-provider.vala:271
@@ -393,7 +393,7 @@ msgstr "Estado cambiado"
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:365
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr "Paso al siguiente bloque de tiempo o cambio del tipo de descanso"
+msgstr "Se pasó al siguiente bloque de tiempo o cambió el tipo de descanso"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:373
@@ -412,7 +412,7 @@ msgstr "Expirado"
 #: src/core/event.vala:383
 msgid "Triggered when the session was reset after inactivity"
 msgstr ""
-"Se activa cuando la sesión se reinicia por inactividad"
+"Se activa cuando la sesión se restablece por inactividad"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -442,7 +442,7 @@ msgstr "Tomar un descanso largo"
 
 #: src/core/notification-manager.vala:384
 msgid "Pomodoro is about to end"
-msgstr "El Pomodoro está a punto de terminar"
+msgstr "El pomodoro está a punto de terminar"
 
 #: src/core/notification-manager.vala:385
 #: src/core/notification-manager.vala:490
@@ -469,7 +469,7 @@ msgstr "Prepárate…"
 #: src/core/notification-manager.vala:429
 #: src/core/notification-manager.vala:468
 msgid "Pomodoro is over!"
-msgstr "¡El Pomodoro ha terminado!"
+msgstr "¡El pomodoro ha terminado!"
 
 #: src/core/notification-manager.vala:435
 #: src/core/notification-manager.vala:474
@@ -478,7 +478,7 @@ msgstr "¡El descanso ha terminado!"
 
 #: src/core/notification-manager.vala:484
 msgid "Confirm the start of a Pomodoro…"
-msgstr "Confirma el inicio de un Pomodoro…"
+msgstr "Confirma el inicio de un pomodoro…"
 
 #: src/core/notification-manager.vala:489
 msgid "Confirm the start of a break…"
@@ -566,10 +566,10 @@ msgstr "La hora exacta del evento actual."
 
 #: src/core/variables.vala:121
 msgid ""
-"The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
+"The current phase of the pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"La fase actual del ciclo Pomodoro. Valores posibles: <tt>stopped</tt> "
+"La fase actual del ciclo pomodoro. Valores posibles: <tt>stopped</tt> "
 "(detenido), <tt>pomodoro</tt>, <tt>break</tt> (descanso), <tt>short-break</"
 "tt> (descanso corto), <tt>long-break</tt> (descanso largo)."
 
@@ -628,12 +628,13 @@ msgstr "Extensión de GNOME Shell"
 
 #: src/plugins/gnome/install-extension-dialog.ui:57
 msgid "Get the best experience!"
-msgstr "¡Mejora tu experiencia!"
+msgstr "¡Sácale el máximo partido!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:68
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr ""
-"Activa la <b>extensión de GNOME Shell</b> para una integración fluida"
+"Activa la <b>extensión de GNOME Shell</b> para una integración fluida con el "
+"escritorio"
 
 #: src/plugins/gnome/install-extension-dialog.ui:95
 msgid "Always within reach"
@@ -655,7 +656,7 @@ msgid ""
 "running"
 msgstr ""
 "Deja que <b>Focus Timer</b> silencie las notificaciones "
-"del sistema mientras lo usas"
+"del sistema mientras usas el temporizador"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
 msgid "Refined break reminders"
@@ -833,7 +834,7 @@ msgstr "Pausa automática de multimedia"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr "Se pausa durante los descansos y se reanuda en el siguiente Pomodoro"
+msgstr "Se pausa durante los descansos y se reanuda en el siguiente pomodoro"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
@@ -942,7 +943,7 @@ msgstr "Interrupciones"
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
 msgid "Break Ratio"
-msgstr "Ratio de descanso"
+msgstr "Proporción de descanso"
 
 #: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
 #: src/ui/main/stats/widgets/stats-date-popover.ui:22
@@ -965,7 +966,7 @@ msgstr "Aún no hay nada que ver"
 
 #: src/ui/main/stats/stats-view.ui:40
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "¡Completa unos cuantos Pomodoros para llenar esto!"
+msgstr "¡Completa unos cuantos pomodoros para llenar esto!"
 
 #: src/ui/main/stats/stats-view.vala:831
 #, c-format
@@ -1555,7 +1556,7 @@ msgstr "Sonidos de alerta"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
 msgid "Pomodoro Finished Sound"
-msgstr "Sonido de Pomodoro finalizado"
+msgstr "Sonido de pomodoro finalizado"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
 msgid "Break Finished Sound"
@@ -1601,7 +1602,7 @@ msgstr "Seleccionar sonido personalizado"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
 msgid "Pomodoro Duration"
-msgstr "Duración del Pomodoro"
+msgstr "Duración del pomodoro"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
 msgid "Short Break Duration"
@@ -1629,7 +1630,7 @@ msgstr "Confirmar el inicio de un descanso"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
 msgid "Confirm Starting a Pomodoro"
-msgstr "Confirmar el inicio de un Pomodoro"
+msgstr "Confirmar el inicio de un pomodoro"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
@@ -1644,7 +1645,7 @@ msgstr "El <b>%u%%</b> del tiempo se dedicará a descansos"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
 msgid "Apply changes to ongoing Pomodoro?"
-msgstr "¿Aplicar los cambios al Pomodoro en curso?"
+msgstr "¿Aplicar los cambios al pomodoro en curso?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
 msgid "Apply changes to ongoing break?"
@@ -1658,572 +1659,3 @@ msgstr "Aplicar"
 msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "Barra lateral"
-
-#, fuzzy
-#~ msgid "Key features:"
-#~ msgstr "Características principales:"
-
-#, fuzzy
-#~ msgid "Customizable work session and break lengths"
-#~ msgstr "Duración personalizable de las sesiones de trabajo y descansos"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for starting or stopping the timer"
-#~ msgstr "Introduce el nuevo atajo para iniciar o detener el temporizador"
-
-#, fuzzy
-#~ msgid "Enter new shortcut to start/pause/resume the timer"
-#~ msgstr ""
-#~ "Introduce el nuevo atajo para iniciar/pausar/continuar el temporizador"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for starting the timer"
-#~ msgstr "Introduce el nuevo atajo para iniciar el temporizador"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for stopping the timer"
-#~ msgstr "Introduce el nuevo atajo para detener el temporizador"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for pausing the timer"
-#~ msgstr "Introduce el nuevo atajo para pausar el temporizador"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for resuming the timer"
-#~ msgstr "Introduce el nuevo atajo para continuar el temporizador"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for skipping"
-#~ msgstr "Introduce el nuevo atajo para omitir"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for rewinding"
-#~ msgstr "Introduce el nuevo atajo para retroceder"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for bringing window to focus"
-#~ msgstr "Introduce el nuevo atajo para enfocar la ventana"
-
-#, fuzzy
-#~ msgid "Keep timer running?"
-#~ msgstr "¿Mantener el temporizador en marcha?"
-
-#, fuzzy
-#~ msgid ""
-#~ "You can keep it running in the background — notifications and keyboard "
-#~ "shortcuts will still work."
-#~ msgstr ""
-#~ "Puedes mantenerlo en segundo plano: las notificaciones y atajos de "
-#~ "teclado seguirán funcionando."
-
-#, fuzzy
-#~ msgid "Run in background"
-#~ msgstr "Ejecutar en segundo plano"
-
-#~ msgid "_About"
-#~ msgstr "_Acerca de"
-
-#, fuzzy
-#~ msgid "A full-screen notification intended to enforce taking a break"
-#~ msgstr "Una notificación a pantalla completa para forzar el descanso"
-
-#, fuzzy
-#~ msgid "Sounds Are Disabled"
-#~ msgstr "Los sonidos están desactivados"
-
-#, fuzzy
-#~ msgid ""
-#~ "A productivity timer that helps you work more effectively by breaking "
-#~ "your time into focused work sessions followed by short breaks. Work for "
-#~ "25 minutes, then take a 5-minute break to maintain concentration and "
-#~ "prevent burnout."
-#~ msgstr ""
-#~ "Un temporizador de productividad que te ayuda a trabajar de forma más "
-#~ "eficaz dividiendo tu tiempo en sesiones de trabajo concentrado seguidas "
-#~ "de breves descansos. Trabaja durante 25 minutos y luego tómate un "
-#~ "descanso de 5 minutos para mantener la concentración y evitar el "
-#~ "agotamiento."
-
-#, fuzzy
-#~ msgid "Prefer Dark Theme"
-#~ msgstr "Preferir tema oscuro"
-
-#, fuzzy
-#~ msgid "Time Running Out"
-#~ msgstr "El tiempo se agota"
-
-#, fuzzy
-#~ msgid "Notify when Pomodoro or break is about to end."
-#~ msgstr "Notificar cuando el Pomodoro o el descanso esté por terminar."
-
-#, fuzzy
-#~ msgid "Pause By Locking The Screen"
-#~ msgstr "Pausar al bloquear la pantalla"
-
-#, fuzzy
-#~ msgid "GNOME Shell extension available"
-#~ msgstr "Extensión de GNOME Shell disponible"
-
-#, fuzzy
-#~ msgid "_Compact View"
-#~ msgstr "Vista _compacta"
-
-#, fuzzy
-#~ msgid "Prefer Compact View"
-#~ msgstr "Preferir vista compacta"
-
-#, fuzzy
-#~ msgid ""
-#~ "Run shell commands automatically on timer events or conditions. <a "
-#~ "href=\"\">Learn more.</a>"
-#~ msgstr ""
-#~ "Ejecuta comandos de terminal automáticamente según eventos o condiciones. "
-#~ "<a href=\"\">Saber más.</a>"
-
-#, fuzzy
-#~ msgid "Set Shortcut"
-#~ msgstr "Establecer atajo"
-
-#, fuzzy
-#~ msgid "_Set"
-#~ msgstr "_Establecer"
-
-#, fuzzy
-#~ msgid ""
-#~ "Press <b>Esc</b> to cancel or <b>Backspace</b> to disable the keyboard "
-#~ "shortcut"
-#~ msgstr ""
-#~ "Pulsa <b>Esc</b> para cancelar o <b>Retroceso</b> para desactivar el atajo"
-
-#, fuzzy
-#~ msgid "Time management utility"
-#~ msgstr "Utilidad de gestión del tiempo"
-
-#, fuzzy
-#~ msgid "Maintain focus by taking frequent breaks"
-#~ msgstr "Mantén la concentración tomando descansos frecuentes"
-
-#, fuzzy
-#~ msgid "Time tracking and statistics"
-#~ msgstr "Seguimiento del tiempo y estadísticas"
-
-#, fuzzy
-#~ msgid "GNOME desktop integration"
-#~ msgstr "Integración con el escritorio GNOME"
-
-#, fuzzy
-#~ msgid "Run custom commands after Pomodoro or break"
-#~ msgstr "Ejecutar comandos personalizados tras un Pomodoro o descanso"
-
-#, fuzzy
-#~ msgid "Compact timer"
-#~ msgstr "Temporizador compacto"
-
-#, fuzzy
-#~ msgid ""
-#~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
-#~ msgstr ""
-#~ "Deja que <b>Pomodoro</b> gestione las notificaciones mientras el "
-#~ "temporizador corre"
-
-#~ msgid "Timer Ticking"
-#~ msgstr "Tic-tac del temporizador"
-
-#, fuzzy
-#~ msgid "Birds"
-#~ msgstr "Pájaros"
-
-#~ msgid "Start/Stop"
-#~ msgstr "Iniciar/Detener"
-
-#~ msgid "Pause/Resume"
-#~ msgstr "Pausar/Continuar"
-
-#~ msgid "Skip to a pomodoro or to a break"
-#~ msgstr "Saltar a un pomodoro o a un descanso"
-
-#~ msgid "Reset current session"
-#~ msgstr "Restablecer sesión actual"
-
-#~ msgid "Run as background service"
-#~ msgstr "Ejecutar como servicio en segundo plano"
-
-#~ msgid "About Pomodoro"
-#~ msgstr "Acerca de Pomodoro"
-
-#~ msgid "A simple time management utility"
-#~ msgstr "Una sencilla utilidad de gestión del tiempo"
-
-#, fuzzy
-#~ msgid "_Stopped"
-#~ msgstr "Detener"
-
-#, fuzzy
-#~ msgid "Extension for GNOME Shell is available"
-#~ msgstr "Indicador para GNOME Shell"
-
-#, fuzzy
-#~ msgid "_Install"
-#~ msgstr "Instalar"
-
-#, fuzzy, c-format
-#~ msgid "Long break due in %s"
-#~ msgstr "Duración de la pausa larga"
-
-#~ msgid "A time management utility for GNOME"
-#~ msgstr "Una utilidad de gestión del tiempo para GNOME"
-
-#~ msgid ""
-#~ "A GNOME utility that helps managing time according to Pomodoro Technique. "
-#~ "It intends to improve productivity and focus by taking short breaks after "
-#~ "every 25 minutes of work."
-#~ msgstr ""
-#~ "Una utilidad de GNOME que ayuda a administrar el tiempo según la Técnica "
-#~ "Pomodoro. Tiene la intención de mejorar la productividad y el enfoque "
-#~ "tomando descansos breves después de cada 25 minutos de trabajo."
-
-#~ msgid "Timer window"
-#~ msgstr "Ventana del temporizador"
-
-#~ msgid "_Timer"
-#~ msgstr "_Temporizador"
-
-#~ msgid "Keyboard shortcut to toggle the timer. Enter new shortcut to change."
-#~ msgstr ""
-#~ "Atajo de teclado para conmutar el temporizador. Entre un nuevo atajo para "
-#~ "cambiarlo."
-
-#~ msgid "Disable"
-#~ msgstr "Desactivar"
-
-#~ msgid "Pomodoros before a long break"
-#~ msgstr "Pomodoros hasta un largo descanso"
-
-#~ msgid "Keyboard shortcut"
-#~ msgstr "Atajo de teclado"
-
-#~ msgid "Screen notifications"
-#~ msgstr "Notificaciones en pantalla"
-
-#~ msgid "Wait for activity after a break"
-#~ msgstr "Esperar actividad después de un descanso"
-
-#~ msgid "Plugins…"
-#~ msgstr "Plugins…"
-
-#~ msgid "Plugins"
-#~ msgstr "Plugins"
-
-#~ msgid "Back"
-#~ msgstr "AtraÌs"
-
-#~ msgid "Complete a few sessions"
-#~ msgstr "Completa algunas sesiones"
-
-#~ msgid "Previous (Alt+Left)"
-#~ msgstr "Anterior (Alt+Izquierda)"
-
-#~ msgid "Next (Alt+Right)"
-#~ msgstr "Siguiente (Alt+Derecha)"
-
-#~ msgid "Complete"
-#~ msgstr "Completo"
-
-#~ msgid "Add"
-#~ msgstr "AnÌadir"
-
-#~ msgid "Remove"
-#~ msgstr "Quitar"
-
-#~ msgid "Elapsed Time"
-#~ msgstr "Tiempo transcurrido"
-
-#~ msgid "Pause Timer"
-#~ msgstr "Temporizador de pausa"
-
-#~ msgid "Pause break"
-#~ msgstr "Pausa"
-
-#~ msgid "Pause Pomodoro"
-#~ msgstr "Pausa"
-
-#~ msgid "Resume break"
-#~ msgstr "Continuar"
-
-#~ msgid "Resume Pomodoro"
-#~ msgstr "Continuar"
-
-#, javascript-format
-#~ msgid "%d minute remaining"
-#~ msgid_plural "%d minutes remaining"
-#~ msgstr[0] "%d minuto restante"
-#~ msgstr[1] "%d minutos restante"
-
-#~ msgid "Report issue"
-#~ msgstr "Informar problema"
-
-#, javascript-format
-#~ msgid "Failed to run <i>%s</i> service"
-#~ msgstr "Error al ejecutar el servicio <i>%s</i>"
-
-#~ msgid "Woodland Birds"
-#~ msgstr "Pájaros"
-
-#~ msgid "End of Break Sound"
-#~ msgstr "Sonido del fin del descanso"
-
-#~ msgid "Start of Break Sound"
-#~ msgstr "Sonido del comienzo del descanso"
-
-#~ msgid "Off"
-#~ msgstr "Apagado"
-
-#~ msgid "Ticking sound"
-#~ msgstr "Sonido de tictac"
-
-#~ msgid "Start of break sound"
-#~ msgstr "Sonido del comienzo del descanso"
-
-#~ msgid "End of break sound"
-#~ msgstr "Sonido del fin del descanso"
-
-#~ msgid "Focus on your task."
-#~ msgstr "Céntrate en tu tarea."
-
-#, c-format
-#~ msgid "You have %d minute"
-#~ msgid_plural "You have %d minutes"
-#~ msgstr[0] "Tienes %d minuto"
-#~ msgstr[1] "Tienes %d minutos"
-
-#, c-format
-#~ msgid "You have %d second"
-#~ msgid_plural "You have %d seconds"
-#~ msgstr[0] "Queda %d segundo"
-#~ msgstr[1] "Quedan %d segundos"
-
-#~ msgid "Take a longer break"
-#~ msgstr "Toma un descanso más largo"
-
-#~ msgid "Lengthen it"
-#~ msgstr "Alárgalo"
-
-#~ msgid "Shorten it"
-#~ msgstr "Acórtalo"
-
-#~ msgid "Start pomodoro"
-#~ msgstr "Comenzar un nuevo pomodoro"
-
-#, c-format
-#~ msgid ""
-#~ "Using \"%s\" as shortcut will interfere with typing. Try adding another "
-#~ "key, such as Control, Alt or Shift."
-#~ msgstr ""
-#~ "El uso de \"%s\" como acceso directo interferirá con la escritura. "
-#~ "Intente agregar otra tecla, como Control, Alt o Shift."
-
-#~ msgid "Available"
-#~ msgstr "Disponible"
-
-#~ msgid "Busy"
-#~ msgstr "Ocupado"
-
-#~ msgid "Idle"
-#~ msgstr "Inactivo"
-
-#~ msgid "Invisible"
-#~ msgstr "Invisible"
-
-#~ msgid "A new pomodoro is starting"
-#~ msgstr "Comenzando un nuevo pomodoro"
-
-#~ msgid "Take a break!"
-#~ msgstr "¡Tómese un descanso!"
-
-#~ msgid "Shorten the break"
-#~ msgstr "Acortar el descanso"
-
-#~ msgid "Lengthen the break"
-#~ msgstr "Alargar el descanso"
-
-#, javascript-format
-#~ msgid "You have %d minute left"
-#~ msgid_plural "You have %d minutes left"
-#~ msgstr[0] "Queda %d minuto"
-#~ msgstr[1] "Quedan %d minutos"
-
-#~ msgid "Hey, you're missing out on a break"
-#~ msgstr "¡Se le está pasando el descanso!"
-
-#~ msgid "Could not run pomodoro"
-#~ msgstr "No se pudo ejecutar el pomodoro"
-
-#~ msgid "Looks like gnome-pomodoro is not installed"
-#~ msgstr "Parece que gnome-pomodoro no está instalado"
-
-#~ msgid "Remind to take a break"
-#~ msgstr "Recordatorio para tomar un descanso"
-
-#~ msgid "Select sound for pomodoro start"
-#~ msgstr "Selecciona un sonido para el inicio de un pomodoro"
-
-#~ msgid "Presence"
-#~ msgstr "Presencia"
-
-#~ msgid "Postpone pomodoro when idle"
-#~ msgstr "Posponer pomodoro cuando esté ausente"
-
-#~ msgid "Status during pomodoro"
-#~ msgstr "Estado durante el pomodoro"
-
-#~ msgid "Status during break"
-#~ msgstr "Estado durante la pausa"
-
-#~ msgid ""
-#~ "System notifications including chat messages won't show up during "
-#~ "pomodoro."
-#~ msgstr ""
-#~ "Las notificaciones del sistema (incluyendo mensajes de chat) se "
-#~ "desactivarán durante el pomodoro."
-
-#~ msgid ""
-#~ "System notifications including chat messages won't show up during break."
-#~ msgstr ""
-#~ "Las notificaciones del sistema (incluyendo mensajes de chat) se "
-#~ "desactivarán durante el descanso."
-
-#~ msgid "System notifications including chat messages won't show up."
-#~ msgstr ""
-#~ "Las notificaciones del sistema (incluyendo mensajes de chat) se "
-#~ "desactivarán."
-
-#~ msgid "OK"
-#~ msgstr "Aceptar"
-
-#, c-format
-#~ msgid ""
-#~ "The shortcut \"%s\" cannot be used because it will become impossible to "
-#~ "type using this key.\n"
-#~ "Please try with a key such as Control, Alt or Shift at the same time."
-#~ msgstr ""
-#~ "El atajo de teclado '%s' no puede usarse porque sería imposible escribir "
-#~ "usando esta tecla.\n"
-#~ "Por favor, pruebe a combinarlo con una tecla como Ctrl, Alt o Mayús."
-
-#~ msgid "_No sound"
-#~ msgstr "_Silenciar"
-
-#~ msgid "_Open"
-#~ msgstr "_Abrir"
-
-#~ msgid "All files"
-#~ msgstr "Todos los archivos"
-
-#~ msgid "Supported audio files"
-#~ msgstr "Ficheros de audio permitidos"
-
-#~ msgid "Manage your time and tasks"
-#~ msgstr "Gestione su tiempo y tareas"
-
-#~ msgid "time;timer;tasks;manage;organize;"
-#~ msgstr "tiempo;cronómetro;tareas;gestionar;organizar;"
-
-#~ msgid "Pomodoros until long break"
-#~ msgstr "Pomodoros hasta un largo descanso"
-
-#~ msgid "Presence during pomodoro"
-#~ msgstr "Estado durante el pomodoro"
-
-#~ msgid "You have %d minute until next pomodoro."
-#~ msgid_plural "You have %d minutes until next pomodoro."
-#~ msgstr[0] "Tienes %d minuto hasta el próximo pomodoro"
-#~ msgstr[1] "Tienes %d minutos hasta el próximo pomodoro"
-
-#~ msgid "Presence During Pomodoro"
-#~ msgstr "Estado durante el pomodoro"
-
-#~ msgid "Reset Counts and Timer"
-#~ msgstr "Reiniciar el contador y el temporizador"
-
-#~ msgid "Away From Desk"
-#~ msgstr "Ausente del escritorio"
-
-#~ msgid "Control Presence Status"
-#~ msgstr "Control del estado de presencia"
-
-#~ msgid "%d Completed Session"
-#~ msgid_plural "%d Completed Sessions"
-#~ msgstr[0] "%d sesión completada"
-#~ msgstr[1] "%d sesiones completadas"
-
-#~ msgid "Pause finished."
-#~ msgstr "El descanso ha finalizado."
-
-#~ msgid "Time in seconds you are supposed to be working."
-#~ msgstr "Tiempo en segundos que se supone que son de trabajo."
-
-#~ msgid "Time in seconds you are supposed to have a short break."
-#~ msgstr "Tiempo en segundos que se supone que son de pausa corta."
-
-#~ msgid "Long pause duration"
-#~ msgstr "Duración de la pausa larga"
-
-#~ msgid "Time in seconds you are supposed to have a longer break."
-#~ msgstr "Tiempo en segundos que se supone que son de pausa larga."
-
-#~ msgid "Whether to show a notification dialog when pause starts."
-#~ msgstr "¿Mostrar un diálogo de notificación al comenzar un descanso?"
-
-#~ msgid "Disable flexible breaks"
-#~ msgstr "Desactivar pausas flexibles"
-
-#~ msgid "Whether you are not using a computer to work."
-#~ msgstr "Si no se está usando un ordenador para trabajar."
-
-#~ msgid "Change user presence status to busy"
-#~ msgstr "Cambiar el estado de presencia del usuario a ocupado"
-
-#~ msgid "Whether to change user and IM presence to busy."
-#~ msgstr "Si se cambia el usuario y la presencia de chat a ocupado."
-
-#~ msgid "Whether to play a sound to notify of events."
-#~ msgstr "Si se reproduce un sonido para notificar los eventos."
-
-#~ msgid "Notification sound file"
-#~ msgstr "Archivo de sonido de la notificación"
-
-#~ msgid "Restore timer state"
-#~ msgstr "Restaurar el estado del temporizador"
-
-#~ msgid "Whether to restore state on startup."
-#~ msgstr "Si se restaura el estado en el inicio."
-
-#~ msgid "Number of completed sessions since long break"
-#~ msgstr "Número de sesiones completadas después de una pausa larga"
-
-#~ msgid "Saved timer state"
-#~ msgstr "Estado del temporizador guardado"
-
-#~ msgid "Time of saved state"
-#~ msgstr "Hora del estado guardado"
-
-#~ msgid "Show Dialog Messages"
-#~ msgstr "Mostrar mensajes de diálogo"
-
-#~ msgid "Click to reset session counts to zero"
-#~ msgstr "Pulse para reiniciar el contador de la sesión a cero"
-
-#~ msgid "Set optimal settings for doing paperwork"
-#~ msgstr "Ajustes óptimos para hacer papeleo"
-
-#~ msgid "Show a dialog message at the end of pomodoro session"
-#~ msgstr "Mostrar un mensaje de diálogo al final de la sesión de pomodoro"
-
-#~ msgid "Play a sound at start of pomodoro session"
-#~ msgstr "Reproducir un sonido al comenzar la sesión de pomodoro"
-
-#~ msgid "Hide"
-#~ msgstr "Ocultar"
-
-#~ msgid "Timer toggle key"
-#~ msgstr "Tecla de conmutación del temporizador"
