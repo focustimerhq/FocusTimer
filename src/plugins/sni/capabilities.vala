@@ -163,7 +163,7 @@ namespace Sni.Capabilities
                 return true;  // no activation token
 
             case "cosmic":
-                return false;
+                return true;  // no colors
 
             default:
                 return true;
