@@ -49,10 +49,14 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Un timer Pomodoro che lavora discretamente in background, richiede poca "
+"interazione e ti aiuta ad allontanarti dal computer quando è ora di fare una "
+"pausa. Brevi periodi di lavoro aiutano a iniziare, mentre pause regolari "
+"mantengono la mente lucida per tutta la giornata."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Funzionalità:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
@@ -64,7 +68,7 @@ msgstr "Icona nell'area di notifica"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Scorciatoie da tastiera per controllare il timer"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
@@ -73,6 +77,8 @@ msgstr "Statistiche giornaliere, settimanali e mensili"
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Esecuzione di comandi personalizzati sugli eventi del timer, oppure "
+"controllo tramite script con CLI e D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
@@ -172,7 +178,7 @@ msgstr "Salta"
 #. translators: Rewind the timer by 1 minute.
 #: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
 msgid "Rewind"
-msgstr "Riavvolgi"
+msgstr "Riporta indietro"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
@@ -322,7 +328,7 @@ msgstr ""
 #: src/core/event.vala:310
 msgid "The rewind action has been used. It adds a pause in the past."
 msgstr ""
-"È stata usata l'azione Riavvolgi. Aggiunge una sospensione nel passato."
+"È stata usata l'azione Riporta indietro. Sospende il timer in modo retroattivo."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:319
@@ -401,7 +407,7 @@ msgstr "Scaduta"
 
 #: src/core/event.vala:383
 msgid "Triggered when the session was reset after inactivity"
-msgstr "Si attiva quando la sessione sta per essere reimpostata per inattività"
+msgstr "Si attiva quando la sessione è stata reimpostata per inattività"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -616,7 +622,7 @@ msgstr "Estensione di GNOME Shell"
 
 #: src/plugins/gnome/install-extension-dialog.ui:57
 msgid "Get the best experience!"
-msgstr "Ottieni l'esperienza migliore!"
+msgstr "Sfrutta al meglio l'app!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:68
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
@@ -643,8 +649,8 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
-"Lascia che <b>Focus Timer</b> gestisca le notifiche di sistema mentre il "
-"timer è in esecuzione"
+"Lascia che <b>Focus Timer</b> gestisca le notifiche di sistema "
+"mentre il timer è in esecuzione"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
 msgid "Refined break reminders"
@@ -1030,7 +1036,7 @@ msgstr "Pausa lunga tra <b>%s</b>"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:25
 msgid "Rewind one minute"
-msgstr "Riavvolgi di un minuto"
+msgstr "Riporta indietro di un minuto"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
@@ -1062,7 +1068,7 @@ msgstr "_Esci"
 
 #: src/ui/main/window.ui:75
 msgid "Primary Menu"
-msgstr "Menù principale"
+msgstr "Menu principale"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
@@ -1094,9 +1100,9 @@ msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
-"Focus Timer non è autorizzato a restare in esecuzione in background. Per "
-"cambiare questa impostazione, controlla i permessi dell'app nelle "
-"impostazioni di sistema."
+"Focus Timer non è autorizzato a restare in esecuzione in "
+"background. Per cambiare questa impostazione, controlla i permessi dell'app "
+"nelle impostazioni di sistema."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
@@ -1444,8 +1450,8 @@ msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
-"L'app verrà avviata in background. Potrai usare l'indicatore e le "
-"scorciatoie da tastiera."
+"L'app verrà avviata in background. Potrai usare l'icona nell'area di "
+"notifica e le scorciatoie da tastiera."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1471,7 +1477,7 @@ msgstr "_Modifica"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
 msgid "Rewind One Minute"
-msgstr "Riavvolgi di un minuto"
+msgstr "Riporta indietro di un minuto"
 
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
