@@ -776,8 +776,29 @@ namespace Ft
             var elapsed_rounded = Ft.Timestamp.round (elapsed, TICKING_INTERVAL);
 
             return Ft.Timestamp.is_defined (this._state.started_time)
-                ? this._state.started_time + this._state.offset + elapsed_rounded
-                : Ft.Timestamp.UNDEFINED;
+                    ? this._state.started_time + this._state.offset + elapsed_rounded
+                    : Ft.Timestamp.UNDEFINED;
+        }
+
+        /**
+         * Whether the countdown has reached its end at `timestamp`.
+         *
+         * Finish when the displayed remaining time reaches 00:00. Also finish when the real
+         * duration runs out, which the rounded remaining time can miss when `duration` is
+         * not a whole number of seconds.
+         */
+        private bool check_finished (int64     timestamp,
+                                     out int64 tick_time)
+        {
+            var elapsed = this.calculate_elapsed (timestamp);
+            var elapsed_rounded = Ft.Timestamp.round (elapsed, TICKING_INTERVAL);
+
+            tick_time = Ft.Timestamp.is_defined (this._state.started_time)
+                    ? this._state.started_time + this._state.offset + elapsed_rounded
+                    : Ft.Timestamp.UNDEFINED;
+
+            return elapsed_rounded >= this._state.duration ||
+                   elapsed >= this._state.duration;
         }
 
         /**
@@ -788,31 +809,19 @@ namespace Ft
         private bool on_timeout ()
                                  requires (this.timeout_id != 0)
         {
-            var timestamp         = this.get_current_time (GLib.MainContext.current_source ().get_time ());
-            var timestamp_rounded = this.calculate_tick_time (timestamp);
-            var remaining         = this.calculate_remaining (timestamp);
+            var timestamp = this.get_current_time (GLib.MainContext.current_source ().get_time ());
+            int64 tick_time;
 
-            if (remaining > 0 && this.last_tick_time != timestamp_rounded) {
-                this.last_tick_time = timestamp_rounded;
-                this.tick (timestamp_rounded);
-            }
-
-            // Check if already finished.
-            if (remaining < TICKING_TOLERANCE) {
+            if (this.check_finished (timestamp, out tick_time)) {
                 this.timeout_id = 0;
                 this.finish (timestamp);
 
                 return GLib.Source.REMOVE;
             }
 
-            // Check whether to switch to a more precise timeout.
-            if (remaining < TICKING_INTERVAL + TICKING_TOLERANCE)
-            {
-                this.timeout_id = GLib.Timeout.add (Ft.Timestamp.to_milliseconds_uint (remaining),
-                                                    this.on_timeout_once);
-                GLib.Source.set_name_by_id (this.timeout_id, "Ft.Timer.on_timeout_once");
-
-                return GLib.Source.REMOVE;
+            if (this.last_tick_time != tick_time) {
+                this.last_tick_time = tick_time;
+                this.tick (tick_time);
             }
 
             return GLib.Source.CONTINUE;
@@ -826,31 +835,20 @@ namespace Ft
         private bool on_timeout_once ()
                                       requires (this.timeout_id != 0)
         {
-            var timestamp         = this.get_current_time (GLib.MainContext.current_source ().get_time ());
-            var timestamp_rounded = this.calculate_tick_time (timestamp);
-            var remaining         = this.calculate_remaining (timestamp);
+            var timestamp = this.get_current_time (GLib.MainContext.current_source ().get_time ());
+            int64 tick_time;
 
             this.timeout_id = 0;
 
-            if (remaining > 0 && this.last_tick_time != timestamp_rounded) {
-                this.last_tick_time = timestamp_rounded;
-                this.tick (timestamp_rounded);
-            }
-
-            // Check if already finished.
-            if (remaining < TICKING_TOLERANCE) {
+            if (this.check_finished (timestamp, out tick_time)) {
                 this.finish (timestamp);
 
                 return GLib.Source.REMOVE;
             }
 
-            // Close to finish. Schedule one more timeout instead of interval.
-            if (remaining < TICKING_INTERVAL + TICKING_TOLERANCE) {
-                this.timeout_id = GLib.Timeout.add (Ft.Timestamp.to_milliseconds_uint (remaining),
-                                                    this.on_timeout_once);
-                GLib.Source.set_name_by_id (this.timeout_id, "Ft.Timer.on_timeout_once");
-
-                return GLib.Source.REMOVE;
+            if (this.last_tick_time != tick_time) {
+                this.last_tick_time = tick_time;
+                this.tick (tick_time);
             }
 
             // Schedule ticking at regular interval.
@@ -871,14 +869,14 @@ namespace Ft
                                              requires (Ft.Timestamp.is_defined (timestamp))
                                              requires (this.timeout_id == 0)
         {
-            var timestamp_rounded = this.calculate_tick_time (timestamp);
-            var remaining         = this.calculate_remaining (timestamp);
+            var tick_time = this.calculate_tick_time (timestamp);
+            var remaining = this.calculate_remaining (timestamp);
 
-            this.last_tick_time = timestamp_rounded;
+            this.last_tick_time = tick_time;
 
             if (remaining > TICKING_TOLERANCE)
             {
-                var deviation = timestamp - timestamp_rounded;
+                var deviation = timestamp - tick_time;
 
                 if (remaining > TICKING_INTERVAL &&
                     deviation.abs () < TICKING_TOLERANCE)
@@ -919,11 +917,11 @@ namespace Ft
         {
             // State may change right before a timeout callback gets called.
             // Ensure that tick gets emitted if it's delayed.
-            var timestamp_rounded = this.calculate_tick_time (timestamp);
+            var tick_time = this.calculate_tick_time (timestamp);
 
-            if (this.last_tick_time != timestamp_rounded && timestamp_rounded >= this.last_state_changed_time) {
-                this.last_tick_time = timestamp_rounded;
-                this.tick (timestamp_rounded);
+            if (this.last_tick_time != tick_time && tick_time >= this.last_state_changed_time) {
+                this.last_tick_time = tick_time;
+                this.tick (tick_time);
             }
 
             if (this.timeout_id != 0) {
@@ -1035,16 +1033,20 @@ namespace Ft
          */
         public void iterate ()
         {
-            var timestamp         = Ft.Timestamp.peek ();
-            var timestamp_rounded = this.calculate_tick_time (timestamp);
-            var remaining         = this.calculate_remaining (timestamp);
-
-            if (remaining > 0 && this.last_tick_time != timestamp_rounded) {
-                this.tick (timestamp_rounded);
+            if (!this.is_started () || this.is_finished ()) {
+                return;
             }
 
-            if (remaining < TICKING_TOLERANCE) {
+            var timestamp = Ft.Timestamp.peek ();
+            int64 tick_time;
+
+            if (this.check_finished (timestamp, out tick_time)) {
                 this.finish (timestamp);
+                return;
+            }
+
+            if (this.last_tick_time != tick_time) {
+                this.tick (tick_time);
             }
         }
 

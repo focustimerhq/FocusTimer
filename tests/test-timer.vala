@@ -287,6 +287,10 @@ namespace Tests
                            this.test_finished_signal__0s);
             this.add_test ("finished_signal__1s",
                            this.test_finished_signal__1s);
+            this.add_test ("finished_signal__whole_seconds",
+                           this.test_finished_signal__whole_seconds);
+            this.add_test ("finished_signal__subsecond_remainder",
+                           this.test_finished_signal__subsecond_remainder);
         }
 
         public override void setup ()
@@ -1926,6 +1930,109 @@ namespace Tests
             assert_true (timer.is_finished ());
             assert_cmpint (finished_emitted, GLib.CompareOperator.EQ, 1);
             assert_cmpint (state_changed_emitted, GLib.CompareOperator.EQ, 2);
+        }
+
+        /**
+         * Finish when the clock shows 00:00, so a whole-second countdown does not
+         * linger there. Half a second left still shows 00:01, so keep running.
+         */
+        public void test_finished_signal__whole_seconds ()
+        {
+            Ft.Timestamp.set_auto_advance (0);
+
+            var duration = 5 * Ft.Interval.SECOND;
+            var started = Ft.Timestamp.peek ();
+            var timer = new Ft.Timer (duration);
+            var finished_emitted = 0;
+            var finished_time_in_signal = Ft.Timestamp.UNDEFINED;
+
+            timer.finished.connect ((state) => {
+                finished_emitted++;
+                finished_time_in_signal = state.finished_time;
+            });
+
+            timer.start (started);
+
+            var half_left = started + duration - Ft.Interval.SECOND / 2;
+            Ft.Timestamp.freeze_to (half_left);
+            timer.iterate ();
+            assert_cmpint (finished_emitted, GLib.CompareOperator.EQ, 0);
+            assert_false (timer.is_finished ());
+
+            var early = started + duration - 400 * Ft.Interval.MILLISECOND;
+            Ft.Timestamp.freeze_to (early);
+
+            var elapsed = timer.calculate_elapsed (early);
+            assert_true (elapsed < duration);
+            assert_cmpvariant (
+                new GLib.Variant.int64 (Ft.Timestamp.round (elapsed, Ft.Interval.SECOND)),
+                new GLib.Variant.int64 (duration)
+            );
+
+            timer.iterate ();
+
+            assert_cmpint (finished_emitted, GLib.CompareOperator.EQ, 1);
+            assert_true (timer.is_finished ());
+            assert_cmpvariant (
+                new GLib.Variant.int64 (finished_time_in_signal),
+                new GLib.Variant.int64 (early)
+            );
+        }
+
+        /**
+         * A fractional duration can show 00:00 before its time is up. Keep running
+         * then. Finish when the time actually runs out.
+         */
+        public void test_finished_signal__subsecond_remainder ()
+        {
+            Ft.Timestamp.set_auto_advance (0);
+
+            var remainder = Ft.Interval.SECOND / 2;
+            var duration = 5 * Ft.Interval.SECOND + remainder;
+            var started = Ft.Timestamp.peek ();
+            var timer = new Ft.Timer (duration);
+            var finished_emitted = 0;
+            var finished_time_in_signal = Ft.Timestamp.UNDEFINED;
+
+            timer.finished.connect ((state) => {
+                finished_emitted++;
+                finished_time_in_signal = state.finished_time;
+            });
+
+            timer.start (started);
+
+            // Shown as 00:00, with half a second still left.
+            var shown_zero = started + 5 * Ft.Interval.SECOND;
+            Ft.Timestamp.freeze_to (shown_zero);
+
+            var elapsed = timer.calculate_elapsed (shown_zero);
+            var elapsed_rounded = Ft.Timestamp.round (elapsed, Ft.Interval.SECOND);
+
+            assert_cmpuint (
+                Ft.Timestamp.to_seconds_uint (duration - elapsed),
+                GLib.CompareOperator.EQ,
+                0
+            );
+            assert_cmpvariant (
+                new GLib.Variant.int64 (duration - elapsed_rounded),
+                new GLib.Variant.int64 (remainder)
+            );
+
+            timer.iterate ();
+
+            assert_cmpint (finished_emitted, GLib.CompareOperator.EQ, 0);
+            assert_false (timer.is_finished ());
+
+            var end = started + duration;
+            Ft.Timestamp.freeze_to (end);
+            timer.iterate ();
+
+            assert_cmpint (finished_emitted, GLib.CompareOperator.EQ, 1);
+            assert_true (timer.is_finished ());
+            assert_cmpvariant (
+                new GLib.Variant.int64 (finished_time_in_signal),
+                new GLib.Variant.int64 (end)
+            );
         }
 
         public void test_tick_signal ()
