@@ -149,9 +149,9 @@ Thank you for making the app more accessible for everyone!
 
 ### Weblate
 
-You can also use [Weblate](https://hosted.weblate.org/projects/focus-timer/focus-timer/). Weblate covers only the app, not the extension. The current translation status:
+You can also use [Weblate](https://hosted.weblate.org/projects/focus-timer/). We encourage reviewing existing translations, making improvements and adding suggestions. The current translation status:
 
-[![Translation status](https://hosted.weblate.org/widget/focus-timer/focus-timer/multi-blue.svg?sort=percent)](https://hosted.weblate.org/engage/focus-timer/)
+[![Translation status](https://hosted.weblate.org/widget/focus-timer/multi-blue.svg?sort=percent)](https://hosted.weblate.org/projects/focus-timer/)
 
 ## Development
 
