@@ -52,10 +52,10 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
-"Um temporizador Pomodoro que não atrapalha enquanto você trabalha. Ele exige "
-"pouca interação e ajuda você a se afastar do computador na hora da pausa. "
-"Períodos curtos de foco facilitam começar, e pausas regulares mantêm a mente "
-"descansada ao longo do dia."
+"Um temporizador Pomodoro que funciona discretamente em segundo plano "
+"enquanto você trabalha. Exige pouca interação e ajuda você a se afastar do "
+"computador quando chega a hora de uma pausa. Períodos curtos de foco "
+"facilitam começar, e pausas regulares evitam o cansaço mental ao longo do dia."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
@@ -313,7 +313,6 @@ msgid "Stopped the timer manually"
 msgstr "Temporizador parado manualmente"
 
 #: src/core/event.vala:285
-#, fuzzy
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."

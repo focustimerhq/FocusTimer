@@ -1,0 +1,1665 @@
+# Portuguese translation for focus-timer
+# Copyright (c) 2026 focus-timer contributors
+# This file is distributed under the same license as the focus-timer package.
+#
+# Based on Brazilian Portuguese translation. Original authors:
+# Alê Borba <ale.alvesborba@gmail.com>, 2013.
+# Matheus Cansian <dev@drpexe.com>, 2014.
+# Ronaldo Costa <ronaldocosta@oceanica.ufrj.br>, 2022.
+#
+# Authors:
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: focus-timer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 09:08+0100\n"
+"PO-Revision-Date: 2026-12-10 11:54+0100\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
+"Language-Team: Portuguese <https://hosted.weblate.org/projects/focus-timer/focus-timer/pt_BR/>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
+msgid "Focus Timer"
+msgstr "Temporizador de foco"
+
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
+msgid "Work better with regular breaks"
+msgstr "Trabalhe melhor com pausas regulares"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
+msgid "pomodoro;timer;productivity;time tracker;time management;"
+msgstr "pomodoro;temporizador;produtividade;controlo de tempo;gestão de tempo;"
+
+#. translators: App description shown in software centers. "Stays out of your way"
+#. and "asks for little interaction" mean that the app does not distract and needs
+#. little manual control: it runs in the background and, for example, pauses
+#. the countdown when the screen is locked and resumes it on return.
+#. "Short focus intervals" are the pomodoros (not whole sessions).
+#. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
+msgid ""
+"A Pomodoro timer that stays out of your way while you work. It asks for "
+"little interaction, and helps you step away from the computer when it's time "
+"for a break. Short focus intervals make it easier to get started, and "
+"regular breaks keep your mind fresh throughout the day."
+msgstr ""
+"Um temporizador Pomodoro que funciona discretamente em segundo plano "
+"enquanto trabalha. Exige pouca interação e ajuda a afastar-se do computador "
+"quando chega a hora de uma pausa. Períodos curtos de trabalho facilitam "
+"começar e as pausas regulares evitam o cansaço mental ao longo do dia."
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+msgid "Features:"
+msgstr "Funcionalidades:"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
+msgid "Screen overlay during breaks"
+msgstr "Sobreposição de ecrã durante as pausas"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
+msgid "System tray icon"
+msgstr "Ícone na área de notificação"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
+msgid "Keyboard shortcuts to control the timer"
+msgstr "Atalhos de teclado para controlar o temporizador"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
+msgid "Daily, weekly, and monthly statistics"
+msgstr "Estatísticas diárias, semanais e mensais"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
+msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
+msgstr ""
+"Execução de comandos personalizados em eventos do temporizador ou controlo "
+"por scripts via CLI e D-Bus"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
+msgid "GNOME Shell extension for deeper desktop integration"
+msgstr ""
+"Extensão do GNOME Shell para uma integração mais profunda com o ambiente de "
+"trabalho"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
+#: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
+#: src/ui/preferences/preferences-window.vala:30
+msgid "Timer"
+msgstr "Temporizador"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
+msgid "Daily stats"
+msgstr "Estatísticas diárias"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
+msgid "Monthly stats"
+msgstr "Estatísticas mensais"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:84
+#: src/plugins/sni/indicator-provider.vala:303
+#: src/plugins/sni/indicator-provider.vala:309
+#: src/ui/preferences/preferences-window.ui:6
+msgid "Preferences"
+msgstr "Preferências"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
+msgid "Screen overlay"
+msgstr "Sobreposição de ecrã"
+
+#: src/application.vala:210 src/application.vala:698
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
+msgid "Start or Stop"
+msgstr "Iniciar ou parar"
+
+#: src/application.vala:213 src/application.vala:701
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
+msgid "Start, Pause or Resume"
+msgstr "Iniciar, pausar ou retomar"
+
+#: src/application.vala:216 src/core/notification-manager.vala:392
+#: src/core/notification-manager.vala:485
+#: src/plugins/sni/indicator-provider.vala:253
+#: src/plugins/sni/indicator-provider.vala:368
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:69
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:239
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Start Pomodoro"
+msgstr "Iniciar pomodoro"
+
+#: src/application.vala:219
+msgid "Start break"
+msgstr "Iniciar pausa"
+
+#: src/application.vala:222
+msgid "Start short break"
+msgstr "Iniciar pausa curta"
+
+#: src/application.vala:225
+msgid "Start long break"
+msgstr "Iniciar pausa longa"
+
+#. Actions
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
+msgid "Start"
+msgstr "Iniciar"
+
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
+#: src/plugins/sni/indicator-provider.vala:265
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:139
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
+msgid "Stop"
+msgstr "Parar"
+
+# pt: “pausa” means both a break and pausing, so the break is the noun “pausa” and pausing is the verb “pausar” (state: “em pausa”).
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
+#: src/plugins/sni/indicator-provider.vala:256
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:83
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
+msgid "Pause"
+msgstr "Pausar"
+
+# pt: “retomar” continues from a pause (“pausar”).
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
+#: src/plugins/sni/indicator-provider.vala:259
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:97
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
+msgid "Resume"
+msgstr "Retomar"
+
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
+msgid "Skip"
+msgstr "Saltar"
+
+# pt: “recuar” avoids the multimedia term; it moves the timer back by one minute.
+#. translators: Rewind the timer by 1 minute.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
+msgid "Rewind"
+msgstr "Recuar"
+
+#: src/application.vala:244 src/application.vala:247
+msgid "SECONDS"
+msgstr "SEGUNDOS"
+
+#: src/application.vala:246
+msgid "Extend current Pomodoro or break"
+msgstr "Prolongar o pomodoro ou a pausa atual"
+
+# pt: “repor” discards the ongoing session.
+#: src/application.vala:249 src/core/event.vala:317
+#: src/plugins/sni/indicator-provider.vala:271
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:39
+msgid "Reset"
+msgstr "Repor"
+
+#: src/application.vala:253
+msgid "Print timer status"
+msgstr "Mostrar o estado do temporizador"
+
+#: src/application.vala:257
+msgid "Show preferences"
+msgstr "Mostrar as preferências"
+
+#: src/application.vala:261
+msgid "Quit application"
+msgstr "Sair da aplicação"
+
+#: src/application.vala:264
+msgid "Print version information and exit"
+msgstr "Mostrar informações da versão e sair"
+
+#: src/application.vala:318
+msgid "Timer Options:"
+msgstr "Opções do temporizador:"
+
+#: src/application.vala:319
+msgid "Show options for controlling the timer"
+msgstr "Mostrar opções para controlar o temporizador"
+
+#: src/application.vala:326
+#, c-format
+msgid "Bugs may be reported at: %s"
+msgstr "Pode comunicar erros em: %s"
+
+#. translators: Raise the app's main window and give it keyboard focus.
+#: src/application.vala:715
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
+msgid "Bring to Focus"
+msgstr "Trazer para o primeiro plano"
+
+#. translators: time remaining eg. "3 minutes 50 seconds remaining"
+#: src/application.vala:924 src/core/notification-manager.vala:134
+#: src/plugins/sni/indicator-provider.vala:25
+#, c-format
+msgid "%s remaining"
+msgstr "Tempo restante: %s"
+
+#: src/application.vala:969
+msgid "Invalid use. Pass one flag for controlling the timer at a time."
+msgstr ""
+"Utilização inválida. Indique apenas uma opção de controlo do temporizador "
+"de cada vez."
+
+#: src/core/action-manager.vala:113
+#, c-format
+msgid "Custom action \"%s\" has failed"
+msgstr "A ação personalizada “%s” falhou"
+
+#: src/core/command.vala:379
+msgid "Reached timeout"
+msgstr "Tempo limite excedido"
+
+#: src/core/command.vala:408
+msgid "Failed to execute command"
+msgstr "Falha ao executar o comando"
+
+#: src/core/command.vala:491 src/core/command.vala:506
+msgid "Command is empty"
+msgstr "O comando está vazio"
+
+#: src/core/command.vala:510
+msgid "Unclosed quotation mark"
+msgstr "Aspas por fechar"
+
+#: src/core/command.vala:515
+msgid "Invalid command"
+msgstr "Comando inválido"
+
+#: src/core/command.vala:540 src/core/expression.vala:859
+#, c-format
+msgid "Unknown variable \"%s\""
+msgstr "Variável “%s” desconhecida"
+
+#: src/core/command.vala:546 src/core/expression.vala:236
+#, c-format
+msgid "Unknown format \"%s\""
+msgstr "Formato “%s” desconhecido"
+
+#: src/core/command.vala:619
+#, c-format
+msgid "Program \"%s\" not found"
+msgstr "Programa “%s” não encontrado"
+
+#: src/core/event.vala:180
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
+msgid "Actions"
+msgstr "Ações"
+
+#: src/core/event.vala:183
+msgid "Countdown"
+msgstr "Contagem decrescente"
+
+#: src/core/event.vala:186
+#: src/ui/preferences/timer/preferences-panel-timer.ui:17
+msgid "Session"
+msgstr "Sessão"
+
+#: src/core/event.vala:189
+msgid "Other"
+msgstr "Outros"
+
+#: src/core/event.vala:269
+msgid "Started the timer"
+msgstr "Temporizador iniciado"
+
+#: src/core/event.vala:277
+msgid "Stopped the timer manually"
+msgstr "Temporizador parado manualmente"
+
+#: src/core/event.vala:285
+msgid ""
+"The countdown has been manually paused. Not triggered when locking the "
+"screen or when suspending the system."
+msgstr ""
+"A contagem decrescente foi pausada manualmente. Não é acionado ao bloquear "
+"o ecrã nem ao suspender o sistema."
+
+#: src/core/event.vala:293
+msgid "The countdown has been manually resumed"
+msgstr "A contagem decrescente foi retomada manualmente"
+
+#: src/core/event.vala:301
+msgid "Jumped to the next time-block before the countdown has finished"
+msgstr ""
+"Saltou para o bloco de tempo seguinte antes de a contagem decrescente "
+"terminar"
+
+#: src/core/event.vala:310
+msgid "The rewind action has been used. It adds a pause in the past."
+msgstr "A ação de recuar foi utilizada. Adiciona uma pausa no passado."
+
+#. translators: Description of the Reset event: the user discarded the ongoing session.
+#: src/core/event.vala:319
+msgid "Manually cleared the session"
+msgstr "Sessão descartada manualmente"
+
+#. Countdown
+#. translators: Whether the timer has finished countdown, followed by Yes/No.
+#: src/core/event.vala:327
+#: src/ui/preferences/automation/action/action-edit-window.ui:20
+#: src/ui/preferences/automation/action/condition-widget.vala:125
+msgid "Finished"
+msgstr "Terminado"
+
+#: src/core/event.vala:328
+msgid ""
+"The countdown has finished. If waiting for confirmation, the duration of the "
+"time-block may still be altered."
+msgstr ""
+"A contagem decrescente terminou. Se estiver a aguardar confirmação, a "
+"duração do bloco de tempo ainda pode ser alterada."
+
+#. translators: Event name. Past tense of "change".
+#: src/core/event.vala:336
+msgid "Changed"
+msgstr "Alterado"
+
+#: src/core/event.vala:337
+msgid "Triggered on any change related to the countdown"
+msgstr ""
+"Acionado perante qualquer alteração relacionada com a contagem decrescente"
+
+#. Session
+#: src/core/event.vala:345
+msgid "Confirm Advancement"
+msgstr "Confirmar avanço"
+
+#: src/core/event.vala:346
+msgid "Manual confirmation is required to start the next time-block"
+msgstr "É necessária confirmação manual para iniciar o bloco de tempo seguinte"
+
+#. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
+#: src/core/event.vala:354
+msgid "Advanced"
+msgstr "Avançado"
+
+#: src/core/event.vala:355
+msgid "Transitioned or skipped to the next time-block"
+msgstr "Passou ou saltou para o bloco de tempo seguinte"
+
+#. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
+#: src/core/event.vala:363
+msgid "State Changed"
+msgstr "Estado alterado"
+
+#. translators: Break type change: a short break turns into a long break, or the reverse.
+#: src/core/event.vala:365
+msgid "Transitioned to the next time-block or when a break type changed"
+msgstr "Passou para o bloco de tempo seguinte ou o tipo de pausa mudou"
+
+#. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
+#: src/core/event.vala:373
+msgid "Rescheduled"
+msgstr "Reagendado"
+
+#: src/core/event.vala:374
+msgid "Triggered when scheduled time-blocks have changed"
+msgstr "Acionado quando os blocos de tempo agendados são alterados"
+
+#. translators: Event name. Use a form that works as a label (noun or participle).
+#: src/core/event.vala:382
+msgid "Expired"
+msgstr "Expirado"
+
+#: src/core/event.vala:383
+msgid "Triggered when the session was reset after inactivity"
+msgstr "Acionado quando a sessão é reposta após inatividade"
+
+#: src/core/notification-manager.vala:313 src/core/state.vala:78
+#: src/plugins/sni/indicator-provider.vala:274
+#: src/ui/main/stats/stats-day-page.ui:98
+#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-month-page.ui:35
+#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-week-page.ui:39
+#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/preferences/automation/action/condition-widget.ui:56
+msgid "Pomodoro"
+msgstr "Pomodoro"
+
+# pt: “pausa” (noun) is a break from work.
+#: src/core/notification-manager.vala:317
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:243
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Take a break"
+msgstr "Faça uma pausa"
+
+#: src/core/notification-manager.vala:321
+msgid "Take a short break"
+msgstr "Faça uma pausa curta"
+
+#: src/core/notification-manager.vala:325
+msgid "Take a long break"
+msgstr "Faça uma pausa longa"
+
+#: src/core/notification-manager.vala:384
+msgid "Pomodoro is about to end"
+msgstr "O pomodoro está prestes a terminar"
+
+#: src/core/notification-manager.vala:385
+#: src/core/notification-manager.vala:490
+#: src/core/notification-manager.vala:495
+#: src/core/notification-manager.vala:500
+#: src/plugins/sni/indicator-provider.vala:372
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/overlays/screen-overlay.ui:5
+msgid "Take a Break"
+msgstr "Faça uma pausa"
+
+#: src/core/notification-manager.vala:391
+msgid "Break is about to end"
+msgstr "A pausa está prestes a terminar"
+
+#: src/core/notification-manager.vala:402
+msgid "+1 minute"
+msgstr "+1 minuto"
+
+#: src/core/notification-manager.vala:424
+msgid "Get ready…"
+msgstr "Prepare-se…"
+
+#: src/core/notification-manager.vala:429
+#: src/core/notification-manager.vala:468
+msgid "Pomodoro is over!"
+msgstr "O pomodoro terminou!"
+
+#: src/core/notification-manager.vala:435
+#: src/core/notification-manager.vala:474
+msgid "Break is over!"
+msgstr "A pausa terminou!"
+
+#: src/core/notification-manager.vala:484
+msgid "Confirm the start of a Pomodoro…"
+msgstr "Confirme o início de um pomodoro…"
+
+#: src/core/notification-manager.vala:489
+msgid "Confirm the start of a break…"
+msgstr "Confirme o início de uma pausa…"
+
+#: src/core/notification-manager.vala:494
+msgid "Confirm the start of a short break…"
+msgstr "Confirme o início de uma pausa curta…"
+
+#: src/core/notification-manager.vala:499
+msgid "Confirm the start of a long break…"
+msgstr "Confirme o início de uma pausa longa…"
+
+#: src/core/notification-manager.vala:512
+#: src/plugins/sni/indicator-provider.vala:369
+msgid "Skip Break"
+msgstr "Saltar pausa"
+
+#: src/core/sound-player.vala:101
+msgid "Failed to initialize playback"
+msgstr "Falha ao iniciar a reprodução"
+
+#: src/core/sounds.vala:112
+msgid "File not found"
+msgstr "Ficheiro não encontrado"
+
+#: src/core/sounds.vala:116
+msgid "File type not supported"
+msgstr "Tipo de ficheiro não suportado"
+
+#: src/core/state.vala:75
+#: src/ui/preferences/automation/action/condition-widget.ui:58
+msgid "Stopped"
+msgstr "Parado"
+
+# pt: “pausa” (noun) is a break from work; see “Pause” for pausing.
+#: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
+#: src/ui/preferences/automation/action/condition-widget.ui:57
+msgid "Break"
+msgstr "Pausa"
+
+#: src/core/state.vala:84 src/plugins/sni/indicator-provider.vala:275
+msgid "Short Break"
+msgstr "Pausa curta"
+
+#: src/core/state.vala:87 src/plugins/sni/indicator-provider.vala:276
+msgid "Long Break"
+msgstr "Pausa longa"
+
+#. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:117
+#, c-format
+msgid "%uh"
+msgstr "%uh"
+
+#. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:126
+#, c-format
+msgid "%um"
+msgstr "%um"
+
+#: src/core/utils.vala:72
+#, c-format
+msgid "%u hour"
+msgid_plural "%u hours"
+msgstr[0] "%u hora"
+msgstr[1] "%u horas"
+
+#: src/core/utils.vala:81
+#, c-format
+msgid "%u minute"
+msgid_plural "%u minutes"
+msgstr[0] "%u minuto"
+msgstr[1] "%u minutos"
+
+#: src/core/utils.vala:90
+#, c-format
+msgid "%u second"
+msgid_plural "%u seconds"
+msgstr[0] "%u segundo"
+msgstr[1] "%u segundos"
+
+#: src/core/variables.vala:116
+msgid "The exact time of the current event."
+msgstr "A hora exata do evento atual."
+
+#: src/core/variables.vala:121
+msgid ""
+"The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
+msgstr ""
+"A fase atual do ciclo Pomodoro. Valores possíveis: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, "
+"<tt>long-break</tt>."
+
+#: src/core/variables.vala:126
+msgid ""
+"Status of the current time-block. Possible values: <tt>scheduled</tt>, "
+"<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+msgstr ""
+"Estado do bloco de tempo atual. Valores possíveis: <tt>scheduled</tt>, "
+"<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+
+#: src/core/variables.vala:131
+msgid "A flag indicating whether the countdown has begun."
+msgstr "Indica se a contagem decrescente começou."
+
+#: src/core/variables.vala:136
+msgid "A flag indicating whether the countdown is paused."
+msgstr "Indica se a contagem decrescente está em pausa."
+
+#: src/core/variables.vala:141
+msgid "A flag indicating whether the countdown has finished."
+msgstr "Indica se a contagem decrescente terminou."
+
+#: src/core/variables.vala:146
+msgid "A flag indicating whether the timer is actively counting down."
+msgstr "Indica se o temporizador está ativamente em contagem decrescente."
+
+#: src/core/variables.vala:151
+msgid "Duration of the current countdown."
+msgstr "Duração da contagem decrescente atual."
+
+#. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
+#: src/core/variables.vala:157
+msgid "Discrepancy between elapsed time and the time passed."
+msgstr "Discrepância entre o tempo decorrido no temporizador e o tempo real."
+
+#. translators: Time since the start of countdown
+#: src/core/variables.vala:163
+msgid "The amount of time spent on the countdown."
+msgstr "O tempo decorrido na contagem decrescente."
+
+#. translators: Displayed timer value.
+#: src/core/variables.vala:169
+msgid "The amount of time left before the countdown ends."
+msgstr "O tempo restante até ao fim da contagem decrescente."
+
+#: src/core/variables.vala:174
+msgid "Time when the countdown has started."
+msgstr "A hora a que a contagem decrescente começou."
+
+#: src/plugins/gnome/install-extension-dialog.ui:6
+#: src/plugins/gnome/preferences-window-extension.vala:172
+msgid "GNOME Shell Extension"
+msgstr "Extensão do GNOME Shell"
+
+#: src/plugins/gnome/install-extension-dialog.ui:57
+msgid "Get the best experience!"
+msgstr "Tire o máximo partido da aplicação!"
+
+#: src/plugins/gnome/install-extension-dialog.ui:68
+msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
+msgstr ""
+"Ative a <b>extensão do GNOME Shell</b> para uma integração perfeita com o "
+"ambiente de trabalho"
+
+#: src/plugins/gnome/install-extension-dialog.ui:95
+msgid "Always within reach"
+msgstr "Sempre à mão"
+
+#: src/plugins/gnome/install-extension-dialog.ui:106
+msgid "Control the timer directly from the top bar without opening the app"
+msgstr ""
+"Controle o temporizador diretamente a partir da barra superior, sem abrir a "
+"aplicação"
+
+#: src/plugins/gnome/install-extension-dialog.ui:132
+msgid "Fewer distractions"
+msgstr "Menos distrações"
+
+#. translators: "timer is running" here means the timer is in use, it may be paused
+#: src/plugins/gnome/install-extension-dialog.ui:144
+msgid ""
+"Let <b>Focus Timer</b> silence system notifications while the timer is "
+"running"
+msgstr ""
+"Deixe o <b>Temporizador de foco</b> silenciar as notificações do sistema "
+"enquanto o temporizador estiver em uso"
+
+#: src/plugins/gnome/install-extension-dialog.ui:171
+msgid "Refined break reminders"
+msgstr "Lembretes de pausa aperfeiçoados"
+
+#: src/plugins/gnome/install-extension-dialog.ui:182
+msgid ""
+"Elegant full-screen overlay that makes taking breaks a more pleasant "
+"experience"
+msgstr ""
+"Sobreposição elegante em ecrã inteiro que torna as pausas mais agradáveis"
+
+#. translators: "It" refers to installing GNOME Shell extension
+#: src/plugins/gnome/install-extension-dialog.ui:196
+msgid "Ready to try it?"
+msgstr "Quer experimentar?"
+
+#: src/plugins/gnome/install-extension-dialog.ui:220
+#: src/plugins/gnome/install-extension-dialog.ui:253
+msgid "_Install Extension"
+msgstr "_Instalar extensão"
+
+#: src/plugins/gnome/install-extension-dialog.ui:230
+#: src/plugins/gnome/install-extension-dialog.ui:246
+msgid "_Not Now"
+msgstr "Agora _não"
+
+#: src/plugins/gnome/install-extension-dialog.ui:318
+#: src/plugins/gnome/preferences-window-extension.vala:404
+msgid "Something went wrong"
+msgstr "Algo correu mal"
+
+#: src/plugins/gnome/install-extension-dialog.ui:365
+msgid "Copy to clipboard"
+msgstr "Copiar para a área de transferência"
+
+#: src/plugins/gnome/install-extension-dialog.ui:384
+#: src/plugins/gnome/install-extension-dialog.ui:417
+msgid "_Try Again"
+msgstr "_Tentar novamente"
+
+#: src/plugins/gnome/install-extension-dialog.ui:394
+#: src/plugins/gnome/install-extension-dialog.ui:410
+msgid "_Abort"
+msgstr "_Abortar"
+
+#: src/plugins/gnome/install-extension-dialog.vala:85
+#: src/plugins/gnome/preferences-window-extension.vala:392
+msgid "Time-out reached"
+msgstr "Tempo limite atingido"
+
+#: src/plugins/gnome/install-extension-dialog.vala:90
+#: src/plugins/gnome/preferences-window-extension.vala:396
+msgid "Installing extensions is not allowed"
+msgstr "A instalação de extensões não é permitida"
+
+#: src/plugins/gnome/install-extension-dialog.vala:95
+#: src/plugins/gnome/preferences-window-extension.vala:400
+msgid "Failed to download the extension"
+msgstr "Falha ao transferir a extensão"
+
+#: src/plugins/gnome/preferences-window-extension.vala:56
+#: src/plugins/sni/preferences-window-extension.vala:41
+msgid "Tray Icon"
+msgstr "Ícone de notificação"
+
+#: src/plugins/gnome/preferences-window-extension.vala:63
+msgid "Icon"
+msgstr "Ícone"
+
+#: src/plugins/gnome/preferences-window-extension.vala:64
+msgid "Text"
+msgstr "Texto"
+
+#: src/plugins/gnome/preferences-window-extension.vala:71
+msgid "Display As"
+msgstr "Mostrar como"
+
+#. translators: Full-screen notification during breaks.
+#: src/plugins/gnome/preferences-window-extension.vala:82
+#: src/plugins/sni/indicator-provider.vala:300
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
+msgid "Screen Overlay"
+msgstr "Sobreposição de ecrã"
+
+#: src/plugins/gnome/preferences-window-extension.vala:91
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
+msgid "Blur Effect"
+msgstr "Efeito de desfocagem"
+
+#: src/plugins/gnome/preferences-window-extension.vala:99
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
+msgid "Dismiss Gesture"
+msgstr "Gesto para dispensar"
+
+#: src/plugins/gnome/preferences-window-extension.vala:129
+#: src/plugins/kde/preferences-window-extension.vala:81
+msgid "Desktop"
+msgstr "Ambiente de trabalho"
+
+#: src/plugins/gnome/preferences-window-extension.vala:132
+msgid "Install"
+msgstr "Instalar"
+
+#. translators: verb
+#: src/plugins/gnome/preferences-window-extension.vala:137
+msgid "Update"
+msgstr "Atualizar"
+
+#: src/plugins/gnome/preferences-window-extension.vala:140
+msgid "Log out to finish the update"
+msgstr "Termine a sessão para concluir a atualização"
+
+#. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
+#: src/plugins/gnome/preferences-window-extension.vala:159
+msgid "Outdated"
+msgstr "Desatualizada"
+
+#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
+#: src/plugins/gnome/preferences-window-extension.vala:179
+#: src/plugins/kde/preferences-window-extension.vala:85
+msgid "Do Not Disturb"
+msgstr "Não incomodar"
+
+#: src/plugins/gnome/preferences-window-extension.vala:180
+#: src/plugins/kde/preferences-window-extension.vala:86
+msgid "Hide non-critical notifications while using the timer"
+msgstr ""
+"Ocultar notificações não críticas enquanto o temporizador estiver em uso"
+
+#: src/plugins/gnome/screen-overlay-provider.vala:81
+#: src/ui/screen-overlay-provider.vala:59
+msgid "Screen overlay is open"
+msgstr "A sobreposição de ecrã está aberta"
+
+#: src/plugins/gnome/window-extension.vala:38
+msgid "Try the GNOME extension"
+msgstr "Experimente a extensão do GNOME"
+
+#: src/plugins/gnome/window-extension.vala:39
+msgid "Details"
+msgstr "Detalhes"
+
+#: src/plugins/gnome/window-extension.vala:75
+msgid "GNOME extension is disabled"
+msgstr "A extensão do GNOME está desativada"
+
+#: src/plugins/gnome/window-extension.vala:76
+msgid "Enable"
+msgstr "Ativar"
+
+#. translators: abbreviate it to just "Settings" if it gets too long
+#: src/plugins/kde/preferences-window-extension.vala:30
+msgid "Open Settings"
+msgstr "Abrir definições"
+
+#: src/plugins/kde/preferences-window-extension.vala:55
+msgid ""
+"For reliable break reminders, allow this app's notifications during Do Not "
+"Disturb and disable its notification history"
+msgstr ""
+"Para lembretes de pausa fiáveis, permita as notificações desta aplicação "
+"durante o modo Não incomodar e desative o respetivo histórico de "
+"notificações"
+
+#: src/plugins/mpris/preferences-window-extension.vala:32
+msgid "Media Playback"
+msgstr "Reprodução de multimédia"
+
+#: src/plugins/mpris/preferences-window-extension.vala:36
+msgid "Auto-Pause Media"
+msgstr "Pausar multimédia automaticamente"
+
+#: src/plugins/mpris/preferences-window-extension.vala:37
+msgid "Pauses during breaks, resumes at the next Pomodoro"
+msgstr "Pausa durante as pausas e retoma no pomodoro seguinte"
+
+#. translators: A placeholder for a keyboard shortcut that is no longer in use.
+#: src/plugins/portal/global-shortcuts-provider.vala:373
+msgid "Unused"
+msgstr "Não utilizado"
+
+#. translators: The countdown of the current time-block has ended
+#: src/plugins/sni/indicator-provider.vala:35
+#: src/ui/main/timer/compact-timer-view.vala:73
+#: src/ui/main/timer/timer-view.vala:131
+msgid "Finished!"
+msgstr "Terminado!"
+
+#. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
+#: src/plugins/sni/indicator-provider.vala:43
+#, c-format
+msgid "%u of %u"
+msgstr "%u de %u"
+
+#: src/plugins/sni/indicator-provider.vala:304
+#: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
+msgid "Stats"
+msgstr "Estatísticas"
+
+#: src/plugins/sni/indicator-provider.vala:313 src/ui/main/window.vala:355
+#: src/ui/main/window.vala:412
+msgid "Quit"
+msgstr "Sair"
+
+#: src/plugins/sni/preferences-window-extension.vala:45
+msgid "Show Tray Icon"
+msgstr "Mostrar ícone de notificação"
+
+#: src/plugins/sni/preferences-window-extension.vala:46
+msgid "Closing the window keeps the app running in the background"
+msgstr ""
+"Ao fechar a janela, a aplicação continua a ser executada em segundo plano"
+
+#: src/ui/log/log-window.ui:6
+msgid "Log"
+msgstr "Registo"
+
+#: src/ui/log/log-window.ui:38
+msgid "Empty Log"
+msgstr "Registo vazio"
+
+#: src/ui/log/log-window.ui:39
+msgid "Entries will show up here once you start the timer"
+msgstr "As entradas aparecerão aqui depois de iniciar o temporizador"
+
+#: src/ui/log/log-window.ui:166
+msgid "Context"
+msgstr "Contexto"
+
+#. translators: Shell command
+#: src/ui/log/log-window.ui:191
+#: src/ui/preferences/automation/action/action-edit-window.ui:188
+msgid "Command"
+msgstr "Comando"
+
+#: src/ui/log/log-window.ui:215
+msgid "Output"
+msgstr "Saída"
+
+#: src/ui/log/log-window.ui:239
+msgid "Error"
+msgstr "Erro"
+
+#: src/ui/log/log-window.ui:268
+msgid "Exit Code:"
+msgstr "Código de saída:"
+
+#: src/ui/log/log-window.ui:279
+msgid "Execution Time:"
+msgstr "Tempo de execução:"
+
+#. translators: Replace this string with your names, one name per line.
+#: src/ui/main/dialogs/about-dialog.vala:30
+msgid "translator-credits"
+msgstr "Kamil Prusko <kamilprusko@gmail.com>"
+
+#: src/ui/main/dialogs/about-dialog.vala:36
+msgid "Donate"
+msgstr "Doar"
+
+#: src/ui/main/stats/stats-day-page.ui:105
+#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-month-page.ui:42
+#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-week-page.ui:46
+#: src/ui/main/stats/stats-week-page.vala:46
+msgid "Breaks"
+msgstr "Pausas"
+
+#: src/ui/main/stats/stats-day-page.ui:112
+#: src/ui/main/stats/stats-month-page.ui:49
+#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-week-page.ui:53
+#: src/ui/main/stats/stats-week-page.vala:51
+msgid "Interruptions"
+msgstr "Interrupções"
+
+#: src/ui/main/stats/stats-day-page.ui:119
+#: src/ui/main/stats/stats-month-page.ui:56
+#: src/ui/main/stats/stats-week-page.ui:60
+msgid "Break Ratio"
+msgstr "Rácio de pausas"
+
+#: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
+#: src/ui/main/stats/widgets/stats-date-popover.ui:22
+msgid "Day"
+msgstr "Dia"
+
+#: src/ui/main/stats/stats-view.ui:13 src/ui/main/stats/stats-view.vala:62
+#: src/ui/main/stats/widgets/stats-date-popover.ui:28
+msgid "Week"
+msgstr "Semana"
+
+#: src/ui/main/stats/stats-view.ui:18 src/ui/main/stats/stats-view.vala:65
+#: src/ui/main/stats/widgets/stats-date-popover.ui:34
+msgid "Month"
+msgstr "Mês"
+
+#: src/ui/main/stats/stats-view.ui:39
+msgid "Nothing to see here yet"
+msgstr "Ainda não há nada para ver aqui"
+
+#: src/ui/main/stats/stats-view.ui:40
+msgid "Finish a few Pomodoros to fill this up!"
+msgstr "Conclua alguns pomodoros para preencher isto!"
+
+#: src/ui/main/stats/stats-view.vala:831
+#, c-format
+msgid "Skipped %u day"
+msgid_plural "Skipped %u days"
+msgstr[0] "%u dia saltado"
+msgstr[1] "%u dias saltados"
+
+#: src/ui/main/stats/stats-view.vala:837
+#, c-format
+msgid "Skipped %u week"
+msgid_plural "Skipped %u weeks"
+msgstr[0] "%u semana saltada"
+msgstr[1] "%u semanas saltadas"
+
+#: src/ui/main/stats/stats-view.vala:843
+#, c-format
+msgid "Skipped %u month"
+msgid_plural "Skipped %u months"
+msgstr[0] "%u mês saltado"
+msgstr[1] "%u meses saltados"
+
+#: src/ui/main/stats/stats-view.vala:1041
+msgid "Today"
+msgstr "Hoje"
+
+#: src/ui/main/stats/stats-view.vala:1046
+msgid "Yesterday"
+msgstr "Ontem"
+
+#: src/ui/main/stats/stats-view.vala:1067
+msgid "This week"
+msgstr "Esta semana"
+
+#: src/ui/main/stats/stats-view.vala:1087
+#, c-format
+msgid "Week %u"
+msgstr "Semana %u"
+
+#: src/ui/main/stats/stats-view.vala:1088
+#, c-format
+msgid "Week %u of %u"
+msgstr "Semana %u de %u"
+
+#: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
+#: src/ui/main/timer/menus.ui:22
+msgid "_Pomodoro"
+msgstr "_Pomodoro"
+
+#: src/ui/main/timer/compact-timer-view.ui:13 src/ui/main/timer/menus.ui:10
+msgid "_Short Break"
+msgstr "Pausa _curta"
+
+#: src/ui/main/timer/compact-timer-view.ui:18 src/ui/main/timer/menus.ui:14
+msgid "_Long Break"
+msgstr "Pausa _longa"
+
+#: src/ui/main/timer/menus.ui:26
+msgid "_Break"
+msgstr "Pau_sa"
+
+#: src/ui/main/timer/timer-view.ui:24
+msgid "Open screen overlay"
+msgstr "Abrir sobreposição de ecrã"
+
+#: src/ui/main/timer/timer-view.vala:301
+msgid "Session has expired"
+msgstr "A sessão expirou"
+
+#: src/ui/main/timer/widgets/session-progress-bar.vala:1496
+#, c-format
+msgid "Long break due in <b>%s</b>"
+msgstr "Pausa longa em <b>%s</b>"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:25
+msgid "Rewind one minute"
+msgstr "Recuar um minuto"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:240
+msgid "Skip break"
+msgstr "Saltar pausa"
+
+#: src/ui/main/window.ui:8
+msgid "_Compact Mode"
+msgstr "Modo _compacto"
+
+#: src/ui/main/window.ui:14
+msgid "Leave _Compact Mode"
+msgstr "Sair do modo _compacto"
+
+#: src/ui/main/window.ui:22
+msgid "_Screen Overlay"
+msgstr "Sobreposição de _ecrã"
+
+#: src/ui/main/window.ui:28
+msgid "_Preferences"
+msgstr "_Preferências"
+
+#: src/ui/main/window.ui:32
+msgid "_About Focus Timer"
+msgstr "_Sobre o Temporizador de foco"
+
+#: src/ui/main/window.ui:38
+msgid "_Quit"
+msgstr "S_air"
+
+#: src/ui/main/window.ui:75
+msgid "Primary Menu"
+msgstr "Menu principal"
+
+#: src/ui/main/window.vala:350
+msgid "Keep Timer Running?"
+msgstr "Manter o temporizador em execução?"
+
+#: src/ui/main/window.vala:351
+msgid ""
+"You can keep it running in the background. Notifications and keyboard "
+"shortcuts will still work."
+msgstr ""
+"O temporizador pode continuar em execução em segundo plano. As notificações "
+"e os atalhos de teclado continuarão a funcionar."
+
+#. translators: Keep the app running in background.
+#: src/ui/main/window.vala:360
+msgid "Run in Background"
+msgstr "Executar em segundo plano"
+
+#: src/ui/main/window.vala:365
+msgid "Minimize Window"
+msgstr "Minimizar janela"
+
+#: src/ui/main/window.vala:404
+msgid "Can’t Run in Background"
+msgstr "Não é possível executar em segundo plano"
+
+#: src/ui/main/window.vala:405
+msgid ""
+"Focus Timer isn’t allowed to run in the background. To change this, check "
+"the app’s permissions in the system settings."
+msgstr ""
+"O Temporizador de foco não tem permissão para ser executado em segundo "
+"plano. Para alterar isto, verifique as permissões da aplicação nas "
+"definições do sistema."
+
+#: src/ui/main/window.vala:409
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned on"
+msgstr "Sons ativados"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned off"
+msgstr "Sons desativados"
+
+#: src/ui/overlays/screen-overlay.ui:64
+msgid "It's time to take a break"
+msgstr "Está na hora de fazer uma pausa"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
+msgid "Main Window"
+msgstr "Janela principal"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
+msgid "Style"
+msgstr "Estilo"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
+msgid "Follow System"
+msgstr "Seguir o sistema"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
+msgid "Light"
+msgstr "Claro"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
+msgid "Dark"
+msgstr "Escuro"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
+msgid "Open in Compact Mode"
+msgstr "Abrir em modo compacto"
+
+#. translators: Whether the timer is started, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:12
+#: src/ui/preferences/automation/action/condition-widget.vala:119
+msgid "Started"
+msgstr "Iniciado"
+
+# pt: “Em pausa” is the state of a paused countdown; a break is “pausa” (noun).
+#. translators: Whether the timer is paused, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:16
+#: src/ui/preferences/automation/action/condition-widget.vala:121
+msgid "Paused"
+msgstr "Em pausa"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:26
+msgid "Edit Custom Action"
+msgstr "Editar ação personalizada"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:39
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:46
+msgid "_Save"
+msgstr "_Guardar"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:62
+msgid "Name"
+msgstr "Nome"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:76
+msgid "Trigger"
+msgstr "Acionador"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:80
+msgid "Event"
+msgstr "Evento"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:81
+msgid "Execute a command after an event"
+msgstr "Executar um comando após um evento"
+
+#. translators: User-defined rule
+#: src/ui/preferences/automation/action/action-edit-window.ui:96
+#: src/ui/preferences/automation/action/action-edit-window.ui:175
+msgid "Condition"
+msgstr "Condição"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:97
+msgid "Ensure execution of a second command once condition is no longer met"
+msgstr ""
+"Garantir a execução de um segundo comando quando a condição deixar de ser "
+"cumprida"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:114
+msgid "Events"
+msgstr "Eventos"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:125
+msgid "Add _Event"
+msgstr "Adicionar e_vento"
+
+#. translators: Filter (verb)
+#: src/ui/preferences/automation/action/action-edit-window.ui:140
+msgid "_Filter"
+msgstr "_Filtrar"
+
+#. translators: Filter (noun)
+#: src/ui/preferences/automation/action/action-edit-window.ui:160
+msgid "Filter"
+msgstr "Filtro"
+
+#. translators: A toggle for running the command using shell syntax or to run as a program
+#: src/ui/preferences/automation/action/action-edit-window.ui:194
+msgid "Shell Command"
+msgstr "Comando de shell"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:202
+msgid "Commands"
+msgstr "Comandos"
+
+#. translators: Command run when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:208
+msgid "Condition Met Command"
+msgstr "Comando para condição cumprida"
+
+#. translators: Command run when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:215
+msgid "Condition Not Met Command"
+msgstr "Comando para condição não cumprida"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:226
+msgid "Working Directory"
+msgstr "Diretório de trabalho"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:241
+msgid "Use Subshell"
+msgstr "Utilizar subshell"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
+msgid "Run the program from a subshell such as sh -c ''"
+msgstr "Executar o programa a partir de uma subshell, como sh -c ''"
+
+#. translators: Toggle for passing JSON when running a shell command
+#: src/ui/preferences/automation/action/action-edit-window.ui:248
+msgid "Pass Input Data"
+msgstr "Passar dados de entrada"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
+msgid "Instead of passing variables you can process a JSON object"
+msgstr "Em vez de passar variáveis, é possível processar um objeto JSON"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:254
+msgid "Wait For Completion"
+msgstr "Aguardar conclusão"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
+msgid "Block execution of other commands until the command completes"
+msgstr "Bloquear a execução de outros comandos até este terminar"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:265
+msgid "_Delete Action"
+msgstr "_Eliminar ação"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:230
+msgid "No events specified yet."
+msgstr "Ainda não foram especificados eventos."
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:248
+msgid "Add Custom Action"
+msgstr "Adicionar ação personalizada"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:249
+msgid "_Add"
+msgstr "_Adicionar"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:438
+msgid "Select Working Directory"
+msgstr "Selecionar diretório de trabalho"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:440
+#: src/ui/preferences/sounds/sound-chooser-window.vala:251
+msgid "_Select"
+msgstr "_Selecionar"
+
+#: src/ui/preferences/automation/action/action-listboxrow.vala:67
+msgid "Untitled action"
+msgstr "Ação sem título"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:28
+msgid "Add Condition"
+msgstr "Adicionar condição"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:45
+msgid "Add Group"
+msgstr "Adicionar grupo"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:345
+msgid "AND"
+msgstr "E"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:347
+msgid "OR"
+msgstr "OU"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:27
+msgid "Is"
+msgstr "É"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:29
+msgid "Is Not"
+msgstr "Não é"
+
+#. translators: Comparison operator for numbers.
+#: src/ui/preferences/automation/action/condition-widget.ui:42
+msgid "Equals"
+msgstr "Igual a"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:43
+msgid "Greater Than"
+msgstr "Maior que"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:44
+msgid "Less Than"
+msgstr "Menor que"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:70
+msgid "Yes"
+msgstr "Sim"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:71
+msgid "No"
+msgstr "Não"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:98
+msgid "Minutes"
+msgstr "Minutos"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:99
+msgid "Seconds"
+msgstr "Segundos"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:100
+msgid "Hours"
+msgstr "Horas"
+
+#. translators: Placeholder label for defining a condition.
+#: src/ui/preferences/automation/action/condition-widget.vala:115
+msgid "Select Field…"
+msgstr "Selecionar campo…"
+
+#. translators: Session state / phase (pomodoro, break, stopped).
+#: src/ui/preferences/automation/action/condition-widget.vala:117
+msgid "State"
+msgstr "Estado"
+
+#. translators: Whether the timer is running, followed by Yes/No.
+#: src/ui/preferences/automation/action/condition-widget.vala:123
+msgid "Running"
+msgstr "Em execução"
+
+#. translators: Timer duration, followed by a value.
+#: src/ui/preferences/automation/action/condition-widget.vala:127
+msgid "Duration"
+msgstr "Duração"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:19
+#: src/ui/preferences/automation/action/variable-popover.ui:161
+msgid "Insert Variable"
+msgstr "Inserir variável"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:132
+msgid "Format"
+msgstr "Formato"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:6
+#: src/ui/preferences/automation/permissions-dialog.ui:30
+#: src/ui/preferences/automation/preferences-panel-automation.ui:27
+msgid "Extra permissions needed to run commands"
+msgstr "São necessárias permissões adicionais para executar comandos"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:41
+msgid ""
+"Custom Actions run shell commands, requiring access outside the Flatpak "
+"sandbox. Grant this only if you understand your commands and trust Focus "
+"Timer — it allows arbitrary command execution."
+msgstr ""
+"As ações personalizadas executam comandos de shell e requerem acesso fora "
+"da sandbox do Flatpak. Conceda esta permissão apenas se compreender os seus "
+"comandos e confiar no Temporizador de foco, pois permite a execução de "
+"comandos arbitrários."
+
+#: src/ui/preferences/automation/permissions-dialog.ui:52
+msgid ""
+"In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a>, under <b>Session Bus</b> section, add:"
+msgstr ""
+"No <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
+"na secção <b>Session Bus</b>, adicione:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:90
+msgid "or via terminal:"
+msgstr "ou através do terminal:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:127
+msgid "Restart Focus Timer for the change to take effect."
+msgstr "Reinicie o Temporizador de foco para que a alteração tenha efeito."
+
+#: src/ui/preferences/automation/permissions-dialog.vala:34
+msgid "Copied"
+msgstr "Copiado"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:13
+msgid "_Log"
+msgstr "_Registo"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:15
+msgid "Show execution log"
+msgstr "Mostrar registo de execução"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:28
+msgid "Learn More"
+msgstr "Saber mais"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:36
+msgid "Run shell commands automatically on timer events or conditions"
+msgstr ""
+"Executar comandos de shell automaticamente em eventos ou condições do "
+"temporizador"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
+msgid "Autostart"
+msgstr "Arranque automático"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
+msgid "Automatically launch the app when you log in"
+msgstr "Iniciar a aplicação automaticamente ao iniciar sessão"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
+msgid ""
+"The app will start in the background. You'll be able to use the tray icon "
+"and keyboard shortcuts."
+msgstr ""
+"A aplicação será iniciada em segundo plano. O ícone de notificação e os "
+"atalhos de teclado estarão disponíveis."
+
+#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
+msgid "Disabled"
+msgstr "Desativado"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
+msgid ""
+"Global shortcuts let you control the app even when it’s not on screen. They "
+"work as long as the app is running in the background."
+msgstr ""
+"Com os atalhos globais, a aplicação pode ser controlada mesmo quando não "
+"está no ecrã. Funcionam enquanto a aplicação estiver em execução em segundo "
+"plano."
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
+msgid "Open app settings for editing global shortcuts"
+msgstr "Abrir as definições da aplicação para editar os atalhos globais"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
+msgid "_Edit"
+msgstr "_Editar"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
+msgid "Rewind One Minute"
+msgstr "Recuar um minuto"
+
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
+msgid "Announcements"
+msgstr "Avisos"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
+msgid "About to End Notification"
+msgstr "Notificação de fim iminente"
+
+#. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
+msgid "Early Notice"
+msgstr "Antecedência"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+msgid "Full-screen notification to help you step away from the computer"
+msgstr "Notificação em ecrã inteiro para ajudar a afastar-se do computador"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
+msgid "Lock Delay"
+msgstr "Atraso de bloqueio"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
+msgid "Period of inactivity to lock the screen"
+msgstr "Período de inatividade para bloquear o ecrã"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
+msgid "Reopen Delay"
+msgstr "Atraso de reabertura"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
+msgid "Period of inactivity to reopen the overlay after it gets dismissed"
+msgstr ""
+"Período de inatividade para reabrir a sobreposição depois de ser dispensada"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
+msgid "Never"
+msgstr "Nunca"
+
+#: src/ui/preferences/preferences-window.vala:37
+msgid "Notifications"
+msgstr "Notificações"
+
+#: src/ui/preferences/preferences-window.vala:44
+msgid "Sounds"
+msgstr "Sons"
+
+#: src/ui/preferences/preferences-window.vala:51
+msgid "Appearance"
+msgstr "Aparência"
+
+#: src/ui/preferences/preferences-window.vala:58
+msgid "Keyboard Shortcuts"
+msgstr "Atalhos de teclado"
+
+#: src/ui/preferences/preferences-window.vala:71
+msgid "Integrations"
+msgstr "Integrações"
+
+#: src/ui/preferences/preferences-window.vala:78
+msgid "Automation"
+msgstr "Automatização"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
+msgid "Alert Sounds"
+msgstr "Sons de alerta"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
+msgid "Pomodoro Finished Sound"
+msgstr "Som de pomodoro terminado"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
+msgid "Break Finished Sound"
+msgstr "Som de pausa terminada"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
+msgid "Background Sound"
+msgstr "Som de fundo"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:20
+msgid "Bell"
+msgstr "Sino"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:21
+msgid "Loud Bell"
+msgstr "Sino alto"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:24
+msgid "Clock Ticking"
+msgstr "Tique-taque do relógio"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
+msgid "Metronome"
+msgstr "Metrónomo"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
+msgid "Brown Noise"
+msgstr "Ruído castanho"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
+#: src/ui/preferences/sounds/sound-chooser-window.ui:25
+msgid "None"
+msgstr "Nenhum"
+
+#: src/ui/preferences/sounds/sound-chooser-window.ui:63
+msgid "Volume:"
+msgstr "Volume:"
+
+#: src/ui/preferences/sounds/sound-chooser-window.vala:249
+msgid "Select Custom Sound"
+msgstr "Selecionar som personalizado"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:20
+msgid "Pomodoro Duration"
+msgstr "Duração do pomodoro"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:32
+msgid "Short Break Duration"
+msgstr "Duração da pausa curta"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:44
+msgid "Long Break Duration"
+msgstr "Duração da pausa longa"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:56
+msgid "Number of Cycles"
+msgstr "Número de ciclos"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:95
+msgid "Behavior"
+msgstr "Comportamento"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:98
+msgid "Pause When Locking the Screen"
+msgstr "Pausar ao bloquear o ecrã"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:103
+msgid "Confirm Starting a Break"
+msgstr "Confirmar início de pausa"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:108
+msgid "Confirm Starting a Pomodoro"
+msgstr "Confirmar início de pomodoro"
+
+#. translators: time formatted as text: "5 minutes 30 seconds"
+#: src/ui/preferences/timer/preferences-panel-timer.vala:122
+#, c-format
+msgid "A single session will take <b>%s</b>"
+msgstr "Uma sessão demorará <b>%s</b>"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:123
+#, c-format
+msgid "<b>%u%%</b> of the time will be allocated for breaks"
+msgstr "<b>%u%%</b> do tempo será dedicado às pausas"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:170
+msgid "Apply changes to ongoing Pomodoro?"
+msgstr "Aplicar as alterações ao pomodoro em curso?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:171
+msgid "Apply changes to ongoing break?"
+msgstr "Aplicar as alterações à pausa em curso?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:173
+msgid "Apply"
+msgstr "Aplicar"
+
+#: src/ui/preferences/widgets/preferences-sidebar.vala:73
+msgctxt "accessibility"
+msgid "Sidebar"
+msgstr "Barra lateral"
