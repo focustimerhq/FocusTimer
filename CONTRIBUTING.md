@@ -97,7 +97,7 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
     - pause: pauses the countdown; can be resumed
     - resume: continues from a pause
     - break: a break from work
-    - rewind: timer action that undoes one minute of elapsed time
+    - rewind: rewinds timer by one minute; avoid multimedia term
     - stop: stops and zeroes the timer
     - reset: discards the ongoing session
     - skip: jumps to the next time-block
@@ -106,9 +106,9 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
     - time-block: one pomodoro or one break
     - countdown: the timer running, counting down the current time-block
     - timer: the app's timekeeping device. Use one word everywhere
-    - interruption: a distraction
-    - break ratio: pomodoro-to-break ratio
-    - "Pomodoro": keep as a loanword; decide one capitalization and use it everywhere
+    - interruption: user temporarily stepped away from the Pomodoro session; fallback to "distraction"
+    - break ratio: time spent on breaks as a percentage
+    - "Pomodoro": loanword, a focused interval
     - App name "Focus Timer": follow the translator comment on that string and use the same form in every message that mentions it
 
     Translation rules:
@@ -119,7 +119,7 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
        - Articles, pronouns, and politeness or formality levels the language wouldn't use here.
        Keep the meaning and all the information; do not add or drop information, unless instructed by message comment. Do not change a translation that is already natural just to differ from the source.
     2. Context. Messages come in groups (event names, settings, shortcuts, menu items). Read neighbouring messages and translator comments (#.) to understand what a string is and where it appears. A comment may describe a related message rather than the one it sits on.
-    3. Capitalization: mirror the source. Header Case in the source gives the target's equivalent capitalization of each significant word, even if the language normally uses sentence case. Sentence case stays sentence case.
+    3. Capitalization: apply GNOME convention for the target language. Header Case in the source gives the target's equivalent capitalization of each significant word, even if the language normally uses sentence case. Sentence case stays sentence case.
     4. Placeholders and markup: the set of placeholders and their types must stay the same (%s stays %s, %u stays %u, %% stays %%). Their order may change when the target grammar needs it; in that case use positional syntax (e.g. %2$s … %1$s). Keep markup tags (<b>, <tt>, <a href=…>) balanced and unchanged. Provide every plural form the language needs.
     5. GTK mnemonics: keep exactly one "_" in any message that has one. Choose a letter that is unique among items shown together (the same menu, dialog or button row).
     6. Standard platform terms (Quit, Settings, Sidebar, Follow System, Do Not Disturb, etc.): reuse the wording from GNOME's own translations in the target language (GTK, libadwaita, GNOME Shell).
@@ -130,7 +130,7 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
 
     Workflow:
     - Before translating, read the whole file, including comments and groups of related strings, and collect strings whose meaning or context is unclear (for example, what a short label refers to, or whether a word is a noun or a verb).
-    - If there are any, ask the person you are working with in one concise batch, with each question naming the string and the readings you are considering. Wait for their answers before writing the file. Do not guess silently, and do not pass open questions on to the developer. If nothing is unclear, proceed without asking.
+    - If there are any, ask the person you are working with in one concise batch, with each question naming the string and the readings you are considering. If core terms have ambiguouts translations, confirm them. Wait for their answers before writing the file. Do not guess silently. If nothing is unclear, proceed without asking.
     - Translate all entries following the rules above.
     - When the file is done, validate it as a final check: run `msgfmt -c --statistics` on it, and confirm that placeholders and mnemonics are valid and that no entry is left untranslated. Fix any problems found before presenting the file.
     ```
