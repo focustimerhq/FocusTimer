@@ -1,16 +1,17 @@
 # Finnish translation for focus-timer
-# Copyright (c) 2020 focus-timer contributors
+# Copyright (c) 2020 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Tuomas Jaakola <tuomas.jaakola@iki.fi>, 2020.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: focus-timer 1.0-alpha\n"
+"Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 09:08+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
-"Last-Translator: Tuomas Jaakola <tuomas.jaakola@iki.fi>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/focus-timer/"
 "focus-timer/fi/>\n"
 "Language: fi\n"
@@ -24,17 +25,17 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr ""
+msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "Työskentele paremmin säännöllisin tauoin"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
-msgstr ""
+msgstr "pomodoro;ajastin;tuottavuus;ajanseuranta;ajanhallinta;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -49,35 +50,40 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Taustalla toimiva Pomodoro-ajastin, joka vaatii vain vähän ohjausta. Se "
+"muistuttaa nousemaan koneen äärestä, kun on tauon aika. Lyhyet työjaksot "
+"helpottavat aloittamista, ja säännölliset tauot pitävät mielen virkeänä "
+"koko päivän."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Ominaisuudet:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
-#, fuzzy
 msgid "Screen overlay during breaks"
-msgstr "Koko näytön peitto taukojen aikana"
+msgstr "Näytön peittokuva taukojen aikana"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "Ilmaisinalueen kuvake"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Pikanäppäimet ajastimen hallintaan"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "Päivä-, viikko- ja kuukausitilastot"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Omien komentojen suoritus ajastimen tapahtumissa sekä komentosarjaohjaus "
+"komentorivin ja D-Busin kautta"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "GNOME Shell -laajennus tiiviimpään työpöytäintegraatioon"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -87,12 +93,10 @@ msgid "Timer"
 msgstr "Ajastin"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
-#, fuzzy
 msgid "Daily stats"
-msgstr "Päivittäiset tilastot"
+msgstr "Päivätilastot"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
-#, fuzzy
 msgid "Monthly stats"
 msgstr "Kuukausitilastot"
 
@@ -104,19 +108,16 @@ msgid "Preferences"
 msgstr "Asetukset"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
-#, fuzzy
 msgid "Screen overlay"
-msgstr "Näytön peitto"
+msgstr "Näytön peittokuva"
 
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
-#, fuzzy
 msgid "Start or Stop"
-msgstr "Käynnistä tai pysäytä"
+msgstr "Käynnistä tai lopeta"
 
 #: src/application.vala:213 src/application.vala:701
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
-#, fuzzy
 msgid "Start, Pause or Resume"
 msgstr "Käynnistä, keskeytä tai jatka"
 
@@ -129,19 +130,19 @@ msgstr "Käynnistä, keskeytä tai jatka"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:239
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Start Pomodoro"
-msgstr "Käynnistä Pomodoro"
+msgstr "Käynnistä pomodoro"
 
 #: src/application.vala:219
 msgid "Start break"
-msgstr ""
+msgstr "Käynnistä tauko"
 
 #: src/application.vala:222
 msgid "Start short break"
-msgstr ""
+msgstr "Käynnistä lyhyt tauko"
 
 #: src/application.vala:225
 msgid "Start long break"
-msgstr ""
+msgstr "Käynnistä pitkä tauko"
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
@@ -154,7 +155,7 @@ msgstr "Käynnistä"
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
-msgstr "Pysäytä"
+msgstr "Lopeta"
 
 #: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
 #: src/plugins/sni/indicator-provider.vala:256
@@ -177,13 +178,12 @@ msgstr "Ohita"
 
 #. translators: Rewind the timer by 1 minute.
 #: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
-#, fuzzy
 msgid "Rewind"
-msgstr "Kelaa taaksepäin"
+msgstr "Siirry taaksepäin"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
-msgstr ""
+msgstr "SEKUNTIA"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
@@ -192,13 +192,12 @@ msgstr "Pidennä nykyistä pomodoroa tai taukoa"
 #: src/application.vala:249 src/core/event.vala:317
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
-#, fuzzy
 msgid "Reset"
 msgstr "Nollaa"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr ""
+msgstr "Näytä ajastimen tila"
 
 #: src/application.vala:257
 msgid "Show preferences"
@@ -214,79 +213,74 @@ msgstr "Näytä versiotiedot ja poistu"
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr ""
+msgstr "Ajastimen valitsimet:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
-msgstr ""
+msgstr "Näytä ajastimen hallintaan liittyvät valitsimet"
 
 #: src/application.vala:326
 #, c-format
 msgid "Bugs may be reported at: %s"
-msgstr ""
+msgstr "Virheistä voi ilmoittaa osoitteessa: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
-#, fuzzy
 msgid "Bring to Focus"
 msgstr "Tuo etualalle"
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/application.vala:924 src/core/notification-manager.vala:134
 #: src/plugins/sni/indicator-provider.vala:25
-#, fuzzy, c-format
+#, c-format
 msgid "%s remaining"
 msgstr "%s jäljellä"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
+"Virheellinen käyttö. Anna kerrallaan vain yksi valitsin ajastimen ohjaamiseen."
 
 #: src/core/action-manager.vala:113
-#, fuzzy, c-format
+#, c-format
 msgid "Custom action \"%s\" has failed"
-msgstr "Oma toiminto \"%s\" epäonnistui"
+msgstr "Oma toiminto ”%s” epäonnistui"
 
 #: src/core/command.vala:379
-#, fuzzy
 msgid "Reached timeout"
 msgstr "Aikakatkaisu saavutettu"
 
 #: src/core/command.vala:408
-#, fuzzy
 msgid "Failed to execute command"
 msgstr "Komennon suorittaminen epäonnistui"
 
 #: src/core/command.vala:491 src/core/command.vala:506
-#, fuzzy
 msgid "Command is empty"
 msgstr "Komento on tyhjä"
 
 #: src/core/command.vala:510
-#, fuzzy
 msgid "Unclosed quotation mark"
 msgstr "Sulkematon lainausmerkki"
 
 #: src/core/command.vala:515
-#, fuzzy
 msgid "Invalid command"
 msgstr "Virheellinen komento"
 
 #: src/core/command.vala:540 src/core/expression.vala:859
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown variable \"%s\""
-msgstr "Tuntematon muuttuja \"%s\""
+msgstr "Tuntematon muuttuja ”%s”"
 
 #: src/core/command.vala:546 src/core/expression.vala:236
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown format \"%s\""
-msgstr "Tuntematon muoto \"%s\""
+msgstr "Tuntematon muoto ”%s”"
 
 #: src/core/command.vala:619
-#, fuzzy, c-format
+#, c-format
 msgid "Program \"%s\" not found"
-msgstr "Ohjelmaa \"%s\" ei löydy"
+msgstr "Ohjelmaa ”%s” ei löydy"
 
 #: src/core/event.vala:180
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
@@ -294,145 +288,123 @@ msgid "Actions"
 msgstr "Toiminnot"
 
 #: src/core/event.vala:183
-#, fuzzy
 msgid "Countdown"
-msgstr "Laskuri"
+msgstr "Lähtölaskenta"
 
 #: src/core/event.vala:186
 #: src/ui/preferences/timer/preferences-panel-timer.ui:17
-#, fuzzy
 msgid "Session"
 msgstr "Istunto"
 
 #: src/core/event.vala:189
-#, fuzzy
 msgid "Other"
 msgstr "Muu"
 
 #: src/core/event.vala:269
-#, fuzzy
 msgid "Started the timer"
 msgstr "Ajastin käynnistetty"
 
 #: src/core/event.vala:277
-#, fuzzy
 msgid "Stopped the timer manually"
-msgstr "Ajastin pysäytetty manuaalisesti"
+msgstr "Ajastin lopetettu manuaalisesti"
 
 #: src/core/event.vala:285
-#, fuzzy
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
 msgstr ""
-"Laskenta on keskeytetty manuaalisesti. Ei aktivoidu näytön lukituksen tai "
-"valmiustilan yhteydessä."
+"Lähtölaskenta on keskeytetty manuaalisesti. Ei aktivoidu näytön lukituksen "
+"tai järjestelmän valmiustilaan siirtymisen yhteydessä."
 
 #: src/core/event.vala:293
-#, fuzzy
 msgid "The countdown has been manually resumed"
-msgstr "Laskentaa on jatkettu manuaalisesti"
+msgstr "Lähtölaskentaa on jatkettu manuaalisesti"
 
 #: src/core/event.vala:301
-#, fuzzy
 msgid "Jumped to the next time-block before the countdown has finished"
-msgstr "Hypätty seuraavaan aikajaksoon ennen laskennan päättymistä"
+msgstr "Siirrytty seuraavaan aikajaksoon ennen lähtölaskennan päättymistä"
 
 #: src/core/event.vala:310
-#, fuzzy
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr "Kelaustoimintoa on käytetty. Se lisää tauon menneisyyteen."
+msgstr ""
+"Taaksepäin siirtymisen toimintoa on käytetty. Se lisää tauon "
+"takautuvasti."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:319
-#, fuzzy
 msgid "Manually cleared the session"
-msgstr "Istunto tyhjennetty manuaalisesti"
+msgstr "Istunto nollattu manuaalisesti"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
 #: src/core/event.vala:327
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
-#, fuzzy
 msgid "Finished"
-msgstr "Valmis"
+msgstr "Päättynyt"
 
 #: src/core/event.vala:328
-#, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr ""
-"Laskenta on päättynyt. Jos vahvistusta odotetaan, aikajakson kestoa voidaan "
-"vielä muuttaa."
+"Lähtölaskenta on päättynyt. Jos odotetaan vahvistusta, aikajakson kestoa voi"
+" vielä muuttaa."
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:336
-#, fuzzy
 msgid "Changed"
 msgstr "Muuttunut"
 
 #: src/core/event.vala:337
-#, fuzzy
 msgid "Triggered on any change related to the countdown"
-msgstr "Aktivoituu mistä tahansa laskentaan liittyvästä muutoksesta"
+msgstr "Aktivoituu kaikista lähtölaskentaan liittyvistä muutoksista"
 
 #. Session
 #: src/core/event.vala:345
-#, fuzzy
 msgid "Confirm Advancement"
 msgstr "Vahvista siirtyminen"
 
 #: src/core/event.vala:346
-#, fuzzy
 msgid "Manual confirmation is required to start the next time-block"
-msgstr "Seuraavan jakson aloittaminen vaatii manuaalisen vahvistuksen"
+msgstr "Seuraavan aikajakson aloittaminen vaatii manuaalisen vahvistuksen"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:354
-#, fuzzy
 msgid "Advanced"
 msgstr "Siirrytty eteenpäin"
 
 #: src/core/event.vala:355
-#, fuzzy
 msgid "Transitioned or skipped to the next time-block"
-msgstr "Siirrytty tai hypätty seuraavaan aikajaksoon"
+msgstr "Siirrytty seuraavaan aikajaksoon normaalisti tai ohittamalla"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:363
-#, fuzzy
 msgid "State Changed"
 msgstr "Tila muuttunut"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:365
-#, fuzzy
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr "Siirrytty seuraavaan jaksoon tai kun tauko nimetään uudelleen"
+msgstr "Siirrytty seuraavaan aikajaksoon tai taukotyyppi on vaihtunut"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:373
-#, fuzzy
 msgid "Rescheduled"
-msgstr "Uudelleenajoitettu"
+msgstr "Aikataulu muuttunut"
 
 #: src/core/event.vala:374
-#, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
-msgstr "Aktivoituu, kun ajoitetut aikajaksot ovat muuttuneet"
+msgstr "Aktivoituu, kun aikataulutetut aikajaksot ovat muuttuneet"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
 #: src/core/event.vala:382
-#, fuzzy
 msgid "Expired"
 msgstr "Vanhentunut"
 
 #: src/core/event.vala:383
-#, fuzzy
 msgid "Triggered when the session was reset after inactivity"
-msgstr "Aktivoituu, kun istunto nollataan pian käyttämättömyyden vuoksi"
+msgstr "Aktivoituu, kun istunto on nollattu käyttämättömyyden vuoksi"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -471,7 +443,6 @@ msgstr "Pomodoro on päättymässä"
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
-#, fuzzy
 msgid "Take a Break"
 msgstr "Pidä tauko"
 
@@ -480,7 +451,6 @@ msgid "Break is about to end"
 msgstr "Tauko on päättymässä"
 
 #: src/core/notification-manager.vala:402
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 minuutti"
 
@@ -490,33 +460,27 @@ msgstr "Valmistaudu…"
 
 #: src/core/notification-manager.vala:429
 #: src/core/notification-manager.vala:468
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "Pomodoro on ohi!"
 
 #: src/core/notification-manager.vala:435
 #: src/core/notification-manager.vala:474
-#, fuzzy
 msgid "Break is over!"
 msgstr "Tauko on ohi!"
 
 #: src/core/notification-manager.vala:484
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Vahvista pomodoron aloitus…"
 
 #: src/core/notification-manager.vala:489
-#, fuzzy
 msgid "Confirm the start of a break…"
 msgstr "Vahvista tauon aloitus…"
 
 #: src/core/notification-manager.vala:494
-#, fuzzy
 msgid "Confirm the start of a short break…"
 msgstr "Vahvista lyhyen tauon aloitus…"
 
 #: src/core/notification-manager.vala:499
-#, fuzzy
 msgid "Confirm the start of a long break…"
 msgstr "Vahvista pitkän tauon aloitus…"
 
@@ -526,25 +490,21 @@ msgid "Skip Break"
 msgstr "Ohita tauko"
 
 #: src/core/sound-player.vala:101
-#, fuzzy
 msgid "Failed to initialize playback"
 msgstr "Äänentoiston alustaminen epäonnistui"
 
 #: src/core/sounds.vala:112
-#, fuzzy
 msgid "File not found"
 msgstr "Tiedostoa ei löydy"
 
 #: src/core/sounds.vala:116
-#, fuzzy
 msgid "File type not supported"
 msgstr "Tiedostotyyppi ei ole tuettu"
 
 #: src/core/state.vala:75
 #: src/ui/preferences/automation/action/condition-widget.ui:58
-#, fuzzy
 msgid "Stopped"
-msgstr "Pysäytetty"
+msgstr "Lopetettu"
 
 #: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
 #: src/ui/preferences/automation/action/condition-widget.ui:57
@@ -561,44 +521,42 @@ msgstr "Pitkä tauko"
 
 #. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
-#, fuzzy, c-format
+#, c-format
 msgid "%uh"
 msgstr "%u t"
 
 #. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
-#, fuzzy, c-format
+#, c-format
 msgid "%um"
 msgstr "%u min"
 
 #: src/core/utils.vala:72
-#, fuzzy, c-format
+#, c-format
 msgid "%u hour"
 msgid_plural "%u hours"
 msgstr[0] "%u tunti"
 msgstr[1] "%u tuntia"
 
 #: src/core/utils.vala:81
-#, fuzzy, c-format
+#, c-format
 msgid "%u minute"
 msgid_plural "%u minutes"
 msgstr[0] "%u minuutti"
 msgstr[1] "%u minuuttia"
 
 #: src/core/utils.vala:90
-#, fuzzy, c-format
+#, c-format
 msgid "%u second"
 msgid_plural "%u seconds"
 msgstr[0] "%u sekunti"
 msgstr[1] "%u sekuntia"
 
 #: src/core/variables.vala:116
-#, fuzzy
 msgid "The exact time of the current event."
 msgstr "Nykyisen tapahtuman tarkka aika."
 
 #: src/core/variables.vala:121
-#, fuzzy
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
@@ -607,7 +565,6 @@ msgstr ""
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 
 #: src/core/variables.vala:126
-#, fuzzy
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
@@ -616,83 +573,68 @@ msgstr ""
 "progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 
 #: src/core/variables.vala:131
-#, fuzzy
 msgid "A flag indicating whether the countdown has begun."
-msgstr "Lippu, joka kertoo onko laskenta alkanut."
+msgstr "Ilmaisee, onko lähtölaskenta alkanut."
 
 #: src/core/variables.vala:136
-#, fuzzy
 msgid "A flag indicating whether the countdown is paused."
-msgstr "Lippu, joka kertoo onko laskenta keskeytetty."
+msgstr "Ilmaisee, onko lähtölaskenta keskeytetty."
 
 #: src/core/variables.vala:141
-#, fuzzy
 msgid "A flag indicating whether the countdown has finished."
-msgstr "Lippu, joka kertoo onko laskenta päättynyt."
+msgstr "Ilmaisee, onko lähtölaskenta päättynyt."
 
 #: src/core/variables.vala:146
-#, fuzzy
 msgid "A flag indicating whether the timer is actively counting down."
-msgstr "Lippu, joka kertoo laskeeko ajastin parhaillaan aikaa."
+msgstr "Ilmaisee, laskeeko ajastin parhaillaan aikaa."
 
 #: src/core/variables.vala:151
-#, fuzzy
 msgid "Duration of the current countdown."
-msgstr "Nykyisen laskennan kesto."
+msgstr "Nykyisen lähtölaskennan kesto."
 
 #. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
-#, fuzzy
 msgid "Discrepancy between elapsed time and the time passed."
-msgstr "Ero kuluneen ja todellisen ajan välillä."
+msgstr "Ajastimen näyttämän ja todellisuudessa kuluneen ajan välinen ero."
 
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
-#, fuzzy
 msgid "The amount of time spent on the countdown."
-msgstr "Laskentaan käytetty aika."
+msgstr "Lähtölaskentaan käytetty aika."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
-#, fuzzy
 msgid "The amount of time left before the countdown ends."
-msgstr "Jäljellä oleva aika ennen laskennan päättymistä."
+msgstr "Jäljellä oleva aika ennen lähtölaskennan päättymistä."
 
 #: src/core/variables.vala:174
-#, fuzzy
 msgid "Time when the countdown has started."
-msgstr "Aika, jolloin laskenta alkoi."
+msgstr "Aika, jolloin lähtölaskenta alkoi."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
 #: src/plugins/gnome/preferences-window-extension.vala:172
-#, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell -laajennus"
 
 #: src/plugins/gnome/install-extension-dialog.ui:57
-#, fuzzy
 msgid "Get the best experience!"
-msgstr "Hanki paras käyttökokemus!"
+msgstr "Kaikki hyöty irti sovelluksesta!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:68
-#, fuzzy
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr ""
-"Ota <b>GNOME Shell -laajennus</b> käyttöön saumatonta työpöytäintegraatiota "
-"varten"
+"Ota <b>GNOME Shell -laajennus</b> käyttöön, niin sovellus sulautuu "
+"työpöytään paremmin"
 
 #: src/plugins/gnome/install-extension-dialog.ui:95
-#, fuzzy
 msgid "Always within reach"
-msgstr "Aina ulottuvillasi"
+msgstr "Aina ulottuvilla"
 
 #: src/plugins/gnome/install-extension-dialog.ui:106
-#, fuzzy
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr "Hallitse ajastinta suoraan yläpalkista avaamatta sovellusta"
 
 #: src/plugins/gnome/install-extension-dialog.ui:132
-#, fuzzy
 msgid "Fewer distractions"
 msgstr "Vähemmän häiriötekijöitä"
 
@@ -702,95 +644,86 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"Anna <b>Focus Timer</b> -sovelluksen hiljentää järjestelmän ilmoitukset "
+"ajastimen ollessa käytössä"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
-#, fuzzy
 msgid "Refined break reminders"
-msgstr "Tyylikkäät taukumuistutukset"
+msgstr "Tyylikkäät taukomuistutukset"
 
 #: src/plugins/gnome/install-extension-dialog.ui:182
-#, fuzzy
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
 msgstr ""
-"Tyylikäs koko näytön peitto, joka tekee taukojen pitämisestä miellyttävämpää"
+"Huoliteltu koko näytön peittokuva, joka tekee taukojen pitämisestä "
+"miellyttävämpää"
 
 #. translators: "It" refers to installing GNOME Shell extension
 #: src/plugins/gnome/install-extension-dialog.ui:196
-#, fuzzy
 msgid "Ready to try it?"
-msgstr "Oletko valmis kokeilemaan?"
+msgstr "Haluatko kokeilla?"
 
 #: src/plugins/gnome/install-extension-dialog.ui:220
 #: src/plugins/gnome/install-extension-dialog.ui:253
-#, fuzzy
 msgid "_Install Extension"
 msgstr "_Asenna laajennus"
 
 #: src/plugins/gnome/install-extension-dialog.ui:230
 #: src/plugins/gnome/install-extension-dialog.ui:246
-#, fuzzy
 msgid "_Not Now"
 msgstr "_Ei nyt"
 
 #: src/plugins/gnome/install-extension-dialog.ui:318
 #: src/plugins/gnome/preferences-window-extension.vala:404
-#, fuzzy
 msgid "Something went wrong"
 msgstr "Jokin meni vikaan"
 
 #: src/plugins/gnome/install-extension-dialog.ui:365
-#, fuzzy
 msgid "Copy to clipboard"
 msgstr "Kopioi leikepöydälle"
 
 #: src/plugins/gnome/install-extension-dialog.ui:384
 #: src/plugins/gnome/install-extension-dialog.ui:417
-#, fuzzy
 msgid "_Try Again"
 msgstr "_Yritä uudelleen"
 
 #: src/plugins/gnome/install-extension-dialog.ui:394
 #: src/plugins/gnome/install-extension-dialog.ui:410
-#, fuzzy
 msgid "_Abort"
 msgstr "_Keskeytä"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
 #: src/plugins/gnome/preferences-window-extension.vala:392
-#, fuzzy
 msgid "Time-out reached"
-msgstr "Aikakatkaisu saavutettu"
+msgstr "Aikaraja ylitetty"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
 #: src/plugins/gnome/preferences-window-extension.vala:396
-#, fuzzy
 msgid "Installing extensions is not allowed"
 msgstr "Laajennusten asennus ei ole sallittua"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
 #: src/plugins/gnome/preferences-window-extension.vala:400
-#, fuzzy
 msgid "Failed to download the extension"
 msgstr "Laajennuksen lataaminen epäonnistui"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ilmaisinalueen kuvake"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "Kuvake"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "Teksti"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "Näytä muodossa"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -798,19 +731,18 @@ msgstr ""
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
-#, fuzzy
 msgid "Screen Overlay"
-msgstr "Näytön peitto"
+msgstr "Näytön peittokuva"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "Sumennustehoste"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Sulkemisele"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -819,49 +751,49 @@ msgstr "Työpöytä"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "Asenna"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "Päivitä"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Kirjaudu ulos päivityksen viimeistelemiseksi"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
-msgstr ""
+msgstr "Ei ajan tasalla"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Älä häiritse"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Piilota ei-kriittiset ilmoitukset ajastimen käytön aikana"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "Näytön peittokuva on näkyvissä"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Kokeile GNOME-laajennusta"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "Tiedot"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "GNOME-laajennus ei ole käytössä"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -870,29 +802,30 @@ msgstr "Ota käyttöön"
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "Avaa asetukset"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"Jotta taukomuistutukset toimivat luotettavasti, salli tämän sovelluksen "
+"ilmoitukset Älä häiritse -tilassa ja poista sen ilmoitushistoria käytöstä"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "Median toisto"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Keskeytä media automaattisesti"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Keskeyttää toiston tauoilla ja jatkaa seuraavan pomodoron alkaessa"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
-#, fuzzy
 msgid "Unused"
 msgstr "Käyttämätön"
 
@@ -900,7 +833,6 @@ msgstr "Käyttämätön"
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
 #: src/ui/main/timer/timer-view.vala:131
-#, fuzzy
 msgid "Finished!"
 msgstr "Valmis!"
 
@@ -908,7 +840,7 @@ msgstr "Valmis!"
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u / %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -922,29 +854,25 @@ msgstr "Lopeta"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Näytä ilmaisinalueen kuvake"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "Sovellus jatkaa toimintaansa taustalla, kun ikkuna suljetaan"
 
 #: src/ui/log/log-window.ui:6
-#, fuzzy
 msgid "Log"
 msgstr "Loki"
 
 #: src/ui/log/log-window.ui:38
-#, fuzzy
 msgid "Empty Log"
 msgstr "Tyhjä loki"
 
 #: src/ui/log/log-window.ui:39
-#, fuzzy
 msgid "Entries will show up here once you start the timer"
 msgstr "Merkinnät näkyvät tässä, kun käynnistät ajastimen"
 
 #: src/ui/log/log-window.ui:166
-#, fuzzy
 msgid "Context"
 msgstr "Konteksti"
 
@@ -955,22 +883,18 @@ msgid "Command"
 msgstr "Komento"
 
 #: src/ui/log/log-window.ui:215
-#, fuzzy
 msgid "Output"
 msgstr "Tuloste"
 
 #: src/ui/log/log-window.ui:239
-#, fuzzy
 msgid "Error"
 msgstr "Virhe"
 
 #: src/ui/log/log-window.ui:268
-#, fuzzy
 msgid "Exit Code:"
 msgstr "Paluukoodi:"
 
 #: src/ui/log/log-window.ui:279
-#, fuzzy
 msgid "Execution Time:"
 msgstr "Suoritusaika:"
 
@@ -980,7 +904,6 @@ msgid "translator-credits"
 msgstr "Tuomas Jaakola <tuomas.jaakola@iki.fi>"
 
 #: src/ui/main/dialogs/about-dialog.vala:36
-#, fuzzy
 msgid "Donate"
 msgstr "Lahjoita"
 
@@ -990,7 +913,6 @@ msgstr "Lahjoita"
 #: src/ui/main/stats/stats-month-page.vala:48
 #: src/ui/main/stats/stats-week-page.ui:46
 #: src/ui/main/stats/stats-week-page.vala:46
-#, fuzzy
 msgid "Breaks"
 msgstr "Tauot"
 
@@ -999,16 +921,14 @@ msgstr "Tauot"
 #: src/ui/main/stats/stats-month-page.vala:53
 #: src/ui/main/stats/stats-week-page.ui:53
 #: src/ui/main/stats/stats-week-page.vala:51
-#, fuzzy
 msgid "Interruptions"
 msgstr "Keskeytykset"
 
 #: src/ui/main/stats/stats-day-page.ui:119
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
-#, fuzzy
 msgid "Break Ratio"
-msgstr "Taukojen suhde"
+msgstr "Taukojen osuus"
 
 #: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
 #: src/ui/main/stats/widgets/stats-date-popover.ui:22
@@ -1026,31 +946,29 @@ msgid "Month"
 msgstr "Kuukausi"
 
 #: src/ui/main/stats/stats-view.ui:39
-#, fuzzy
 msgid "Nothing to see here yet"
 msgstr "Täällä ei ole vielä mitään"
 
 #: src/ui/main/stats/stats-view.ui:40
-#, fuzzy
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "Suorita muutama pomodoro täyttääksesi tämän!"
+msgstr "Suorita muutama pomodoro, niin tämä näkymä täyttyy!"
 
 #: src/ui/main/stats/stats-view.vala:831
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "Hypätty %u päivän yli"
 msgstr[1] "Hypätty %u päivän yli"
 
 #: src/ui/main/stats/stats-view.vala:837
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "Hypätty %u viikon yli"
 msgstr[1] "Hypätty %u viikon yli"
 
 #: src/ui/main/stats/stats-view.vala:843
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "Hypätty %u kuukauden yli"
@@ -1069,12 +987,12 @@ msgid "This week"
 msgstr "Tällä viikolla"
 
 #: src/ui/main/stats/stats-view.vala:1087
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u"
 msgstr "Viikko %u"
 
 #: src/ui/main/stats/stats-view.vala:1088
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u of %u"
 msgstr "Viikko %u / %u"
 
@@ -1092,45 +1010,41 @@ msgid "_Long Break"
 msgstr "Pitkä _tauko"
 
 #: src/ui/main/timer/menus.ui:26
-#, fuzzy
 msgid "_Break"
 msgstr "_Tauko"
 
 #: src/ui/main/timer/timer-view.ui:24
-#, fuzzy
 msgid "Open screen overlay"
-msgstr "Avaa näytön peitto"
+msgstr "Näytä näytön peittokuva"
 
 #: src/ui/main/timer/timer-view.vala:301
-#, fuzzy
 msgid "Session has expired"
 msgstr "Istunto on vanhentunut"
 
 #: src/ui/main/timer/widgets/session-progress-bar.vala:1496
-#, fuzzy, c-format
+#, c-format
 msgid "Long break due in <b>%s</b>"
 msgstr "Pitkä tauko alkaa <b>%s</b> kuluttua"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:25
-#, fuzzy
 msgid "Rewind one minute"
-msgstr "Kelaa minuutti taaksepäin"
+msgstr "Siirry minuutti taaksepäin"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "Ohita tauko"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
-msgstr ""
+msgstr "_Kompakti tila"
 
 #: src/ui/main/window.ui:14
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "Poistu k_ompaktista tilasta"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "_Näytön peittokuva"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
@@ -1138,57 +1052,60 @@ msgstr "_Asetukset"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "_Tietoa - Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
 msgstr "_Lopeta"
 
 #: src/ui/main/window.ui:75
-#, fuzzy
 msgid "Primary Menu"
 msgstr "Päävalikko"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "Jätetäänkö ajastin käyntiin?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Ajastin voi jatkaa toimintaansa taustalla. Ilmoitukset ja pikanäppäimet "
+"toimivat edelleen."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "Suorita taustalla"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "Pienennä ikkuna"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "Taustalla toimiminen ei onnistu"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer ei ole lupaa toimia taustalla. Muuta asetusta "
+"sovelluksen käyttöoikeuksista järjestelmän asetuksissa."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "Peru"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Äänet otettu käyttöön"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Äänet poistettu käytöstä"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1196,34 +1113,32 @@ msgstr "On aika pitää taukoa"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
-#, fuzzy
 msgid "Main Window"
 msgstr "Pääikkuna"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "Tyyli"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "Seuraa järjestelmää"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "Vaalea"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "Tumma"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Avaa kompaktissa tilassa"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
 #: src/ui/preferences/automation/action/condition-widget.vala:119
-#, fuzzy
 msgid "Started"
 msgstr "Käynnistetty"
 
@@ -1234,7 +1149,6 @@ msgid "Paused"
 msgstr "Keskeytetty"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:26
-#, fuzzy
 msgid "Edit Custom Action"
 msgstr "Muokkaa omaa toimintoa"
 
@@ -1243,7 +1157,6 @@ msgid "_Cancel"
 msgstr "_Peru"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:46
-#, fuzzy
 msgid "_Save"
 msgstr "_Tallenna"
 
@@ -1252,135 +1165,110 @@ msgid "Name"
 msgstr "Nimi"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:76
-#, fuzzy
 msgid "Trigger"
 msgstr "Laukaisin"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:80
-#, fuzzy
 msgid "Event"
 msgstr "Tapahtuma"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
-#, fuzzy
 msgid "Execute a command after an event"
 msgstr "Suorita komento tapahtuman jälkeen"
 
 #. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
 #: src/ui/preferences/automation/action/action-edit-window.ui:175
-#, fuzzy
 msgid "Condition"
 msgstr "Ehto"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
-#, fuzzy
 msgid "Ensure execution of a second command once condition is no longer met"
-msgstr "Varmista toisen komennon suoritus, kun ehto ei enää täyty"
+msgstr "Varmista, että toinen komento suoritetaan, kun ehto ei enää täyty"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
-#, fuzzy
 msgid "Events"
 msgstr "Tapahtumat"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:125
-#, fuzzy
 msgid "Add _Event"
-msgstr "Lisää _tapahtuma"
+msgstr "Lisää t_apahtuma"
 
 #. translators: Filter (verb)
 #: src/ui/preferences/automation/action/action-edit-window.ui:140
-#, fuzzy
 msgid "_Filter"
 msgstr "_Suodata"
 
 #. translators: Filter (noun)
 #: src/ui/preferences/automation/action/action-edit-window.ui:160
-#, fuzzy
 msgid "Filter"
 msgstr "Suodatin"
 
 #. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
-#, fuzzy
 msgid "Shell Command"
 msgstr "Shell-komento"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:202
-#, fuzzy
 msgid "Commands"
 msgstr "Komennot"
 
 #. translators: Command run when the condition becomes true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:208
-#, fuzzy
 msgid "Condition Met Command"
 msgstr "Komento, kun ehto täyttyy"
 
 #. translators: Command run when the condition stops being true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:215
-#, fuzzy
 msgid "Condition Not Met Command"
 msgstr "Komento, kun ehto ei täyty"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:226
-#, fuzzy
 msgid "Working Directory"
 msgstr "Työhakemisto"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:241
-#, fuzzy
 msgid "Use Subshell"
 msgstr "Käytä alikuorta"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:242
-#, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "Suorita ohjelma alikuoresta, kuten sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
 #: src/ui/preferences/automation/action/action-edit-window.ui:248
-#, fuzzy
 msgid "Pass Input Data"
 msgstr "Välitä syötetiedot"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
-#, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
-msgstr "Muuttujien välittämisen sijaan voit käsitellä JSON-objektia"
+msgstr "Muuttujien välittämisen sijaan voit käsitellä JSON-oliota"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:254
-#, fuzzy
 msgid "Wait For Completion"
 msgstr "Odota valmistumista"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:255
-#, fuzzy
 msgid "Block execution of other commands until the command completes"
 msgstr "Estä muiden komentojen suoritus, kunnes komento on valmis"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:265
-#, fuzzy
 msgid "_Delete Action"
-msgstr "_Poista toiminto"
+msgstr "P_oista toiminto"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:230
-#, fuzzy
 msgid "No events specified yet."
 msgstr "Tapahtumia ei ole vielä määritetty."
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:248
-#, fuzzy
 msgid "Add Custom Action"
 msgstr "Lisää oma toiminto"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:249
-#, fuzzy
 msgid "_Add"
 msgstr "_Lisää"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:438
-#, fuzzy
 msgid "Select Working Directory"
 msgstr "Valitse työhakemisto"
 
@@ -1390,17 +1278,14 @@ msgid "_Select"
 msgstr "_Valitse"
 
 #: src/ui/preferences/automation/action/action-listboxrow.vala:67
-#, fuzzy
 msgid "Untitled action"
 msgstr "Nimetön toiminto"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:28
-#, fuzzy
 msgid "Add Condition"
 msgstr "Lisää ehto"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:45
-#, fuzzy
 msgid "Add Group"
 msgstr "Lisää ryhmä"
 
@@ -1416,60 +1301,49 @@ msgstr "TAI"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
-#, fuzzy
 msgid "Is"
 msgstr "On"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
-#, fuzzy
 msgid "Is Not"
 msgstr "Ei ole"
 
 #. translators: Comparison operator for numbers.
 #: src/ui/preferences/automation/action/condition-widget.ui:42
-#, fuzzy
 msgid "Equals"
 msgstr "On yhtä suuri kuin"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:43
-#, fuzzy
 msgid "Greater Than"
 msgstr "On suurempi kuin"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:44
-#, fuzzy
 msgid "Less Than"
 msgstr "On pienempi kuin"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:70
-#, fuzzy
 msgid "Yes"
 msgstr "Kyllä"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:71
-#, fuzzy
 msgid "No"
 msgstr "Ei"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:98
-#, fuzzy
 msgid "Minutes"
 msgstr "Minuuttia"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:99
-#, fuzzy
 msgid "Seconds"
 msgstr "Sekuntia"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:100
-#, fuzzy
 msgid "Hours"
 msgstr "Tuntia"
 
 #. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
-#, fuzzy
 msgid "Select Field…"
 msgstr "Valitse kenttä…"
 
@@ -1480,24 +1354,20 @@ msgstr "Tila"
 
 #. translators: Whether the timer is running, followed by Yes/No.
 #: src/ui/preferences/automation/action/condition-widget.vala:123
-#, fuzzy
 msgid "Running"
 msgstr "Käynnissä"
 
 #. translators: Timer duration, followed by a value.
 #: src/ui/preferences/automation/action/condition-widget.vala:127
-#, fuzzy
 msgid "Duration"
 msgstr "Kesto"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:19
 #: src/ui/preferences/automation/action/variable-popover.ui:161
-#, fuzzy
 msgid "Insert Variable"
 msgstr "Lisää muuttuja"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:132
-#, fuzzy
 msgid "Format"
 msgstr "Muoto"
 
@@ -1505,7 +1375,7 @@ msgstr "Muoto"
 #: src/ui/preferences/automation/permissions-dialog.ui:30
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Komentojen suorittamiseen tarvitaan lisäoikeuksia"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:41
 msgid ""
@@ -1513,132 +1383,128 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Omat toiminnot suorittavat shell-komentoja, mikä vaatii pääsyn Flatpak-"
+"hiekkalaatikon ulkopuolelle. Myönnä lupa vain, jos tiedät, mitä komentosi "
+"tekevät, ja luotat Focus Timer -sovellukseen – lupa mahdollistaa "
+"mielivaltaisten komentojen suorittamisen."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:52
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"Lisää <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>-sovelluksessa"
+" <b>Session Bus</b> -osioon:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:90
 msgid "or via terminal:"
-msgstr ""
+msgstr "tai päätteen kautta:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:127
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "Käynnistä Focus Timer uudelleen, jotta muutos tulee voimaan."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "Kopioitu"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
-#, fuzzy
 msgid "_Log"
 msgstr "_Loki"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:15
-#, fuzzy
 msgid "Show execution log"
 msgstr "Näytä suoritusloki"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:28
-#, fuzzy
 msgid "Learn More"
 msgstr "Lue lisää"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
+"Suorita shell-komentoja automaattisesti ajastimen tapahtumien tai ehtojen "
+"perusteella"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "Automaattikäynnistys"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Käynnistä sovellus automaattisesti kirjautumisen yhteydessä"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"Sovellus käynnistyy taustalle. Ilmaisinalueen kuvake ja pikanäppäimet ovat "
+"käytettävissä."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
-#, fuzzy
 msgid "Disabled"
 msgstr "Pois käytöstä"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
-#, fuzzy
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
 msgstr ""
-"Yleisten pikanäppäinten avulla voit hallita sovellusta, vaikka se ei olisi "
-"näytöllä. Ne toimivat niin kauan kuin sovellus on käynnissä taustalla."
+"Yleisillä pikanäppäimillä voi hallita sovellusta, vaikka se ei olisi "
+"näkyvissä. Ne toimivat, kun sovellus on käynnissä taustalla."
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
-#, fuzzy
 msgid "Open app settings for editing global shortcuts"
 msgstr "Avaa sovelluksen asetukset yleisten pikanäppäinten muokkaamiseksi"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
-#, fuzzy
 msgid "_Edit"
 msgstr "_Muokkaa"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
-#, fuzzy
 msgid "Rewind One Minute"
-msgstr "Kelaa yksi minuutti taaksepäin"
+msgstr "Siirry minuutti taaksepäin"
 
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
-#, fuzzy
 msgid "Announcements"
-msgstr "Ilmoitukset"
+msgstr "Ennakkoilmoitukset"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "Ilmoitus ennen päättymistä"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "Ennakkoaika"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "Koko näytön ilmoitus, joka auttaa nousemaan pois tietokoneen ääreltä"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
-#, fuzzy
 msgid "Lock Delay"
 msgstr "Lukitusviive"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
-#, fuzzy
 msgid "Period of inactivity to lock the screen"
-msgstr "Käyttämättömyyden kesto ennen näytön lukitsemista"
+msgstr "Toimettomuusaika, jonka jälkeen näyttö lukitaan"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
-#, fuzzy
 msgid "Reopen Delay"
 msgstr "Uudelleenavausviive"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
-#, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
 msgstr ""
-"Käyttämättömyyden kesto peittokuvan uudelleenavaamiseen sen sulkemisen "
-"jälkeen"
+"Toimettomuusaika, jonka jälkeen suljettu peittokuva näytetään uudelleen"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
-#, fuzzy
 msgid "Never"
 msgstr "Ei koskaan"
 
@@ -1647,47 +1513,39 @@ msgid "Notifications"
 msgstr "Ilmoitukset"
 
 #: src/ui/preferences/preferences-window.vala:44
-#, fuzzy
 msgid "Sounds"
 msgstr "Äänet"
 
 #: src/ui/preferences/preferences-window.vala:51
-#, fuzzy
 msgid "Appearance"
 msgstr "Ulkoasu"
 
 #: src/ui/preferences/preferences-window.vala:58
-#, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Pikanäppäimet"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "Integraatiot"
 
 #: src/ui/preferences/preferences-window.vala:78
-#, fuzzy
 msgid "Automation"
 msgstr "Automaatio"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
-#, fuzzy
 msgid "Alert Sounds"
 msgstr "Hälytysäänet"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
-#, fuzzy
 msgid "Pomodoro Finished Sound"
 msgstr "Pomodoron päättymisääni"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
-#, fuzzy
 msgid "Break Finished Sound"
 msgstr "Tauon päättymisääni"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
-#, fuzzy
 msgid "Background Sound"
 msgstr "Taustaääni"
 
@@ -1705,15 +1563,14 @@ msgstr "Kellon tikitys"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "Metronomi"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "Ruskea kohina"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
-#, fuzzy
 msgid "None"
 msgstr "Ei mitään"
 
@@ -1726,643 +1583,61 @@ msgid "Select Custom Sound"
 msgstr "Valitse oma ääni"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
-#, fuzzy
 msgid "Pomodoro Duration"
 msgstr "Pomodoron kesto"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
-#, fuzzy
 msgid "Short Break Duration"
 msgstr "Lyhyen tauon kesto"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:44
-#, fuzzy
 msgid "Long Break Duration"
 msgstr "Pitkän tauon kesto"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:56
-#, fuzzy
 msgid "Number of Cycles"
 msgstr "Syklien määrä"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:95
-#, fuzzy
 msgid "Behavior"
 msgstr "Toiminta"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Keskeytä näytön lukituksen ajaksi"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
-#, fuzzy
 msgid "Confirm Starting a Break"
 msgstr "Vahvista tauon aloitus"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
-#, fuzzy
 msgid "Confirm Starting a Pomodoro"
 msgstr "Vahvista pomodoron aloitus"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
-#, fuzzy, c-format
+#, c-format
 msgid "A single session will take <b>%s</b>"
 msgstr "Yksi istunto kestää <b>%s</b>"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:123
-#, fuzzy, c-format
+#, c-format
 msgid "<b>%u%%</b> of the time will be allocated for breaks"
 msgstr "<b>%u%%</b> ajasta käytetään taukoihin"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
-#, fuzzy
 msgid "Apply changes to ongoing Pomodoro?"
 msgstr "Otetaanko muutokset käyttöön meneillään olevaan pomodoroon?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
-#, fuzzy
 msgid "Apply changes to ongoing break?"
 msgstr "Otetaanko muutokset käyttöön meneillään olevaan taukoon?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
-#, fuzzy
 msgid "Apply"
 msgstr "Käytä"
 
 #: src/ui/preferences/widgets/preferences-sidebar.vala:73
-#, fuzzy
 msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "Sivupalkki"
-
-#, fuzzy
-#~ msgid "Key features:"
-#~ msgstr "Keskeiset ominaisuudet:"
-
-#, fuzzy
-#~ msgid "Customizable work session and break lengths"
-#~ msgstr "Muokattavat työjaksojen ja taukojen pituudet"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for starting or stopping the timer"
-#~ msgstr "Anna uusi pikanäppäin ajastimen käynnistämiseen tai pysäyttämiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut to start/pause/resume the timer"
-#~ msgstr ""
-#~ "Anna uusi pikanäppäin ajastimen käynnistämiseen, keskeyttämiseen tai "
-#~ "jatkamiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for starting the timer"
-#~ msgstr "Anna uusi pikanäppäin ajastimen käynnistämiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for stopping the timer"
-#~ msgstr "Anna uusi pikanäppäin ajastimen pysäyttämiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for pausing the timer"
-#~ msgstr "Anna uusi pikanäppäin ajastimen keskeyttämiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for resuming the timer"
-#~ msgstr "Anna uusi pikanäppäin ajastimen jatkamiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for skipping"
-#~ msgstr "Anna uusi pikanäppäin ohittamiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for rewinding"
-#~ msgstr "Anna uusi pikanäppäin kelaamiseen"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for bringing window to focus"
-#~ msgstr "Anna uusi pikanäppäin ikkunan tuomiseen etualalle"
-
-#, fuzzy
-#~ msgid "Keep timer running?"
-#~ msgstr "Pidetäänkö ajastin käynnissä?"
-
-#, fuzzy
-#~ msgid ""
-#~ "You can keep it running in the background — notifications and keyboard "
-#~ "shortcuts will still work."
-#~ msgstr ""
-#~ "Voit pitää sen käynnissä taustalla — ilmoitukset ja pikanäppäimet "
-#~ "toimivat edelleen."
-
-#, fuzzy
-#~ msgid "Run in background"
-#~ msgstr "Suorita taustalla"
-
-#~ msgid "_About"
-#~ msgstr "T_ietoa"
-
-#, fuzzy
-#~ msgid "A full-screen notification intended to enforce taking a break"
-#~ msgstr ""
-#~ "Koko näytön ilmoitus, joka on tarkoitettu pakottamaan tauon pitämiseen"
-
-#, fuzzy
-#~ msgid "Sounds Are Disabled"
-#~ msgstr "Äänet on poistettu käytöstä"
-
-#, fuzzy
-#~ msgid ""
-#~ "A productivity timer that helps you work more effectively by breaking "
-#~ "your time into focused work sessions followed by short breaks. Work for "
-#~ "25 minutes, then take a 5-minute break to maintain concentration and "
-#~ "prevent burnout."
-#~ msgstr ""
-#~ "Tuottavuusajastin, joka auttaa sinua työskentelemään tehokkaammin "
-#~ "jakamalla aikasi keskittyneisiin työjaksoihin ja lyhyisiin taukoihin. "
-#~ "Työskentele 25 minuuttia ja pidä sitten 5 minuutin tauko ylläpitääksesi "
-#~ "keskittymistä ja ehkäistäksesi uupumusta."
-
-#, fuzzy
-#~ msgid "Prefer Dark Theme"
-#~ msgstr "Suosi tummaa teemaa"
-
-#, fuzzy
-#~ msgid "Time Running Out"
-#~ msgstr "Aika loppumassa"
-
-#, fuzzy
-#~ msgid "Notify when Pomodoro or break is about to end."
-#~ msgstr "Ilmoita, kun pomodoro tai tauko on päättymässä."
-
-#, fuzzy
-#~ msgid "Pause By Locking The Screen"
-#~ msgstr "Keskeytä lukitsemalla näyttö"
-
-#, fuzzy
-#~ msgid "GNOME Shell extension available"
-#~ msgstr "GNOME Shell -laajennus saatavilla"
-
-#, fuzzy
-#~ msgid "_Compact View"
-#~ msgstr "_Pieni näkymä"
-
-#, fuzzy
-#~ msgid "Prefer Compact View"
-#~ msgstr "Suosi pientä näkymää"
-
-#, fuzzy
-#~ msgid ""
-#~ "Run shell commands automatically on timer events or conditions. <a "
-#~ "href=\"\">Learn more.</a>"
-#~ msgstr ""
-#~ "Suorita shell-komentoja automaattisesti ajastimen tapahtumien tai ehtojen "
-#~ "perusteella. <a href=\"\">Lue lisää.</a>"
-
-#~ msgid "Kamil Prusko"
-#~ msgstr "Kamil Prusko"
-
-#, fuzzy
-#~ msgid "Set Shortcut"
-#~ msgstr "Aseta pikanäppäin"
-
-#, fuzzy
-#~ msgid "_Set"
-#~ msgstr "_Aseta"
-
-#, fuzzy
-#~ msgid ""
-#~ "Press <b>Esc</b> to cancel or <b>Backspace</b> to disable the keyboard "
-#~ "shortcut"
-#~ msgstr ""
-#~ "Paina <b>Esc</b> peruaksesi tai <b>Askelpalautin</b> poistaaksesi "
-#~ "pikanäppäimen käytöstä"
-
-#, fuzzy
-#~ msgid "Time management utility"
-#~ msgstr "Ajanhallintatyökalu"
-
-#, fuzzy
-#~ msgid "Maintain focus by taking frequent breaks"
-#~ msgstr "Säilytä keskittymiskyky säännöllisillä tauoilla"
-
-#, fuzzy
-#~ msgid "Visual and audio notifications"
-#~ msgstr "Visuaaliset ja äänimerkit"
-
-#, fuzzy
-#~ msgid "Time tracking and statistics"
-#~ msgstr "Ajanseuranta ja tilastot"
-
-#, fuzzy
-#~ msgid "GNOME desktop integration"
-#~ msgstr "GNOME-työpöytäintegraatio"
-
-#, fuzzy
-#~ msgid "Run custom commands after Pomodoro or break"
-#~ msgstr "Suorita omia komentoja pomodoron tai tauon jälkeen"
-
-#, fuzzy
-#~ msgid "Compact timer"
-#~ msgstr "Pienikokoinen ajastin"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.1"
-#~ msgstr "Yhteenveto muutoksista gnome-pomodoro 0.28.1 -versiossa"
-
-#, fuzzy
-#~ msgid "Added Tamil translation (thanks @omeritzics)"
-#~ msgstr "Lisätty tamilinkielinen käännös (kiitos @omeritzics)"
-
-#, fuzzy
-#~ msgid "Added Hebrew translation (thanks @Killersparrow1)"
-#~ msgstr "Lisätty hepreankielinen käännös (kiitos @Killersparrow1)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.0"
-#~ msgstr "Yhteenveto muutoksista gnome-pomodoro 0.28.0 -versiossa"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 49 (thanks @aleasto)"
-#~ msgstr "Tuki GNOME Shell 49 -versiolle (kiitos @aleasto)"
-
-#, fuzzy
-#~ msgid "Updated German translation (thanks @daPhipz)"
-#~ msgstr "Päivitetty saksankielinen käännös (kiitos @daPhipz)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.27.0"
-#~ msgstr "Yhteenveto muutoksista gnome-pomodoro 0.27.0 -versiossa"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 48"
-#~ msgstr "Tuki GNOME Shell 48 -versiolle"
-
-#, fuzzy
-#~ msgid "Split time spent across midnight"
-#~ msgstr "Keskiyön ylittävän ajan jakaminen"
-
-#, fuzzy
-#~ msgid "Added Telugu translation (thanks @SpaciousCoder78)"
-#~ msgstr "Lisätty telugunkielinen käännös (kiitos @SpaciousCoder78)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.26.0"
-#~ msgstr "Yhteenveto muutoksista gnome-pomodoro 0.26.0 -versiossa"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 47"
-#~ msgstr "Tuki GNOME Shell 47 -versiolle"
-
-#, fuzzy
-#~ msgid "Allow to dismiss screen overlay by gesture when a video is playing"
-#~ msgstr "Salli näytön peiton ohittaminen eleellä, kun videota toistetaan"
-
-#, fuzzy
-#~ msgid "Added Georgian translation (thanks @NorwayFun)"
-#~ msgstr "Lisätty georgiankielinen käännös (kiitos @NorwayFun)"
-
-#, fuzzy
-#~ msgid "Adjusted translations in appdata (thanks @yakushabb)"
-#~ msgstr "Muokattu appdata-käännöksiä (kiitos @yakushabb)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.2"
-#~ msgstr "Yhteenveto muutoksista gnome-pomodoro 0.25.2 -versiossa"
-
-#, fuzzy
-#~ msgid "Fix keeping notification after extending Pomodoro"
-#~ msgstr "Korjattu ilmoituksen jääminen näkyviin pomodoron jatkamisen jälkeen"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.1"
-#~ msgstr "Yhteenveto muutoksista gnome-pomodoro 0.25.1 -versiossa"
-
-#, fuzzy
-#~ msgid "Fixes for GNOME Shell 46"
-#~ msgstr "Korjauksia GNOME Shell 46 -versiolle"
-
-#, fuzzy
-#~ msgid "Drop support for GNOME Shell 45"
-#~ msgstr "Poistettu tuki GNOME Shell 45 -versiolle"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.0"
-#~ msgstr "Yhteenveto muutoksista gnome-pomodoro 0.25.0 -versiossa"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 46"
-#~ msgstr "Tuki GNOME Shell 46 -versiolle"
-
-#, fuzzy
-#~ msgid "Adjust build script to meson 0.59.0 (thanks @mattst88)"
-#~ msgstr "Käännösskriptin päivitys meson 0.59.0 -versiolle (kiitos @mattst88)"
-
-#, fuzzy
-#~ msgid ""
-#~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
-#~ msgstr ""
-#~ "Anna <b>Pomodoron</b> hallita järjestelmän ilmoituksia ajastimen ollessa "
-#~ "käynnissä"
-
-#, fuzzy
-#~ msgid "15 seconds"
-#~ msgstr "15 sekuntia"
-
-#, fuzzy
-#~ msgid "30 seconds"
-#~ msgstr "30 sekuntia"
-
-#, fuzzy
-#~ msgid "1 minute"
-#~ msgstr "1 minuutti"
-
-#, fuzzy
-#~ msgid "2 minutes"
-#~ msgstr "2 minuuttia"
-
-#, fuzzy
-#~ msgid "3 minutes"
-#~ msgstr "3 minuuttia"
-
-#, fuzzy
-#~ msgid "5 minutes"
-#~ msgstr "5 minuuttia"
-
-#~ msgid "Timer Ticking"
-#~ msgstr "Ajastimen tikitys"
-
-#, fuzzy
-#~ msgid "Birds"
-#~ msgstr "Linnut"
-
-#~ msgid "@APPLICATION_NAME@"
-#~ msgstr "@APPLICATION_NAME@"
-
-#~ msgid "timer;"
-#~ msgstr "ajastin;timer;pomodoro;"
-
-#~ msgid "Start/Stop"
-#~ msgstr "Käynnistä/Pysäytä"
-
-#~ msgid "Pause/Resume"
-#~ msgstr "Keskeytä/Jatka"
-
-#~ msgid "Skip to a pomodoro or to a break"
-#~ msgstr "Hyppää pomodoroon tai taukoon"
-
-#~ msgid "Reset current session"
-#~ msgstr "Nollaa nykyinen istunto"
-
-#~ msgid "Run as background service"
-#~ msgstr "Suorita taustapalveluna"
-
-#~ msgid "About Pomodoro"
-#~ msgstr "Tietoa Pomodorosta"
-
-#~ msgid "A simple time management utility"
-#~ msgstr "Yksinkertainen ajanhallintatyökalu"
-
-#, fuzzy
-#~ msgid "_Stopped"
-#~ msgstr "Pysäytä"
-
-#, fuzzy
-#~ msgid "Extension for GNOME Shell is available"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Failed to install extension"
-#~ msgstr "Liitännäistä ei voitu ottaa käyttöön"
-
-#, fuzzy, c-format
-#~ msgid "Long break due in %s"
-#~ msgstr "Pitkän tauon kesto"
-
-#~ msgid "A time management utility for GNOME"
-#~ msgstr "Ajanhallintatyökalu GNOMElle"
-
-#~ msgid ""
-#~ "A GNOME utility that helps managing time according to Pomodoro Technique. "
-#~ "It intends to improve productivity and focus by taking short breaks after "
-#~ "every 25 minutes of work."
-#~ msgstr ""
-#~ "GNOME-työkalu, joka käyttää Pomodoro-tekniikkaa ajanhallintaan. Se tähtää "
-#~ "tuottavuuden ja keskittymisen parantamiseen pitämällä pieniä taukoja 25 "
-#~ "minuutin työjaksojen jälkeen."
-
-#~ msgid "Timer window"
-#~ msgstr "Ajastimen ikkuna"
-
-#~ msgid "Indicator for GNOME Shell"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 42 (@milotype and @kappa)"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 41 (@mbooth101)"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support GNOME Shell 40.0, not 4.0"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 4.0"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.38 (@ignapk and @szpak)"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.36"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.34 only"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.32 (@demokritos)"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.28 and 3.30 (@aerostitch)"
-#~ msgstr "GNOME Shellin indikaattori"
-
-#~ msgid "_Timer"
-#~ msgstr "_Ajastin"
-
-#~ msgid "Keyboard shortcut to toggle the timer. Enter new shortcut to change."
-#~ msgstr "Pikanäppäin ajastimen käyttöön. Vaihda painamalla näppäintä."
-
-#~ msgid "Pomodoros before a long break"
-#~ msgstr "Pomodoroja ennen pitkää taukoa"
-
-#~ msgid "Keyboard shortcut"
-#~ msgstr "Pikanäppäin"
-
-#~ msgid "Screen notifications"
-#~ msgstr "Näytön ilmoitukset"
-
-#~ msgid "Wait for activity after a break"
-#~ msgstr "Odota aktiviteettia tauon jälkeen"
-
-#~ msgid "Plugins…"
-#~ msgstr "Liitännäiset…"
-
-#~ msgid "Plugins"
-#~ msgstr "Liitännäiset"
-
-#~ msgid "Back"
-#~ msgstr "Takaisin"
-
-#~ msgid "Complete a few sessions"
-#~ msgstr "Vie loppuun muutama jakso"
-
-#~ msgid "Previous (Alt+Left)"
-#~ msgstr "Edellinen (Alt+Vasen)"
-
-#~ msgid "Next (Alt+Right)"
-#~ msgstr "Seuraava (Alt+Oikea)"
-
-#~ msgid "Complete"
-#~ msgstr "Valmis"
-
-#~ msgid "Add"
-#~ msgstr "Lisää"
-
-#~ msgid "Remove"
-#~ msgstr "Poista"
-
-#~ msgid "Elapsed Time"
-#~ msgstr "Kulunut aika"
-
-#~ msgid "Pause Timer"
-#~ msgstr "Keskeytä ajastin"
-
-#~ msgid "Pause break"
-#~ msgstr "Keskeytä"
-
-#~ msgid "Pause Pomodoro"
-#~ msgstr "Keskeytä"
-
-#~ msgid "Resume break"
-#~ msgstr "Jatka"
-
-#~ msgid "Resume Pomodoro"
-#~ msgstr "Jatka"
-
-#, javascript-format
-#~ msgid "%d minute remaining"
-#~ msgid_plural "%d minutes remaining"
-#~ msgstr[0] "%d minuutti jäljellä"
-#~ msgstr[1] "%d minuuttia jäljellä"
-
-#~ msgid "Report issue"
-#~ msgstr "Ilmoita ongelmasta"
-
-#, javascript-format
-#~ msgid "Failed to run <i>%s</i> service"
-#~ msgstr "Palvelua <i>%s</i> ei voitu suorittaa"
-
-#~ msgid "Woodland Birds"
-#~ msgstr "Metsän linnut"
-
-#~ msgid "End of Break Sound"
-#~ msgstr "Tauon päättymisääni"
-
-#~ msgid "Start of Break Sound"
-#~ msgstr "Tauon aloitusääni"
-
-#~ msgid "Off"
-#~ msgstr "Pois"
-
-#~ msgid "Ticking sound"
-#~ msgstr "Tikitysääni"
-
-#~ msgid "Start of break sound"
-#~ msgstr "Tauon aloitusääni"
-
-#~ msgid "End of break sound"
-#~ msgstr "Tauon päättymisääni"
-
-#~ msgid "Focus on your task."
-#~ msgstr "Keskity tehtävääsi."
-
-#, c-format
-#~ msgid "You have %d minute"
-#~ msgid_plural "You have %d minutes"
-#~ msgstr[0] "Sinulla on %d minuutti"
-#~ msgstr[1] "Sinulla on %d minuuttia"
-
-#, c-format
-#~ msgid "You have %d second"
-#~ msgid_plural "You have %d seconds"
-#~ msgstr[0] "Sinulla on %d sekunti"
-#~ msgstr[1] "Sinulla on %d sekuntia"
-
-#~ msgid "Take a longer break"
-#~ msgstr "Pidä pitkä tauko"
-
-#~ msgid "Lengthen it"
-#~ msgstr "Pidennä sitä"
-
-#~ msgid "Shorten it"
-#~ msgstr "Lyhennä sitä"
-
-#~ msgid "Start pomodoro"
-#~ msgstr "Käynnistä pomodoro"
-
-#, c-format
-#~ msgid ""
-#~ "Using \"%s\" as shortcut will interfere with typing. Try adding another "
-#~ "key, such as Control, Alt or Shift."
-#~ msgstr ""
-#~ "Näppäimen \"%s\" käyttö häiritsee kirjoittamista. Käytä jotain toista "
-#~ "näppäintä, esimerkiksi Control, Alt tai Shift."
-
-#~ msgid "Available"
-#~ msgstr "Saatavilla"
-
-#~ msgid "Busy"
-#~ msgstr "Varattu"
-
-#~ msgid "Idle"
-#~ msgstr "Jouten"
-
-#~ msgid "Invisible"
-#~ msgstr "Näkymätön"
-
-#, c-format
-#~ msgid "%d m"
-#~ msgstr "%d m"
-
-#, c-format
-#~ msgid "%.0f h"
-#~ msgstr "%.0f h"
-
-#, c-format
-#~ msgid "%.1f h"
-#~ msgstr "%.1f h"
-
-#~ msgid "gnome-pomodoro"
-#~ msgstr "gnome-pomodoro"
-
-#~ msgid "_Stats"
-#~ msgstr "_Tilastot"
-
-#~ msgid "It seems to be uninstalled"
-#~ msgstr "Ilmeisesti se on poistettu"
-
-#~ msgid "Extension is out of date"
-#~ msgstr "Liitännäinen on vanhentunut"
-
-#~ msgid "Upgrade"
-#~ msgstr "Päivitä"
-
-#~ msgctxt "1"
-#~ msgid "Pause"
-#~ msgstr "Pause"
