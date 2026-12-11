@@ -1,5 +1,5 @@
 # Chinese (simplified) translation for focus-timer
-# Copyright (c) 2020 focus-timer contributors
+# Copyright (c) 2020 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
@@ -50,10 +50,12 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"一款番茄钟计时器，几乎无需手动操作，并在休息时间到时提醒离开电脑。短时"
+"专注有助于迈出第一步、克服拖延，定时休息则有助于缓解疲劳。"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "功能："
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
@@ -65,7 +67,7 @@ msgstr "系统托盘图标"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "键盘快捷键控制计时器"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
@@ -73,7 +75,7 @@ msgstr "每日、每周和每月统计"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
-msgstr ""
+msgstr "计时器事件触发时运行自定义命令，或通过命令行和 D-Bus 编写脚本控制"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
@@ -391,7 +393,7 @@ msgstr "已过期"
 
 #: src/core/event.vala:383
 msgid "Triggered when the session was reset after inactivity"
-msgstr "长时间无活动、即将重置计时周期时触发"
+msgstr "因长时间无活动而重置计时周期时触发"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -1012,7 +1014,7 @@ msgstr "回退一分钟"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "跳过休息"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
@@ -1044,36 +1046,36 @@ msgstr "主菜单"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "让计时器继续运行吗？"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
-msgstr ""
+msgstr "计时器可在后台继续运行，通知和键盘快捷键仍然有效。"
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "在后台运行"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "最小化窗口"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "无法在后台运行"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
-msgstr ""
+msgstr "专注计时器未获准在后台运行。如需更改，请在系统设置中检查应用权限。"
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
@@ -1410,7 +1412,7 @@ msgstr "登录系统时自动启动本应用"
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
-msgstr "应用将在后台启动，您可以通过顶栏指示器和快捷键进行操作。"
+msgstr "应用将在后台启动，您可以通过托盘图标和快捷键进行操作。"
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1607,558 +1609,3 @@ msgstr "应用"
 msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "侧边栏"
-
-#~ msgid ""
-#~ "A productivity timer that helps you work more effectively by alternating "
-#~ "focused work sessions with short breaks. By default, work for 25 minutes, "
-#~ "then take a 5-minute break to stay focused and prevent burnout."
-#~ msgstr ""
-#~ "通过交替安排专注工作和短暂休息，帮助您提高效率。默认专注 25 分钟后休息 5 "
-#~ "分钟，让您保持专注，避免过度疲劳。"
-
-#~ msgid "Key features:"
-#~ msgstr "主要功能："
-
-#~ msgid "Customizable work session and break lengths"
-#~ msgstr "可自定义专注与休息时长"
-
-#~ msgid "Hotkeys (global shortcuts)"
-#~ msgstr "全局快捷键"
-
-#~ msgid "Extensible via custom shell commands, D-Bus, and CLI"
-#~ msgstr "可通过自定义 Shell 命令、D-Bus 和命令行扩展功能"
-
-#~ msgid "Enter new shortcut for starting or stopping the timer"
-#~ msgstr "输入用于启动或停止计时器的新快捷键"
-
-#~ msgid "Enter new shortcut to start/pause/resume the timer"
-#~ msgstr "输入用于开始、暂停或继续计时的新快捷键"
-
-#~ msgid "Enter new shortcut for starting the timer"
-#~ msgstr "输入用于启动计时器的新快捷键"
-
-#~ msgid "Enter new shortcut for stopping the timer"
-#~ msgstr "输入用于停止计时器的新快捷键"
-
-#~ msgid "Enter new shortcut for pausing the timer"
-#~ msgstr "输入用于暂停计时器的新快捷键"
-
-#~ msgid "Enter new shortcut for resuming the timer"
-#~ msgstr "输入用于继续计时的新快捷键"
-
-#~ msgid "Enter new shortcut for skipping"
-#~ msgstr "输入用于跳过的新快捷键"
-
-#~ msgid "Enter new shortcut for rewinding"
-#~ msgstr "输入用于回退计时的新快捷键"
-
-#~ msgid "Enter new shortcut for bringing window to focus"
-#~ msgstr "输入用于显示主窗口的新快捷键"
-
-#~ msgid "Keep timer running?"
-#~ msgstr "让计时器继续运行吗？"
-
-#~ msgid ""
-#~ "You can keep it running in the background — notifications and keyboard "
-#~ "shortcuts will still work."
-#~ msgstr "可以让应用在后台继续运行，通知和键盘快捷键仍然有效。"
-
-#~ msgid "Run in background"
-#~ msgstr "在后台运行"
-
-#~ msgid "_About"
-#~ msgstr "关于(_A)"
-
-#, fuzzy
-#~ msgid "A full-screen notification intended to enforce taking a break"
-#~ msgstr "旨在强制休息的全屏通知"
-
-#, fuzzy
-#~ msgid "Sounds Are Disabled"
-#~ msgstr "声音已禁用"
-
-#, fuzzy
-#~ msgid ""
-#~ "A productivity timer that helps you work more effectively by breaking "
-#~ "your time into focused work sessions followed by short breaks. Work for "
-#~ "25 minutes, then take a 5-minute break to maintain concentration and "
-#~ "prevent burnout."
-#~ msgstr ""
-#~ "一个生产力计时器，通过将您的时间分为专注工作阶段和随后的短暂休息，帮助您更"
-#~ "有效地工作。工作 25 分钟，然后休息 5 分钟，以保持注意力集中并防止疲劳。"
-
-#, fuzzy
-#~ msgid "Prefer Dark Theme"
-#~ msgstr "偏好暗色主题"
-
-#, fuzzy
-#~ msgid "Time Running Out"
-#~ msgstr "时间即将耗尽"
-
-#, fuzzy
-#~ msgid "Notify when Pomodoro or break is about to end."
-#~ msgstr "番茄钟或休息即将结束时发出通知。"
-
-#, fuzzy
-#~ msgid "Pause By Locking The Screen"
-#~ msgstr "锁定屏幕时暂停"
-
-#, fuzzy
-#~ msgid "GNOME Shell extension available"
-#~ msgstr "GNOME Shell 扩展可用"
-
-#, fuzzy
-#~ msgid "_Compact View"
-#~ msgstr "紧凑视图(_C)"
-
-#, fuzzy
-#~ msgid "Prefer Compact View"
-#~ msgstr "偏好紧凑视图"
-
-#, fuzzy
-#~ msgid ""
-#~ "Run shell commands automatically on timer events or conditions. <a "
-#~ "href=\"\">Learn more.</a>"
-#~ msgstr ""
-#~ "在计时器事件或满足条件时自动运行 Shell 命令。<a href=\"\">了解更多。</a>"
-
-#~ msgid "Kamil Prusko"
-#~ msgstr "Kamil Prusko"
-
-#, fuzzy
-#~ msgid "Set Shortcut"
-#~ msgstr "设置快捷键"
-
-#, fuzzy
-#~ msgid "_Set"
-#~ msgstr "设置(_S)"
-
-#, fuzzy
-#~ msgid ""
-#~ "Press <b>Esc</b> to cancel or <b>Backspace</b> to disable the keyboard "
-#~ "shortcut"
-#~ msgstr "按 <b>Esc</b> 取消，或按 <b>Backspace</b> 禁用快捷键"
-
-#, fuzzy
-#~ msgid "Time management utility"
-#~ msgstr "时间管理工具"
-
-#, fuzzy
-#~ msgid "Maintain focus by taking frequent breaks"
-#~ msgstr "通过经常休息来保持专注"
-
-#, fuzzy
-#~ msgid "Visual and audio notifications"
-#~ msgstr "视觉与音频通知"
-
-#, fuzzy
-#~ msgid "Time tracking and statistics"
-#~ msgstr "时间追踪与统计"
-
-#, fuzzy
-#~ msgid "GNOME desktop integration"
-#~ msgstr "GNOME 桌面集成"
-
-#, fuzzy
-#~ msgid "Run custom commands after Pomodoro or break"
-#~ msgstr "在番茄钟或休息结束后运行自定义命令"
-
-#, fuzzy
-#~ msgid "Compact timer"
-#~ msgstr "紧凑计时器"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.1"
-#~ msgstr "gnome-pomodoro 0.28.1 更新概览"
-
-#, fuzzy
-#~ msgid "Added Tamil translation (thanks @omeritzics)"
-#~ msgstr "添加了泰米尔语翻译（感谢 @omeritzics）"
-
-#, fuzzy
-#~ msgid "Added Hebrew translation (thanks @Killersparrow1)"
-#~ msgstr "添加了希伯来语翻译（感谢 @Killersparrow1）"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.0"
-#~ msgstr "gnome-pomodoro 0.28.0 更新概览"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 49 (thanks @aleasto)"
-#~ msgstr "支持 GNOME Shell 49（感谢 @aleasto）"
-
-#, fuzzy
-#~ msgid "Updated German translation (thanks @daPhipz)"
-#~ msgstr "更新了德语翻译（感谢 @daPhipz）"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.27.0"
-#~ msgstr "gnome-pomodoro 0.27.0 更新概览"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 48"
-#~ msgstr "支持 GNOME Shell 48"
-
-#, fuzzy
-#~ msgid "Split time spent across midnight"
-#~ msgstr "跨午夜时段的时间分割"
-
-#, fuzzy
-#~ msgid "Added Telugu translation (thanks @SpaciousCoder78)"
-#~ msgstr "添加了泰卢固语翻译（感谢 @SpaciousCoder78）"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.26.0"
-#~ msgstr "gnome-pomodoro 0.26.0 更新概览"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 47"
-#~ msgstr "支持 GNOME Shell 47"
-
-#, fuzzy
-#~ msgid "Allow to dismiss screen overlay by gesture when a video is playing"
-#~ msgstr "允许在播放视频时通过手势关闭屏幕覆盖层"
-
-#, fuzzy
-#~ msgid "Added Georgian translation (thanks @NorwayFun)"
-#~ msgstr "添加了格鲁吉亚语翻译（感谢 @NorwayFun）"
-
-#, fuzzy
-#~ msgid "Adjusted translations in appdata (thanks @yakushabb)"
-#~ msgstr "调整了 appdata 中的翻译（感谢 @yakushabb）"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.2"
-#~ msgstr "gnome-pomodoro 0.25.2 更新概览"
-
-#, fuzzy
-#~ msgid "Fix keeping notification after extending Pomodoro"
-#~ msgstr "修复了延长番茄钟后通知残留的问题"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.1"
-#~ msgstr "gnome-pomodoro 0.25.1 更新概览"
-
-#, fuzzy
-#~ msgid "Fixes for GNOME Shell 46"
-#~ msgstr "修复了 GNOME Shell 46 的问题"
-
-#, fuzzy
-#~ msgid "Drop support for GNOME Shell 45"
-#~ msgstr "停止支持 GNOME Shell 45"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.0"
-#~ msgstr "gnome-pomodoro 0.25.0 更新概览"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 46"
-#~ msgstr "支持 GNOME Shell 46"
-
-#, fuzzy
-#~ msgid "Adjust build script to meson 0.59.0 (thanks @mattst88)"
-#~ msgstr "调整构建脚本以支持 meson 0.59.0（感谢 @mattst88）"
-
-#, fuzzy
-#~ msgid ""
-#~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
-#~ msgstr "在计时器运行时，让 <b>番茄计时器</b> 管理系统通知"
-
-#, fuzzy
-#~ msgid "15 seconds"
-#~ msgstr "15 秒"
-
-#, fuzzy
-#~ msgid "30 seconds"
-#~ msgstr "30 秒"
-
-#, fuzzy
-#~ msgid "1 minute"
-#~ msgstr "1 分钟"
-
-#, fuzzy
-#~ msgid "2 minutes"
-#~ msgstr "2 分钟"
-
-#, fuzzy
-#~ msgid "3 minutes"
-#~ msgstr "3 分钟"
-
-#, fuzzy
-#~ msgid "5 minutes"
-#~ msgstr "5 分钟"
-
-#~ msgid "Timer Ticking"
-#~ msgstr "秒表滴答"
-
-#, fuzzy
-#~ msgid "Birds"
-#~ msgstr "鸟鸣"
-
-#~ msgid "@APPLICATION_NAME@"
-#~ msgstr "@APPLICATION_NAME@"
-
-#~ msgid "timer;"
-#~ msgstr "计时器;"
-
-#~ msgid "Start/Stop"
-#~ msgstr "开始/停止"
-
-#~ msgid "Pause/Resume"
-#~ msgstr "暂停/继续"
-
-#~ msgid "Skip to a pomodoro or to a break"
-#~ msgstr "跳到一个番茄钟或休息一下"
-
-#~ msgid "Reset current session"
-#~ msgstr "重置当前会话"
-
-#~ msgid "Run as background service"
-#~ msgstr "作为后台服务运行"
-
-#~ msgid "About Pomodoro"
-#~ msgstr "关于番茄计时器"
-
-#~ msgid "A simple time management utility"
-#~ msgstr "一个简易的时间管理工具"
-
-#, fuzzy
-#~ msgid "_Stopped"
-#~ msgstr "停止"
-
-#, fuzzy
-#~ msgid "Extension for GNOME Shell is available"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Failed to install extension"
-#~ msgstr "未能开启扩展"
-
-#, fuzzy, c-format
-#~ msgid "Long break due in %s"
-#~ msgstr "长休息时长"
-
-#~ msgid "A time management utility for GNOME"
-#~ msgstr "一个GNOME下的时间管理工具"
-
-#~ msgid ""
-#~ "A GNOME utility that helps managing time according to Pomodoro Technique. "
-#~ "It intends to improve productivity and focus by taking short breaks after "
-#~ "every 25 minutes of work."
-#~ msgstr ""
-#~ "一个基于番茄时间管理法的GNOME应用，利用每工作25分钟后一个短暂停的方法，提"
-#~ "高工作效率以及专注度。"
-
-#~ msgid "Timer window"
-#~ msgstr "计时器窗口"
-
-#~ msgid "Indicator for GNOME Shell"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 42 (@milotype and @kappa)"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 41 (@mbooth101)"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support GNOME Shell 40.0, not 4.0"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 4.0"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.38 (@ignapk and @szpak)"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.36"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.34 only"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.32 (@demokritos)"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.28 and 3.30 (@aerostitch)"
-#~ msgstr "GNOME Shell下的程序指示器"
-
-#~ msgid "_Timer"
-#~ msgstr "计时器(_T)"
-
-#~ msgid "Keyboard shortcut to toggle the timer. Enter new shortcut to change."
-#~ msgstr "用于计时器开关的键盘快捷键。输入新的快捷键进行改变。"
-
-#~ msgid "Pomodoros before a long break"
-#~ msgstr "进入长休息前的番茄钟数目"
-
-#~ msgid "Keyboard shortcut"
-#~ msgstr "键盘快捷键"
-
-#~ msgid "Screen notifications"
-#~ msgstr "全屏通知"
-
-#~ msgid "Wait for activity after a break"
-#~ msgstr "休息后等待"
-
-#~ msgid "Plugins…"
-#~ msgstr "插件……"
-
-#~ msgid "Plugins"
-#~ msgstr "插件"
-
-#~ msgid "Back"
-#~ msgstr "返回"
-
-#~ msgid "Complete a few sessions"
-#~ msgstr "请先完成一些番茄钟"
-
-#~ msgid "Previous (Alt+Left)"
-#~ msgstr "前一个（Alt+Left）"
-
-#~ msgid "Next (Alt+Right)"
-#~ msgstr "后一个（Alt+Right）"
-
-#~ msgid "Complete"
-#~ msgstr "完成"
-
-#~ msgid "Add"
-#~ msgstr "添加"
-
-#~ msgid "Remove"
-#~ msgstr "移除"
-
-#~ msgid "Elapsed Time"
-#~ msgstr "流逝时间"
-
-#~ msgid "Pause Timer"
-#~ msgstr "暂停计时"
-
-#~ msgid "Pause break"
-#~ msgstr "暂停"
-
-#~ msgid "Pause Pomodoro"
-#~ msgstr "暂停"
-
-#~ msgid "Resume break"
-#~ msgstr "继续"
-
-#~ msgid "Resume Pomodoro"
-#~ msgstr "继续"
-
-#, javascript-format
-#~ msgid "%d minute remaining"
-#~ msgid_plural "%d minutes remaining"
-#~ msgstr[0] "剩余 %d 分钟"
-
-#~ msgid "Report issue"
-#~ msgstr "报告问题"
-
-#, javascript-format
-#~ msgid "Failed to run <i>%s</i> service"
-#~ msgstr "未能运行 <i>%s</i> 服务"
-
-#~ msgid "Woodland Birds"
-#~ msgstr "林地鸟语"
-
-#~ msgid "End of Break Sound"
-#~ msgstr "结束休息的声音"
-
-#~ msgid "Start of Break Sound"
-#~ msgstr "开始休息的声音"
-
-#~ msgid "Off"
-#~ msgstr "关闭"
-
-#~ msgid "Ticking sound"
-#~ msgstr "滴答声"
-
-#~ msgid "Start of break sound"
-#~ msgstr "开始休息的声音"
-
-#~ msgid "End of break sound"
-#~ msgstr "结束休息的声音"
-
-#~ msgid "Focus on your task."
-#~ msgstr "请专注于您的任务。"
-
-#, c-format
-#~ msgid "You have %d minute"
-#~ msgid_plural "You have %d minutes"
-#~ msgstr[0] "您有%d分钟"
-
-#, c-format
-#~ msgid "You have %d second"
-#~ msgid_plural "You have %d seconds"
-#~ msgstr[0] "您有%d秒"
-
-#~ msgid "Take a longer break"
-#~ msgstr "休息久一点吧"
-
-#~ msgid "Lengthen it"
-#~ msgstr "延长"
-
-#~ msgid "Shorten it"
-#~ msgstr "缩短"
-
-#~ msgid "Start pomodoro"
-#~ msgstr "开始新番茄钟"
-
-#, c-format
-#~ msgid ""
-#~ "Using \"%s\" as shortcut will interfere with typing. Try adding another "
-#~ "key, such as Control, Alt or Shift."
-#~ msgstr ""
-#~ "使用 %s 作为快捷键会影响正常键盘输入。请尝试添加修饰键，如Ctrl，Alt或"
-#~ "Shift 。"
-
-#~ msgid "Available"
-#~ msgstr "空闲"
-
-#~ msgid "Busy"
-#~ msgstr "忙碌"
-
-#~ msgid "Idle"
-#~ msgstr "发呆"
-
-#~ msgid "Invisible"
-#~ msgstr "不可见"
-
-#, c-format
-#~ msgid "%d m"
-#~ msgstr "%d 分钟"
-
-#, c-format
-#~ msgid "%.0f h"
-#~ msgstr "%.0f 小时"
-
-#, c-format
-#~ msgid "%.1f h"
-#~ msgstr "%.1f 小时"
-
-#~ msgid "gnome-pomodoro"
-#~ msgstr "gnome-pomodoro"
-
-#~ msgid "_Stats"
-#~ msgstr "统计(_S)"
-
-#~ msgid "It seems to be uninstalled"
-#~ msgstr "似乎已卸载"
-
-#~ msgid "Extension is out of date"
-#~ msgstr "扩展已过期"
-
-#~ msgid "Upgrade"
-#~ msgstr "升级"
-
-#~ msgctxt "1"
-#~ msgid "Pause"
-#~ msgstr "Pause"
