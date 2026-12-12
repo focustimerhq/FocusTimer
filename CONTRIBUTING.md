@@ -65,6 +65,12 @@ Thank you for your interest in translating Focus Timer!
 
 Focus Timer uses GNU gettext for localization. The [app](https://github.com/focustimerhq/FocusTimer) and the [GNOME Shell extension](https://github.com/focustimerhq/gnome-shell-extension-focus-timer) have separate translations. You can submit translations via GitHub or Weblate.
 
+### Weblate
+
+[Weblate](https://hosted.weblate.org/projects/focus-timer/) is the easier option if you don't use Git. It also lets you review translations, give suggestions, and get notified when new strings are available.
+
+[![Translation status](https://hosted.weblate.org/widget/focus-timer/multi-blue.svg?sort=percent)](https://hosted.weblate.org/projects/focus-timer/)
+
 ### GitHub
 
 All original English strings are stored in `po/focus-timer.pot`. Translations are stored in language-specific `.po` files (e.g., `fr.po`, `es.po`). For editing `.po` files you'll need [Translation Editor](https://flathub.org/en/apps/org.gnome.Gtranslator) or [Poedit](https://flathub.org/en/apps/net.poedit.Poedit). To get started, follow the instructions below:
@@ -147,11 +153,11 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
 
 Thank you for making the app more accessible for everyone!
 
-### Weblate
+### Maintenance
 
-You can also use [Weblate](https://hosted.weblate.org/projects/focus-timer/). We encourage reviewing existing translations, making improvements and adding suggestions. The current translation status:
+For languages with substantial user base, we may use LLMs to fill in missing strings. We run an additional review pass over the results and resolve any ambiguity by hand, and we try not to override existing translations. If a language has active contributors, these strings are marked as `fuzzy`, so they get a proper review.
 
-[![Translation status](https://hosted.weblate.org/widget/focus-timer/multi-blue.svg?sort=percent)](https://hosted.weblate.org/projects/focus-timer/)
+Translations are disabled when their coverage drops below 60%.
 
 ## Development
 
