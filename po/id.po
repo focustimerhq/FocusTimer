@@ -7,7 +7,7 @@
 # Andika Triwidada <andika@gmail.com>, 2020, 2025.
 msgid ""
 msgstr ""
-"Project-Id-Version: focus-timer 1.0-alpha\n"
+"Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 09:08+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
@@ -21,28 +21,34 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.12.dev0\n"
 
-#. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
+#. translators: App name. Translate it if your language has a natural
+#. equivalent such as "Concentration Timer", and use the same form in all other
+#. strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr ""
+msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "Bekerja lebih baik dengan rehat teratur"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
-msgstr ""
+msgstr "pomodoro;timer;pewaktu;produktivitas;pelacak waktu;manajemen waktu;"
 
-#. translators: App description shown in software centers. "Stays out of your way"
-#. and "asks for little interaction" mean that the app does not distract and needs
+#. translators: App description shown in software centers. "Stays out of your
+#. way"
+#. and "asks for little interaction" mean that the app does not distract and
+#. needs
 #. little manual control: it runs in the background and, for example, pauses
 #. the countdown when the screen is locked and resumes it on return.
 #. "Short focus intervals" are the pomodoros (not whole sessions).
-#. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
+#. Avoid literal renderings of idioms such as "get started" and "keep your mind
+#. fresh".
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
 msgid ""
 "A Pomodoro timer that stays out of your way while you work. It asks for "
@@ -50,10 +56,14 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Timer Pomodoro yang bekerja di balik layar saat Anda bekerja. Hanya butuh "
+"sedikit interaksi, dan membantu Anda beranjak dari komputer ketika waktunya "
+"rehat. Interval fokus yang singkat membuat pekerjaan lebih mudah dimulai, "
+"dan rehat teratur menjaga pikiran tetap segar sepanjang hari."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Fitur:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
@@ -61,23 +71,25 @@ msgstr "Hamparan layar selama rehat"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "Ikon baki sistem"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Pintasan papan ketik untuk mengontrol timer"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "Statistik harian, mingguan, dan bulanan"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Jalankan perintah ubahan pada acara timer, atau otomatiskan dengan skrip "
+"lewat CLI dan D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "Ekstensi GNOME Shell untuk integrasi desktop yang lebih erat"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -128,15 +140,15 @@ msgstr "Mulai Pomodoro"
 
 #: src/application.vala:219
 msgid "Start break"
-msgstr ""
+msgstr "Mulai rehat"
 
 #: src/application.vala:222
 msgid "Start short break"
-msgstr ""
+msgstr "Mulai rehat pendek"
 
 #: src/application.vala:225
 msgid "Start long break"
-msgstr ""
+msgstr "Mulai rehat panjang"
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
@@ -177,7 +189,7 @@ msgstr "Putar balik"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
-msgstr ""
+msgstr "DETIK"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
@@ -191,7 +203,7 @@ msgstr "Setel ulang"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr ""
+msgstr "Cetak status timer"
 
 #: src/application.vala:257
 msgid "Show preferences"
@@ -207,16 +219,15 @@ msgstr "Cetak informasi versi dan keluar"
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr ""
+msgstr "Opsi Timer:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
-msgstr ""
+msgstr "Tampilkan opsi untuk mengontrol timer"
 
 #: src/application.vala:326
-#, c-format
 msgid "Bugs may be reported at: %s"
-msgstr ""
+msgstr "Laporkan bug di: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
@@ -234,6 +245,7 @@ msgstr "tersisa %s"
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
+"Penggunaan tidak valid. Gunakan satu opsi kontrol timer pada satu waktu."
 
 #: src/core/action-manager.vala:113
 #, c-format
@@ -282,7 +294,7 @@ msgstr "Aksi"
 
 #: src/core/event.vala:183
 msgid "Countdown"
-msgstr "Hitung mundur"
+msgstr "Hitung Mundur"
 
 #: src/core/event.vala:186
 #: src/ui/preferences/timer/preferences-panel-timer.ui:17
@@ -355,7 +367,7 @@ msgstr "Dipicu pada setiap perubahan yang terkait dengan hitung mundur"
 #. Session
 #: src/core/event.vala:345
 msgid "Confirm Advancement"
-msgstr "Konfirmasi Kemajuan"
+msgstr "Konfirmasi Perpindahan"
 
 #: src/core/event.vala:346
 msgid "Manual confirmation is required to start the next time-block"
@@ -364,11 +376,11 @@ msgstr "Konfirmasi manual diperlukan untuk memulai blok waktu berikutnya"
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:354
 msgid "Advanced"
-msgstr "Tingkat Lanjut"
+msgstr "Berpindah"
 
 #: src/core/event.vala:355
 msgid "Transitioned or skipped to the next time-block"
-msgstr "Beralih atau dilewati ke blok waktu berikutnya"
+msgstr "Beralih atau melompat ke blok waktu berikutnya"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:363
@@ -378,7 +390,7 @@ msgstr "Keadaan Berubah"
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:365
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr "Beralih ke blok waktu berikutnya atau ketika rehat diberi label ulang"
+msgstr "Beralih ke blok waktu berikutnya atau ketika jenis rehat berubah"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:373
@@ -396,7 +408,7 @@ msgstr "Kedaluwarsa"
 
 #: src/core/event.vala:383
 msgid "Triggered when the session was reset after inactivity"
-msgstr "Dipicu ketika sesi akan disetel ulang karena tidak ada aktivitas"
+msgstr "Dipicu ketika sesi telah disetel ulang karena tidak ada aktivitas"
 
 #: src/core/notification-manager.vala:313 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -631,7 +643,7 @@ msgstr "Kurangi gangguan"
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
-msgstr ""
+msgstr "Biarkan <b>Focus Timer</b> menahan notifikasi sistem selama timer digunakan"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
 msgid "Refined break reminders"
@@ -697,19 +709,19 @@ msgstr "Gagal mengunduh ekstensi"
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ikon Baki"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "Ikon"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "Teks"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "Tampilkan Sebagai"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -723,12 +735,12 @@ msgstr "Hamparan Layar"
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "Efek Buram"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Gestur Penutup"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -737,49 +749,50 @@ msgstr "Desktop"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "Pasang"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "Perbarui"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Log keluar untuk menyelesaikan pembaruan"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
+#, fuzzy
 msgid "Outdated"
-msgstr ""
+msgstr "Belum Didukung"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Jangan Ganggu"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Sembunyikan notifikasi yang tidak penting saat timer digunakan"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "Hamparan layar sedang tampil"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Coba ekstensi GNOME"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "Detail"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "Ekstensi GNOME dinonaktifkan"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -788,25 +801,27 @@ msgstr "Aktifkan"
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "Buka Pengaturan"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"Agar pengingat rehat andal, izinkan notifikasi aplikasi ini saat Jangan "
+"Ganggu aktif dan nonaktifkan riwayat notifikasinya"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "Pemutaran Media"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Jeda Media Otomatis"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Dijeda saat rehat, dilanjutkan pada Pomodoro berikutnya"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
@@ -824,7 +839,7 @@ msgstr "Selesai!"
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u dari %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -838,11 +853,11 @@ msgstr "Keluar"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Tampilkan Ikon Baki"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "Menutup jendela membuat aplikasi tetap berjalan di latar belakang"
 
 #: src/ui/log/log-window.ui:6
 msgid "Log"
@@ -939,6 +954,7 @@ msgstr "Belum ada yang dapat dilihat di sini"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "Selesaikan beberapa Pomodoro untuk mengisi bagian ini!"
 
+# Review: Change to "%u hari dilewati"? [SENT]
 #: src/ui/main/stats/stats-view.vala:831
 #, c-format
 msgid "Skipped %u day"
@@ -959,7 +975,7 @@ msgstr[0] "Melewati %u bulan"
 
 #: src/ui/main/stats/stats-view.vala:1041
 msgid "Today"
-msgstr "Hari ini"
+msgstr "Hari Ini"
 
 #: src/ui/main/stats/stats-view.vala:1046
 msgid "Yesterday"
@@ -1015,19 +1031,19 @@ msgstr "Putar balik satu menit"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "Lewati rehat"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
-msgstr ""
+msgstr "_Mode Ringkas"
 
 #: src/ui/main/window.ui:14
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "Tinggalkan _Mode Ringkas"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "_Hamparan Layar"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
@@ -1035,7 +1051,7 @@ msgstr "_Preferensi"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "Tent_ang Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
@@ -1047,44 +1063,48 @@ msgstr "Menu Utama"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "Biarkan Timer Berjalan?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Timer dapat dibiarkan berjalan di latar belakang. Notifikasi dan pintasan "
+"papan ketik tetap berfungsi."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "Jalankan di Latar Belakang"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "Minimalkan Jendela"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "Tidak Dapat Berjalan di Latar Belakang"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer tidak diizinkan berjalan di latar belakang. Untuk mengubahnya, "
+"periksa izin aplikasi di pengaturan sistem."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "Batal"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Suara diaktifkan"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Suara dinonaktifkan"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1097,23 +1117,23 @@ msgstr "Jendela Utama"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "Gaya"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "Ikuti Sistem"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "Terang"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "Gelap"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Buka dalam Mode Ringkas"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
@@ -1354,7 +1374,7 @@ msgstr "Format"
 #: src/ui/preferences/automation/permissions-dialog.ui:30
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Izin tambahan diperlukan untuk menjalankan perintah"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:41
 msgid ""
@@ -1362,24 +1382,29 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Aksi Ubahan menjalankan perintah shell, yang memerlukan akses di luar kotak "
+"pasir Flatpak. Berikan izin ini hanya jika Anda memahami perintah Anda dan "
+"memercayai Focus Timer — izin ini mengizinkan eksekusi perintah apa pun."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:52
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"Di <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a>, pada bagian <b>Bus sesi D-Bus</b>, tambahkan:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:90
 msgid "or via terminal:"
-msgstr ""
+msgstr "atau lewat terminal:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:127
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "Mulai ulang Focus Timer agar perubahan berlaku."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "Disalin"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
 msgid "_Log"
@@ -1396,20 +1421,24 @@ msgstr "Pelajari Selengkapnya"
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
+"Jalankan perintah shell secara otomatis pada acara timer atau kondisi "
+"tertentu"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "Mulai Otomatis"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Jalankan aplikasi secara otomatis saat masuk"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"Aplikasi akan dimulai di latar belakang. Ikon baki dan pintasan papan ketik "
+"tetap dapat digunakan."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1444,16 +1473,16 @@ msgstr "Pengumuman"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "Notifikasi Segera Berakhir"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "Pemberitahuan Awal"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "Notifikasi layar penuh yang membantu beranjak dari komputer"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
 msgid "Lock Delay"
@@ -1493,7 +1522,7 @@ msgstr "Pintasan Papan Ketik"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "Integrasi"
 
 #: src/ui/preferences/preferences-window.vala:78
 msgid "Automation"
@@ -1530,11 +1559,11 @@ msgstr "Detak Jam"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "Metronom"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "Derau Cokelat"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
@@ -1571,7 +1600,7 @@ msgstr "Perilaku"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Jeda Saat Layar Dikunci"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
 msgid "Confirm Starting a Break"
@@ -1704,9 +1733,6 @@ msgstr "Bilah Sisi"
 #~ "Jalankan perintah shell secara otomatis pada acara timer atau kondisi "
 #~ "tertentu. <a href=\"\">Pelajari selengkapnya.</a>"
 
-#~ msgid "Kamil Prusko"
-#~ msgstr "Kamil Prusko"
-
 #~ msgid "Set Shortcut"
 #~ msgstr "Atur Pintasan"
 
@@ -1735,100 +1761,6 @@ msgstr "Bilah Sisi"
 #~ msgid "GNOME desktop integration"
 #~ msgstr "Integrasi desktop GNOME"
 
-#~ msgid "Run custom commands after Pomodoro or break"
-#~ msgstr "Jalankan perintah ubahan setelah Pomodoro atau rehat"
-
-#~ msgid "15 seconds"
-#~ msgstr "15 detik"
-
-#~ msgid "30 seconds"
-#~ msgstr "30 detik"
-
-#~ msgid "1 minute"
-#~ msgstr "1 menit"
-
-#~ msgid "2 minutes"
-#~ msgstr "2 menit"
-
-#~ msgid "3 minutes"
-#~ msgstr "3 menit"
-
-#~ msgid "5 minutes"
-#~ msgstr "5 menit"
-
-#~ msgid "Compact timer"
-#~ msgstr "Timer ringkas"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.1"
-#~ msgstr "Ringkasan perubahan di gnome-pomodoro 0.28.1"
-
-#~ msgid "Added Tamil translation (thanks @omeritzics)"
-#~ msgstr "Menambahkan terjemahan Tamil (terima kasih @omeritzics)"
-
-#~ msgid "Added Hebrew translation (thanks @Killersparrow1)"
-#~ msgstr "Menambahkan terjemahan Ibrani (terima kasih @Killersparrow1)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.0"
-#~ msgstr "Ringkasan perubahan di gnome-pomodoro 0.28.0"
-
-#~ msgid "Support for GNOME Shell 49 (thanks @aleasto)"
-#~ msgstr "Dukungan untuk GNOME Shell 49 (terima kasih @aleasto)"
-
-#~ msgid "Updated German translation (thanks @daPhipz)"
-#~ msgstr "Pembaruan terjemahan Jerman (terima kasih @daPhipz)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.27.0"
-#~ msgstr "Ringkasan perubahan di gnome-pomodoro 0.27.0"
-
-#~ msgid "Support for GNOME Shell 48"
-#~ msgstr "Dukungan untuk GNOME Shell 48"
-
-#~ msgid "Split time spent across midnight"
-#~ msgstr "Pisahkan waktu yang dihabiskan melewati tengah malam"
-
-#~ msgid "Added Telugu translation (thanks @SpaciousCoder78)"
-#~ msgstr "Menambahkan terjemahan Telugu (terima kasih @SpaciousCoder78)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.26.0"
-#~ msgstr "Ringkasan perubahan di gnome-pomodoro 0.26.0"
-
-#~ msgid "Support for GNOME Shell 47"
-#~ msgstr "Dukungan untuk GNOME Shell 47"
-
-#~ msgid "Allow to dismiss screen overlay by gesture when a video is playing"
-#~ msgstr ""
-#~ "Izinkan untuk menutup hamparan layar dengan gestur saat video diputar"
-
-#~ msgid "Added Georgian translation (thanks @NorwayFun)"
-#~ msgstr "Menambahkan terjemahan Georgia (terima kasih @NorwayFun)"
-
-#~ msgid "Adjusted translations in appdata (thanks @yakushabb)"
-#~ msgstr "Penyesuaian terjemahan dalam appdata (terima kasih @yakushabb)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.2"
-#~ msgstr "Ringkasan perubahan di gnome-pomodoro 0.25.2"
-
-#~ msgid "Fix keeping notification after extending Pomodoro"
-#~ msgstr "Perbaikan notifikasi yang menetap setelah memperpanjang Pomodoro"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.1"
-#~ msgstr "Ringkasan perubahan di gnome-pomodoro 0.25.1"
-
-#~ msgid "Fixes for GNOME Shell 46"
-#~ msgstr "Perbaikan untuk GNOME Shell 46"
-
-#~ msgid "Drop support for GNOME Shell 45"
-#~ msgstr "Hentikan dukungan untuk GNOME Shell 45"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.0"
-#~ msgstr "Ringkasan perubahan di gnome-pomodoro 0.25.0"
-
-#~ msgid "Support for GNOME Shell 46"
-#~ msgstr "Dukungan untuk GNOME Shell 46"
-
-#~ msgid "Adjust build script to meson 0.59.0 (thanks @mattst88)"
-#~ msgstr "Sesuaikan skrip build ke meson 0.59.0 (terima kasih @mattst88)"
-
 #~ msgid ""
 #~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
 #~ msgstr ""
@@ -1839,12 +1771,6 @@ msgstr "Bilah Sisi"
 
 #~ msgid "Birds"
 #~ msgstr "Burung"
-
-#~ msgid "@APPLICATION_NAME@"
-#~ msgstr "@APPLICATION_NAME@"
-
-#~ msgid "timer;"
-#~ msgstr "timer;pewaktu;pengatur waktu;"
 
 #~ msgid "Start/Stop"
 #~ msgstr "Mulai/Berhenti"
@@ -1897,45 +1823,6 @@ msgstr "Bilah Sisi"
 
 #~ msgid "Timer window"
 #~ msgstr "Jendela pengatur waktu"
-
-#~ msgid "Indicator for GNOME Shell"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 42 (@milotype and @kappa)"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 41 (@mbooth101)"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support GNOME Shell 40.0, not 4.0"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 4.0"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.38 (@ignapk and @szpak)"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.36"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.34 only"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.32 (@demokritos)"
-#~ msgstr "Indikator untuk GNOME Shell"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 3.28 and 3.30 (@aerostitch)"
-#~ msgstr "Indikator untuk GNOME Shell"
 
 #~ msgid "_Timer"
 #~ msgstr "_Timer"
@@ -2015,9 +1902,6 @@ msgstr "Bilah Sisi"
 #~ msgid "Failed to run <i>%s</i> service"
 #~ msgstr "Gagal menjalankan layanan <i>%s</i>"
 
-#~ msgid "Woodland Birds"
-#~ msgstr "Burung Woodland"
-
 #~ msgid "End of Break Sound"
 #~ msgstr "Suara Akhir Rehat"
 
@@ -2095,10 +1979,6 @@ msgstr "Bilah Sisi"
 #~ msgid "%.1f h"
 #~ msgstr "%.1f j"
 
-#~ msgid "gnome-pomodoro"
-#~ msgstr "gnome-pomodoro"
-
-#~| msgid "State"
 #~ msgid "_Stats"
 #~ msgstr "_Statistik"
 
@@ -2110,7 +1990,3 @@ msgstr "Bilah Sisi"
 
 #~ msgid "Upgrade"
 #~ msgstr "Tingkatkan"
-
-#~ msgctxt "1"
-#~ msgid "Pause"
-#~ msgstr "Pause"
