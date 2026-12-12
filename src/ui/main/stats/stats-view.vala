@@ -1085,6 +1085,7 @@ namespace Ft
 
                         title = week_end_date.get_year () == today.get_year ()
                                 ? _("Week %u").printf (week_number)
+                                // translators: Placeholders are for the week number and a year.
                                 : _("Week %u of %u").printf (week_number, year);
                     }
 
@@ -1099,6 +1100,7 @@ namespace Ft
                         week_end_format += " %Y";
                     }
 
+                    // TODO: it may be wrong in RTL languages
                     subtitle = capitalize_words ("%s – %s".printf (
                         Ft.DateUtils.format_date (week_start_date, week_start_format).replace (" ", ""),
                         Ft.DateUtils.format_date (week_end_date, week_end_format).replace (" ", "")));
