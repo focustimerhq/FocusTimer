@@ -24,18 +24,21 @@ msgstr ""
 #. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
+#, fuzzy
 msgid "Focus Timer"
-msgstr ""
+msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
+#, fuzzy
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "Dirbkite geriau darydami reguliarias pertraukas"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
+#, fuzzy
 msgid "pomodoro;timer;productivity;time tracker;time management;"
-msgstr ""
+msgstr "pomodoro;laikmatis;produktyvumas;laiko sekimas;laiko valdymas;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -44,40 +47,53 @@ msgstr ""
 #. "Short focus intervals" are the pomodoros (not whole sessions).
 #. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
+#, fuzzy
 msgid ""
 "A Pomodoro timer that stays out of your way while you work. It asks for "
 "little interaction, and helps you step away from the computer when it's time "
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Pomodoro laikmatis gali veikti fone ir reikalauja minimalaus valdymo. Kai "
+"ateina laikas pertraukai, jis padeda atsitraukti nuo kompiuterio. Trumpi "
+"susikaupimo intervalai palengvina įsibėgėjimą, o reguliarios pertraukos visą "
+"dieną išlaiko žvalų protą."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+#, fuzzy
 msgid "Features:"
-msgstr ""
+msgstr "Funkcijos:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
 msgstr "Ekrano užsklanda pertraukų metu"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
+#, fuzzy
 msgid "System tray icon"
-msgstr ""
+msgstr "Piktograma sistemos dėkle"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
+#, fuzzy
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Spartieji klavišai laikmačiui valdyti"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
+#, fuzzy
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "Dienos, savaitės ir mėnesio statistika"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
+#, fuzzy
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Pasirinktinių komandų vykdymas pagal laikmačio įvykius arba valdymas "
+"scenarijais per CLI ir D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
+#, fuzzy
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "GNOME Shell plėtinys glaudesnei integracijai su darbalaukiu"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -181,7 +197,7 @@ msgstr "SEKUNDĖS"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
-msgstr "Pratęskite dabartinį pomodoro arba pertrauką"
+msgstr "Pratęskite dabartinį Pomodoro arba pertrauką"
 
 #: src/application.vala:249 src/core/event.vala:317
 #: src/plugins/sni/indicator-provider.vala:271
@@ -207,7 +223,7 @@ msgstr "Spausdinti versijos informaciją ir išeiti"
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr "Laikmačio Pasirinkimai"
+msgstr "Laikmačio pasirinkimai:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
@@ -455,7 +471,7 @@ msgstr "Pasiruošk…"
 #: src/core/notification-manager.vala:429
 #: src/core/notification-manager.vala:468
 msgid "Pomodoro is over!"
-msgstr "Pomodoro sesija baigėsi!"
+msgstr "Pomodoro baigėsi!"
 
 #: src/core/notification-manager.vala:435
 #: src/core/notification-manager.vala:474
@@ -558,17 +574,16 @@ msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"Dabartinė Pomodoro ciklo fazė. Galimos reikšmės: <tt>sustabdyta</tt>, "
-"<tt>pomodoro</tt>, <tt>pertrauka</tt>, <tt>trumpa petrauka</tt>, <tt>ilga "
-"pertrauka</tt>."
+"Dabartinė Pomodoro ciklo fazė. Galimos reikšmės: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 
 #: src/core/variables.vala:126
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 msgstr ""
-"Dabartinio laiko bloko būsena. Galimos reikšmės: <tt>suplanuota</tt>, "
-"<tt>vykdoma</tt>, <tt>baigta</tt>, <tt>nebaigta</tt>."
+"Dabartinio laiko bloko būsena. Galimos reikšmės: <tt>scheduled</tt>, "
+"<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 
 #: src/core/variables.vala:131
 msgid "A flag indicating whether the countdown has begun."
@@ -637,10 +652,12 @@ msgstr "Mažiau trukdžių"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
 #: src/plugins/gnome/install-extension-dialog.ui:144
+#, fuzzy
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"Leiskite <b>Focus Timer</b> nutildyti sistemos pranešimus, kol naudojamas laikmatis"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
 msgid "Refined break reminders"
@@ -703,20 +720,24 @@ msgstr "Nepavyko atsisiųsti plėtinio"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
+#, fuzzy
 msgid "Tray Icon"
-msgstr ""
+msgstr "Piktograma sistemos dėkle"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Piktograma"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
+#, fuzzy
 msgid "Text"
-msgstr ""
+msgstr "Tekstas"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
+#, fuzzy
 msgid "Display As"
-msgstr ""
+msgstr "Rodyti kaip"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -729,13 +750,15 @@ msgstr "Ekrano užsklanda"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
+#, fuzzy
 msgid "Blur Effect"
-msgstr ""
+msgstr "Suliejimo efektas"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
+#, fuzzy
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Uždarymo gestas"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -743,50 +766,59 @@ msgid "Desktop"
 msgstr "Darbalaukis"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
+#, fuzzy
 msgid "Install"
-msgstr ""
+msgstr "Įdiegti"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
+#, fuzzy
 msgid "Update"
-msgstr ""
+msgstr "Atnaujinti"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Norėdami užbaigti atnaujinimą, atsijunkite"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
+#, fuzzy
 msgid "Outdated"
-msgstr ""
+msgstr "Pasenęs"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
+#, fuzzy
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Netrukdyti"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
+#, fuzzy
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Slėpti nekritinius pranešimus, kol naudojamas laikmatis"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
+#, fuzzy
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "Ekrano užsklanda atidaryta"
 
 #: src/plugins/gnome/window-extension.vala:38
+#, fuzzy
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Išbandykite GNOME plėtinį"
 
 #: src/plugins/gnome/window-extension.vala:39
+#, fuzzy
 msgid "Details"
-msgstr ""
+msgstr "Išsamiau"
 
 #: src/plugins/gnome/window-extension.vala:75
+#, fuzzy
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "GNOME plėtinys išjungtas"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -794,26 +826,33 @@ msgstr "Įjungti"
 
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
+#, fuzzy
 msgid "Open Settings"
-msgstr ""
+msgstr "Atverti nustatymus"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
+#, fuzzy
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"Kad priminimai apie pertraukas būtų patikimi, leiskite šios programos "
+"pranešimus veikiant režimui „Netrukdyti“ ir išjunkite jos pranešimų istoriją"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
+#, fuzzy
 msgid "Media Playback"
-msgstr ""
+msgstr "Medijos atkūrimas"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
+#, fuzzy
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Automatiškai pristabdyti mediją"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
+#, fuzzy
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Pristabdoma per pertraukas, tęsiama prasidėjus kitam Pomodoro"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
@@ -829,9 +868,9 @@ msgstr "Baigta!"
 
 #. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
 #: src/plugins/sni/indicator-provider.vala:43
-#, c-format
+#, fuzzy, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u iš %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -844,12 +883,14 @@ msgid "Quit"
 msgstr "Išeiti"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
+#, fuzzy
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Rodyti piktogramą sistemos dėkle"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
+#, fuzzy
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "Uždarius langą programa toliau veikia fone"
 
 #: src/ui/log/log-window.ui:6
 msgid "Log"
@@ -974,7 +1015,7 @@ msgstr "Šiandien"
 
 #: src/ui/main/stats/stats-view.vala:1046
 msgid "Yesterday"
-msgstr "vakar"
+msgstr "Vakar"
 
 #: src/ui/main/stats/stats-view.vala:1067
 msgid "This week"
@@ -1025,28 +1066,33 @@ msgid "Rewind one minute"
 msgstr "Atsukti vieną minutę"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
+#, fuzzy
 msgid "Skip break"
-msgstr ""
+msgstr "Praleisti pertrauką"
 
 #: src/ui/main/window.ui:8
+#, fuzzy
 msgid "_Compact Mode"
-msgstr ""
+msgstr "_Kompaktiškas režimas"
 
 #: src/ui/main/window.ui:14
+#, fuzzy
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "Išeiti iš _kompaktiško režimo"
 
 #: src/ui/main/window.ui:22
+#, fuzzy
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "_Ekrano užsklanda"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
 msgstr "_Nustatymai"
 
 #: src/ui/main/window.ui:32
+#, fuzzy
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "_Apie Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
@@ -1057,45 +1103,57 @@ msgid "Primary Menu"
 msgstr "Pagrindinis meniu"
 
 #: src/ui/main/window.vala:350
+#, fuzzy
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "Palikti laikmatį veikiantį?"
 
 #: src/ui/main/window.vala:351
+#, fuzzy
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Laikmatis gali toliau veikti fone. Pranešimai ir spartieji klavišai veiks "
+"kaip įprasta."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
+#, fuzzy
 msgid "Run in Background"
-msgstr ""
+msgstr "Veikti fone"
 
 #: src/ui/main/window.vala:365
+#, fuzzy
 msgid "Minimize Window"
-msgstr ""
+msgstr "Suskleisti langą"
 
 #: src/ui/main/window.vala:404
+#, fuzzy
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "Negalima veikti fone"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer neturi leidimo veikti fone. Norėdami tai pakeisti, patikrinkite "
+"programos leidimus sistemos nustatymuose."
 
 #: src/ui/main/window.vala:409
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Atsisakyti"
 
 #: src/ui/main/window.vala:502
+#, fuzzy
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Garsai įjungti"
 
 #: src/ui/main/window.vala:502
+#, fuzzy
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Garsai išjungti"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1107,24 +1165,29 @@ msgid "Main Window"
 msgstr "Pagrindinis langas"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
+#, fuzzy
 msgid "Style"
-msgstr ""
+msgstr "Stilius"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
+#, fuzzy
 msgid "Follow System"
-msgstr ""
+msgstr "Sekti sistemą"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
+#, fuzzy
 msgid "Light"
-msgstr ""
+msgstr "Šviesus"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
+#, fuzzy
 msgid "Dark"
-msgstr ""
+msgstr "Tamsus"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
+#, fuzzy
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Atverti kompaktišku režimu"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
@@ -1364,33 +1427,45 @@ msgstr "Formatas"
 #: src/ui/preferences/automation/permissions-dialog.ui:6
 #: src/ui/preferences/automation/permissions-dialog.ui:30
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
+#, fuzzy
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Komandoms vykdyti reikia papildomų leidimų"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:41
+#, fuzzy
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Pasirinktiniai veiksmai vykdo shell komandas, todėl jiems reikia prieigos už "
+"Flatpak smėlio dėžės ribų. Suteikite ją tik jei suprantate savo komandas ir "
+"pasitikite programa Focus Timer — tai leidžia vykdyti bet kokias komandas."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:52
+#, fuzzy
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"Programoje <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a> "
+"skiltyje <b>Session Bus</b> pridėkite:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:90
+#, fuzzy
 msgid "or via terminal:"
-msgstr ""
+msgstr "arba terminale:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:127
+#, fuzzy
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "Kad pakeitimas įsigaliotų, iš naujo paleiskite Focus Timer."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
+#, fuzzy
 msgid "Copied"
-msgstr ""
+msgstr "Nukopijuota"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
 msgid "_Log"
@@ -1405,22 +1480,28 @@ msgid "Learn More"
 msgstr "Sužinoti daugiau"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
+#, fuzzy
 msgid "Run shell commands automatically on timer events or conditions"
-msgstr ""
+msgstr "Automatiškai vykdyti shell komandas pagal laikmačio įvykius ar sąlygas"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
+#, fuzzy
 msgid "Autostart"
-msgstr ""
+msgstr "Automatinis paleidimas"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
+#, fuzzy
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Programa paleidžiama automatiškai prisijungus"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
+#, fuzzy
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"Programa pasileis fone. Veiks piktograma sistemos dėkle ir spartieji "
+"klavišai."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1454,17 +1535,20 @@ msgid "Announcements"
 msgstr "Pranešimai"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
+#, fuzzy
 msgid "About to End Notification"
-msgstr ""
+msgstr "Pranešimas prieš pabaigą"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
+#, fuzzy
 msgid "Early Notice"
-msgstr ""
+msgstr "Išankstinis įspėjimas"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+#, fuzzy
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "Viso ekrano pranešimas, padedantis atsitraukti nuo kompiuterio"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
 msgid "Lock Delay"
@@ -1503,8 +1587,9 @@ msgid "Keyboard Shortcuts"
 msgstr "Spartieji klaviatūros klavišai"
 
 #: src/ui/preferences/preferences-window.vala:71
+#, fuzzy
 msgid "Integrations"
-msgstr ""
+msgstr "Integracijos"
 
 #: src/ui/preferences/preferences-window.vala:78
 msgid "Automation"
@@ -1540,12 +1625,14 @@ msgid "Clock Ticking"
 msgstr "Laikrodžio tiksėjimas"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
+#, fuzzy
 msgid "Metronome"
-msgstr ""
+msgstr "Metronomas"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
+#, fuzzy
 msgid "Brown Noise"
-msgstr ""
+msgstr "Rudasis triukšmas"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
@@ -1581,8 +1668,9 @@ msgid "Behavior"
 msgstr "Elgsena"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
+#, fuzzy
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Pristabdyti užrakinant ekraną"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
 msgid "Confirm Starting a Break"
@@ -1715,9 +1803,6 @@ msgstr "Šoninė juosta"
 #~ "Vykdykite shell komandas automatiškai pagal laikmačio įvykius ar sąlygas. "
 #~ "<a href=\"\">Sužinokite daugiau.</a>"
 
-#~ msgid "Kamil Prusko"
-#~ msgstr "Kamil Prusko"
-
 #~ msgid "Set Shortcut"
 #~ msgstr "Nustatyti spartųjį klavišą"
 
@@ -1737,9 +1822,6 @@ msgstr "Šoninė juosta"
 #~ msgid "Maintain focus by taking frequent breaks"
 #~ msgstr "Išlaikykite susikaupimą darydami dažnas pertraukas"
 
-#~ msgid "Visual and audio notifications"
-#~ msgstr "Vaizdiniai ir garsiniai pranešimai"
-
 #~ msgid "Time tracking and statistics"
 #~ msgstr "Laiko sekimas ir statistika"
 
@@ -1749,96 +1831,6 @@ msgstr "Šoninė juosta"
 #~ msgid "Run custom commands after Pomodoro or break"
 #~ msgstr "Vykdykite pasirinktines komandas po Pomodoro sesijos ar pertraukos"
 
-#~ msgid "15 seconds"
-#~ msgstr "15 sekundžių"
-
-#~ msgid "30 seconds"
-#~ msgstr "30 sekundžių"
-
-#~ msgid "1 minute"
-#~ msgstr "1 minutė"
-
-#~ msgid "2 minutes"
-#~ msgstr "2 minutės"
-
-#~ msgid "3 minutes"
-#~ msgstr "3 minutės"
-
-#~ msgid "5 minutes"
-#~ msgstr "5 minutės"
-
-#~ msgid "Compact timer"
-#~ msgstr "Kompaktiškas laikmatis"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.1"
-#~ msgstr "Pakeitimų apžvalga gnome-pomodoro 0.28.1"
-
-#~ msgid "Added Tamil translation (thanks @omeritzics)"
-#~ msgstr "Pridėtas tamilų kalbos vertimas (ačiū @omeritzics)"
-
-#~ msgid "Added Hebrew translation (thanks @Killersparrow1)"
-#~ msgstr "Pridėtas hebrajų kalbos vertimas (ačiū @Killersparrow1)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.0"
-#~ msgstr "Pakeitimų apžvalga gnome-pomodoro 0.28.0"
-
-#~ msgid "Support for GNOME Shell 49 (thanks @aleasto)"
-#~ msgstr "Palaikymas GNOME Shell 49 (ačiū @aleasto)"
-
-#~ msgid "Updated German translation (thanks @daPhipz)"
-#~ msgstr "Atnaujintas vokiečių kalbos vertimas (ačiū @daPhipz)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.27.0"
-#~ msgstr "Pakeitimų apžvalga gnome-pomodoro 0.27.0"
-
-#~ msgid "Support for GNOME Shell 48"
-#~ msgstr "Palaikymas GNOME Shell 48"
-
-#~ msgid "Split time spent across midnight"
-#~ msgstr "Padalinti laiką einantį per vidurnaktį"
-
-#~ msgid "Added Telugu translation (thanks @SpaciousCoder78)"
-#~ msgstr "Pridėtas telugų kalbos vertimas (ačiū @SpaciousCoder78)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.26.0"
-#~ msgstr "Pakeitimų apžvalga gnome-pomodoro 0.26.0"
-
-#~ msgid "Support for GNOME Shell 47"
-#~ msgstr "Palaikymas GNOME Shell 47"
-
-#~ msgid "Allow to dismiss screen overlay by gesture when a video is playing"
-#~ msgstr "Leisti išjungti ekrano užsklandą gestu, kai rodomas vaizdo įrašas"
-
-#~ msgid "Added Georgian translation (thanks @NorwayFun)"
-#~ msgstr "Pridėtas gruzinų kalbos vertimas (ačiū @NorwayFun)"
-
-#~ msgid "Adjusted translations in appdata (thanks @yakushabb)"
-#~ msgstr "Pakoreguoti vertimai appdata faile (ačiū @yakushabb)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.2"
-#~ msgstr "Pakeitimų apžvalga gnome-pomodoro 0.25.2"
-
-#~ msgid "Fix keeping notification after extending Pomodoro"
-#~ msgstr "Ištaisyta klaida, kai pranešimas lieka pratęsus Pomodoro"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.1"
-#~ msgstr "Pakeitimų apžvalga gnome-pomodoro 0.25.1"
-
-#~ msgid "Fixes for GNOME Shell 46"
-#~ msgstr "Pataisymai GNOME Shell 46 versijai"
-
-#~ msgid "Drop support for GNOME Shell 45"
-#~ msgstr "Nebepalaikoma GNOME Shell 45"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.0"
-#~ msgstr "Pakeitimų apžvalga gnome-pomodoro 0.25.0"
-
-#~ msgid "Support for GNOME Shell 46"
-#~ msgstr "Palaikymas GNOME Shell 46"
-
-#~ msgid "Adjust build script to meson 0.59.0 (thanks @mattst88)"
-#~ msgstr "Sukūrimo skriptas pritaikytas meson 0.59.0 (ačiū @mattst88)"
-
 #~ msgid ""
 #~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
 #~ msgstr ""
@@ -1846,12 +1838,6 @@ msgstr "Šoninė juosta"
 
 #~ msgid "Timer Ticking"
 #~ msgstr "Laikmačio tiksėjimas"
-
-#~ msgid "Birds"
-#~ msgstr "Paukščiai"
-
-#~ msgid "@APPLICATION_NAME@"
-#~ msgstr "@APPLICATION_NAME@"
 
 #~ msgid "timer;"
 #~ msgstr "laikmatis;laikrodis;pomodoro;"
@@ -1870,9 +1856,6 @@ msgstr "Šoninė juosta"
 
 #~ msgid "Run as background service"
 #~ msgstr "Leisti kaip sistemos servisą"
-
-#~ msgid "About Pomodoro"
-#~ msgstr "Apie Pomodoro"
 
 #~ msgid "A simple time management utility"
 #~ msgstr "Paprastas laiko valdymo įrankis"
@@ -1903,36 +1886,6 @@ msgstr "Šoninė juosta"
 
 #~ msgid "Timer window"
 #~ msgstr "Laikmačio langas"
-
-#~ msgid "Indicator for GNOME Shell"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 42 (@milotype and @kappa)"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 41 (@mbooth101)"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support GNOME Shell 40.0, not 4.0"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 4.0"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 3.38 (@ignapk and @szpak)"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 3.36"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 3.34 only"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 3.32 (@demokritos)"
-#~ msgstr "Indikatorius GNOME aplinkai"
-
-#~ msgid "Support for GNOME Shell 3.28 and 3.30 (@aerostitch)"
-#~ msgstr "Indikatorius GNOME aplinkai"
 
 #~ msgid "_Timer"
 #~ msgstr "_Laikmatis"
@@ -2143,7 +2096,3 @@ msgstr "Šoninė juosta"
 
 #~ msgid "Remove Sound"
 #~ msgstr "Pašalinti garsą:"
-
-#~ msgctxt "1"
-#~ msgid "Pause"
-#~ msgstr "Pause"
