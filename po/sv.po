@@ -25,13 +25,15 @@ msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
+#, fuzzy
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "Arbeta bättre med regelbundna raster"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
+#, fuzzy
 msgid "pomodoro;timer;productivity;time tracker;time management;"
-msgstr ""
+msgstr "pomodoro;timer;tidtagare;produktivitet;tidsspårning;tidshantering;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -40,40 +42,53 @@ msgstr ""
 #. "Short focus intervals" are the pomodoros (not whole sessions).
 #. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
+#, fuzzy
 msgid ""
 "A Pomodoro timer that stays out of your way while you work. It asks for "
 "little interaction, and helps you step away from the computer when it's time "
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"En pomodorotidtagare som kan köras i bakgrunden medan du arbetar och kräver "
+"minimal hantering. Den hjälper dig att lämna datorn när det är dags för rast. "
+"Korta fokusintervaller gör det lättare att komma igång, och regelbundna "
+"raster minskar tröttheten under dagen."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+#, fuzzy
 msgid "Features:"
-msgstr ""
+msgstr "Funktioner:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
 msgstr "Skärmöverlägg under raster"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
+#, fuzzy
 msgid "System tray icon"
-msgstr ""
+msgstr "Systemfältsikon"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
+#, fuzzy
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Tangentbordsgenvägar för att styra tidtagaren"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
+#, fuzzy
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "Daglig, veckovis och månatlig statistik"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
+#, fuzzy
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Kör anpassade kommandon vid tidtagarhändelser, eller styr tidtagaren med "
+"skript via CLI och D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
+#, fuzzy
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "GNOME Shell-tillägg för djupare skrivbordsintegration"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -416,11 +431,11 @@ msgstr "Ta en rast"
 
 #: src/core/notification-manager.vala:321
 msgid "Take a short break"
-msgstr "Ta en kort paus"
+msgstr "Ta en kort rast"
 
 #: src/core/notification-manager.vala:325
 msgid "Take a long break"
-msgstr "Ta en lång paus"
+msgstr "Ta en lång rast"
 
 #: src/core/notification-manager.vala:384
 msgid "Pomodoro is about to end"
@@ -628,10 +643,13 @@ msgstr "Färre distraktioner"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
 #: src/plugins/gnome/install-extension-dialog.ui:144
+#, fuzzy
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"Låt <b>Focus Timer</b> dölja oviktiga systemaviseringar medan tidtagaren "
+"används"
 
 #: src/plugins/gnome/install-extension-dialog.ui:171
 msgid "Refined break reminders"
@@ -696,20 +714,24 @@ msgstr "Misslyckades med att hämta tillägget"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
+#, fuzzy
 msgid "Tray Icon"
-msgstr ""
+msgstr "Systemfältsikon"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Ikon"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
+#, fuzzy
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
+#, fuzzy
 msgid "Display As"
-msgstr ""
+msgstr "Visa som"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -722,91 +744,112 @@ msgstr "Skärmöverlägg"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
+#, fuzzy
 msgid "Blur Effect"
-msgstr ""
+msgstr "Oskärpeeffekt"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
+#, fuzzy
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Stängningsgest"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
+#, fuzzy
 msgid "Desktop"
-msgstr ""
+msgstr "Skrivbord"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
+#, fuzzy
 msgid "Install"
-msgstr ""
+msgstr "Installera"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
+#, fuzzy
 msgid "Update"
-msgstr ""
+msgstr "Uppdatera"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
+#, fuzzy
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Logga ut för att slutföra uppdateringen"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
+#, fuzzy
 msgid "Outdated"
-msgstr ""
+msgstr "Föråldrad"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
+#, fuzzy
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Stör ej"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
+#, fuzzy
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Dölj icke-kritiska aviseringar medan tidtagaren används"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
+#, fuzzy
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "Skärmöverlägget är öppet"
 
 #: src/plugins/gnome/window-extension.vala:38
+#, fuzzy
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Prova GNOME-tillägget"
 
 #: src/plugins/gnome/window-extension.vala:39
+#, fuzzy
 msgid "Details"
-msgstr ""
+msgstr "Detaljer"
 
 #: src/plugins/gnome/window-extension.vala:75
+#, fuzzy
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "GNOME-tillägget är inaktiverat"
 
 #: src/plugins/gnome/window-extension.vala:76
+#, fuzzy
 msgid "Enable"
-msgstr ""
+msgstr "Aktivera"
 
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
+#, fuzzy
 msgid "Open Settings"
-msgstr ""
+msgstr "Inställningar"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
+#, fuzzy
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"Tillåt programmets aviseringar i läget Stör ej och inaktivera dess "
+"aviseringshistorik för tillförlitliga rastpåminnelser"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
+#, fuzzy
 msgid "Media Playback"
-msgstr ""
+msgstr "Mediauppspelning"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
+#, fuzzy
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Pausa media automatiskt"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
+#, fuzzy
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Pausar under raster och återupptar vid nästa pomodoro"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
@@ -822,9 +865,9 @@ msgstr "Färdig!"
 
 #. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
 #: src/plugins/sni/indicator-provider.vala:43
-#, c-format
+#, fuzzy, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u av %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -837,12 +880,14 @@ msgid "Quit"
 msgstr "Avsluta"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
+#, fuzzy
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Visa systemfältsikon"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
+#, fuzzy
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "Programmet fortsätter köra i bakgrunden när fönstret stängs"
 
 #: src/ui/log/log-window.ui:6
 msgid "Log"
@@ -1015,28 +1060,33 @@ msgid "Rewind one minute"
 msgstr "Spola tillbaka en minut"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
+#, fuzzy
 msgid "Skip break"
-msgstr ""
+msgstr "Hoppa över rast"
 
 #: src/ui/main/window.ui:8
+#, fuzzy
 msgid "_Compact Mode"
-msgstr ""
+msgstr "_Kompakt läge"
 
 #: src/ui/main/window.ui:14
+#, fuzzy
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "Lämna _kompakt läge"
 
 #: src/ui/main/window.ui:22
+#, fuzzy
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "_Skärmöverlägg"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
 msgstr "_Inställningar"
 
 #: src/ui/main/window.ui:32
+#, fuzzy
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "_Om Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
@@ -1047,45 +1097,58 @@ msgid "Primary Menu"
 msgstr "Primär meny"
 
 #: src/ui/main/window.vala:350
+#, fuzzy
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "Håll igång tidtagaren?"
 
 #: src/ui/main/window.vala:351
+#, fuzzy
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Den kan fortsätta köra i bakgrunden. Aviseringar och tangentbordsgenvägar "
+"fungerar fortfarande."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
+#, fuzzy
 msgid "Run in Background"
-msgstr ""
+msgstr "Kör i bakgrunden"
 
 #: src/ui/main/window.vala:365
+#, fuzzy
 msgid "Minimize Window"
-msgstr ""
+msgstr "Minimera fönstret"
 
 #: src/ui/main/window.vala:404
+#, fuzzy
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "Kan inte köra i bakgrunden"
 
 #: src/ui/main/window.vala:405
+#, fuzzy
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer får inte köra i bakgrunden. Kontrollera programmets behörigheter "
+"i systeminställningarna för att ändra detta."
 
 #: src/ui/main/window.vala:409
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 #: src/ui/main/window.vala:502
+#, fuzzy
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Ljudet har slagits på"
 
 #: src/ui/main/window.vala:502
+#, fuzzy
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Ljudet har stängts av"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1097,24 +1160,29 @@ msgid "Main Window"
 msgstr "Huvudfönster"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
+#, fuzzy
 msgid "Style"
-msgstr ""
+msgstr "Stil"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
+#, fuzzy
 msgid "Follow System"
-msgstr ""
+msgstr "Följ systemet"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
+#, fuzzy
 msgid "Light"
-msgstr ""
+msgstr "Ljust"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
+#, fuzzy
 msgid "Dark"
-msgstr ""
+msgstr "Mörkt"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
+#, fuzzy
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Öppna i kompakt läge"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
@@ -1355,33 +1423,44 @@ msgstr "Format"
 #: src/ui/preferences/automation/permissions-dialog.ui:6
 #: src/ui/preferences/automation/permissions-dialog.ui:30
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
+#, fuzzy
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Extra behörigheter krävs för att köra kommandon"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:41
+#, fuzzy
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Anpassade åtgärder kör skalkommandon, vilket kräver åtkomst utanför Flatpak-"
+"sandlådan. Bevilja detta bara om du förstår dina kommandon och litar på "
+"Focus Timer. Det tillåter körning av godtyckliga kommandon."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:52
+#, fuzzy
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"Lägg till följande i <a href=\"https://flathub.org/apps/com.github.tchx84."
+"Flatseal\">Flatseal</a> under avsnittet <b>Session Bus</b>:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:90
+#, fuzzy
 msgid "or via terminal:"
-msgstr ""
+msgstr "eller via terminalen:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:127
+#, fuzzy
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "Starta om Focus Timer för att ändringen ska börja gälla."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
+#, fuzzy
 msgid "Copied"
-msgstr ""
+msgstr "Kopierat"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
 msgid "_Log"
@@ -1396,22 +1475,28 @@ msgid "Learn More"
 msgstr "Läs mer"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
+#, fuzzy
 msgid "Run shell commands automatically on timer events or conditions"
-msgstr ""
+msgstr "Kör skalkommandon automatiskt vid tidtagarhändelser eller villkor"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
+#, fuzzy
 msgid "Autostart"
-msgstr ""
+msgstr "Autostart"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
+#, fuzzy
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Starta programmet automatiskt vid inloggning"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
+#, fuzzy
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"Programmet startar i bakgrunden. Systemfältsikonen och "
+"tangentbordsgenvägarna går att använda."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1442,20 +1527,23 @@ msgstr "Spola tillbaka en minut"
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 msgid "Announcements"
-msgstr "Aviseringar"
+msgstr "Förhandsaviseringar"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
+#, fuzzy
 msgid "About to End Notification"
-msgstr ""
+msgstr "Avisering före slut"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
+#, fuzzy
 msgid "Early Notice"
-msgstr ""
+msgstr "Tid i förväg"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+#, fuzzy
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "Helskärmsavisering som hjälper dig att lämna datorn"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
 msgid "Lock Delay"
@@ -1495,8 +1583,9 @@ msgid "Keyboard Shortcuts"
 msgstr "Tangentbordsgenvägar"
 
 #: src/ui/preferences/preferences-window.vala:71
+#, fuzzy
 msgid "Integrations"
-msgstr ""
+msgstr "Integrationer"
 
 #: src/ui/preferences/preferences-window.vala:78
 msgid "Automation"
@@ -1532,12 +1621,14 @@ msgid "Clock Ticking"
 msgstr "Tickande klocka"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
+#, fuzzy
 msgid "Metronome"
-msgstr ""
+msgstr "Metronom"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
+#, fuzzy
 msgid "Brown Noise"
-msgstr ""
+msgstr "Brunt brus"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
@@ -1573,8 +1664,9 @@ msgid "Behavior"
 msgstr "Beteende"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
+#, fuzzy
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Pausa när skärmen låses"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
 msgid "Confirm Starting a Break"
@@ -1708,9 +1800,6 @@ msgstr "Sidopanel"
 #~ "Kör skalkommandon automatiskt vid tidtagarhändelser eller villkor. <a "
 #~ "href=\"\">Läs mer.</a>"
 
-#~ msgid "Kamil Prusko"
-#~ msgstr "Kamil Prusko"
-
 #~ msgid "Set Shortcut"
 #~ msgstr "Ställ in kortkommando"
 
@@ -1733,9 +1822,6 @@ msgstr "Sidopanel"
 #~ msgid "Maintain focus by taking frequent breaks"
 #~ msgstr "Behåll fokus genom att regelbundet ta raster"
 
-#~ msgid "Visual and audio notifications"
-#~ msgstr "Visuella aviseringar och ljudaviseringar"
-
 #~ msgid "Time tracking and statistics"
 #~ msgstr "Tidsspårning och statistik"
 
@@ -1745,95 +1831,8 @@ msgstr "Sidopanel"
 #~ msgid "Run custom commands after Pomodoro or break"
 #~ msgstr "Kör anpassade kommandon efter pomodoro eller rast"
 
-#~ msgid "15 seconds"
-#~ msgstr "15 sekunder"
-
-#~ msgid "30 seconds"
-#~ msgstr "30 sekunder"
-
-#~ msgid "1 minute"
-#~ msgstr "1 minut"
-
-#~ msgid "2 minutes"
-#~ msgstr "2 minuter"
-
-#~ msgid "3 minutes"
-#~ msgstr "3 minuter"
-
-#~ msgid "5 minutes"
-#~ msgstr "5 minuter"
-
 #~ msgid "Compact timer"
 #~ msgstr "Kompakt tidtagare"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.1"
-#~ msgstr "Översikt över ändringar i gnome-pomodoro 0.28.1"
-
-#~ msgid "Added Tamil translation (thanks @omeritzics)"
-#~ msgstr "La till tamilsk översättning (tack @omeritzics)"
-
-#~ msgid "Added Hebrew translation (thanks @Killersparrow1)"
-#~ msgstr "La till hebreisk översättning (tack @Killersparrow1)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.0"
-#~ msgstr "Översikt över ändringar i gnome-pomodoro 0.28.0"
-
-#~ msgid "Support for GNOME Shell 49 (thanks @aleasto)"
-#~ msgstr "Stöd för GNOME Shell 49 (tack @aleasto)"
-
-#~ msgid "Updated German translation (thanks @daPhipz)"
-#~ msgstr "Uppdaterade tysk översättning (tack @daPhipz)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.27.0"
-#~ msgstr "Översikt över ändringar i gnome-pomodoro 0.27.0"
-
-#~ msgid "Support for GNOME Shell 48"
-#~ msgstr "Stöd för GNOME Shell 48"
-
-#~ msgid "Split time spent across midnight"
-#~ msgstr "Dela upp tid som spenderats över midnatt"
-
-#~ msgid "Added Telugu translation (thanks @SpaciousCoder78)"
-#~ msgstr "La till telugisk översättning (tack @SpaciousCoder78)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.26.0"
-#~ msgstr "Översikt över ändringar i gnome-pomodoro 0.26.0"
-
-#~ msgid "Support for GNOME Shell 47"
-#~ msgstr "Stöd för GNOME Shell 47"
-
-#~ msgid "Allow to dismiss screen overlay by gesture when a video is playing"
-#~ msgstr "Tillåt avvisande av skärmöverlägg genom en gest då en video spelas"
-
-#~ msgid "Added Georgian translation (thanks @NorwayFun)"
-#~ msgstr "La till georgisk översättning (tack @NorwayFun)"
-
-#~ msgid "Adjusted translations in appdata (thanks @yakushabb)"
-#~ msgstr "Justerade översättningar i appdata (tack @yakushabb)"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.2"
-#~ msgstr "Översikt över ändringar i gnome-pomodoro 0.25.2"
-
-#~ msgid "Fix keeping notification after extending Pomodoro"
-#~ msgstr "Fixa bevarande av avisering efter att pomodoro förlängts"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.1"
-#~ msgstr "Översikt över ändringar i gnome-pomodoro 0.25.1"
-
-#~ msgid "Fixes for GNOME Shell 46"
-#~ msgstr "Fixar för Gnome Shell 46"
-
-#~ msgid "Drop support for GNOME Shell 45"
-#~ msgstr "Ta bort stöd för Gnome Shell 45"
-
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.0"
-#~ msgstr "Översikt över ändringar i gnome-pomodoro 0.25.0"
-
-#~ msgid "Support for GNOME Shell 46"
-#~ msgstr "Stöd för GNOME Shell 46"
-
-#~ msgid "Adjust build script to meson 0.59.0 (thanks @mattst88)"
-#~ msgstr "Justera byggskript till meson 0.59.0 (tack @mattst88)"
 
 #~ msgid ""
 #~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
@@ -1842,10 +1841,3 @@ msgstr "Sidopanel"
 
 #~ msgid "Timer Ticking"
 #~ msgstr "Tickande äggklocka"
-
-#~ msgid "Birds"
-#~ msgstr "Fåglar"
-
-#~ msgctxt "1"
-#~ msgid "Pause"
-#~ msgstr "Pause"
