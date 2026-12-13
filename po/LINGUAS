@@ -1,28 +1,30 @@
-ca
-cs
 de
-el
 en_GB
-eo
 es
 fi
 fr
-he
 hr
 id
 it
 ja
 ka
 kk
-ko
 lt
-nb
 nl
 pl
 pt
 pt_BR
 ru
 sv
-ta
-te
 zh_CN
+
+# Disabled translations due to coverage below 60%
+# ca
+# cs
+# el
+# eo
+# he
+# ko
+# nb
+# ta
+# te
