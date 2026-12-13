@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 09:08+0100\n"
+"POT-Creation-Date: 2026-12-12 21:14+0100\n"
 "PO-Revision-Date: 2026-11-28 11:49+0000\n"
 "Last-Translator: Temuri Doghonadze "
 "<norwayfun@users.noreply.hosted.weblate.org>\n"
@@ -30,8 +30,9 @@ msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
+#, fuzzy
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "იმუშავეთ უკეთ რეგულარული შესვენებებით"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
@@ -47,16 +48,23 @@ msgstr ""
 #. "Short focus intervals" are the pomodoros (not whole sessions).
 #. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
+#, fuzzy
 msgid ""
 "A Pomodoro timer that stays out of your way while you work. It asks for "
 "little interaction, and helps you step away from the computer when it's time "
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Pomodoro ტაიმერს შეუძლია ფონურ რეჟიმში მუშაობა და ნაკლებ ჩარევას "
+"საჭიროებს. შესვენების დროს ის კომპიუტერთან მუშაობის შეწყვეტაში "
+"დაგეხმარებათ. მოკლე ფოკუსირებული ინტერვალები საქმის დაწყებასა და "
+"გადადების დაძლევას ამარტივებს, რეგულარული შესვენებები კი დაღლილობას "
+"ამცირებს."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+#, fuzzy
 msgid "Features:"
-msgstr ""
+msgstr "შესაძლებლობები:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
 msgid "Screen overlay during breaks"
@@ -67,27 +75,34 @@ msgid "System tray icon"
 msgstr "ხატულა სისტ. საათთან"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
+#, fuzzy
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "ტაიმერის მართვის კლავიატურის მალსახმობები"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
+#, fuzzy
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "ყოველდღიური, ყოველკვირეული და ყოველთვიური სტატისტიკა"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
+#, fuzzy
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"მორგებული ბრძანებების გაშვება ტაიმერის მოვლენებზე; ავტომატიზაცია CLI-სა და "
+"D-Bus-ით"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
+#, fuzzy
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "GNOME Shell-ის გაფართოება გარემოსთან უფრო მჭიდრო ინტეგრაციისთვის"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
 #: src/ui/preferences/preferences-window.vala:30
+#, fuzzy
 msgid "Timer"
-msgstr "წამმზომი"
+msgstr "ტაიმერი"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
 msgid "Daily stats"
@@ -118,8 +133,8 @@ msgstr "გაშვება ან გაჩერება"
 msgid "Start, Pause or Resume"
 msgstr "გაშვება, შეჩერება, ან გაგრძელება"
 
-#: src/application.vala:216 src/core/notification-manager.vala:392
-#: src/core/notification-manager.vala:485
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
 #: src/plugins/sni/indicator-provider.vala:253
 #: src/plugins/sni/indicator-provider.vala:368
 #: src/plugins/sni/indicator-provider.vala:435
@@ -142,33 +157,33 @@ msgid "Start long break"
 msgstr "გრძელი დასვენების დასაწყისი"
 
 #. Actions
-#: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
 msgstr "გაშვება"
 
-#: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
 #: src/plugins/sni/indicator-provider.vala:265
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
 msgstr "გაჩერება"
 
-#: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
 #: src/plugins/sni/indicator-provider.vala:256
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "პაუზა"
 
-#: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
 #: src/plugins/sni/indicator-provider.vala:259
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
 msgstr "გაგრძელება"
 
-#: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 msgid "Skip"
 msgstr "გამოტოვება"
@@ -186,7 +201,7 @@ msgstr "წამი"
 msgid "Extend current Pomodoro or break"
 msgstr "მიმდინარე პომოდოროს ან შესვენების გაფართოება"
 
-#: src/application.vala:249 src/core/event.vala:317
+#: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
 msgid "Reset"
@@ -227,8 +242,9 @@ msgstr "შეცდომების შესახებ მოგვწე�
 msgid "Bring to Focus"
 msgstr "ფოკუსში მოყვანა"
 
+#. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
-#: src/application.vala:924 src/core/notification-manager.vala:134
+#: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
 #, c-format
 msgid "%s remaining"
@@ -294,19 +310,20 @@ msgstr "ათვლა"
 msgid "Session"
 msgstr "სესია"
 
-#: src/core/event.vala:189
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
 msgid "Other"
 msgstr "სხვა"
 
-#: src/core/event.vala:269
+#: src/core/event.vala:270
 msgid "Started the timer"
 msgstr "ტაიმერი გაეშვა"
 
-#: src/core/event.vala:277
+#: src/core/event.vala:278
 msgid "Stopped the timer manually"
 msgstr "ტაიმერი ხელით გააჩერეს"
 
-#: src/core/event.vala:285
+#: src/core/event.vala:286
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
@@ -314,32 +331,34 @@ msgstr ""
 "ათვლა ხელით შეჩერდა. არ მოქმედებს ეკრანის დაბლოკვისას ან სისტემის პროგრამული "
 "ძილისას."
 
-#: src/core/event.vala:293
+#: src/core/event.vala:294
 msgid "The countdown has been manually resumed"
 msgstr "ათვლა ხელით გაგრძელდა"
 
-#: src/core/event.vala:301
+#: src/core/event.vala:302
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "შემდეგ ბლოკზე გადასვლა ათვლის დასრულებამდე"
 
-#: src/core/event.vala:310
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
 msgid "The rewind action has been used. It adds a pause in the past."
 msgstr "გამოყენებულია გადახვევის ქმედება. ის ამატებს პაუზას წარსულში."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
-#: src/core/event.vala:319
+#: src/core/event.vala:322
 msgid "Manually cleared the session"
 msgstr "სესია ხელით გასუფთავდა"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
-#: src/core/event.vala:327
+#: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
 msgid "Finished"
 msgstr "დასრულდა"
 
-#: src/core/event.vala:328
+#: src/core/event.vala:331
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
@@ -348,20 +367,20 @@ msgstr ""
 "კიდევ შეიძლება, შეიცვალოს."
 
 #. translators: Event name. Past tense of "change".
-#: src/core/event.vala:336
+#: src/core/event.vala:339
 msgid "Changed"
 msgstr "შეცვლილია"
 
-#: src/core/event.vala:337
+#: src/core/event.vala:340
 msgid "Triggered on any change related to the countdown"
 msgstr "ირთვება უკუათვლასთან დაკავშირებული ნებისმიერი ცვლილებისას"
 
 #. Session
-#: src/core/event.vala:345
+#: src/core/event.vala:348
 msgid "Confirm Advancement"
 msgstr "წინსვლის დადასტურება"
 
-#: src/core/event.vala:346
+#: src/core/event.vala:349
 msgid "Manual confirmation is required to start the next time-block"
 msgstr "შემდეგი დროის ბლოკის დასაწყებად საჭიროა ხელით დადასტურება"
 
@@ -370,12 +389,12 @@ msgstr "შემდეგი დროის ბლოკის დასაწ
 msgid "Advanced"
 msgstr "დამატებით"
 
-#: src/core/event.vala:355
+#: src/core/event.vala:358
 msgid "Transitioned or skipped to the next time-block"
 msgstr "გადასვლა ან გამოტოვება შემდეგ დროის ბლოკზე"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
-#: src/core/event.vala:363
+#: src/core/event.vala:366
 msgid "State Changed"
 msgstr "მდგომარეობა შეიცვალა"
 
@@ -385,16 +404,16 @@ msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "გადასვლა შემდეგ დროის ბლოკზე, ან როცა შესვენების ჭდე შეიცვლება"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
-#: src/core/event.vala:373
+#: src/core/event.vala:376
 msgid "Rescheduled"
 msgstr "გადაგეგმილია"
 
-#: src/core/event.vala:374
+#: src/core/event.vala:377
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "ირთვება, როცა დაგეგმილი დროის ბლოკები იცვლება"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
-#: src/core/event.vala:382
+#: src/core/event.vala:385
 msgid "Expired"
 msgstr "ვადაგასულია"
 
@@ -402,7 +421,7 @@ msgstr "ვადაგასულია"
 msgid "Triggered when the session was reset after inactivity"
 msgstr "ირთვება, როცა ახლოვდება დრო, როცა მოხდება სესიის ჩამოყრა უქმეობის გამო"
 
-#: src/core/notification-manager.vala:313 src/core/state.vala:78
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
 #: src/ui/main/stats/stats-day-page.vala:87
@@ -414,73 +433,73 @@ msgstr "ირთვება, როცა ახლოვდება დრ�
 msgid "Pomodoro"
 msgstr "Pomodoro"
 
-#: src/core/notification-manager.vala:317
+#: src/core/notification-manager.vala:318
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
 msgstr "შესვენება"
 
-#: src/core/notification-manager.vala:321
+#: src/core/notification-manager.vala:322
 msgid "Take a short break"
 msgstr "მოკლე შესვენება"
 
-#: src/core/notification-manager.vala:325
+#: src/core/notification-manager.vala:326
 msgid "Take a long break"
 msgstr "გრძელი შესვენება"
 
-#: src/core/notification-manager.vala:384
+#: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
 msgstr "Pomodoro მალე დასრულდება"
 
-#: src/core/notification-manager.vala:385
-#: src/core/notification-manager.vala:490
-#: src/core/notification-manager.vala:495
-#: src/core/notification-manager.vala:500
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
 msgid "Take a Break"
 msgstr "დასვენება"
 
-#: src/core/notification-manager.vala:391
+#: src/core/notification-manager.vala:392
 msgid "Break is about to end"
 msgstr "შესვენება მალე დასრულდება"
 
-#: src/core/notification-manager.vala:402
+#: src/core/notification-manager.vala:403
 msgid "+1 minute"
 msgstr "+1 წუთი"
 
-#: src/core/notification-manager.vala:424
+#: src/core/notification-manager.vala:425
 msgid "Get ready…"
 msgstr "მოემზადეთ…"
 
-#: src/core/notification-manager.vala:429
-#: src/core/notification-manager.vala:468
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
 msgid "Pomodoro is over!"
 msgstr "Pomodoro დასრულდა!"
 
-#: src/core/notification-manager.vala:435
-#: src/core/notification-manager.vala:474
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
 msgid "Break is over!"
 msgstr "შესვენება დასრულდა!"
 
-#: src/core/notification-manager.vala:484
+#: src/core/notification-manager.vala:485
 msgid "Confirm the start of a Pomodoro…"
 msgstr "დაადასტურეთ Pomodoro-ის გაშვება…"
 
-#: src/core/notification-manager.vala:489
+#: src/core/notification-manager.vala:490
 msgid "Confirm the start of a break…"
 msgstr "დაადასტურეთ შესვენების დაწყება…"
 
-#: src/core/notification-manager.vala:494
+#: src/core/notification-manager.vala:495
 msgid "Confirm the start of a short break…"
 msgstr "დაადასტურეთ მოკლე შესვენების დაწყება…"
 
-#: src/core/notification-manager.vala:499
+#: src/core/notification-manager.vala:500
 msgid "Confirm the start of a long break…"
 msgstr "დაადასტურეთ გრძელი შესვენების დაწყება…"
 
-#: src/core/notification-manager.vala:512
+#: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
 msgstr "შესვენების გამოტოვება"
@@ -554,17 +573,17 @@ msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"Pomodoro-ის ციკლის მიმდინარე ფაზა. შესაძლო მნიშვნელობებია: <tt>გაჩერებულია</"
-"tt>, <tt>pomodoro</tt>, <tt>შესვენება</tt>, <tt>მოკლე-შესვენება</tt>, "
-"<tt>გრძელი შესვენება</tt>."
+"Pomodoro-ის ციკლის მიმდინარე ფაზა. შესაძლო მნიშვნელობებია: <tt>stopped</"
+"tt> (გაჩერებულია), <tt>pomodoro</tt>, <tt>break</tt> (შესვენება), <tt>short-break</tt> (მოკლე-შესვენება), "
+"<tt>long-break</tt> (გრძელი შესვენება)."
 
 #: src/core/variables.vala:126
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 msgstr ""
-"მიმდინარე დროის ბლოკის სტატუსი. შესაძლო მნიშვნელობებია: <tt>დაგეგმილია</tt>, "
-"<tt>მიმდინარეობს</tt>, <tt>დასრულდა</tt>, <tt>დაუსრულებელია</tt>."
+"მიმდინარე დროის ბლოკის სტატუსი. შესაძლო მნიშვნელობებია: <tt>scheduled</tt> (დაგეგმილია), "
+"<tt>in-progress</tt> (მიმდინარეობს), <tt>completed</tt> (დასრულდა), <tt>uncompleted</tt> (დაუსრულებელია)."
 
 #: src/core/variables.vala:131
 msgid "A flag indicating whether the countdown has begun."
@@ -610,34 +629,37 @@ msgstr "ათვლის დაწყების დრო."
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell-ის გაფართოება"
 
-#: src/plugins/gnome/install-extension-dialog.ui:57
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
 msgid "Get the best experience!"
 msgstr "მიიღეთ საუკეთესო გამოცდილება!"
 
-#: src/plugins/gnome/install-extension-dialog.ui:68
+#: src/plugins/gnome/install-extension-dialog.ui:69
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr "ჩართეთ <b>GNOME Shell-ის გაფართოება</b> გარემოსთან ინტეგრაციისთვის"
 
-#: src/plugins/gnome/install-extension-dialog.ui:95
+#: src/plugins/gnome/install-extension-dialog.ui:96
 msgid "Always within reach"
 msgstr "ყოველთვის ხელმისაწვდომი"
 
-#: src/plugins/gnome/install-extension-dialog.ui:106
+#: src/plugins/gnome/install-extension-dialog.ui:107
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr "მართეთ ტაიმერი პირდაპირ ზედა პანელიდან აპლიკაციის გახსნის გარეშე"
 
-#: src/plugins/gnome/install-extension-dialog.ui:132
+#: src/plugins/gnome/install-extension-dialog.ui:133
 msgid "Fewer distractions"
 msgstr "ნაკლები ყურადღების გაფანტვა"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
-#: src/plugins/gnome/install-extension-dialog.ui:144
+#: src/plugins/gnome/install-extension-dialog.ui:145
+#, fuzzy
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"ტაიმერის გამოყენებისას <b>Focus Timer</b>-ი სისტემურ გაფრთხილებებს გააჩუმებს"
 
-#: src/plugins/gnome/install-extension-dialog.ui:171
+#: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
 msgstr "დახვეწილი შესვენების შეხსენებები"
 
@@ -647,37 +669,37 @@ msgid ""
 "experience"
 msgstr "ელეგანტური სრული ეკრანის გალაგება შესვენებებს უფრო სასიამოვნოს ხდის"
 
-#. translators: "It" refers to installing GNOME Shell extension
-#: src/plugins/gnome/install-extension-dialog.ui:196
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
 msgid "Ready to try it?"
 msgstr "მზად ბრძანდებით, სცადოთ?"
 
-#: src/plugins/gnome/install-extension-dialog.ui:220
-#: src/plugins/gnome/install-extension-dialog.ui:253
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
 msgid "_Install Extension"
 msgstr "გაფართოებ_ის დაყენება"
 
-#: src/plugins/gnome/install-extension-dialog.ui:230
-#: src/plugins/gnome/install-extension-dialog.ui:246
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
 msgid "_Not Now"
 msgstr "_არა ახლა"
 
-#: src/plugins/gnome/install-extension-dialog.ui:318
+#: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
 msgid "Something went wrong"
 msgstr "რაღაც ცუდადაა"
 
-#: src/plugins/gnome/install-extension-dialog.ui:365
+#: src/plugins/gnome/install-extension-dialog.ui:366
 msgid "Copy to clipboard"
 msgstr "ბუფერში კოპირება"
 
-#: src/plugins/gnome/install-extension-dialog.ui:384
-#: src/plugins/gnome/install-extension-dialog.ui:417
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
 msgid "_Try Again"
 msgstr "_თავიდან სცადეთ"
 
-#: src/plugins/gnome/install-extension-dialog.ui:394
-#: src/plugins/gnome/install-extension-dialog.ui:410
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
 msgid "_Abort"
 msgstr "_შეწყვეტა"
 
@@ -747,8 +769,9 @@ msgid "Update"
 msgstr "განახლება"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
+#, fuzzy
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "განახლების დასასრულებლად გამოდით სისტემიდან"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
@@ -763,25 +786,29 @@ msgstr "არ შემაწუხოთ"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
+#, fuzzy
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "ტაიმერის გამოყენებისას არაკრიტიკული გაფრთხილებების დამალვა"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
+#, fuzzy
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "ეკრანზე განლაგება ღიაა"
 
 #: src/plugins/gnome/window-extension.vala:38
+#, fuzzy
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "სცადეთ GNOME-ის გაფართოება"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
 msgstr "დეტალები"
 
 #: src/plugins/gnome/window-extension.vala:75
+#, fuzzy
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "GNOME-ის გაფართოება გამორთულია"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -793,10 +820,13 @@ msgid "Open Settings"
 msgstr "მორგება"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
+#, fuzzy
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"შესვენების საიმედო შეხსენებებისთვის დაუშვით ამ აპლიკაციის გაფრთხილებები, "
+"როცა ჩართულია „არ შემაწუხოთ“, და გამორთეთ მისი გაფრთხილებების ისტორია"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
@@ -807,8 +837,9 @@ msgid "Auto-Pause Media"
 msgstr "მედიის ავტოშეჩერება"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
+#, fuzzy
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "შესვენებისას ჩერდება და შემდეგი Pomodoro-ს დაწყებისას გრძელდება"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
@@ -843,16 +874,18 @@ msgid "Show Tray Icon"
 msgstr "ხატულა სისტემურ საათთან"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
+#, fuzzy
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "ფანჯრის დახურვის შემდეგ აპლიკაცია ფონურ რეჟიმში აგრძელებს მუშაობას"
 
 #: src/ui/log/log-window.ui:6
 msgid "Log"
 msgstr "ჟურნალი"
 
 #: src/ui/log/log-window.ui:38
+#, fuzzy
 msgid "Empty Log"
-msgstr "ჟურნალის გასუფთავება"
+msgstr "ჟურნალი ცარიელია"
 
 #: src/ui/log/log-window.ui:39
 msgid "Entries will show up here once you start the timer"
@@ -862,7 +895,7 @@ msgstr "ჩანაწერები აქ გამოჩნდება ტ
 msgid "Context"
 msgstr "კონტექსტი"
 
-#. translators: Shell command
+#. translators: Shell command heading
 #: src/ui/log/log-window.ui:191
 #: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
@@ -974,7 +1007,8 @@ msgstr "ამ კვირაში"
 msgid "Week %u"
 msgstr "კვირა %u"
 
-#: src/ui/main/stats/stats-view.vala:1088
+#. translators: Placeholders are for the week number and a year.
+#: src/ui/main/stats/stats-view.vala:1089
 #, c-format
 msgid "Week %u of %u"
 msgstr "კვირა %u %u-დან"
@@ -1046,33 +1080,42 @@ msgid "Primary Menu"
 msgstr "ძირითადი მენიუ"
 
 #: src/ui/main/window.vala:350
+#, fuzzy
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "ტაიმერი გაშვებული დარჩეს?"
 
 #: src/ui/main/window.vala:351
+#, fuzzy
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"ის შეიძლება ფონურ რეჟიმში გაშვებული დარჩეს. გაფრთხილებები და კლავიატურის "
+"მალსახმობები მაინც იმუშავებს."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
+#, fuzzy
 msgid "Run in Background"
-msgstr ""
+msgstr "ფონურ რეჟიმში გაშვება"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
 msgstr "ფანჯრის ჩაკეცვა"
 
 #: src/ui/main/window.vala:404
+#, fuzzy
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "ფონურ რეჟიმში გაშვება შეუძლებელია"
 
 #: src/ui/main/window.vala:405
+#, fuzzy
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer-ს ფონურ რეჟიმში მუშაობის უფლება არ აქვს. ამის შესაცვლელად "
+"სისტემის პარამეტრებში აპლიკაციის ნებართვები შეამოწმეთ."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
@@ -1112,8 +1155,9 @@ msgid "Dark"
 msgstr "მუქი"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
+#, fuzzy
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "გახსნა კომპაქტურ რეჟიმში"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
@@ -1188,50 +1232,51 @@ msgstr "ფილტრი"
 msgid "Shell Command"
 msgstr "გარსის ბრძანება"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:202
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
 msgid "Commands"
 msgstr "ბრძანებები"
 
-#. translators: Command run when the condition becomes true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:208
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
 msgid "Condition Met Command"
 msgstr "ბრძანება პირობის შესრულებისას"
 
-#. translators: Command run when the condition stops being true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:215
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
 msgid "Condition Not Met Command"
 msgstr "ბრძანება პირობის შეუსრულებლობისას"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:226
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
 msgid "Working Directory"
 msgstr "სამუშაო საქაღალდე"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:241
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 msgid "Use Subshell"
 msgstr "ქვეგარსის გამოყენება"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "პროგრამის გაშვება ქვეგარსიდან (მაგ. sh -c '')"
 
 #. translators: Toggle for passing JSON when running a shell command
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
 msgid "Pass Input Data"
 msgstr "შესატანი მონაცემების გადაცემა"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:249
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
 msgid "Instead of passing variables you can process a JSON object"
 msgstr "ცვლადების ნაცვლად შეგიძლიათ JSON ობიექტის დამუშავება"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:254
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 msgid "Wait For Completion"
 msgstr "დასრულების მოლოდინი"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:255
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
 msgid "Block execution of other commands until the command completes"
 msgstr "სხვა ბრძანებების დაბლოკვა მიმდინარე ბრძანების დასრულებამდე"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:265
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
 msgid "_Delete Action"
 msgstr "ქმედების _წაშლა"
 
@@ -1350,32 +1395,44 @@ msgstr "ცვლადის ჩასმა"
 msgid "Format"
 msgstr "ფორმატი"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:6
-#: src/ui/preferences/automation/permissions-dialog.ui:30
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
+#, fuzzy
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "ბრძანებების გასაშვებად დამატებითი ნებართვებია საჭირო"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:41
+#: src/ui/preferences/automation/permissions-dialog.ui:42
+#, fuzzy
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"მორგებული ქმედებები გარსის ბრძანებებს ასრულებს, რისთვისაც Flatpak-ის "
+"იზოლირებული გარემოს გარეთ წვდომაა საჭირო. ნება მხოლოდ მაშინ მისცეთ, თუ "
+"თქვენი ბრძანებები გესმით და Focus Timer-ს ენდობით — ნებისმიერი ბრძანების "
+"შესრულება შესაძლებელი გახდება."
 
-#: src/ui/preferences/automation/permissions-dialog.ui:52
+#: src/ui/preferences/automation/permissions-dialog.ui:53
+#, fuzzy
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"<a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>-ში, "
+"განყოფილება <b>Session Bus</b>-ში, დაამატეთ:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:90
+#: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
 msgstr "ან ტერმინალით:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:127
+#: src/ui/preferences/automation/permissions-dialog.ui:128
+#, fuzzy
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "ცვლილების ასამოქმედებლად Focus Timer თავიდან გაუშვით."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
@@ -1394,22 +1451,29 @@ msgid "Learn More"
 msgstr "დაწვრილებით"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
+#, fuzzy
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
+"გარსის ბრძანებების ავტომატური გაშვება ტაიმერის მოვლენებზე ან პირობების "
+"შესრულებისას"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
 msgstr "ავტოგაშვება"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
+#, fuzzy
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "აპლიკაციის ავტომატური გაშვება სისტემაში შესვლისას"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
+#, fuzzy
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"აპლიკაცია ფონურ რეჟიმში გაეშვება. შეგეძლებათ სისტემურ საათთან ხატულისა და "
+"კლავიატურის მალსახმობების გამოყენება."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1437,14 +1501,15 @@ msgstr "_ჩასწორება"
 msgid "Rewind One Minute"
 msgstr "გადახვევა ერთი წუთით"
 
-#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 msgid "Announcements"
 msgstr "განცხადებები"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
+#, fuzzy
 msgid "About to End Notification"
-msgstr ""
+msgstr "დასრულების მოახლოების გაფრთხილება"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
@@ -1452,8 +1517,9 @@ msgid "Early Notice"
 msgstr "ადრეული შენიშვნა"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+#, fuzzy
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "სრულეკრანიანი გაფრთხილება, რომელიც კომპიუტერიდან ადგომაში დაგეხმარებათ"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
 msgid "Lock Delay"
@@ -1570,8 +1636,9 @@ msgid "Behavior"
 msgstr "ქცევა"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
+#, fuzzy
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "შეჩერება ეკრანის დაბლოკვისას"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
 msgid "Confirm Starting a Break"
