@@ -523,7 +523,7 @@ msgstr "長い休憩"
 #. translators: Short form for number of hours. Use your language's standard
 #. unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
-#, c-format, fuzzy
+#, c-format
 msgid "%uh"
 msgstr "%u時間"
 
@@ -637,7 +637,6 @@ msgid "Control the timer directly from the top bar without opening the app"
 msgstr "アプリを開かなくても、トップバーからタイマーを直接操作できます"
 
 #: src/plugins/gnome/install-extension-dialog.ui:133
-#, fuzzy
 msgid "Fewer distractions"
 msgstr "気を散らすものを減らす"
 
@@ -1299,13 +1298,11 @@ msgstr "または"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
-#, fuzzy
 msgid "Is"
 msgstr "である"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
-#, fuzzy
 msgid "Is Not"
 msgstr "でない"
 
