@@ -1,3 +1,4 @@
+cs
 de
 en_GB
 es
@@ -20,7 +21,6 @@ zh_CN
 
 # Disabled translations due to coverage below 60%
 # ca
-# cs
 # el
 # eo
 # he

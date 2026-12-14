@@ -1,17 +1,18 @@
 # Czech translation for focus-timer
-# Copyright (c) 2012 focus-timer contributors
+# Copyright (c) 2012 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Jakub Veverka, 2012.
 # Petr Hložek <petr@petrhlozek.cz>, 2023.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: focus-timer 1.0-alpha\n"
+"Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 09:08+0100\n"
+"POT-Creation-Date: 2026-12-12 21:14+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
-"Last-Translator: Petr Hložek <petr@petrhlozek.cz>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/focus-timer/focus-"
 "timer/cs/>\n"
 "Language: cs\n"
@@ -25,17 +26,17 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr ""
+msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "Pracujte lépe s pravidelnými přestávkami"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
-msgstr ""
+msgstr "pomodoro;časovač;produktivita;sledování času;řízení času;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -50,35 +51,40 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"Nenápadný pomodoro časovač, který běží na pozadí a vyžaduje jen minimum "
+"obsluhy. Když je čas na přestávku, pomůže vám odpoutat se od počítače. "
+"Krátké intervaly soustředění usnadňují začátek práce a pravidelné přestávky "
+"pomáhají předcházet únavě."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Funkce:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
-#, fuzzy
 msgid "Screen overlay during breaks"
 msgstr "Překrytí obrazovky během přestávek"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "Ikona v systémové liště"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Klávesové zkratky pro ovládání časovače"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "Denní, týdenní a měsíční statistiky"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Vlastní příkazy při událostech časovače, skriptování přes příkazový řádek a "
+"D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "Rozšíření GNOME Shell pro hlubší integraci s pracovním prostředím"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -88,12 +94,10 @@ msgid "Timer"
 msgstr "Časovač"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
-#, fuzzy
 msgid "Daily stats"
 msgstr "Denní statistiky"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
-#, fuzzy
 msgid "Monthly stats"
 msgstr "Měsíční statistiky"
 
@@ -105,24 +109,21 @@ msgid "Preferences"
 msgstr "Předvolby"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
-#, fuzzy
 msgid "Screen overlay"
 msgstr "Překrytí obrazovky"
 
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
-#, fuzzy
 msgid "Start or Stop"
 msgstr "Spustit nebo zastavit"
 
 #: src/application.vala:213 src/application.vala:701
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
-#, fuzzy
 msgid "Start, Pause or Resume"
 msgstr "Spustit, pozastavit nebo pokračovat"
 
-#: src/application.vala:216 src/core/notification-manager.vala:392
-#: src/core/notification-manager.vala:485
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
 #: src/plugins/sni/indicator-provider.vala:253
 #: src/plugins/sni/indicator-provider.vala:368
 #: src/plugins/sni/indicator-provider.vala:435
@@ -130,76 +131,74 @@ msgstr "Spustit, pozastavit nebo pokračovat"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:239
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Start Pomodoro"
-msgstr "Začít pomodoro"
+msgstr "Spustit pomodoro"
 
 #: src/application.vala:219
 msgid "Start break"
-msgstr ""
+msgstr "Spustit přestávku"
 
 #: src/application.vala:222
 msgid "Start short break"
-msgstr ""
+msgstr "Spustit krátkou přestávku"
 
 #: src/application.vala:225
 msgid "Start long break"
-msgstr ""
+msgstr "Spustit dlouhou přestávku"
 
 #. Actions
-#: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
-msgstr "Start"
+msgstr "Spustit"
 
-#: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
 #: src/plugins/sni/indicator-provider.vala:265
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
-msgstr "Stop"
+msgstr "Zastavit"
 
-#: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
 #: src/plugins/sni/indicator-provider.vala:256
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "Pozastavit"
 
-#: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
 #: src/plugins/sni/indicator-provider.vala:259
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
 msgstr "Pokračovat"
 
-#: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 msgid "Skip"
 msgstr "Přeskočit"
 
-#. translators: Rewind the timer by 1 minute.
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
-#, fuzzy
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
 msgid "Rewind"
-msgstr "Přetočit"
+msgstr "Vrátit čas"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
-msgstr ""
+msgstr "SEKUNDY"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
 msgstr "Prodloužit aktuální pomodoro nebo přestávku"
 
-#: src/application.vala:249 src/core/event.vala:317
+#: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
-#, fuzzy
 msgid "Reset"
 msgstr "Resetovat"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr ""
+msgstr "Vypsat stav časovače"
 
 #: src/application.vala:257
 msgid "Show preferences"
@@ -215,79 +214,75 @@ msgstr "Zobrazit informace o verzi a ukončit"
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr ""
+msgstr "Volby časovače:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
-msgstr ""
+msgstr "Zobrazit volby pro ovládání časovače"
 
 #: src/application.vala:326
 #, c-format
 msgid "Bugs may be reported at: %s"
-msgstr ""
+msgstr "Chyby lze hlásit na: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
-#, fuzzy
 msgid "Bring to Focus"
 msgstr "Přenést do popředí"
 
+#. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
-#: src/application.vala:924 src/core/notification-manager.vala:134
+#: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
-#, fuzzy, c-format
+#, c-format
 msgid "%s remaining"
 msgstr "Zbývá %s"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
+"Neplatné použití. Zadejte vždy jen jeden přepínač pro ovládání časovače."
 
 #: src/core/action-manager.vala:113
-#, fuzzy, c-format
+#, c-format
 msgid "Custom action \"%s\" has failed"
-msgstr "Vlastní akce \"%s\" selhala"
+msgstr "Vlastní akce „%s“ selhala"
 
 #: src/core/command.vala:379
-#, fuzzy
 msgid "Reached timeout"
 msgstr "Časový limit vypršel"
 
 #: src/core/command.vala:408
-#, fuzzy
 msgid "Failed to execute command"
-msgstr "Nepodařilo se spustit příkaz"
+msgstr "Příkaz se nepodařilo spustit"
 
 #: src/core/command.vala:491 src/core/command.vala:506
-#, fuzzy
 msgid "Command is empty"
 msgstr "Příkaz je prázdný"
 
 #: src/core/command.vala:510
-#, fuzzy
 msgid "Unclosed quotation mark"
 msgstr "Neuzavřené uvozovky"
 
 #: src/core/command.vala:515
-#, fuzzy
 msgid "Invalid command"
 msgstr "Neplatný příkaz"
 
 #: src/core/command.vala:540 src/core/expression.vala:859
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown variable \"%s\""
-msgstr "Neznámá proměnná \"%s\""
+msgstr "Neznámá proměnná „%s“"
 
 #: src/core/command.vala:546 src/core/expression.vala:236
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown format \"%s\""
-msgstr "Neznámý formát \"%s\""
+msgstr "Neznámý formát „%s“"
 
 #: src/core/command.vala:619
-#, fuzzy, c-format
+#, c-format
 msgid "Program \"%s\" not found"
-msgstr "Program \"%s\" nebyl nalezen"
+msgstr "Program „%s“ nebyl nalezen"
 
 #: src/core/event.vala:180
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
@@ -295,33 +290,28 @@ msgid "Actions"
 msgstr "Akce"
 
 #: src/core/event.vala:183
-#, fuzzy
 msgid "Countdown"
 msgstr "Odpočet"
 
 #: src/core/event.vala:186
 #: src/ui/preferences/timer/preferences-panel-timer.ui:17
-#, fuzzy
 msgid "Session"
 msgstr "Relace"
 
-#: src/core/event.vala:189
-#, fuzzy
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
 msgid "Other"
 msgstr "Ostatní"
 
-#: src/core/event.vala:269
-#, fuzzy
+#: src/core/event.vala:270
 msgid "Started the timer"
 msgstr "Časovač spuštěn"
 
-#: src/core/event.vala:277
-#, fuzzy
+#: src/core/event.vala:278
 msgid "Stopped the timer manually"
 msgstr "Časovač ručně zastaven"
 
-#: src/core/event.vala:285
-#, fuzzy
+#: src/core/event.vala:286
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
@@ -329,113 +319,98 @@ msgstr ""
 "Odpočet byl ručně pozastaven. Nespouští se při uzamčení obrazovky nebo "
 "uspání systému."
 
-#: src/core/event.vala:293
-#, fuzzy
+#: src/core/event.vala:294
 msgid "The countdown has been manually resumed"
-msgstr "Odpočet byl ručně obnoven"
+msgstr "V odpočtu bylo ručně pokračováno"
 
-#: src/core/event.vala:301
-#, fuzzy
+#: src/core/event.vala:302
 msgid "Jumped to the next time-block before the countdown has finished"
-msgstr "Přeskočeno na další blok před dokončením odpočtu"
+msgstr "Přeskočeno na další časový blok před doběhnutím odpočtu"
 
-#: src/core/event.vala:310
-#, fuzzy
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr "Byla použita akce přetočení. Přidá pauzu do minulosti."
+msgstr "Byla použita akce vrácení času. Zpětně vloží pozastavení."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
-#: src/core/event.vala:319
-#, fuzzy
+#: src/core/event.vala:322
 msgid "Manually cleared the session"
 msgstr "Relace byla ručně vymazána"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
-#: src/core/event.vala:327
+#: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
-#, fuzzy
 msgid "Finished"
-msgstr "Dokončeno"
+msgstr "Doběhlo"
 
-#: src/core/event.vala:328
-#, fuzzy
+#: src/core/event.vala:331
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr ""
-"Odpočet skončil. Pokud se čeká na potvrzení, délka bloku může být ještě "
-"upravena."
+"Odpočet doběhl. Pokud se čeká na potvrzení, lze délku časového bloku ještě "
+"změnit."
 
 #. translators: Event name. Past tense of "change".
-#: src/core/event.vala:336
-#, fuzzy
+#: src/core/event.vala:339
 msgid "Changed"
 msgstr "Změněno"
 
-#: src/core/event.vala:337
-#, fuzzy
+#: src/core/event.vala:340
 msgid "Triggered on any change related to the countdown"
 msgstr "Spuštěno při jakékoli změně související s odpočtem"
 
 #. Session
-#: src/core/event.vala:345
-#, fuzzy
+#: src/core/event.vala:348
 msgid "Confirm Advancement"
-msgstr "Potvrdit postun"
+msgstr "Potvrzení přesunu dál"
 
-#: src/core/event.vala:346
-#, fuzzy
+#: src/core/event.vala:349
 msgid "Manual confirmation is required to start the next time-block"
-msgstr "Pro spuštění dalšího bloku je vyžadováno ruční potvrzení"
+msgstr "Ke spuštění dalšího časového bloku je vyžadováno ruční potvrzení"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
-#: src/core/event.vala:354
-#, fuzzy
+#: src/core/event.vala:357
 msgid "Advanced"
-msgstr "Pokročilý"
+msgstr "Přesunuto dál"
 
-#: src/core/event.vala:355
-#, fuzzy
+#: src/core/event.vala:358
 msgid "Transitioned or skipped to the next time-block"
 msgstr "Proběhl přechod nebo přeskok na další časový blok"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
-#: src/core/event.vala:363
-#, fuzzy
+#: src/core/event.vala:366
 msgid "State Changed"
 msgstr "Stav změněn"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
-#: src/core/event.vala:365
-#, fuzzy
+#: src/core/event.vala:368
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr "Proběhl přechod na další blok nebo došlo k přejmenování přestávky"
+msgstr ""
+"Proběhl přechod na další časový blok nebo došlo ke změně typu přestávky"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
-#: src/core/event.vala:373
-#, fuzzy
+#: src/core/event.vala:376
 msgid "Rescheduled"
 msgstr "Přeplánováno"
 
-#: src/core/event.vala:374
-#, fuzzy
+#: src/core/event.vala:377
 msgid "Triggered when scheduled time-blocks have changed"
-msgstr "Spuštěno, když se změnily naplánované časové bloky"
+msgstr "Spuštěno při změně naplánovaných časových bloků"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
-#: src/core/event.vala:382
-#, fuzzy
+#: src/core/event.vala:385
 msgid "Expired"
 msgstr "Vypršelo"
 
-#: src/core/event.vala:383
-#, fuzzy
+#: src/core/event.vala:386
 msgid "Triggered when the session was reset after inactivity"
-msgstr "Spuštěno, když má být relace resetována kvůli nečinnosti"
+msgstr "Spuštěno po resetování relace z důvodu nečinnosti"
 
-#: src/core/notification-manager.vala:313 src/core/state.vala:78
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
 #: src/ui/main/stats/stats-day-page.vala:87
@@ -447,103 +422,91 @@ msgstr "Spuštěno, když má být relace resetována kvůli nečinnosti"
 msgid "Pomodoro"
 msgstr "Pomodoro"
 
-#: src/core/notification-manager.vala:317
+#: src/core/notification-manager.vala:318
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
-msgstr "Dejte si pauzu"
+msgstr "Dejte si přestávku"
 
-#: src/core/notification-manager.vala:321
+#: src/core/notification-manager.vala:322
 msgid "Take a short break"
-msgstr "Udělejte si krátkou přestávku"
+msgstr "Dejte si krátkou přestávku"
 
-#: src/core/notification-manager.vala:325
+#: src/core/notification-manager.vala:326
 msgid "Take a long break"
-msgstr "Dejte si dlouhou pauzu"
+msgstr "Dejte si dlouhou přestávku"
 
-#: src/core/notification-manager.vala:384
+#: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
 msgstr "Pomodoro brzy skončí"
 
-#: src/core/notification-manager.vala:385
-#: src/core/notification-manager.vala:490
-#: src/core/notification-manager.vala:495
-#: src/core/notification-manager.vala:500
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
-#, fuzzy
 msgid "Take a Break"
-msgstr "Dejte si pauzu"
+msgstr "Dejte si přestávku"
 
-#: src/core/notification-manager.vala:391
+#: src/core/notification-manager.vala:392
 msgid "Break is about to end"
 msgstr "Přestávka se blíží ke konci"
 
-#: src/core/notification-manager.vala:402
-#, fuzzy
+#: src/core/notification-manager.vala:403
 msgid "+1 minute"
 msgstr "+1 minuta"
 
-#: src/core/notification-manager.vala:424
+#: src/core/notification-manager.vala:425
 msgid "Get ready…"
 msgstr "Připravit se…"
 
-#: src/core/notification-manager.vala:429
-#: src/core/notification-manager.vala:468
-#, fuzzy
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
 msgid "Pomodoro is over!"
 msgstr "Pomodoro skončilo!"
 
-#: src/core/notification-manager.vala:435
-#: src/core/notification-manager.vala:474
-#, fuzzy
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
 msgid "Break is over!"
 msgstr "Přestávka skončila!"
 
-#: src/core/notification-manager.vala:484
-#, fuzzy
+#: src/core/notification-manager.vala:485
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Potvrdit začátek pomodora…"
 
-#: src/core/notification-manager.vala:489
-#, fuzzy
+#: src/core/notification-manager.vala:490
 msgid "Confirm the start of a break…"
 msgstr "Potvrdit začátek přestávky…"
 
-#: src/core/notification-manager.vala:494
-#, fuzzy
+#: src/core/notification-manager.vala:495
 msgid "Confirm the start of a short break…"
 msgstr "Potvrdit začátek krátké přestávky…"
 
-#: src/core/notification-manager.vala:499
-#, fuzzy
+#: src/core/notification-manager.vala:500
 msgid "Confirm the start of a long break…"
 msgstr "Potvrdit začátek dlouhé přestávky…"
 
-#: src/core/notification-manager.vala:512
+#: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
 msgstr "Přeskočit přestávku"
 
 #: src/core/sound-player.vala:101
-#, fuzzy
 msgid "Failed to initialize playback"
-msgstr "Selhala inicializace přehrávání"
+msgstr "Nepodařilo se inicializovat přehrávání"
 
 #: src/core/sounds.vala:112
-#, fuzzy
 msgid "File not found"
-msgstr "Soubor nenalezen"
+msgstr "Soubor nebyl nalezen"
 
 #: src/core/sounds.vala:116
-#, fuzzy
 msgid "File type not supported"
 msgstr "Typ souboru není podporován"
 
 #: src/core/state.vala:75
 #: src/ui/preferences/automation/action/condition-widget.ui:58
-#, fuzzy
 msgid "Stopped"
 msgstr "Zastaveno"
 
@@ -562,18 +525,18 @@ msgstr "Dlouhá přestávka"
 
 #. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
-#, fuzzy, c-format
+#, c-format
 msgid "%uh"
 msgstr "%uh"
 
 #. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
-#, fuzzy, c-format
+#, c-format
 msgid "%um"
 msgstr "%um"
 
 #: src/core/utils.vala:72
-#, fuzzy, c-format
+#, c-format
 msgid "%u hour"
 msgid_plural "%u hours"
 msgstr[0] "%u hodina"
@@ -581,7 +544,7 @@ msgstr[1] "%u hodiny"
 msgstr[2] "%u hodin"
 
 #: src/core/utils.vala:81
-#, fuzzy, c-format
+#, c-format
 msgid "%u minute"
 msgid_plural "%u minutes"
 msgstr[0] "%u minuta"
@@ -589,7 +552,7 @@ msgstr[1] "%u minuty"
 msgstr[2] "%u minut"
 
 #: src/core/utils.vala:90
-#, fuzzy, c-format
+#, c-format
 msgid "%u second"
 msgid_plural "%u seconds"
 msgstr[0] "%u sekunda"
@@ -597,201 +560,179 @@ msgstr[1] "%u sekundy"
 msgstr[2] "%u sekund"
 
 #: src/core/variables.vala:116
-#, fuzzy
 msgid "The exact time of the current event."
 msgstr "Přesný čas aktuální události."
 
 #: src/core/variables.vala:121
-#, fuzzy
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
-"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-"
+"break</tt>."
 msgstr ""
-"Aktuální fáze cyklu Pomodoro. Možné hodnoty: <tt>stopped</tt>, <tt>pomodoro</"
-"tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
+"Aktuální fáze cyklu pomodoro. Možné hodnoty: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-"
+"break</tt>."
 
 #: src/core/variables.vala:126
-#, fuzzy
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 msgstr ""
-"Status aktuálního bloku. Možné hodnoty: <tt>scheduled</tt>, <tt>in-progress</"
-"tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+"Stav aktuálního časového bloku. Možné hodnoty: <tt>scheduled</tt>, <tt>in-"
+"progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 
 #: src/core/variables.vala:131
-#, fuzzy
 msgid "A flag indicating whether the countdown has begun."
-msgstr "Příznak indikující, zda odpočet začal."
+msgstr "Příznak určující, zda odpočet začal."
 
 #: src/core/variables.vala:136
-#, fuzzy
 msgid "A flag indicating whether the countdown is paused."
-msgstr "Příznak indikující, zda je odpočet pozastaven."
+msgstr "Příznak určující, zda je odpočet pozastaven."
 
 #: src/core/variables.vala:141
-#, fuzzy
 msgid "A flag indicating whether the countdown has finished."
-msgstr "Příznak indikující, zda odpočet skončil."
+msgstr "Příznak určující, zda odpočet doběhl."
 
 #: src/core/variables.vala:146
-#, fuzzy
 msgid "A flag indicating whether the timer is actively counting down."
-msgstr "Příznak indikující, zda časovač aktivně odpočítává."
+msgstr "Příznak určující, zda časovač aktivně odpočítává."
 
 #: src/core/variables.vala:151
-#, fuzzy
 msgid "Duration of the current countdown."
 msgstr "Délka aktuálního odpočtu."
 
 #. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
-#, fuzzy
 msgid "Discrepancy between elapsed time and the time passed."
-msgstr "Rozdíl mezi uplynulým časem a skutečně uběhlým časem."
+msgstr "Rozdíl mezi uplynulým časem na časovači a skutečně uběhlým časem."
 
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
-#, fuzzy
 msgid "The amount of time spent on the countdown."
-msgstr "Množství času stráveného odpočtem."
+msgstr "Doba uplynulá od začátku odpočtu."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
-#, fuzzy
 msgid "The amount of time left before the countdown ends."
-msgstr "Množství času zbývajícího do konce odpočtu."
+msgstr "Zbývající čas do konce odpočtu."
 
 #: src/core/variables.vala:174
-#, fuzzy
 msgid "Time when the countdown has started."
 msgstr "Čas, kdy odpočet začal."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
 #: src/plugins/gnome/preferences-window-extension.vala:172
-#, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "Rozšíření GNOME Shell"
 
-#: src/plugins/gnome/install-extension-dialog.ui:57
-#, fuzzy
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
 msgid "Get the best experience!"
-msgstr "Získejte ten nejlepší zážitek!"
+msgstr "Využijte aplikaci naplno!"
 
-#: src/plugins/gnome/install-extension-dialog.ui:68
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:69
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
-msgstr "Povolit <b>rozšíření GNOME Shell</b> pro plynulou integraci s plochou"
+msgstr ""
+"Zapněte <b>rozšíření GNOME Shell</b> pro plynulou integraci s pracovním "
+"prostředím"
 
-#: src/plugins/gnome/install-extension-dialog.ui:95
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:96
 msgid "Always within reach"
-msgstr "Vždy na dosah"
+msgstr "Vždy po ruce"
 
-#: src/plugins/gnome/install-extension-dialog.ui:106
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:107
 msgid "Control the timer directly from the top bar without opening the app"
-msgstr "Ovládejte časovač přímo z horní lišty bez otevírání aplikace"
+msgstr "Ovládání časovače přímo z horní lišty bez otevírání aplikace"
 
-#: src/plugins/gnome/install-extension-dialog.ui:132
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:133
 msgid "Fewer distractions"
 msgstr "Méně rušení"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
-#: src/plugins/gnome/install-extension-dialog.ui:144
+#: src/plugins/gnome/install-extension-dialog.ui:145
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"Nechte <b>Focus Timer</b> potlačit systémová upozornění po dobu používání "
+"časovače"
 
-#: src/plugins/gnome/install-extension-dialog.ui:171
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
 msgstr "Vylepšená připomenutí přestávek"
 
-#: src/plugins/gnome/install-extension-dialog.ui:182
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:183
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
-msgstr "Elegantní celoobrazovkové překrytí, které zpříjemní dělání přestávek"
+msgstr ""
+"Elegantní celoobrazovkové překrytí, díky němuž jsou přestávky příjemnější"
 
-#. translators: "It" refers to installing GNOME Shell extension
-#: src/plugins/gnome/install-extension-dialog.ui:196
-#, fuzzy
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
 msgid "Ready to try it?"
 msgstr "Chcete to zkusit?"
 
-#: src/plugins/gnome/install-extension-dialog.ui:220
-#: src/plugins/gnome/install-extension-dialog.ui:253
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
 msgid "_Install Extension"
 msgstr "_Instalovat rozšíření"
 
-#: src/plugins/gnome/install-extension-dialog.ui:230
-#: src/plugins/gnome/install-extension-dialog.ui:246
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
 msgid "_Not Now"
 msgstr "_Nyní ne"
 
-#: src/plugins/gnome/install-extension-dialog.ui:318
+#: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
-#, fuzzy
 msgid "Something went wrong"
 msgstr "Něco se pokazilo"
 
-#: src/plugins/gnome/install-extension-dialog.ui:365
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:366
 msgid "Copy to clipboard"
 msgstr "Kopírovat do schránky"
 
-#: src/plugins/gnome/install-extension-dialog.ui:384
-#: src/plugins/gnome/install-extension-dialog.ui:417
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
 msgid "_Try Again"
 msgstr "_Zkusit znovu"
 
-#: src/plugins/gnome/install-extension-dialog.ui:394
-#: src/plugins/gnome/install-extension-dialog.ui:410
-#, fuzzy
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
 msgid "_Abort"
-msgstr "_Zrušit"
+msgstr "_Přerušit"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
 #: src/plugins/gnome/preferences-window-extension.vala:392
-#, fuzzy
 msgid "Time-out reached"
 msgstr "Časový limit vypršel"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
 #: src/plugins/gnome/preferences-window-extension.vala:396
-#, fuzzy
 msgid "Installing extensions is not allowed"
 msgstr "Instalace rozšíření není povolena"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
 #: src/plugins/gnome/preferences-window-extension.vala:400
-#, fuzzy
 msgid "Failed to download the extension"
-msgstr "Nepodařilo se stáhnout rozšíření"
+msgstr "Rozšíření se nepodařilo stáhnout"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ikona v systémové liště"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "Ikona"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "Zobrazit jako"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -805,94 +746,96 @@ msgstr "Překrytí obrazovky"
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "Efekt rozostření"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Gesto pro zavření"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
 msgid "Desktop"
-msgstr ""
+msgstr "Pracovní prostředí"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "Instalovat"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "Aktualizovat"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Pro dokončení aktualizace se odhlaste"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
+#, fuzzy
 msgid "Outdated"
-msgstr ""
+msgstr "Zastaralé"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Nerušit"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Skrýt nekritická upozornění při používání časovače"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "Překrytí obrazovky je otevřeno"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Vyzkoušet rozšíření GNOME"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "Podrobnosti"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "Rozšíření GNOME je vypnuto"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
-msgstr ""
+msgstr "Zapnout"
 
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "Otevřít nastavení"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"Pro spolehlivé připomínání přestávek povolte upozornění této aplikace i v "
+"režimu Nerušit a vypněte její historii upozornění"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "Přehrávání médií"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Automaticky pozastavit média"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Pozastaví přehrávání během přestávek, obnoví ho při dalším pomodoru"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
-#, fuzzy
 msgid "Unused"
 msgstr "Nepoužito"
 
@@ -900,15 +843,14 @@ msgstr "Nepoužito"
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
 #: src/ui/main/timer/timer-view.vala:131
-#, fuzzy
 msgid "Finished!"
-msgstr "Hotovo!"
+msgstr "Doběhlo!"
 
 #. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u / %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -922,65 +864,58 @@ msgstr "Ukončit"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Ikona v systémové liště"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "Po zavření okna aplikace běží dál na pozadí"
 
 #: src/ui/log/log-window.ui:6
-#, fuzzy
 msgid "Log"
 msgstr "Záznam"
 
 #: src/ui/log/log-window.ui:38
-#, fuzzy
 msgid "Empty Log"
 msgstr "Prázdný záznam"
 
 #: src/ui/log/log-window.ui:39
-#, fuzzy
 msgid "Entries will show up here once you start the timer"
-msgstr "Záznamy se zde objeví, jakmile spustíte časovač"
+msgstr "Záznamy se zde objeví po spuštění časovače"
 
 #: src/ui/log/log-window.ui:166
-#, fuzzy
 msgid "Context"
 msgstr "Kontext"
 
-#. translators: Shell command
+#. translators: Shell command heading
 #: src/ui/log/log-window.ui:191
 #: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
 msgstr "Příkaz"
 
 #: src/ui/log/log-window.ui:215
-#, fuzzy
 msgid "Output"
 msgstr "Výstup"
 
 #: src/ui/log/log-window.ui:239
-#, fuzzy
 msgid "Error"
 msgstr "Chyba"
 
 #: src/ui/log/log-window.ui:268
-#, fuzzy
 msgid "Exit Code:"
 msgstr "Návratový kód:"
 
 #: src/ui/log/log-window.ui:279
-#, fuzzy
 msgid "Execution Time:"
-msgstr "Čas spuštění:"
+msgstr "Doba provádění:"
 
 #. translators: Replace this string with your names, one name per line.
 #: src/ui/main/dialogs/about-dialog.vala:30
 msgid "translator-credits"
-msgstr "Petr Hložek"
+msgstr ""
+"Petr Hložek\n"
+"Kamil Prusko <kamilprusko@gmail.com>"
 
 #: src/ui/main/dialogs/about-dialog.vala:36
-#, fuzzy
 msgid "Donate"
 msgstr "Přispět"
 
@@ -990,7 +925,6 @@ msgstr "Přispět"
 #: src/ui/main/stats/stats-month-page.vala:48
 #: src/ui/main/stats/stats-week-page.ui:46
 #: src/ui/main/stats/stats-week-page.vala:46
-#, fuzzy
 msgid "Breaks"
 msgstr "Přestávky"
 
@@ -999,14 +933,12 @@ msgstr "Přestávky"
 #: src/ui/main/stats/stats-month-page.vala:53
 #: src/ui/main/stats/stats-week-page.ui:53
 #: src/ui/main/stats/stats-week-page.vala:51
-#, fuzzy
 msgid "Interruptions"
 msgstr "Přerušení"
 
 #: src/ui/main/stats/stats-day-page.ui:119
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
-#, fuzzy
 msgid "Break Ratio"
 msgstr "Poměr přestávek"
 
@@ -1026,17 +958,15 @@ msgid "Month"
 msgstr "Měsíc"
 
 #: src/ui/main/stats/stats-view.ui:39
-#, fuzzy
 msgid "Nothing to see here yet"
-msgstr "Zatím zde není nic k vidění"
+msgstr "Zatím tu nic není"
 
 #: src/ui/main/stats/stats-view.ui:40
-#, fuzzy
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "Dokončete pár Pomodor, aby se to tu zaplnilo!"
+msgstr "Dokončete pár pomodor, aby se to tu zaplnilo!"
 
 #: src/ui/main/stats/stats-view.vala:831
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "Přeskočen %u den"
@@ -1044,7 +974,7 @@ msgstr[1] "Přeskočeny %u dny"
 msgstr[2] "Přeskočeno %u dní"
 
 #: src/ui/main/stats/stats-view.vala:837
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "Přeskočen %u týden"
@@ -1052,7 +982,7 @@ msgstr[1] "Přeskočeny %u týdny"
 msgstr[2] "Přeskočeno %u týdnů"
 
 #: src/ui/main/stats/stats-view.vala:843
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "Přeskočen %u měsíc"
@@ -1072,14 +1002,15 @@ msgid "This week"
 msgstr "Tento týden"
 
 #: src/ui/main/stats/stats-view.vala:1087
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u"
 msgstr "Týden %u"
 
-#: src/ui/main/stats/stats-view.vala:1088
-#, fuzzy, c-format
+#. translators: Placeholders are for the week number and a year.
+#: src/ui/main/stats/stats-view.vala:1089
+#, c-format
 msgid "Week %u of %u"
-msgstr "Týden %u z %u"
+msgstr "Týden %u, %u"
 
 #: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
 #: src/ui/main/timer/menus.ui:22
@@ -1095,45 +1026,41 @@ msgid "_Long Break"
 msgstr "_Dlouhá přestávka"
 
 #: src/ui/main/timer/menus.ui:26
-#, fuzzy
 msgid "_Break"
-msgstr "_Přestávka"
+msgstr "Pře_stávka"
 
 #: src/ui/main/timer/timer-view.ui:24
-#, fuzzy
 msgid "Open screen overlay"
 msgstr "Otevřít překrytí obrazovky"
 
 #: src/ui/main/timer/timer-view.vala:301
-#, fuzzy
 msgid "Session has expired"
 msgstr "Relace vypršela"
 
 #: src/ui/main/timer/widgets/session-progress-bar.vala:1496
-#, fuzzy, c-format
+#, c-format
 msgid "Long break due in <b>%s</b>"
 msgstr "Dlouhá přestávka za <b>%s</b>"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:25
-#, fuzzy
 msgid "Rewind one minute"
-msgstr "Přetočit o jednu minutu"
+msgstr "Vrátit o minutu"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "Přeskočit přestávku"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
-msgstr ""
+msgstr "_Kompaktní režim"
 
 #: src/ui/main/window.ui:14
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "Opustit _kompaktní režim"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "Překrytí o_brazovky"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
@@ -1141,57 +1068,60 @@ msgstr "_Předvolby"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "_O aplikaci Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
 msgstr "_Ukončit"
 
 #: src/ui/main/window.ui:75
-#, fuzzy
 msgid "Primary Menu"
 msgstr "Hlavní nabídka"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "Nechat časovač běžet?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Můžete jej nechat běžet na pozadí. Upozornění a klávesové zkratky budou "
+"nadále fungovat."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "Nechat běžet na pozadí"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "Minimalizovat okno"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "Běh na pozadí není možný"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer nemá povoleno běžet na pozadí. Změnit to lze v oprávněních "
+"aplikace v nastavení systému."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Zvuky zapnuty"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Zvuky vypnuty"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1199,46 +1129,42 @@ msgstr "Je čas na přestávku"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
-#, fuzzy
 msgid "Main Window"
 msgstr "Hlavní okno"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "Styl"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "Podle systému"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "Světlý"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "Tmavý"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Otevřít v kompaktním režimu"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
 #: src/ui/preferences/automation/action/condition-widget.vala:119
-#, fuzzy
 msgid "Started"
 msgstr "Spuštěno"
 
 #. translators: Whether the timer is paused, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:16
 #: src/ui/preferences/automation/action/condition-widget.vala:121
-#, fuzzy
 msgid "Paused"
 msgstr "Pozastaveno"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:26
-#, fuzzy
 msgid "Edit Custom Action"
 msgstr "Upravit vlastní akci"
 
@@ -1247,7 +1173,6 @@ msgid "_Cancel"
 msgstr "_Zrušit"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:46
-#, fuzzy
 msgid "_Save"
 msgstr "_Uložit"
 
@@ -1256,136 +1181,114 @@ msgid "Name"
 msgstr "Název"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:76
-#, fuzzy
 msgid "Trigger"
 msgstr "Spouštěč"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:80
-#, fuzzy
 msgid "Event"
 msgstr "Událost"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
-#, fuzzy
 msgid "Execute a command after an event"
 msgstr "Spustit příkaz po události"
 
 #. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
 #: src/ui/preferences/automation/action/action-edit-window.ui:175
-#, fuzzy
 msgid "Condition"
 msgstr "Podmínka"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
-#, fuzzy
 msgid "Ensure execution of a second command once condition is no longer met"
 msgstr ""
-"Zajistit spuštění druhého příkazu, jakmile přestane být podmínka splněna"
+"Zajistit spuštění druhého příkazu, jakmile podmínka přestane být splněna"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
-#, fuzzy
 msgid "Events"
 msgstr "Události"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:125
-#, fuzzy
 msgid "Add _Event"
 msgstr "Přidat _událost"
 
 #. translators: Filter (verb)
 #: src/ui/preferences/automation/action/action-edit-window.ui:140
-#, fuzzy
 msgid "_Filter"
-msgstr "_Filtr"
+msgstr "_Filtrovat"
 
 #. translators: Filter (noun)
 #: src/ui/preferences/automation/action/action-edit-window.ui:160
-#, fuzzy
 msgid "Filter"
 msgstr "Filtr"
 
 #. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
-#, fuzzy
 msgid "Shell Command"
 msgstr "Příkaz shellu"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:202
-#, fuzzy
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
 msgid "Commands"
 msgstr "Příkazy"
 
-#. translators: Command run when the condition becomes true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:208
-#, fuzzy
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
 msgid "Condition Met Command"
 msgstr "Příkaz při splnění podmínky"
 
-#. translators: Command run when the condition stops being true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:215
-#, fuzzy
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
 msgid "Condition Not Met Command"
 msgstr "Příkaz při nesplnění podmínky"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:226
-#, fuzzy
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
 msgid "Working Directory"
 msgstr "Pracovní adresář"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:241
-#, fuzzy
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 msgid "Use Subshell"
 msgstr "Použít subshell"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
-#, fuzzy
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "Spustit program ze subshellu, např. sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
-msgid "Pass Input Data"
-msgstr ""
-
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
-msgid "Instead of passing variables you can process a JSON object"
-msgstr ""
+msgid "Pass Input Data"
+msgstr "Předat vstupní data"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:254
-#, fuzzy
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
+msgid "Instead of passing variables you can process a JSON object"
+msgstr "Místo předávání proměnných lze zpracovat objekt JSON"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 msgid "Wait For Completion"
 msgstr "Čekat na dokončení"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:255
-#, fuzzy
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
 msgid "Block execution of other commands until the command completes"
 msgstr "Blokovat spouštění ostatních příkazů, dokud tento příkaz neskončí"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:265
-#, fuzzy
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
 msgid "_Delete Action"
 msgstr "_Smazat akci"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:230
-#, fuzzy
 msgid "No events specified yet."
 msgstr "Zatím nejsou určeny žádné události."
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:248
-#, fuzzy
 msgid "Add Custom Action"
 msgstr "Přidat vlastní akci"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:249
-#, fuzzy
 msgid "_Add"
 msgstr "_Přidat"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:438
-#, fuzzy
 msgid "Select Working Directory"
-msgstr "Vyberte pracovní adresář"
+msgstr "Vybrat pracovní adresář"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:440
 #: src/ui/preferences/sounds/sound-chooser-window.vala:251
@@ -1393,90 +1296,74 @@ msgid "_Select"
 msgstr "_Vybrat"
 
 #: src/ui/preferences/automation/action/action-listboxrow.vala:67
-#, fuzzy
 msgid "Untitled action"
 msgstr "Nepojmenovaná akce"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:28
-#, fuzzy
 msgid "Add Condition"
 msgstr "Přidat podmínku"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:45
-#, fuzzy
 msgid "Add Group"
 msgstr "Přidat skupinu"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:345
-#, fuzzy
 msgid "AND"
 msgstr "A"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:347
-#, fuzzy
 msgid "OR"
 msgstr "NEBO"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
-#, fuzzy
 msgid "Is"
 msgstr "Je"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
-#, fuzzy
 msgid "Is Not"
 msgstr "Není"
 
 #. translators: Comparison operator for numbers.
 #: src/ui/preferences/automation/action/condition-widget.ui:42
-#, fuzzy
 msgid "Equals"
 msgstr "Rovná se"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:43
-#, fuzzy
 msgid "Greater Than"
 msgstr "Větší než"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:44
-#, fuzzy
 msgid "Less Than"
 msgstr "Menší než"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:70
-#, fuzzy
 msgid "Yes"
 msgstr "Ano"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:71
-#, fuzzy
 msgid "No"
 msgstr "Ne"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:98
-#, fuzzy
 msgid "Minutes"
 msgstr "Minuty"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:99
-#, fuzzy
 msgid "Seconds"
 msgstr "Sekundy"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:100
-#, fuzzy
 msgid "Hours"
 msgstr "Hodiny"
 
 #. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
-#, fuzzy
 msgid "Select Field…"
-msgstr "Vyberte pole…"
+msgstr "Vybrat pole…"
 
 #. translators: Session state / phase (pomodoro, break, stopped).
 #: src/ui/preferences/automation/action/condition-widget.vala:117
@@ -1485,163 +1372,157 @@ msgstr "Stav"
 
 #. translators: Whether the timer is running, followed by Yes/No.
 #: src/ui/preferences/automation/action/condition-widget.vala:123
-#, fuzzy
 msgid "Running"
 msgstr "Běží"
 
 #. translators: Timer duration, followed by a value.
 #: src/ui/preferences/automation/action/condition-widget.vala:127
-#, fuzzy
 msgid "Duration"
 msgstr "Trvání"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:19
 #: src/ui/preferences/automation/action/variable-popover.ui:161
-#, fuzzy
 msgid "Insert Variable"
 msgstr "Vložit proměnnou"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:132
-#, fuzzy
 msgid "Format"
 msgstr "Formát"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:6
-#: src/ui/preferences/automation/permissions-dialog.ui:30
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Ke spouštění příkazů jsou potřeba další oprávnění"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:41
+#: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Vlastní akce spouštějí příkazy shellu, což vyžaduje přístup mimo sandbox "
+"Flatpaku. Povolte to jen v případě, že rozumíte svým příkazům a důvěřujete "
+"aplikaci Focus Timer – umožňuje spouštění libovolných příkazů."
 
-#: src/ui/preferences/automation/permissions-dialog.ui:52
+#: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
-"In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
-"a>, under <b>Session Bus</b> section, add:"
+"In <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
+"under <b>Session Bus</b> section, add:"
 msgstr ""
+"V aplikaci <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a> "
+"přidejte do sekce <b>Session Bus</b>:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:90
+#: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
-msgstr ""
+msgstr "nebo pomocí terminálu:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:127
+#: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "Aby se změna projevila, restartujte Focus Timer."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "Zkopírováno"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
-#, fuzzy
 msgid "_Log"
 msgstr "_Záznam"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:15
-#, fuzzy
 msgid "Show execution log"
 msgstr "Zobrazit záznam provádění"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:28
-#, fuzzy
 msgid "Learn More"
-msgstr "Dozvědět se více"
+msgstr "Zjistit více"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
+"Automatické spouštění příkazů shellu při událostech časovače nebo splnění "
+"podmínek"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "Automatické spuštění"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Automaticky spustit aplikaci po přihlášení"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"Aplikace se spustí na pozadí. Bude možné používat ikonu v systémové liště a "
+"klávesové zkratky."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
-#, fuzzy
 msgid "Disabled"
 msgstr "Vypnuto"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
-#, fuzzy
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
 msgstr ""
-"Globální zkratky umožňují ovládat aplikaci, i když není na obrazovce. "
+"Pomocí globálních zkratek lze aplikaci ovládat, i když není na obrazovce. "
 "Fungují, dokud aplikace běží na pozadí."
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
-#, fuzzy
 msgid "Open app settings for editing global shortcuts"
 msgstr "Otevřít nastavení aplikace pro úpravu globálních zkratek"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
-#, fuzzy
 msgid "_Edit"
 msgstr "_Upravit"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
-#, fuzzy
 msgid "Rewind One Minute"
-msgstr "Přetočit o minutu"
+msgstr "Vrátit o minutu"
 
-#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
-#, fuzzy
 msgid "Announcements"
 msgstr "Oznámení"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "Upozornění na blížící se konec"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "Předstih"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "Celoobrazovkové upozornění, které pomáhá odpoutat se od počítače"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
-#, fuzzy
 msgid "Lock Delay"
 msgstr "Prodleva uzamčení"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
-#, fuzzy
 msgid "Period of inactivity to lock the screen"
 msgstr "Doba nečinnosti pro uzamčení obrazovky"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
-#, fuzzy
 msgid "Reopen Delay"
 msgstr "Prodleva znovuotevření"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
-#, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
 msgstr "Doba nečinnosti před znovuotevřením překrytí po jeho zavření"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
-#, fuzzy
 msgid "Never"
 msgstr "Nikdy"
 
@@ -1650,47 +1531,39 @@ msgid "Notifications"
 msgstr "Upozornění"
 
 #: src/ui/preferences/preferences-window.vala:44
-#, fuzzy
 msgid "Sounds"
 msgstr "Zvuky"
 
 #: src/ui/preferences/preferences-window.vala:51
-#, fuzzy
 msgid "Appearance"
 msgstr "Vzhled"
 
 #: src/ui/preferences/preferences-window.vala:58
-#, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Klávesové zkratky"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "Integrace"
 
 #: src/ui/preferences/preferences-window.vala:78
-#, fuzzy
 msgid "Automation"
 msgstr "Automatizace"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
-#, fuzzy
 msgid "Alert Sounds"
 msgstr "Zvuky upozornění"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
-#, fuzzy
 msgid "Pomodoro Finished Sound"
 msgstr "Zvuk konce pomodora"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
-#, fuzzy
 msgid "Break Finished Sound"
 msgstr "Zvuk konce přestávky"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
-#, fuzzy
 msgid "Background Sound"
 msgstr "Zvuk na pozadí"
 
@@ -1708,11 +1581,11 @@ msgstr "Tikání hodin"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "Metronom"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "Hnědý šum"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
@@ -1728,370 +1601,70 @@ msgid "Select Custom Sound"
 msgstr "Vyberte vlastní zvuk"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
-#, fuzzy
 msgid "Pomodoro Duration"
 msgstr "Délka pomodora"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
-#, fuzzy
 msgid "Short Break Duration"
 msgstr "Délka krátké přestávky"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:44
-#, fuzzy
 msgid "Long Break Duration"
 msgstr "Délka dlouhé přestávky"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:56
-#, fuzzy
 msgid "Number of Cycles"
 msgstr "Počet cyklů"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:95
-#, fuzzy
 msgid "Behavior"
 msgstr "Chování"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Pozastavit při uzamčení obrazovky"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
-#, fuzzy
 msgid "Confirm Starting a Break"
-msgstr "Potvrdit spuštění přestávky"
+msgstr "Potvrzovat spuštění přestávky"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
-#, fuzzy
 msgid "Confirm Starting a Pomodoro"
-msgstr "Potvrdit spuštění pomodora"
+msgstr "Potvrzovat spuštění pomodora"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
-#, fuzzy, c-format
+#, c-format
 msgid "A single session will take <b>%s</b>"
-msgstr "Jedna relace bude trvat <b>%s</b>"
+msgstr "Jedna relace potrvá <b>%s</b>"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:123
-#, fuzzy, c-format
+#, c-format
 msgid "<b>%u%%</b> of the time will be allocated for breaks"
-msgstr "<b>%u%%</b> času bude vyhrazeno pro přestávky"
+msgstr "Přestávky zaberou <b>%u %%</b> času"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
-#, fuzzy
 msgid "Apply changes to ongoing Pomodoro?"
-msgstr "Použít změny na probíhající Pomodoro?"
+msgstr "Použít změny na probíhající pomodoro?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
-#, fuzzy
 msgid "Apply changes to ongoing break?"
 msgstr "Použít změny na probíhající přestávku?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
-#, fuzzy
 msgid "Apply"
 msgstr "Použít"
 
 #: src/ui/preferences/widgets/preferences-sidebar.vala:73
-#, fuzzy
 msgctxt "accessibility"
 msgid "Sidebar"
 msgstr "Boční panel"
 
-#, fuzzy
-#~ msgid "Key features:"
-#~ msgstr "Klíčové vlastnosti:"
-
-#, fuzzy
-#~ msgid "Customizable work session and break lengths"
-#~ msgstr "Nastavitelná délka práce a přestávek"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for starting or stopping the timer"
-#~ msgstr "Zadejte novou zkratku pro spuštění nebo zastavení časovače"
-
-#, fuzzy
-#~ msgid "Enter new shortcut to start/pause/resume the timer"
-#~ msgstr "Zadejte novou zkratku pro spuštění/pozastavení/pokračování časovače"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for starting the timer"
-#~ msgstr "Zadejte novou zkratku pro spuštění časovače"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for stopping the timer"
-#~ msgstr "Zadejte novou zkratku pro zastavení časovače"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for pausing the timer"
-#~ msgstr "Zadejte novou zkratku pro pozastavení časovače"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for resuming the timer"
-#~ msgstr "Zadejte novou zkratku pro pokračování v časovači"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for skipping"
-#~ msgstr "Zadejte novou zkratku pro přeskočení"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for rewinding"
-#~ msgstr "Zadejte novou zkratku pro přetáčení"
-
-#, fuzzy
-#~ msgid "Enter new shortcut for bringing window to focus"
-#~ msgstr "Zadejte novou zkratku pro přenesení okna do popředí"
-
-#, fuzzy
-#~ msgid "Keep timer running?"
-#~ msgstr "Nechat časovač běžet?"
-
-#, fuzzy
-#~ msgid ""
-#~ "You can keep it running in the background — notifications and keyboard "
-#~ "shortcuts will still work."
-#~ msgstr ""
-#~ "Můžete jej nechat běžet na pozadí — oznámení a klávesové zkratky budou "
-#~ "stále fungovat."
-
-#, fuzzy
-#~ msgid "Run in background"
-#~ msgstr "Spustit na pozadí"
-
 #~ msgid "_About"
 #~ msgstr "_O aplikaci"
 
-#, fuzzy
-#~ msgid "A full-screen notification intended to enforce taking a break"
-#~ msgstr "Celoobrazovkové upozornění vynucující si přestávku"
-
-#, fuzzy
-#~ msgid "Sounds Are Disabled"
-#~ msgstr "Zvuky jsou vypnuty"
-
-#, fuzzy
-#~ msgid ""
-#~ "A productivity timer that helps you work more effectively by breaking "
-#~ "your time into focused work sessions followed by short breaks. Work for "
-#~ "25 minutes, then take a 5-minute break to maintain concentration and "
-#~ "prevent burnout."
-#~ msgstr ""
-#~ "Časovač produktivity, který vám pomůže pracovat efektivněji rozdělením "
-#~ "času na soustředěné pracovní bloky následované krátkými přestávkami. "
-#~ "Pracujte 25 minut a poté si dejte 5 minut pauzu pro udržení koncentrace a "
-#~ "prevenci vyhoření."
-
-#, fuzzy
-#~ msgid "Time Running Out"
-#~ msgstr "Čas vypršel"
-
-#, fuzzy
-#~ msgid "Notify when Pomodoro or break is about to end."
-#~ msgstr "Upozornit, když Pomodoro nebo přestávka brzy skončí."
-
-#, fuzzy
-#~ msgid "Pause By Locking The Screen"
-#~ msgstr "Pozastavit při uzamčení obrazovky"
-
-#, fuzzy
-#~ msgid "GNOME Shell extension available"
-#~ msgstr "Rozšíření GNOME Shell je k dispozici"
-
-#, fuzzy
-#~ msgid "_Compact View"
-#~ msgstr "_Kompaktní zobrazení"
-
-#, fuzzy
-#~ msgid "Prefer Compact View"
-#~ msgstr "Preferovat kompaktní zobrazení"
-
-#, fuzzy
-#~ msgid ""
-#~ "Run shell commands automatically on timer events or conditions. <a "
-#~ "href=\"\">Learn more.</a>"
-#~ msgstr ""
-#~ "Automaticky spouštět příkazy shellu při událostech nebo podmínkách "
-#~ "časovače. <a href=\"\">Zjistit více.</a>"
-
-#~ msgid "Kamil Prusko"
-#~ msgstr "Kamil Prusko"
-
-#, fuzzy
-#~ msgid "Set Shortcut"
-#~ msgstr "Nastavit zkratku"
-
-#, fuzzy
-#~ msgid "_Set"
-#~ msgstr "_Nastavit"
-
-#, fuzzy
-#~ msgid ""
-#~ "Press <b>Esc</b> to cancel or <b>Backspace</b> to disable the keyboard "
-#~ "shortcut"
-#~ msgstr ""
-#~ "Stiskněte <b>Esc</b> pro zrušení nebo <b>Backspace</b> pro vypnutí "
-#~ "klávesové zkratky"
-
-#, fuzzy
-#~ msgid "Time management utility"
-#~ msgstr "Nástroj pro správu času"
-
-#, fuzzy
-#~ msgid "Maintain focus by taking frequent breaks"
-#~ msgstr "Udržte soustředění díky pravidelným přestávkám"
-
-#, fuzzy
-#~ msgid "Visual and audio notifications"
-#~ msgstr "Vizuální a zvuková upozornění"
-
-#, fuzzy
-#~ msgid "Time tracking and statistics"
-#~ msgstr "Sledování času a statistiky"
-
-#, fuzzy
-#~ msgid "GNOME desktop integration"
-#~ msgstr "Integrace s desktopem GNOME"
-
-#, fuzzy
-#~ msgid "Run custom commands after Pomodoro or break"
-#~ msgstr "Spouštění vlastních příkazů po skončení práce nebo přestávky"
-
-#, fuzzy
-#~ msgid "Compact timer"
-#~ msgstr "Kompaktní časovač"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.1"
-#~ msgstr "Přehled změn v gnome-pomodoro 0.28.1"
-
-#, fuzzy
-#~ msgid "Added Tamil translation (thanks @omeritzics)"
-#~ msgstr "Přidán tamilský překlad (díky @omeritzics)"
-
-#, fuzzy
-#~ msgid "Added Hebrew translation (thanks @Killersparrow1)"
-#~ msgstr "Přidán hebrejský překlad (díky @Killersparrow1)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.28.0"
-#~ msgstr "Přehled změn v gnome-pomodoro 0.28.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 49 (thanks @aleasto)"
-#~ msgstr "Podpora pro GNOME Shell 49 (díky @aleasto)"
-
-#, fuzzy
-#~ msgid "Updated German translation (thanks @daPhipz)"
-#~ msgstr "Aktualizován německý překlad (díky @daPhipz)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.27.0"
-#~ msgstr "Přehled změn v gnome-pomodoro 0.27.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 48"
-#~ msgstr "Podpora pro GNOME Shell 48"
-
-#, fuzzy
-#~ msgid "Split time spent across midnight"
-#~ msgstr "Rozdělení času stráveného přes půlnoc"
-
-#, fuzzy
-#~ msgid "Added Telugu translation (thanks @SpaciousCoder78)"
-#~ msgstr "Přidán telugský překlad (díky @SpaciousCoder78)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.26.0"
-#~ msgstr "Přehled změn v gnome-pomodoro 0.26.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 47"
-#~ msgstr "Podpora pro GNOME Shell 47"
-
-#, fuzzy
-#~ msgid "Allow to dismiss screen overlay by gesture when a video is playing"
-#~ msgstr "Povolit skrytí překrytí obrazovky gestem během přehrávání videa"
-
-#, fuzzy
-#~ msgid "Added Georgian translation (thanks @NorwayFun)"
-#~ msgstr "Přidán gruzínský překlad (díky @NorwayFun)"
-
-#, fuzzy
-#~ msgid "Adjusted translations in appdata (thanks @yakushabb)"
-#~ msgstr "Upraveny překlady v appdata (díky @yakushabb)"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.2"
-#~ msgstr "Přehled změn v gnome-pomodoro 0.25.2"
-
-#, fuzzy
-#~ msgid "Fix keeping notification after extending Pomodoro"
-#~ msgstr "Oprava zachování oznámení po prodloužení Pomodora"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.1"
-#~ msgstr "Přehled změn v gnome-pomodoro 0.25.1"
-
-#, fuzzy
-#~ msgid "Fixes for GNOME Shell 46"
-#~ msgstr "Opravy pro GNOME Shell 46"
-
-#, fuzzy
-#~ msgid "Drop support for GNOME Shell 45"
-#~ msgstr "Ukončena podpora pro GNOME Shell 45"
-
-#, fuzzy
-#~ msgid "Overview of changes in gnome-pomodoro 0.25.0"
-#~ msgstr "Přehled změn v gnome-pomodoro 0.25.0"
-
-#, fuzzy
-#~ msgid "Support for GNOME Shell 46"
-#~ msgstr "Podpora pro GNOME Shell 46"
-
-#, fuzzy
-#~ msgid "Adjust build script to meson 0.59.0 (thanks @mattst88)"
-#~ msgstr "Upraven skript sestavení pro meson 0.59.0 (díky @mattst88)"
-
-#, fuzzy
-#~ msgid ""
-#~ "Let <b>Pomodoro</b> manage system notifications while the timer is running"
-#~ msgstr ""
-#~ "Nechte <b>Pomodoro</b> spravovat systémová oznámení během běhu časovače"
-
-#~ msgid "15 seconds"
-#~ msgstr "15 sekund"
-
-#~ msgid "30 seconds"
-#~ msgstr "30 sekund"
-
-#, fuzzy
-#~ msgid "1 minute"
-#~ msgstr "1 minuta"
-
-#, fuzzy
-#~ msgid "2 minutes"
-#~ msgstr "2 minuty"
-
-#, fuzzy
-#~ msgid "3 minutes"
-#~ msgstr "3 minuty"
-
-#, fuzzy
-#~ msgid "5 minutes"
-#~ msgstr "5 minut"
-
 #~ msgid "Timer Ticking"
 #~ msgstr "Tikání časovače"
-
-#, fuzzy
-#~ msgid "Birds"
-#~ msgstr "Ptáci"
-
-#~ msgid "@APPLICATION_NAME@"
-#~ msgstr "@APPLICATION_NAME@"
-
-#~ msgid "timer;"
-#~ msgstr "časovač;timer;pomodoro;"
 
 #~ msgid "Start/Stop"
 #~ msgstr "Start/Stop"
@@ -2104,11 +1677,3 @@ msgstr "Boční panel"
 
 #~ msgid "Reset current session"
 #~ msgstr "Resetovat aktuální relaci"
-
-#, fuzzy
-#~ msgid "High Contrast Theme"
-#~ msgstr "Použít tmavý motiv"
-
-#~ msgctxt "1"
-#~ msgid "Pause"
-#~ msgstr "Pause"
