@@ -291,6 +291,10 @@ namespace Ft
 
         private void update_remaining_time (int64 timestamp)
         {
+            if (Ft.Timestamp.is_undefined (timestamp)) {
+                timestamp = this._timer.get_last_tick_time ();
+            }
+
             var remaining = this._timer.calculate_remaining (timestamp);
             var remaining_uint = Ft.Timestamp.to_seconds_uint (remaining);
             var has_hours = remaining_uint >= 3600;
@@ -458,9 +462,7 @@ namespace Ft
         private void on_timer_state_changed (Ft.TimerState current_state,
                                              Ft.TimerState previous_state)
         {
-            if (this.get_mapped ()) {
-                this.update (this._timer.get_last_state_changed_time ());
-            }
+            this.update (this._timer.get_last_state_changed_time ());
         }
 
         /**
@@ -662,7 +664,7 @@ namespace Ft
 
         public override void map ()
         {
-            this.update (this._timer.get_last_tick_time ());
+            this.update ();
             this.connect_signals ();
 
             base.map ();
