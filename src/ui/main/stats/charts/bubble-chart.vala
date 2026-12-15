@@ -386,6 +386,8 @@ namespace Ft
             }
 
             this.buckets[row, column].tooltip_label = label;
+
+            this.invalidate_bubble_tooltip (row, column);
         }
 
         public void set_bubble_inverted (uint row,
@@ -567,6 +569,7 @@ namespace Ft
             this.data.fill (value);
 
             this.invalidate_max_value ();
+            this.invalidate_current_tooltip ();
             this.queue_update ();
         }
 
@@ -587,6 +590,8 @@ namespace Ft
             }
 
             this.invalidate_max_value ();
+            this.invalidate_bubble_tooltip (row, column);
+            this.queue_draw_bubbles ();
         }
 
         public double get_value (uint row,
@@ -608,6 +613,8 @@ namespace Ft
             this.data.@set ((int) row, (int) column, (int) category_index, value);
 
             this.invalidate_max_value ();
+            this.invalidate_bubble_tooltip (row, column);
+            this.queue_draw_bubbles ();
         }
 
         public inline void add_value (uint   row,
@@ -621,16 +628,34 @@ namespace Ft
                             value + this.get_value (row, column, category_index));
         }
 
-        private Gtk.Widget? create_tooltip_widget (uint row,
-                                                   uint column)
+        private Gtk.Widget create_tooltip_widget (uint row,
+                                                  uint column)
         {
-            var category_count = this.categories.length;
-
             var grid = new Gtk.Grid ();
             grid.column_spacing = 10;
             grid.row_spacing = 5;
             grid.row_homogeneous = true;
             grid.add_css_class ("tooltip-contents");
+
+            this.update_tooltip_widget (grid, row, column);
+
+            return grid;
+        }
+
+        private void update_tooltip_widget (Gtk.Grid grid,
+                                            uint     row,
+                                            uint     column)
+        {
+            var child = grid.get_first_child ();
+
+            while (child != null)
+            {
+                var next_child = child.get_next_sibling ();
+                grid.remove (child);
+                child = next_child;
+            }
+
+            var category_count = this.categories.length;
 
             var header_label = new Gtk.Label (this.get_tooltip_label (row, column));
             header_label.add_css_class ("tooltip-header");
@@ -650,8 +675,29 @@ namespace Ft
                 value_label.halign = Gtk.Align.END;
                 grid.attach (value_label, 1, 1 + category_index);
             }
+        }
 
-            return grid;
+        private void invalidate_bubble_tooltip (uint row,
+                                                uint column)
+        {
+            if (this.tooltip_row != (int) row ||
+                this.tooltip_column != (int) column ||
+                this.tooltip_widget == null)
+            {
+                return;
+            }
+
+            this.update_tooltip_widget ((Gtk.Grid) this.tooltip_widget, row, column);
+        }
+
+        private void invalidate_current_tooltip ()
+        {
+            if (this.tooltip_row < 0 || this.tooltip_column < 0) {
+                return;
+            }
+
+            this.invalidate_bubble_tooltip ((uint) this.tooltip_row,
+                                            (uint) this.tooltip_column);
         }
 
         private void measure_bubble (Ft.Gizmo  gizmo,

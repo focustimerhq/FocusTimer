@@ -337,8 +337,9 @@ namespace Ft
                 this.data.@set ((int) bar_index, category_index, 0.0);
             }
 
-            // XXX: update only changed bars
+            this.invalidate_bar_tooltip (bar_index);
             this.queue_update ();
+            this.queue_draw_bar (bar_index);
         }
 
         public double get_value (uint bar_index,
@@ -357,11 +358,13 @@ namespace Ft
 
             this.data.@set ((int) bar_index, (int) category_index, value);
 
+            this.invalidate_bar_tooltip (bar_index);
+
             if (category_index < this.categories.length &&
                 this.categories[category_index].visible)
             {
-                // TODO: update only changed bars
                 this.queue_update ();
+                this.queue_draw_bar (bar_index);
             }
         }
 
@@ -397,16 +400,33 @@ namespace Ft
             return this.tooltip_widget != null;
         }
 
-        private Gtk.Widget? create_tooltip_widget (uint bar_index)
+        private Gtk.Widget create_tooltip_widget (uint bar_index)
         {
-            var bucket = this.buckets[bar_index];
-            var category_count = this.categories.length;
-
             var grid = new Gtk.Grid ();
             grid.column_spacing = 10;
             grid.row_spacing = 5;
             grid.row_homogeneous = true;
             grid.add_css_class ("tooltip-contents");
+
+            this.update_tooltip_widget (grid, bar_index);
+
+            return grid;
+        }
+
+        private void update_tooltip_widget (Gtk.Grid grid,
+                                            uint     bar_index)
+        {
+            var child = grid.get_first_child ();
+
+            while (child != null)
+            {
+                var next_child = child.get_next_sibling ();
+                grid.remove (child);
+                child = next_child;
+            }
+
+            var bucket = this.buckets[bar_index];
+            var category_count = this.categories.length;
 
             var header_label = new Gtk.Label (bucket.tooltip_label);
             header_label.add_css_class ("tooltip-header");
@@ -426,8 +446,6 @@ namespace Ft
                 value_label.halign = Gtk.Align.END;
                 grid.attach (value_label, 1, 1 + category_index);
             }
-
-            return grid;
         }
 
         private Gtk.Widget create_bar ()
@@ -704,6 +722,35 @@ namespace Ft
             point = this.contents.canvas.transform_point (point);
 
             return point.y <= total_value;
+        }
+
+        private void queue_draw_bar (uint bar_index)
+        {
+            var bar = this.contents.canvas.get_first_child ();
+            var index = 0U;
+
+            while (bar != null)
+            {
+                if (index == bar_index) {
+                    bar.queue_draw ();
+                    return;
+                }
+
+                bar = bar.get_next_sibling ();
+                index++;
+            }
+        }
+
+        private void invalidate_bar_tooltip (uint bar_index)
+        {
+            if (this.tooltip_bar_index != (int) bar_index ||
+                this.tooltip_widget == null ||
+                bar_index >= this.buckets.length)
+            {
+                return;
+            }
+
+            this.update_tooltip_widget ((Gtk.Grid) this.tooltip_widget, bar_index);
         }
 
         private inline void foreach_bar (GLib.Func<unowned Gtk.Widget> func)
