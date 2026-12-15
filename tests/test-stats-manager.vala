@@ -205,6 +205,23 @@ namespace Tests
             this.add_test ("track_time_block__update",
                            this.test_track_time_block__update);
 
+            this.add_test ("track_time_block__open_tail",
+                           this.test_track_time_block__open_tail);
+            this.add_test ("track_time_block__virtual_midnight",
+                           this.test_track_time_block__virtual_midnight);
+            this.add_test ("track_time_block__pause",
+                           this.test_track_time_block__pause);
+            this.add_test ("track_time_block__idempotent_finish",
+                           this.test_track_time_block__idempotent_finish);
+            this.add_test ("track_time_block__rewind_open_tail",
+                           this.test_track_time_block__rewind_open_tail);
+            this.add_test ("track_time_block__rewind_committed",
+                           this.test_track_time_block__rewind_committed);
+            this.add_test ("track_time_block__move_to",
+                           this.test_track_time_block__move_to);
+            this.add_test ("track_time_block__overlapping_gaps",
+                           this.test_track_time_block__overlapping_gaps);
+
             this.add_test ("track_gap",
                            this.test_track_gap);
             this.add_test ("track_gap__skip_unfinished",
@@ -247,6 +264,55 @@ namespace Tests
             }
 
             this.timezone_history.insert (Ft.Timestamp.peek (), this.new_york_timezone);
+            this.retained_session = null;
+        }
+
+        // `TimeBlock.session` is weak. Keep the session for the rest of the test.
+        private Ft.Session? retained_session = null;
+
+        private Ft.TimeBlock begin_pomodoro (GLib.DateTime start,
+                                             int64         duration,
+                                             Ft.TimeBlockStatus status)
+        {
+            var timestamp = Ft.Timestamp.from_datetime (start);
+            var time_block = new Ft.TimeBlock (Ft.State.POMODORO);
+            time_block.set_time_range (timestamp, timestamp + duration);
+            time_block.set_status (status);
+
+            this.retained_session = new Ft.Session ();
+            this.retained_session.append (time_block);
+
+            return time_block;
+        }
+
+        private Gom.ResourceGroup fetch_all_sorted () throws GLib.Error
+        {
+            var sorting = (Gom.Sorting) GLib.Object.@new (typeof (Gom.Sorting));
+            sorting.add (typeof (Ft.StatsEntry), "time", Gom.SortingMode.ASCENDING);
+
+            var results = this.repository.find_sorted_sync (typeof (Ft.StatsEntry),
+                                                            null,
+                                                            sorting);
+            results.fetch_sync (0U, results.count);
+
+            return results;
+        }
+
+        private void assert_stats_entry (Ft.StatsEntry entry,
+                                         string        category,
+                                         int64         time,
+                                         string        date,
+                                         int64         offset,
+                                         int64         duration)
+        {
+            assert_cmpstr (entry.category, GLib.CompareOperator.EQ, category);
+            assert_cmpvariant (new GLib.Variant.int64 (entry.time),
+                               new GLib.Variant.int64 (time));
+            assert_cmpstr (entry.date, GLib.CompareOperator.EQ, date);
+            assert_cmpvariant (new GLib.Variant.int64 (entry.offset),
+                               new GLib.Variant.int64 (offset));
+            assert_cmpvariant (new GLib.Variant.int64 (entry.duration),
+                               new GLib.Variant.int64 (duration));
         }
 
         private void run_flush ()
@@ -1602,6 +1668,441 @@ namespace Tests
             catch (GLib.Error error) {
                 assert_no_error (error);
             }
+        }
+
+        /**
+         * An in-progress block with no split boundary writes nothing.
+         * The open entry is the whole tail.
+         */
+        public void test_track_time_block__open_tail ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 7, 0, 0),
+                    Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var now = time_block.start_time + 25 * Ft.Interval.MINUTE;
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            try {
+                var results = this.repository.find_sync (typeof (Ft.StatsEntry), null);
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 0U);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            var open_entry = this.stats_manager.unsaved_entry;
+            assert_nonnull (open_entry);
+            this.assert_stats_entry (open_entry,
+                                     "pomodoro",
+                                     time_block.start_time,
+                                     "2000-01-01",
+                                     7 * Ft.Interval.HOUR,
+                                     25 * Ft.Interval.MINUTE);
+            assert_true (open_entry.source_id != 0);
+        }
+
+        /**
+         * Time before 4 AM belongs to the previous virtual day and is saved.
+         * The open entry starts at virtual midnight.
+         */
+        public void test_track_time_block__virtual_midnight ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 3, 0, 0),
+                    3 * Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var now = time_block.start_time + 90 * Ft.Interval.MINUTE;
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            try {
+                var results = this.fetch_all_sorted ();
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 1U);
+
+                this.assert_stats_entry ((Ft.StatsEntry) results.get_index (0U),
+                                         "pomodoro",
+                                         time_block.start_time,
+                                         "1999-12-31",
+                                         (24 + 3) * Ft.Interval.HOUR,
+                                         Ft.Interval.HOUR);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            var open_entry = this.stats_manager.unsaved_entry;
+            assert_nonnull (open_entry);
+            this.assert_stats_entry (open_entry,
+                                     "pomodoro",
+                                     time_block.start_time + Ft.Interval.HOUR,
+                                     "2000-01-01",
+                                     Ft.StatsManager.MIDNIGHT_OFFSET,
+                                     30 * Ft.Interval.MINUTE);
+        }
+
+        /**
+         * A pause closes the segment before the gap. Nothing stays open.
+         */
+        public void test_track_time_block__pause ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 7, 0, 0),
+                    Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var now = time_block.start_time + 10 * Ft.Interval.MINUTE;
+            var gap = new Ft.Gap.with_start_time (now, Ft.GapFlags.DEFAULT);
+            time_block.add_gap (gap);
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            try {
+                var results = this.fetch_all_sorted ();
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 1U);
+
+                this.assert_stats_entry ((Ft.StatsEntry) results.get_index (0U),
+                                         "pomodoro",
+                                         time_block.start_time,
+                                         "2000-01-01",
+                                         7 * Ft.Interval.HOUR,
+                                         10 * Ft.Interval.MINUTE);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            assert_null (this.stats_manager.unsaved_entry);
+        }
+
+        /**
+         * Committing the same closed prefix twice keeps the row.
+         * Finishing the block appends the final segment.
+         */
+        public void test_track_time_block__idempotent_finish ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 3, 0, 0),
+                    3 * Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var now = time_block.start_time + 2 * Ft.Interval.HOUR;
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            Ft.StatsEntry? prefix = null;
+
+            try {
+                var results = this.fetch_all_sorted ();
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 1U);
+                prefix = (Ft.StatsEntry) results.get_index (0U);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            assert_nonnull (prefix);
+
+            time_block.end_time = now;
+            time_block.set_status (Ft.TimeBlockStatus.COMPLETED);
+            this.stats_manager.track_time_block (time_block);
+            this.run_flush ();
+
+            try {
+                var results = this.fetch_all_sorted ();
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 2U);
+
+                var saved_prefix = (Ft.StatsEntry) results.get_index (0U);
+                assert_cmpvariant (new GLib.Variant.int64 (saved_prefix.id),
+                                   new GLib.Variant.int64 (prefix.id));
+                this.assert_stats_entry (saved_prefix,
+                                         "pomodoro",
+                                         time_block.start_time,
+                                         "1999-12-31",
+                                         (24 + 3) * Ft.Interval.HOUR,
+                                         Ft.Interval.HOUR);
+
+                this.assert_stats_entry ((Ft.StatsEntry) results.get_index (1U),
+                                         "pomodoro",
+                                         time_block.start_time + Ft.Interval.HOUR,
+                                         "2000-01-01",
+                                         Ft.StatsManager.MIDNIGHT_OFFSET,
+                                         Ft.Interval.HOUR);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+        }
+
+        /**
+         * A rewind gap inside the still-open tail saves only the time before the gap.
+         */
+        public void test_track_time_block__rewind_open_tail ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 7, 0, 0),
+                    Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var now = time_block.start_time + 20 * Ft.Interval.MINUTE;
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+            assert_nonnull (this.stats_manager.unsaved_entry);
+
+            var gap = new Ft.Gap (Ft.GapFlags.INTERRUPTION);
+            gap.set_time_range (time_block.start_time + 12 * Ft.Interval.MINUTE,
+                                time_block.start_time + 18 * Ft.Interval.MINUTE);
+            time_block.add_gap (gap);
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            try {
+                var results = this.fetch_all_sorted ();
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 1U);
+                this.assert_stats_entry ((Ft.StatsEntry) results.get_index (0U),
+                                         "pomodoro",
+                                         time_block.start_time,
+                                         "2000-01-01",
+                                         7 * Ft.Interval.HOUR,
+                                         12 * Ft.Interval.MINUTE);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            var open_entry = this.stats_manager.unsaved_entry;
+            assert_nonnull (open_entry);
+            this.assert_stats_entry (open_entry,
+                                     "pomodoro",
+                                     gap.end_time,
+                                     "2000-01-01",
+                                     7 * Ft.Interval.HOUR + 18 * Ft.Interval.MINUTE,
+                                     2 * Ft.Interval.MINUTE);
+        }
+
+        /**
+         * Rewinding over a segment that was already saved shortens that row
+         * and records the interruption.
+         */
+        public void test_track_time_block__rewind_committed ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 3, 0, 0),
+                    3 * Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var committed_now = time_block.start_time + 90 * Ft.Interval.MINUTE;
+
+            this.stats_manager.track_time_block (time_block, committed_now);
+            this.run_flush ();
+
+            Ft.StatsEntry? original = null;
+
+            try {
+                original = (Ft.StatsEntry) this.fetch_all_sorted ().get_index (0U);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            assert_nonnull (original);
+
+            Ft.StatsEntry[] saved = {};
+            Ft.StatsEntry[] deleted = {};
+            this.stats_manager.entry_saved.connect ((entry) => {
+                saved += entry.copy ();
+            });
+            this.stats_manager.entry_deleted.connect ((entry) => {
+                deleted += entry.copy ();
+            });
+
+            var now = time_block.start_time + 100 * Ft.Interval.MINUTE;
+            var gap = new Ft.Gap (Ft.GapFlags.INTERRUPTION);
+            gap.set_time_range (time_block.start_time + 40 * Ft.Interval.MINUTE,
+                                time_block.start_time + 90 * Ft.Interval.MINUTE);
+            time_block.add_gap (gap);
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.stats_manager.track_gap (gap);
+            this.run_flush ();
+
+            assert_cmpuint (deleted.length, GLib.CompareOperator.EQ, 1U);
+            assert_cmpvariant (new GLib.Variant.int64 (deleted[0].time),
+                               new GLib.Variant.int64 (original.time));
+            assert_cmpvariant (new GLib.Variant.int64 (deleted[0].duration),
+                               new GLib.Variant.int64 (Ft.Interval.HOUR));
+
+            var found_saved = false;
+
+            foreach (var entry in saved)
+            {
+                if (entry.category == "pomodoro" &&
+                    entry.time == original.time &&
+                    entry.duration == 40 * Ft.Interval.MINUTE)
+                {
+                    found_saved = true;
+                }
+            }
+
+            assert_true (found_saved);
+
+            try {
+                var results = this.fetch_all_sorted ();
+                // The interruption crosses virtual midnight, so `track_gap` stores two rows.
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 3U);
+
+                var shortened = (Ft.StatsEntry) results.get_index (0U);
+                assert_cmpvariant (new GLib.Variant.int64 (shortened.id),
+                                   new GLib.Variant.int64 (original.id));
+                assert_cmpstr (shortened.category, GLib.CompareOperator.EQ, "pomodoro");
+                assert_cmpvariant (new GLib.Variant.int64 (shortened.duration),
+                                   new GLib.Variant.int64 (40 * Ft.Interval.MINUTE));
+
+                var before_midnight = (Ft.StatsEntry) results.get_index (1U);
+                assert_cmpstr (before_midnight.category,
+                               GLib.CompareOperator.EQ,
+                               "interruption");
+                assert_cmpvariant (new GLib.Variant.int64 (before_midnight.time),
+                                   new GLib.Variant.int64 (gap.start_time));
+                assert_cmpvariant (new GLib.Variant.int64 (before_midnight.duration),
+                                   new GLib.Variant.int64 (20 * Ft.Interval.MINUTE));
+
+                var after_midnight = (Ft.StatsEntry) results.get_index (2U);
+                assert_cmpstr (after_midnight.category,
+                               GLib.CompareOperator.EQ,
+                               "interruption");
+                assert_cmpvariant (new GLib.Variant.int64 (after_midnight.time),
+                                   new GLib.Variant.int64 (gap.end_time - 30 * Ft.Interval.MINUTE));
+                assert_cmpvariant (new GLib.Variant.int64 (after_midnight.duration),
+                                   new GLib.Variant.int64 (30 * Ft.Interval.MINUTE));
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            var open_entry = this.stats_manager.unsaved_entry;
+            assert_nonnull (open_entry);
+            this.assert_stats_entry (open_entry,
+                                     "pomodoro",
+                                     gap.end_time,
+                                     "2000-01-01",
+                                     Ft.StatsManager.MIDNIGHT_OFFSET + 30 * Ft.Interval.MINUTE,
+                                     10 * Ft.Interval.MINUTE);
+        }
+
+        /**
+         * Moving a block shifts saved segments and the open entry together.
+         */
+        public void test_track_time_block__move_to ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 7, 0, 0),
+                    Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var gap = new Ft.Gap (Ft.GapFlags.DEFAULT);
+            gap.set_time_range (time_block.start_time + 5 * Ft.Interval.MINUTE,
+                                time_block.start_time + 10 * Ft.Interval.MINUTE);
+            time_block.add_gap (gap);
+
+            var now = time_block.start_time + 15 * Ft.Interval.MINUTE;
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            time_block.move_to (time_block.start_time + Ft.Interval.HOUR);
+            now += Ft.Interval.HOUR;
+
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            try {
+                var results = this.fetch_all_sorted ();
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 1U);
+                this.assert_stats_entry ((Ft.StatsEntry) results.get_index (0U),
+                                         "pomodoro",
+                                         time_block.start_time,
+                                         "2000-01-01",
+                                         8 * Ft.Interval.HOUR,
+                                         5 * Ft.Interval.MINUTE);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            var open_entry = this.stats_manager.unsaved_entry;
+            assert_nonnull (open_entry);
+            this.assert_stats_entry (open_entry,
+                                     "pomodoro",
+                                     time_block.start_time + 10 * Ft.Interval.MINUTE,
+                                     "2000-01-01",
+                                     8 * Ft.Interval.HOUR + 10 * Ft.Interval.MINUTE,
+                                     5 * Ft.Interval.MINUTE);
+        }
+
+        /**
+         * Overlapping gaps are normalized the way a rewind onto a pause does,
+         * and closed segments follow that timeline.
+         */
+        public void test_track_time_block__overlapping_gaps ()
+        {
+            var time_block = this.begin_pomodoro (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 7, 0, 0),
+                    Ft.Interval.HOUR,
+                    Ft.TimeBlockStatus.IN_PROGRESS);
+            var pause = new Ft.Gap (Ft.GapFlags.DEFAULT);
+            pause.set_time_range (time_block.start_time + 10 * Ft.Interval.MINUTE,
+                                  time_block.start_time + 18 * Ft.Interval.MINUTE);
+            time_block.add_gap (pause);
+
+            var rewind = new Ft.Gap (Ft.GapFlags.INTERRUPTION);
+            rewind.set_time_range (time_block.start_time + 14 * Ft.Interval.MINUTE,
+                                   time_block.start_time + 25 * Ft.Interval.MINUTE);
+            time_block.add_gap (rewind);
+            time_block.normalize_gaps ();
+
+            var now = time_block.start_time + 30 * Ft.Interval.MINUTE;
+            this.stats_manager.track_time_block (time_block, now);
+            this.run_flush ();
+
+            // normalize_gaps() pulls the later gap back over the earlier one and drops it.
+            assert_cmpuint (time_block.get_nth_gap (1U) == null ? 1U : 2U,
+                            GLib.CompareOperator.EQ,
+                            1U);
+            var normalized = time_block.get_nth_gap (0U);
+            assert_nonnull (normalized);
+            assert_cmpvariant (new GLib.Variant.int64 (normalized.start_time),
+                               new GLib.Variant.int64 (time_block.start_time +
+                                                       6 * Ft.Interval.MINUTE));
+            assert_cmpvariant (new GLib.Variant.int64 (normalized.end_time),
+                               new GLib.Variant.int64 (time_block.start_time +
+                                                       25 * Ft.Interval.MINUTE));
+
+            try {
+                var results = this.fetch_all_sorted ();
+                assert_cmpuint (results.count, GLib.CompareOperator.EQ, 1U);
+                this.assert_stats_entry ((Ft.StatsEntry) results.get_index (0U),
+                                         "pomodoro",
+                                         time_block.start_time,
+                                         "2000-01-01",
+                                         7 * Ft.Interval.HOUR,
+                                         6 * Ft.Interval.MINUTE);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+
+            var open_entry = this.stats_manager.unsaved_entry;
+            assert_nonnull (open_entry);
+            this.assert_stats_entry (open_entry,
+                                     "pomodoro",
+                                     normalized.end_time,
+                                     "2000-01-01",
+                                     7 * Ft.Interval.HOUR + 25 * Ft.Interval.MINUTE,
+                                     5 * Ft.Interval.MINUTE);
         }
     }
 

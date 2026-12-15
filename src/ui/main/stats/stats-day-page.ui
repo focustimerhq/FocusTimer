@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="libadwaita" version="1.0"/>
-  <template class="FtStatsDayPage" parent="AdwBin">
+  <template class="FtStatsDayPage" parent="FtStatsPage">
     <property name="child">
       <object class="GtkBox">
         <property name="orientation">vertical</property>

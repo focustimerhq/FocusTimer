@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2025 focus-timer contributors
+ * Copyright (c) 2025 - 2026 focus-timer contributors
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  *
@@ -48,20 +48,41 @@ namespace Ft
                 this._session_manager = value;
                 this._session_manager.time_block_saved.connect (this.on_time_block_saved);
                 this._session_manager.gap_saved.connect (this.on_gap_saved);
+                this._session_manager.advanced.connect (this.on_advanced);
+            }
+        }
+
+        /**
+         * The single open segment of the current time-block.
+         * Replaced when the segment changes; `duration` is updated while it is the same segment.
+         */
+         public Ft.StatsEntry? unsaved_entry {
+            get {
+                return this._unsaved_entry;
             }
         }
 
         private Ft.SessionManager?      _session_manager = null;
+        private Ft.StatsEntry?          _unsaved_entry = null;
         private Ft.TimezoneHistory?     timezone_history = null;
+        private Ft.Timer?               timer = null;
         private Ft.AsyncQueue<Item?>    queue = null;
         private bool                    is_processing = false;
         private Ft.AsyncCallback[]      flush_callbacks;
+        private int64                   next_split = Ft.Timestamp.UNDEFINED;
+        private int64                   last_elasped_minutes = Ft.Timestamp.UNDEFINED;
 
         construct
         {
             this.timezone_history = new Ft.TimezoneHistory ();
             this.queue            = new Ft.AsyncQueue<Item?> ();
             this.flush_callbacks  = {};
+            this.timer            = Ft.Timer.get_default ();
+
+            if (this.timer != null) {
+                this.timer.state_changed.connect (this.on_timer_state_changed);
+                this.timer.tick.connect (this.on_timer_tick);
+            }
         }
 
         public StatsManager ()
@@ -278,7 +299,12 @@ namespace Ft
                 filter = new Gom.Filter.and (category_filter, time_filter);
             }
 
-            return yield repository.find_async (typeof (Ft.StatsEntry), filter);
+            var sorting = (Gom.Sorting) GLib.Object.@new (typeof (Gom.Sorting));
+            sorting.add (typeof (Ft.StatsEntry), "time", Gom.SortingMode.ASCENDING);
+
+            return yield repository.find_sorted_async (typeof (Ft.StatsEntry),
+                                                       filter,
+                                                       sorting);
         }
 
         private async void process_item (Item item) throws GLib.Error
@@ -289,9 +315,15 @@ namespace Ft
 
             var repository = Ft.Database.get_repository ();
 
+            var timestamp = segments.length > 0 ? segments[0].timestamp : 0;
+
+            if (segments.length == 0 && source_id == 0) {
+                return;
+            }
+
             var entries = yield this.fetch_entries (repository,
                                                     category,
-                                                    segments[0].timestamp,
+                                                    timestamp,
                                                     source_id);
             var entry_index = 0;
 
@@ -420,7 +452,7 @@ namespace Ft
                                      int64           source_id,
                                      owned Segment[] segments)
         {
-            if (segments.length == 0) {
+            if (segments.length == 0 && source_id == 0) {
                 return;
             }
 
@@ -508,40 +540,16 @@ namespace Ft
             return result;
         }
 
-        public void track_time_block (Ft.TimeBlock time_block)
+        private int64 append_closed_gap_segments (Ft.TimeBlock time_block,
+                                                  out Segment[] segments)
         {
-            this.try_save_time_block (time_block);
-
-            unowned var time_block_entry = time_block.entry;
-            var         timestamp        = time_block.start_time;
-            var         category         = this.transform_state (time_block.state);
-            Segment[]   segments         = {};
-
-            if (time_block.get_status () == Ft.TimeBlockStatus.SCHEDULED)
-            {
-                // Assume that we do not change status back to SCHEDULED.
-                // Otherwise, we should delete stats entries.
-                return;
-            }
-
-            if (category == null)
-            {
-                GLib.warning ("Skip tracking %s: Missing category.",
-                              time_block.state.to_string ());
-                return;
-            }
-
-            if (time_block_entry == null)
-            {
-                GLib.warning ("Skip tracking %s: Missing source entry.",
-                              time_block.state.to_string ());
-                return;
-            }
+            var timestamp = time_block.start_time;
+            Segment[] tmp = {};
 
             time_block.foreach_gap (
                 (gap) => {
                     if (gap.start_time > timestamp) {
-                        segments += Segment () {
+                        tmp += Segment () {
                             timestamp = timestamp,
                             duration  = gap.start_time - timestamp,
                             datetime  = this.transform_timestamp (timestamp)
@@ -551,22 +559,309 @@ namespace Ft
                     timestamp = gap.end_time;
                 });
 
-            if (Ft.Timestamp.is_defined (time_block.end_time) &&
-                time_block.end_time > timestamp &&
-                time_block.get_status () != Ft.TimeBlockStatus.IN_PROGRESS)
+            segments = tmp;
+
+            return timestamp;
+        }
+
+        private Ft.StatsEntry[] create_entries (string    category,
+                                                int64     source_id,
+                                                Segment[] segments)
+        {
+            Ft.StatsEntry[] entries = {};
+
+            foreach (var segment in segments)
+            {
+                if (!segment.is_valid ()) {
+                    continue;
+                }
+
+                GLib.Date date;
+                int64     offset;
+
+                this.transform_datetime (segment.datetime, out date, out offset);
+
+                var entry = new Ft.StatsEntry ();
+                entry.category  = category;
+                entry.time      = segment.timestamp;
+                entry.date      = Ft.Database.serialize_date (date);
+                entry.offset    = offset;
+                entry.duration  = segment.duration;
+                entry.source_id = source_id;
+
+                entries += entry;
+            }
+
+            return entries;
+        }
+
+        /**
+         * Closed segments are persisted. While the block is in progress, the
+         * piece that contains `now` stays open.
+         */
+        private void collect_segments (Ft.TimeBlock time_block,
+                                       int64        now,
+                                       out Segment[] closed,
+                                       out bool     has_open,
+                                       out Segment  open_segment)
+        {
+            closed = {};
+            has_open = false;
+            open_segment = Segment ();
+
+            Segment[] segments = {};
+            var tail_start = this.append_closed_gap_segments (time_block, out segments);
+            var in_progress = time_block.get_status () == Ft.TimeBlockStatus.IN_PROGRESS;
+            var tail_end = now;
+
+            if (Ft.Timestamp.is_defined (time_block.end_time)) {
+                tail_end = int64.min (tail_end, time_block.end_time);
+            }
+
+            if (!in_progress)
+            {
+                if (Ft.Timestamp.is_defined (time_block.end_time) &&
+                    Ft.Timestamp.is_defined (tail_start) &&
+                    time_block.end_time > tail_start)
+                {
+                    segments += Segment () {
+                        timestamp = tail_start,
+                        duration  = time_block.end_time - tail_start,
+                        datetime  = this.transform_timestamp (tail_start)
+                    };
+                }
+            }
+            else if (Ft.Timestamp.is_defined (tail_start) && tail_end > tail_start)
             {
                 segments += Segment () {
-                    timestamp = timestamp,
-                    duration  = time_block.end_time - timestamp,
-                    datetime  = this.transform_timestamp (timestamp)
+                    timestamp = tail_start,
+                    duration  = tail_end - tail_start,
+                    datetime  = this.transform_timestamp (tail_start)
                 };
             }
 
-            segments = this.intersect_segments (
-                    segments,
-                    this.split (time_block.start_time, time_block.duration));
+            if (Ft.Timestamp.is_defined (time_block.start_time) &&
+                time_block.duration > 0)
+            {
+                segments = this.intersect_segments (
+                        segments,
+                        this.split (time_block.start_time, time_block.duration));
+            }
 
-            this.track_internal (category, time_block_entry.id, segments);
+            if (!in_progress ||
+                Ft.Timestamp.is_undefined (tail_start) ||
+                tail_end <= tail_start)
+            {
+                closed = segments;
+                return;
+            }
+
+            var boundary = false;
+            var last_valid = -1;
+
+            for (var index = 0; index < segments.length; index++)
+            {
+                if (segments[index].timestamp == tail_end) {
+                    boundary = true;
+                }
+
+                if (segments[index].is_valid ()) {
+                    last_valid = index;
+                }
+            }
+
+            Segment[] result = {};
+
+            for (var index = 0; index < segments.length; index++)
+            {
+                if (!segments[index].is_valid ()) {
+                    continue;
+                }
+
+                var end = segments[index].timestamp + segments[index].duration;
+                var is_open = !boundary &&
+                              index == last_valid &&
+                              segments[index].timestamp < tail_end &&
+                              end == tail_end;
+
+                if (is_open)
+                {
+                    has_open = true;
+                    open_segment = segments[index];
+                    open_segment.duration = tail_end - open_segment.timestamp;
+                }
+                else {
+                    result += segments[index];
+                }
+            }
+
+            closed = result;
+        }
+
+        private int64 get_next_split_after (int64 timestamp)
+        {
+            var horizon = 48 * Ft.Interval.HOUR;
+            var segments = this.split (timestamp, horizon);
+
+            foreach (var segment in segments)
+            {
+                if (segment.timestamp > timestamp) {
+                    return segment.timestamp;
+                }
+            }
+
+            return timestamp + horizon;
+        }
+
+        private void set_unsaved_entry (Ft.StatsEntry? entry)
+        {
+            if (entry != null &&
+                this._unsaved_entry != null &&
+                entry.time == this._unsaved_entry.time &&
+                entry.source_id == this._unsaved_entry.source_id &&
+                entry.category == this._unsaved_entry.category)
+            {
+                if (this._unsaved_entry.duration != entry.duration) {
+                    this._unsaved_entry.duration = entry.duration;
+                }
+
+                this.next_split = this.get_next_split_after (this._unsaved_entry.time);
+                return;
+            }
+
+            if (entry == null && this._unsaved_entry == null) {
+                return;
+            }
+
+            this._unsaved_entry = entry;
+            this.last_elasped_minutes = Ft.Timestamp.UNDEFINED;
+            this.next_split = entry != null
+                    ? this.get_next_split_after (entry.time)
+                    : Ft.Timestamp.UNDEFINED;
+            this.unsaved_entry_changed (entry);
+        }
+
+        private void update_unsaved_entry (Ft.TimeBlock time_block,
+                                           Segment[]    closed,
+                                           bool         has_open,
+                                           Segment      open_segment)
+        {
+            unowned var current_time_block = this._session_manager.current_time_block;
+
+            if (current_time_block != null && time_block != current_time_block) {
+                return;
+            }
+
+            unowned var time_block_entry = time_block.entry;
+            var source_id = time_block_entry != null ? time_block_entry.id : 0;
+
+            if (this._unsaved_entry != null &&
+                source_id != 0 &&
+                this._unsaved_entry.source_id == source_id)
+            {
+                var matched = false;
+
+                foreach (var segment in closed)
+                {
+                    if (segment.timestamp != this._unsaved_entry.time) {
+                        continue;
+                    }
+
+                    matched = true;
+
+                    if (this._unsaved_entry.duration != segment.duration) {
+                        this._unsaved_entry.duration = segment.duration;
+                    }
+
+                    break;
+                }
+
+                if (!matched &&
+                    (!has_open || open_segment.timestamp != this._unsaved_entry.time) &&
+                    this._unsaved_entry.duration != 0)
+                {
+                    this._unsaved_entry.duration = 0;
+                }
+            }
+
+            Ft.StatsEntry? entry = null;
+
+            if (has_open && open_segment.is_valid ())
+            {
+                var category = this.transform_state (time_block.state);
+
+                if (category != null)
+                {
+                    Segment[] open_segments = {};
+                    open_segments += open_segment;
+
+                    var entries = this.create_entries (category, source_id, open_segments);
+
+                    if (entries.length > 0) {
+                        entry = entries[0];
+                    }
+                }
+            }
+
+            this.set_unsaved_entry (entry);
+        }
+
+        private void track_time_block_full (Ft.TimeBlock time_block,
+                                            int64        now,
+                                            bool         update_unsaved)
+        {
+            this.try_save_time_block (time_block);
+
+            if (time_block.get_status () == Ft.TimeBlockStatus.SCHEDULED) {
+                return;
+            }
+
+            var category = this.transform_state (time_block.state);
+            unowned var time_block_entry = time_block.entry;
+
+            if (category == null)
+            {
+                GLib.warning ("Skip tracking %s: Missing category.",
+                              time_block.state.to_string ());
+                return;
+            }
+
+            if (time_block_entry == null || time_block_entry.id == 0)
+            {
+                if (!update_unsaved)
+                {
+                    GLib.warning ("Skip tracking %s: Missing source entry.",
+                                  time_block.state.to_string ());
+                }
+
+                return;
+            }
+
+            Segment[] closed;
+            bool      has_open;
+            Segment   open_segment;
+
+            this.collect_segments (time_block,
+                                   now,
+                                   out closed,
+                                   out has_open,
+                                   out open_segment);
+            this.track_internal (category, time_block_entry.id, closed);
+
+            if (update_unsaved) {
+                this.update_unsaved_entry (time_block, closed, has_open, open_segment);
+            }
+        }
+
+        public void track_time_block (Ft.TimeBlock time_block,
+                                      int64        now = Ft.Timestamp.UNDEFINED)
+        {
+            Ft.ensure_timestamp (ref now);
+
+            var current_time_block = this._session_manager.current_time_block;
+            var update_unsaved = current_time_block == null || time_block == current_time_block;
+
+            this.track_time_block_full (time_block, now, update_unsaved);
         }
 
         public void track_gap (Ft.Gap gap)
@@ -654,16 +949,95 @@ namespace Ft
             this.track_gap (gap);
         }
 
+        private void on_advanced (Ft.Session?   current_session,
+                                  Ft.TimeBlock? current_time_block,
+                                  Ft.Session?   previous_session,
+                                  Ft.TimeBlock? previous_time_block)
+        {
+            var timestamp = this.timer != null
+                    ? this.timer.get_last_state_changed_time ()
+                    : Ft.Timestamp.UNDEFINED;
+
+            if (previous_time_block != null &&
+                previous_time_block != current_time_block)
+            {
+                this.track_time_block (previous_time_block, timestamp);
+            }
+
+            if (current_time_block != null) {
+                this.track_time_block (current_time_block, timestamp);
+            }
+        }
+
+        private void on_timer_state_changed (Ft.TimerState current_state,
+                                             Ft.TimerState previous_state)
+        {
+            var time_block = this._session_manager.current_time_block;
+
+            if (time_block == null) {
+                this.set_unsaved_entry (null);
+                return;
+            }
+
+            // `SessionManager` rewrites the block from `resolve_state` before this signal.
+            this.track_time_block (time_block, this.timer.get_last_state_changed_time ());
+        }
+
+        private void on_timer_tick (int64 timestamp)
+        {
+            var time_block = this._session_manager.current_time_block;
+
+            if (time_block == null ||
+                time_block.get_status () != Ft.TimeBlockStatus.IN_PROGRESS ||
+                this.timer == null ||
+                !this.timer.is_running ())
+            {
+                return;
+            }
+
+            if (this._unsaved_entry == null ||
+                Ft.Timestamp.is_undefined (this.next_split) ||
+                timestamp >= this.next_split)
+            {
+                this.track_time_block (time_block, timestamp);
+                return;
+            }
+
+            var elapsed_minutes = this.timer.calculate_elapsed (timestamp) / Ft.Interval.MINUTE;
+
+            if (elapsed_minutes == this.last_elasped_minutes) {
+                return;
+            }
+
+            this.last_elasped_minutes = elapsed_minutes;
+
+            var duration = timestamp - this._unsaved_entry.time;
+
+            if (duration > 0 && this._unsaved_entry.duration != duration) {
+                this._unsaved_entry.duration = duration;
+            }
+        }
+
         public signal void entry_saved (Ft.StatsEntry entry);
 
         public signal void entry_deleted (Ft.StatsEntry entry);
 
+        public signal void unsaved_entry_changed (Ft.StatsEntry? entry);
+
         public override void dispose ()
         {
+            if (this.timer != null)
+            {
+                this.timer.state_changed.disconnect (this.on_timer_state_changed);
+                this.timer.tick.disconnect (this.on_timer_tick);
+                this.timer = null;
+            }
+
             if (this._session_manager != null)
             {
                 this._session_manager.time_block_saved.disconnect (this.on_time_block_saved);
                 this._session_manager.gap_saved.disconnect (this.on_gap_saved);
+                this._session_manager.advanced.disconnect (this.on_advanced);
                 this._session_manager = null;
             }
 

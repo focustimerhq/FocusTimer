@@ -10,10 +10,8 @@ using GLib;
 namespace Ft
 {
     [GtkTemplate (ui = "/io/github/focustimerhq/FocusTimer/ui/main/stats/stats-week-page.ui")]
-    public class StatsWeekPage : Adw.Bin, Ft.StatsPage
+    public class StatsWeekPage : Ft.StatsPage
     {
-        public GLib.Date date { get; construct; }
-
         [GtkChild]
         private unowned Ft.BarChart histogram;
         [GtkChild]
@@ -25,19 +23,11 @@ namespace Ft
         [GtkChild]
         private unowned Ft.StatsCard break_ratio_card;
 
-        private Ft.StatsManager?    stats_manager;
-        private bool                populating = false;
-        private bool                populate_dirty = false;
-        private uint                version;
         private GLib.Date           start_date;
         private GLib.Date           end_date;
 
         construct
         {
-            this.stats_manager = new Ft.StatsManager ();
-            this.stats_manager.entry_saved.connect (this.on_entry_saved);
-            this.stats_manager.entry_deleted.connect (this.on_entry_deleted);
-
             this.histogram.set_format_value_func (format_hours);
 
             this.histogram.set_category_label (
@@ -124,7 +114,7 @@ namespace Ft
             }
         }
 
-        private async Gom.ResourceGroup? fetch_aggregated_entries ()
+        protected override async Gom.ResourceGroup? fetch ()
         {
             var repository = Ft.Database.get_repository ();
 
@@ -159,12 +149,8 @@ namespace Ft
             }
         }
 
-        private bool should_process_entry (Ft.StatsEntry entry)
+        protected override bool should_process_entry (Ft.StatsEntry entry)
         {
-            if (Ft.StatsCategory.from_string (entry.category) == Ft.StatsCategory.INVALID) {
-                return false;
-            }
-
             var entry_date = Ft.Database.parse_date (entry.date);
 
             return entry_date.compare (this.start_date) >= 0 &&
@@ -220,9 +206,9 @@ namespace Ft
                     : double.NAN;
         }
 
-        private void process_entry (Ft.StatsEntry entry,
-                                    int           sign = 1)
-                                    requires (sign == 1 || sign == -1)
+        protected override void process_entry (Ft.StatsEntry entry,
+                                               int           sign)
+                                               requires (sign == 1 || sign == -1)
         {
             var entry_category = Ft.StatsCategory.from_string (entry.category);
             var entry_date     = Ft.Database.parse_date (entry.date);
@@ -266,67 +252,18 @@ namespace Ft
                     : double.NAN;
         }
 
-        private async void populate ()
+        protected override void process_entries (Gom.ResourceGroup? entries)
         {
-            var version = ++this.version;
-            Gom.ResourceGroup? aggregated_entries = null;
-
-            this.populating = true;
-            this.populate_dirty = false;
-
-            for (var retry = 0; retry < 3; retry++)
-            {
-                aggregated_entries = yield this.fetch_aggregated_entries ();
-
-                if (version != this.version) {
-                    return;
-                }
-
-                if (!this.populate_dirty) {
-                    break;
-                }
-            }
-
-            this.populating = false;
-
             this.update_histogram_labels ();
 
             this.reset ();
 
-            if (aggregated_entries != null)
+            if (entries != null)
             {
-                for (var index = 0U; index < aggregated_entries.count; index++) {
+                for (var index = 0U; index < entries.count; index++) {
                     this.process_aggregated_entry (
-                            (Ft.AggregatedStatsEntry) aggregated_entries.get_index (index));
+                            (Ft.AggregatedStatsEntry) entries.get_index (index));
                 }
-            }
-        }
-
-        private void on_entry_saved (Ft.StatsEntry entry)
-        {
-            if (!this.should_process_entry (entry)) {
-                return;
-            }
-
-            if (this.populating) {
-                this.populate_dirty = true;
-            }
-            else {
-                this.process_entry (entry, 1);
-            }
-        }
-
-        private void on_entry_deleted (Ft.StatsEntry entry)
-        {
-            if (!this.should_process_entry (entry)) {
-                return;
-            }
-
-            if (this.populating) {
-                this.populate_dirty = true;
-            }
-            else {
-                this.process_entry (entry, -1);
             }
         }
 
@@ -348,12 +285,6 @@ namespace Ft
         public override void dispose ()
         {
             this.histogram.set_format_value_func (null);
-
-            if (this.stats_manager != null) {
-                this.stats_manager.entry_saved.disconnect (this.on_entry_saved);
-                this.stats_manager.entry_deleted.disconnect (this.on_entry_deleted);
-                this.stats_manager = null;
-            }
 
             base.dispose ();
         }

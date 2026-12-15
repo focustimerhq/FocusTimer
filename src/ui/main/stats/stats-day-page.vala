@@ -10,7 +10,7 @@ using GLib;
 namespace Ft
 {
     [GtkTemplate (ui = "/io/github/focustimerhq/FocusTimer/ui/main/stats/stats-day-page.ui")]
-    public class StatsDayPage : Adw.Bin, Ft.StatsPage
+    public class StatsDayPage : Ft.StatsPage
     {
         private const int64 DEFAULT_INTERVAL = 1 * Ft.Interval.HOUR;
         private const int64 MIN_INTERVAL = 15 * Ft.Interval.MINUTE;
@@ -25,8 +25,6 @@ namespace Ft
 
         // Minimum duration threshold for range expansion
         private const int64 MIN_SIGNIFICANT_DURATION = Ft.Interval.MINUTE;
-
-        public GLib.Date date { get; construct; }
 
         [CCode (notify = false)]
         public int64 interval {
@@ -65,10 +63,6 @@ namespace Ft
         private unowned Ft.StatsCard break_ratio_card;
 
         private int64               _interval = DEFAULT_INTERVAL;
-        private Ft.StatsManager?    stats_manager;
-        private bool                populating = false;
-        private bool                populate_dirty = false;
-        private uint                version;
         private Ft.TimezoneHistory? timezone_history;
         private GLib.DateTime?      datetime;
         private int64               timestamp;
@@ -81,7 +75,6 @@ namespace Ft
 
         construct
         {
-            this.stats_manager    = new Ft.StatsManager ();
             this.timezone_history = new Ft.TimezoneHistory ();
             this.datetime         = this.stats_manager.get_midnight (this.date);
             this.timestamp        = Ft.Timestamp.from_datetime (this.datetime);
@@ -98,9 +91,6 @@ namespace Ft
 
             this.update_time_format ();
             this.update_histogram_y_spacing ();
-
-            this.stats_manager.entry_saved.connect (this.on_entry_saved);
-            this.stats_manager.entry_deleted.connect (this.on_entry_deleted);
 
             this.populate.begin (
                 (obj, res) => {
@@ -240,7 +230,7 @@ namespace Ft
                     (double) bucket_start_index);
         }
 
-        private async Gom.ResourceGroup? fetch_entries ()
+        protected override async Gom.ResourceGroup? fetch ()
         {
             var repository = Ft.Database.get_repository ();
 
@@ -270,12 +260,8 @@ namespace Ft
             }
         }
 
-        private bool should_process_entry (Ft.StatsEntry entry)
+        protected override bool should_process_entry (Ft.StatsEntry entry)
         {
-            if (Ft.StatsCategory.from_string (entry.category) == Ft.StatsCategory.INVALID) {
-                return false;
-            }
-
             return entry.date == Ft.Database.serialize_date (this.date);
         }
 
@@ -301,9 +287,9 @@ namespace Ft
             }
         }
 
-        private void process_entry (Ft.StatsEntry entry,
-                                    int           sign = 1)
-                                    requires (sign == 1 || sign == -1)
+        protected override void process_entry (Ft.StatsEntry entry,
+                                               int           sign)
+                                               requires (sign == 1 || sign == -1)
         {
             GLib.return_if_fail (this.histogram_data != null);
 
@@ -518,29 +504,8 @@ namespace Ft
             this.break_ratio_card.value = double.NAN;
         }
 
-        private async void populate ()
+        protected override void process_entries (Gom.ResourceGroup? entries)
         {
-            var version = ++this.version;
-            Gom.ResourceGroup? entries = null;
-
-            this.populating = true;
-            this.populate_dirty = false;
-
-            for (var retry = 0; retry < 3; retry++)
-            {
-                entries = yield this.fetch_entries ();
-
-                if (version != this.version) {
-                    return;
-                }
-
-                if (!this.populate_dirty) {
-                    break;
-                }
-            }
-
-            this.populating = false;
-
             this.update_entries_time_range (entries);
             this.update_time_range ();
             this.update_histogram_y_spacing ();
@@ -552,7 +517,7 @@ namespace Ft
             if (entries != null)
             {
                 for (var index = 0U; index < entries.count; index++) {
-                    this.process_entry ((Ft.StatsEntry) entries.get_index (index));
+                    this.process_entry ((Ft.StatsEntry) entries.get_index (index), 1);
                 }
             }
         }
@@ -573,34 +538,6 @@ namespace Ft
 
             this.zoom_in_button.sensitive = this._interval > MIN_INTERVAL;
             this.zoom_out_button.sensitive = this._interval < MAX_INTERVAL;
-        }
-
-        private void on_entry_saved (Ft.StatsEntry entry)
-        {
-            if (!this.should_process_entry (entry)) {
-                return;
-            }
-
-            if (this.populating) {
-                this.populate_dirty = true;
-            }
-            else if (this.histogram_data != null) {
-                this.process_entry (entry, 1);
-            }
-        }
-
-        private void on_entry_deleted (Ft.StatsEntry entry)
-        {
-            if (!this.should_process_entry (entry)) {
-                return;
-            }
-
-            if (this.populating) {
-                this.populate_dirty = true;
-            }
-            else if (this.histogram_data != null) {
-                this.process_entry (entry, -1);
-            }
         }
 
         private void on_timezone_history_changed ()
@@ -651,11 +588,8 @@ namespace Ft
         public override void dispose ()
         {
             this.histogram.set_format_value_func (null);
-            this.stats_manager.entry_saved.disconnect (this.on_entry_saved);
-            this.stats_manager.entry_deleted.disconnect (this.on_entry_deleted);
             this.timezone_history.changed.disconnect (this.on_timezone_history_changed);
 
-            this.stats_manager = null;
             this.timezone_history = null;
             this.datetime = null;
             this.histogram_data = null;

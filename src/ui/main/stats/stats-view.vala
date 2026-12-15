@@ -580,7 +580,6 @@ namespace Ft
         private int64                               last_user_active_time = Ft.Timestamp.UNDEFINED;
         private uint                                update_page_idle_id = 0U;
         private uint                                timeout_id = 0U;
-
         static construct
         {
             set_css_name ("statsview");
