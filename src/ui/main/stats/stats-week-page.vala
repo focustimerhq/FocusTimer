@@ -25,9 +25,12 @@ namespace Ft
         [GtkChild]
         private unowned Ft.StatsCard break_ratio_card;
 
-        private Ft.StatsManager? stats_manager;
-        private GLib.Date        start_date;
-        private GLib.Date        end_date;
+        private Ft.StatsManager?    stats_manager;
+        private bool                populating = false;
+        private bool                populate_dirty = false;
+        private uint                version;
+        private GLib.Date           start_date;
+        private GLib.Date           end_date;
 
         construct
         {
@@ -156,6 +159,18 @@ namespace Ft
             }
         }
 
+        private bool should_process_entry (Ft.StatsEntry entry)
+        {
+            if (Ft.StatsCategory.from_string (entry.category) == Ft.StatsCategory.INVALID) {
+                return false;
+            }
+
+            var entry_date = Ft.Database.parse_date (entry.date);
+
+            return entry_date.compare (this.start_date) >= 0 &&
+                   entry_date.compare (this.end_date) <= 0;
+        }
+
         private void process_aggregated_entry (Ft.AggregatedStatsEntry entry)
         {
             var entry_category = Ft.StatsCategory.from_string (entry.category);
@@ -206,24 +221,12 @@ namespace Ft
         }
 
         private void process_entry (Ft.StatsEntry entry,
-                                    int                 sign = 1)
+                                    int           sign = 1)
                                     requires (sign == 1 || sign == -1)
         {
             var entry_category = Ft.StatsCategory.from_string (entry.category);
             var entry_date     = Ft.Database.parse_date (entry.date);
             var entry_duration = entry.duration;
-
-            // Validate if entry is relevant
-            if (entry_category == Ft.StatsCategory.INVALID) {
-                return;
-            }
-
-            // Validate date range
-            if (entry_date.compare (this.start_date) < 0 ||
-                entry_date.compare (this.end_date) > 0)
-            {
-                return;
-            }
 
             // Update histogram
             var bar_index      = (uint) int.max (this.start_date.days_between (entry_date), 0);
@@ -265,26 +268,66 @@ namespace Ft
 
         private async void populate ()
         {
-            var aggregated_entries = yield this.fetch_aggregated_entries ();
+            var version = ++this.version;
+            Gom.ResourceGroup? aggregated_entries = null;
+
+            this.populating = true;
+            this.populate_dirty = false;
+
+            for (var retry = 0; retry < 3; retry++)
+            {
+                aggregated_entries = yield this.fetch_aggregated_entries ();
+
+                if (version != this.version) {
+                    return;
+                }
+
+                if (!this.populate_dirty) {
+                    break;
+                }
+            }
+
+            this.populating = false;
 
             this.update_histogram_labels ();
 
             this.reset ();
 
-            for (var index = 0U; index < aggregated_entries.count; index++) {
-                this.process_aggregated_entry (
-                        (Ft.AggregatedStatsEntry) aggregated_entries.get_index (index));
+            if (aggregated_entries != null)
+            {
+                for (var index = 0U; index < aggregated_entries.count; index++) {
+                    this.process_aggregated_entry (
+                            (Ft.AggregatedStatsEntry) aggregated_entries.get_index (index));
+                }
             }
         }
 
         private void on_entry_saved (Ft.StatsEntry entry)
         {
-            this.process_entry (entry, 1);
+            if (!this.should_process_entry (entry)) {
+                return;
+            }
+
+            if (this.populating) {
+                this.populate_dirty = true;
+            }
+            else {
+                this.process_entry (entry, 1);
+            }
         }
 
         private void on_entry_deleted (Ft.StatsEntry entry)
         {
-            this.process_entry (entry, -1);
+            if (!this.should_process_entry (entry)) {
+                return;
+            }
+
+            if (this.populating) {
+                this.populate_dirty = true;
+            }
+            else {
+                this.process_entry (entry, -1);
+            }
         }
 
         [GtkCallback]

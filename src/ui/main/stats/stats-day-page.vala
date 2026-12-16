@@ -66,6 +66,9 @@ namespace Ft
 
         private int64               _interval = DEFAULT_INTERVAL;
         private Ft.StatsManager?    stats_manager;
+        private bool                populating = false;
+        private bool                populate_dirty = false;
+        private uint                version;
         private Ft.TimezoneHistory? timezone_history;
         private GLib.DateTime?      datetime;
         private int64               timestamp;
@@ -267,6 +270,15 @@ namespace Ft
             }
         }
 
+        private bool should_process_entry (Ft.StatsEntry entry)
+        {
+            if (Ft.StatsCategory.from_string (entry.category) == Ft.StatsCategory.INVALID) {
+                return false;
+            }
+
+            return entry.date == Ft.Database.serialize_date (this.date);
+        }
+
         private void extend_time_range (int64 entry_start_time,
                                         int64 entry_end_time)
         {
@@ -298,15 +310,6 @@ namespace Ft
             var entry_category = Ft.StatsCategory.from_string (entry.category);
             var entry_time     = entry.time;
             var entry_duration = entry.duration;
-
-            // Validate if entry is relevant
-            if (entry_category == Ft.StatsCategory.INVALID) {
-                return;
-            }
-
-            if (entry.date != Ft.Database.serialize_date (this.date)) {
-                return;
-            }
 
             // Validate time range
             if (entry_time < this.timestamp) {
@@ -517,7 +520,26 @@ namespace Ft
 
         private async void populate ()
         {
-            var entries = yield this.fetch_entries ();
+            var version = ++this.version;
+            Gom.ResourceGroup? entries = null;
+
+            this.populating = true;
+            this.populate_dirty = false;
+
+            for (var retry = 0; retry < 3; retry++)
+            {
+                entries = yield this.fetch_entries ();
+
+                if (version != this.version) {
+                    return;
+                }
+
+                if (!this.populate_dirty) {
+                    break;
+                }
+            }
+
+            this.populating = false;
 
             this.update_entries_time_range (entries);
             this.update_time_range ();
@@ -527,8 +549,11 @@ namespace Ft
 
             this.reset ();
 
-            for (var index = 0U; index < entries.count; index++) {
-                this.process_entry ((Ft.StatsEntry) entries.get_index (index));
+            if (entries != null)
+            {
+                for (var index = 0U; index < entries.count; index++) {
+                    this.process_entry ((Ft.StatsEntry) entries.get_index (index));
+                }
             }
         }
 
@@ -552,14 +577,28 @@ namespace Ft
 
         private void on_entry_saved (Ft.StatsEntry entry)
         {
-            if (this.histogram_data != null) {
+            if (!this.should_process_entry (entry)) {
+                return;
+            }
+
+            if (this.populating) {
+                this.populate_dirty = true;
+            }
+            else if (this.histogram_data != null) {
                 this.process_entry (entry, 1);
             }
         }
 
         private void on_entry_deleted (Ft.StatsEntry entry)
         {
-            if (this.histogram_data != null) {
+            if (!this.should_process_entry (entry)) {
+                return;
+            }
+
+            if (this.populating) {
+                this.populate_dirty = true;
+            }
+            else if (this.histogram_data != null) {
                 this.process_entry (entry, -1);
             }
         }
