@@ -251,6 +251,7 @@ namespace Ft
 
             if (changed) {
                 var start_time = this.start_time;
+                var end_time = this.end_time;
 
                 this.update_time_range ();
                 this.update_histogram_transform ();
@@ -260,6 +261,10 @@ namespace Ft
                 }
 
                 this.update_histogram_buckets ();
+
+                if (this.start_time != start_time || this.end_time != end_time) {
+                    this.histogram.scroll_to_end ();
+                }
             }
         }
 
@@ -632,6 +637,7 @@ namespace Ft
             this.update_histogram_y_spacing ();
             this.update_histogram_transform ();
             this.update_histogram_buckets ();
+            this.histogram.scroll_to_end ();
 
             this.reset ();
 

@@ -77,6 +77,7 @@ namespace Ft
     {
         private const int MIN_WIDTH = 300;
         private const int MIN_HEIGHT = 150;
+        private const uint SCROLL_DURATION = 500;
         private const double EPSILON = 0.00001;
 
         /**
@@ -136,6 +137,10 @@ namespace Ft
         private float               _y_spacing = 1.0f;
         private float               _aspect_ratio = 1.0f;
         private double              drag_start_x;
+        private bool                panning = false;
+        private bool                scroll_to_end_pending = false;
+        private bool                scroll_to_end_animate = false;
+        private Adw.TimedAnimation? scroll_animation = null;
         private bool                zooming = false;
         private double              zoom_x_value;
         private double              zoom_y_value;
@@ -189,11 +194,77 @@ namespace Ft
                     : "%.2f".printf (value);
         }
 
+        /**
+         * Show the last bar on the next allocation.
+         * A pan in progress keeps the position the user is dragging.
+         * An unmapped chart jumps. A visible chart eases there.
+         */
+        public void scroll_to_end ()
+        {
+            if (this.panning) {
+                return;
+            }
+
+            this.scroll_to_end_pending = true;
+            this.scroll_to_end_animate = this.get_mapped ();
+
+            this.queue_allocate ();
+        }
+
+        private void animate_scroll (double value)
+        {
+            var hadjustment = this.scrolled_window.hadjustment;
+
+            this.stop_scroll_animation ();
+
+            if ((hadjustment.value - value).abs () <= EPSILON) {
+                hadjustment.value = value;
+                return;
+            }
+
+            var animation = new Adw.TimedAnimation (
+                    this,
+                    hadjustment.value,
+                    value,
+                    SCROLL_DURATION,
+                    new Adw.PropertyAnimationTarget (hadjustment, "value"));
+
+            animation.set_easing (Adw.Easing.EASE_IN_OUT_CUBIC);
+            animation.done.connect (() => {
+                if (this.scroll_animation == animation) {
+                    this.scroll_animation = null;
+                }
+            });
+
+            this.scroll_animation = animation;
+            animation.play ();
+        }
+
+        private void stop_scroll_animation ()
+        {
+            if (this.scroll_animation == null) {
+                return;
+            }
+
+            this.scroll_animation.pause ();
+            this.scroll_animation = null;
+        }
+
         [GtkCallback]
         private void on_drag_begin (double start_x,
                                     double start_y)
         {
+            this.panning = true;
+            this.scroll_to_end_pending = false;
+            this.stop_scroll_animation ();
             this.drag_start_x = this.scrolled_window.hadjustment.value;
+        }
+
+        [GtkCallback]
+        private void on_drag_end (double offset_x,
+                                  double offset_y)
+        {
+            this.panning = false;
         }
 
         [GtkCallback]
@@ -422,6 +493,21 @@ namespace Ft
             };
             this.scrolled_window.allocate_size (scrolled_window_allocation, -1);
 
+            if (this.scroll_to_end_pending && !this.panning) {
+                var hadjustment = this.scrolled_window.hadjustment;
+                var value = hadjustment.upper - hadjustment.page_size;
+
+                if (this.scroll_to_end_animate && this.get_mapped ()) {
+                    this.animate_scroll (value);
+                }
+                else {
+                    this.stop_scroll_animation ();
+                    hadjustment.value = value;
+                }
+            }
+
+            this.scroll_to_end_pending = false;
+
             if (this.y_axis != null)
             {
                 var y_axis_allocation = Gtk.Allocation () {
@@ -457,12 +543,26 @@ namespace Ft
             }
         }
 
+        public override void unmap ()
+        {
+            if (this.scroll_animation != null) {
+                var value = this.scroll_animation.value_to;
+
+                this.stop_scroll_animation ();
+                this.scrolled_window.hadjustment.value = value;
+            }
+
+            base.unmap ();
+        }
+
         public signal void zoom_in ();
 
         public signal void zoom_out ();
 
         public override void dispose ()
         {
+            this.stop_scroll_animation ();
+
             if (this.y_axis != null) {
                 this.y_axis.unparent ();
                 this.y_axis = null;

@@ -19,6 +19,7 @@
           <object class="GtkGesturePan">
             <property name="orientation">horizontal</property>
             <signal name="drag-begin" handler="on_drag_begin"/>
+            <signal name="drag-end" handler="on_drag_end"/>
             <signal name="pan" handler="on_pan"/>
           </object>
         </child>
