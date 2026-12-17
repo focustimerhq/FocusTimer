@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 09:08+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: Giannis Katsanos <giannis.katsanos@gmail.com>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/focus-timer/focus-"
@@ -120,8 +120,8 @@ msgstr "Έναρξη ή Διακοπή"
 msgid "Start, Pause or Resume"
 msgstr "Έναρξη, Παύση ή Συνέχεια"
 
-#: src/application.vala:216 src/core/notification-manager.vala:392
-#: src/core/notification-manager.vala:485
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
 #: src/plugins/sni/indicator-provider.vala:253
 #: src/plugins/sni/indicator-provider.vala:368
 #: src/plugins/sni/indicator-provider.vala:435
@@ -144,40 +144,40 @@ msgid "Start long break"
 msgstr ""
 
 #. Actions
-#: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
 msgstr "Έναρξη"
 
-#: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
 #: src/plugins/sni/indicator-provider.vala:265
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
 msgstr "Διακοπή"
 
-#: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
 #: src/plugins/sni/indicator-provider.vala:256
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "Παύση"
 
-#: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
 #: src/plugins/sni/indicator-provider.vala:259
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
 msgstr "Συνέχεια"
 
-#: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 #, fuzzy
 msgid "Skip"
 msgstr "Παράλειψη"
 
-#. translators: Rewind the timer by 1 minute.
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
 #, fuzzy
 msgid "Rewind"
 msgstr "Επανατύλιξη"
@@ -191,7 +191,7 @@ msgstr ""
 msgid "Extend current Pomodoro or break"
 msgstr "Επέκταση τρέχοντος Pomodoro ή διαλείμματος"
 
-#: src/application.vala:249 src/core/event.vala:317
+#: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
 #, fuzzy
@@ -235,8 +235,9 @@ msgstr ""
 msgid "Bring to Focus"
 msgstr "Εστίαση παραθύρου"
 
+#. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
-#: src/application.vala:924 src/core/notification-manager.vala:134
+#: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
 #, fuzzy, c-format
 msgid "%s remaining"
@@ -307,22 +308,23 @@ msgstr "Αντίστροφη μέτρηση"
 msgid "Session"
 msgstr "Συνεδρία"
 
-#: src/core/event.vala:189
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
 #, fuzzy
 msgid "Other"
 msgstr "Άλλο"
 
-#: src/core/event.vala:269
+#: src/core/event.vala:270
 #, fuzzy
 msgid "Started the timer"
 msgstr "Το χρονόμετρο ξεκίνησε"
 
-#: src/core/event.vala:277
+#: src/core/event.vala:278
 #, fuzzy
 msgid "Stopped the timer manually"
 msgstr "Το χρονόμετρο διακόπηκε χειροκίνητα"
 
-#: src/core/event.vala:285
+#: src/core/event.vala:286
 #, fuzzy
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
@@ -331,38 +333,40 @@ msgstr ""
 "Η αντίστροφη μέτρηση παύθηκε χειροκίνητα. Δεν ενεργοποιείται κατά το "
 "κλείδωμα της οθόνης ή την αναστολή του συστήματος."
 
-#: src/core/event.vala:293
+#: src/core/event.vala:294
 #, fuzzy
 msgid "The countdown has been manually resumed"
 msgstr "Η αντίστροφη μέτρηση συνεχίστηκε χειροκίνητα"
 
-#: src/core/event.vala:301
+#: src/core/event.vala:302
 #, fuzzy
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "Μετάβαση στο επόμενο χρονικό μπλοκ πριν τελειώσει η αντίστροφη μέτρηση"
 
-#: src/core/event.vala:310
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
 #, fuzzy
 msgid "The rewind action has been used. It adds a pause in the past."
 msgstr ""
 "Χρησιμοποιήθηκε η ενέργεια επανατύλιξης. Προσθέτει μια παύση στο παρελθόν."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
-#: src/core/event.vala:319
+#: src/core/event.vala:322
 #, fuzzy
 msgid "Manually cleared the session"
 msgstr "Η συνεδρία καθαρίστηκε χειροκίνητα"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
-#: src/core/event.vala:327
+#: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
 #, fuzzy
 msgid "Finished"
 msgstr "Ολοκληρώθηκε"
 
-#: src/core/event.vala:328
+#: src/core/event.vala:331
 #, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
@@ -372,108 +376,108 @@ msgstr ""
 "ακόμη να τροποποιηθεί."
 
 #. translators: Event name. Past tense of "change".
-#: src/core/event.vala:336
+#: src/core/event.vala:339
 #, fuzzy
 msgid "Changed"
 msgstr "Άλλαξε"
 
-#: src/core/event.vala:337
+#: src/core/event.vala:340
 #, fuzzy
 msgid "Triggered on any change related to the countdown"
 msgstr "Ενεργοποιείται σε οποιαδήποτε αλλαγή σχετική με την αντίστροφη μέτρηση"
 
 #. Session
-#: src/core/event.vala:345
+#: src/core/event.vala:348
 #, fuzzy
 msgid "Confirm Advancement"
 msgstr "Επιβεβαίωση μετάβασης"
 
-#: src/core/event.vala:346
+#: src/core/event.vala:349
 #, fuzzy
 msgid "Manual confirmation is required to start the next time-block"
 msgstr "Απαιτείται χειροκίνητη επιβεβαίωση για την έναρξη του επόμενου μπλοκ"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
-#: src/core/event.vala:354
+#: src/core/event.vala:357
 #, fuzzy
 msgid "Advanced"
 msgstr "Προχώρησε"
 
-#: src/core/event.vala:355
+#: src/core/event.vala:358
 #, fuzzy
 msgid "Transitioned or skipped to the next time-block"
 msgstr "Μετάβαση ή παράλειψη στο επόμενο χρονικό μπλοκ"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
-#: src/core/event.vala:363
+#: src/core/event.vala:366
 #, fuzzy
 msgid "State Changed"
 msgstr "Η κατάσταση άλλαξε"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
-#: src/core/event.vala:365
+#: src/core/event.vala:368
 #, fuzzy
 msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "Μετάβαση σε επόμενο μπλοκ ή αλλαγή ετικέτας διαλείμματος"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
-#: src/core/event.vala:373
+#: src/core/event.vala:376
 #, fuzzy
 msgid "Rescheduled"
 msgstr "Επαναπρογραμματίστηκε"
 
-#: src/core/event.vala:374
+#: src/core/event.vala:377
 #, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "Ενεργοποιείται όταν τα προγραμματισμένα μπλοκ αλλάζουν"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
-#: src/core/event.vala:382
+#: src/core/event.vala:385
 #, fuzzy
 msgid "Expired"
 msgstr "Έληξε"
 
-#: src/core/event.vala:383
+#: src/core/event.vala:386
 #, fuzzy
 msgid "Triggered when the session was reset after inactivity"
 msgstr "Ενεργοποιείται όταν η συνεδρία πρόκειται να μηδενιστεί λόγω αδράνειας"
 
-#: src/core/notification-manager.vala:313 src/core/state.vala:78
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "Pomodoro"
 
-#: src/core/notification-manager.vala:317
+#: src/core/notification-manager.vala:318
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 #, fuzzy
 msgid "Take a break"
 msgstr "Κάντε ένα διάλειμμα"
 
-#: src/core/notification-manager.vala:321
+#: src/core/notification-manager.vala:322
 #, fuzzy
 msgid "Take a short break"
 msgstr "Κάντε ένα σύντομο διάλειμμα"
 
-#: src/core/notification-manager.vala:325
+#: src/core/notification-manager.vala:326
 msgid "Take a long break"
 msgstr "Κάντε ένα μεγάλο διάλειμμα"
 
-#: src/core/notification-manager.vala:384
+#: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
 msgstr "Το Pomodoro τελειώνει"
 
-#: src/core/notification-manager.vala:385
-#: src/core/notification-manager.vala:490
-#: src/core/notification-manager.vala:495
-#: src/core/notification-manager.vala:500
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
@@ -481,54 +485,54 @@ msgstr "Το Pomodoro τελειώνει"
 msgid "Take a Break"
 msgstr "Κάντε ένα Διάλειμμα"
 
-#: src/core/notification-manager.vala:391
+#: src/core/notification-manager.vala:392
 #, fuzzy
 msgid "Break is about to end"
 msgstr "Το διάλειμμα τελειώνει"
 
-#: src/core/notification-manager.vala:402
+#: src/core/notification-manager.vala:403
 #, fuzzy
 msgid "+1 minute"
 msgstr "+1 λεπτό"
 
-#: src/core/notification-manager.vala:424
+#: src/core/notification-manager.vala:425
 #, fuzzy
 msgid "Get ready…"
 msgstr "Ετοιμαστείτε…"
 
-#: src/core/notification-manager.vala:429
-#: src/core/notification-manager.vala:468
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
 #, fuzzy
 msgid "Pomodoro is over!"
 msgstr "Το Pomodoro τελείωσε!"
 
-#: src/core/notification-manager.vala:435
-#: src/core/notification-manager.vala:474
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
 #, fuzzy
 msgid "Break is over!"
 msgstr "Το διάλειμμα τελείωσε!"
 
-#: src/core/notification-manager.vala:484
+#: src/core/notification-manager.vala:485
 #, fuzzy
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Επιβεβαιώστε την έναρξη του Pomodoro…"
 
-#: src/core/notification-manager.vala:489
+#: src/core/notification-manager.vala:490
 #, fuzzy
 msgid "Confirm the start of a break…"
 msgstr "Επιβεβαιώστε την έναρξη του διαλείμματος…"
 
-#: src/core/notification-manager.vala:494
+#: src/core/notification-manager.vala:495
 #, fuzzy
 msgid "Confirm the start of a short break…"
 msgstr "Επιβεβαιώστε την έναρξη σύντομου διαλείμματος…"
 
-#: src/core/notification-manager.vala:499
+#: src/core/notification-manager.vala:500
 #, fuzzy
 msgid "Confirm the start of a long break…"
 msgstr "Επιβεβαιώστε την έναρξη μεγάλου διαλείμματος…"
 
-#: src/core/notification-manager.vala:512
+#: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
 msgstr "Παράλειψη διαλείμματος"
@@ -677,87 +681,88 @@ msgstr "Η ώρα που ξεκίνησε η αντίστροφη μέτρηση
 msgid "GNOME Shell Extension"
 msgstr "Επέκταση GNOME Shell"
 
-#: src/plugins/gnome/install-extension-dialog.ui:57
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
 #, fuzzy
 msgid "Get the best experience!"
 msgstr "Αποκτήστε την καλύτερη εμπειρία!"
 
-#: src/plugins/gnome/install-extension-dialog.ui:68
+#: src/plugins/gnome/install-extension-dialog.ui:69
 #, fuzzy
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr "Ενεργοποιήστε την <b>επέκταση GNOME Shell</b> για πλήρη ενσωμάτωση"
 
-#: src/plugins/gnome/install-extension-dialog.ui:95
+#: src/plugins/gnome/install-extension-dialog.ui:96
 #, fuzzy
 msgid "Always within reach"
 msgstr "Πάντα άμεσα προσβάσιμο"
 
-#: src/plugins/gnome/install-extension-dialog.ui:106
+#: src/plugins/gnome/install-extension-dialog.ui:107
 #, fuzzy
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr "Ελέγξτε το χρονόμετρο από την πάνω μπάρα χωρίς άνοιγμα της εφαρμογής"
 
-#: src/plugins/gnome/install-extension-dialog.ui:132
+#: src/plugins/gnome/install-extension-dialog.ui:133
 #, fuzzy
 msgid "Fewer distractions"
 msgstr "Λιγότεροι περισπασμοί"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
-#: src/plugins/gnome/install-extension-dialog.ui:144
+#: src/plugins/gnome/install-extension-dialog.ui:145
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
 
-#: src/plugins/gnome/install-extension-dialog.ui:171
+#: src/plugins/gnome/install-extension-dialog.ui:172
 #, fuzzy
 msgid "Refined break reminders"
 msgstr "Βελτιωμένες υπενθυμίσεις διαλείμματος"
 
-#: src/plugins/gnome/install-extension-dialog.ui:182
+#: src/plugins/gnome/install-extension-dialog.ui:183
 #, fuzzy
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
 msgstr "Κομψή επικάλυψη οθόνης για μια πιο ευχάριστη εμπειρία διαλείμματος"
 
-#. translators: "It" refers to installing GNOME Shell extension
-#: src/plugins/gnome/install-extension-dialog.ui:196
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
 #, fuzzy
 msgid "Ready to try it?"
 msgstr "Έτοιμοι να το δοκιμάσετε;"
 
-#: src/plugins/gnome/install-extension-dialog.ui:220
-#: src/plugins/gnome/install-extension-dialog.ui:253
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
 #, fuzzy
 msgid "_Install Extension"
 msgstr "_Εγκατάσταση επέκτασης"
 
-#: src/plugins/gnome/install-extension-dialog.ui:230
-#: src/plugins/gnome/install-extension-dialog.ui:246
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
 #, fuzzy
 msgid "_Not Now"
 msgstr "_Όχι τώρα"
 
-#: src/plugins/gnome/install-extension-dialog.ui:318
+#: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
 #, fuzzy
 msgid "Something went wrong"
 msgstr "Κάτι πήγε στραβά"
 
-#: src/plugins/gnome/install-extension-dialog.ui:365
+#: src/plugins/gnome/install-extension-dialog.ui:366
 #, fuzzy
 msgid "Copy to clipboard"
 msgstr "Αντιγραφή στο πρόχειρο"
 
-#: src/plugins/gnome/install-extension-dialog.ui:384
-#: src/plugins/gnome/install-extension-dialog.ui:417
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
 #, fuzzy
 msgid "_Try Again"
 msgstr "_Δοκιμάστε ξανά"
 
-#: src/plugins/gnome/install-extension-dialog.ui:394
-#: src/plugins/gnome/install-extension-dialog.ui:410
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
 #, fuzzy
 msgid "_Abort"
 msgstr "_Ματαίωση"
@@ -951,7 +956,7 @@ msgstr "Οι καταχωρήσεις θα εμφανιστούν εδώ ότα�
 msgid "Context"
 msgstr "Πλαίσιο"
 
-#. translators: Shell command
+#. translators: Shell command heading
 #: src/ui/log/log-window.ui:191
 #: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
@@ -988,20 +993,20 @@ msgid "Donate"
 msgstr "Δωρεά"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 #, fuzzy
 msgid "Breaks"
 msgstr "Διαλείμματα"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 #, fuzzy
 msgid "Interruptions"
 msgstr "Διακοπές"
@@ -1038,44 +1043,45 @@ msgstr "Δεν υπάρχει κάτι εδώ ακόμα"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "Ολοκληρώστε μερικά Pomodoro για να γεμίσει αυτό!"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, fuzzy, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "Παραλείφθηκε %u ημέρα"
 msgstr[1] "Παραλείφθηκαν %u ημέρες"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, fuzzy, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "Παραλείφθηκε %u εβδομάδα"
 msgstr[1] "Παραλείφθηκαν %u εβδομάδες"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, fuzzy, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "Παραλείφθηκε %u μήνας"
 msgstr[1] "Παραλείφθηκαν %u μήνες"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "Σήμερα"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "Εχθές"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "Αυτή την εβδομάδα"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, fuzzy, c-format
 msgid "Week %u"
 msgstr "Εβδομάδα %u"
 
+#. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
 #, fuzzy, c-format
 msgid "Week %u of %u"
@@ -1310,60 +1316,61 @@ msgstr "Φίλτρο"
 msgid "Shell Command"
 msgstr "Εντολή Shell"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:202
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
 #, fuzzy
 msgid "Commands"
 msgstr "Εντολές"
 
-#. translators: Command run when the condition becomes true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:208
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
 #, fuzzy
 msgid "Condition Met Command"
 msgstr "Εντολή πληρούμενης συνθήκης"
 
-#. translators: Command run when the condition stops being true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:215
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
 #, fuzzy
 msgid "Condition Not Met Command"
 msgstr "Εντολή μη πληρούμενης συνθήκης"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:226
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
 #, fuzzy
 msgid "Working Directory"
 msgstr "Φάκελος εργασίας"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:241
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 #, fuzzy
 msgid "Use Subshell"
 msgstr "Χρήση Subshell"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
 #, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "Εκτέλεση του προγράμματος μέσω subshell (π.χ. sh -c)"
 
 #. translators: Toggle for passing JSON when running a shell command
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
 #, fuzzy
 msgid "Pass Input Data"
 msgstr "Μεταβίβαση δεδομένων εισόδου"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:249
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
 #, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
 msgstr "Αντί για μεταβλητές, μπορείτε να επεξεργαστείτε ένα αντικείμενο JSON"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:254
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 #, fuzzy
 msgid "Wait For Completion"
 msgstr "Αναμονή για ολοκλήρωση"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:255
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
 #, fuzzy
 msgid "Block execution of other commands until the command completes"
 msgstr "Φραγή εκτέλεσης άλλων εντολών μέχρι την ολοκλήρωση"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:265
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
 #, fuzzy
 msgid "_Delete Action"
 msgstr "_Διαγραφή ενέργειας"
@@ -1503,30 +1510,31 @@ msgstr "Εισαγωγή μεταβλητής"
 msgid "Format"
 msgstr "Μορφή"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:6
-#: src/ui/preferences/automation/permissions-dialog.ui:30
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
 msgstr ""
 
-#: src/ui/preferences/automation/permissions-dialog.ui:41
+#: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
 
-#: src/ui/preferences/automation/permissions-dialog.ui:52
+#: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
 
-#: src/ui/preferences/automation/permissions-dialog.ui:90
+#: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
 msgstr ""
 
-#: src/ui/preferences/automation/permissions-dialog.ui:127
+#: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
 msgstr ""
 
@@ -1598,7 +1606,7 @@ msgstr "_Επεξεργασία"
 msgid "Rewind One Minute"
 msgstr "Επανατύλιξη ένα λεπτό"
 
-#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 #, fuzzy
 msgid "Announcements"

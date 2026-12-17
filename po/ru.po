@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:14+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-12-09 14:20+0000\n"
 "Last-Translator: Vik <vikon@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/focus-timer/"
@@ -57,8 +57,8 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
-"Таймер Помодоро, который может работать в фоне и требует минимум участия. "
-"Он помогает делать перерывы. Короткие рабочие интервалы позволяют быстрее "
+"Таймер Помодоро, который может работать в фоне и требует минимум участия. Он "
+"помогает делать перерывы. Короткие рабочие интервалы позволяют быстрее "
 "включиться в работу, а регулярные перерывы помогают снижать усталость в "
 "течение дня."
 
@@ -88,8 +88,7 @@ msgstr "Статистика за день, неделю и месяц"
 #, fuzzy
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
-"Запуск команд по событиям таймера, управление из скриптов через CLI и "
-"D-Bus"
+"Запуск команд по событиям таймера, управление из скриптов через CLI и D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
@@ -189,8 +188,8 @@ msgstr "Возобновить"
 msgid "Skip"
 msgstr "Пропустить"
 
-#. translators: Rewind the timer by 1 minute.
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
 msgid "Rewind"
 msgstr "Перемотать назад"
 
@@ -237,7 +236,7 @@ msgid "Show options for controlling the timer"
 msgstr "Показать параметры управления таймером"
 
 #: src/application.vala:326
-#, c-format, fuzzy
+#, fuzzy, c-format
 msgid "Bugs may be reported at: %s"
 msgstr "Об ошибках можно сообщать по адресу: %s"
 
@@ -259,7 +258,8 @@ msgstr "Осталось %s"
 #, fuzzy
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
-"Неправильное использование. Передавайте не более одного флага управления таймером."
+"Неправильное использование. Передавайте не более одного флага управления "
+"таймером."
 
 #: src/core/action-manager.vala:113
 #, c-format
@@ -429,11 +429,11 @@ msgstr "Срабатывает, когда сессия настроена на 
 #: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "Помодоро"
@@ -671,13 +671,14 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
-"Позволить <b>Focus Timer</b> скрывать лишние системные уведомления, пока таймер активен"
+"Позволить <b>Focus Timer</b> скрывать лишние системные уведомления, пока "
+"таймер активен"
 
 #: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
 msgstr "Улучшенные напоминания о перерывах"
 
-#: src/plugins/gnome/install-extension-dialog.ui:182
+#: src/plugins/gnome/install-extension-dialog.ui:183
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
@@ -852,8 +853,8 @@ msgid ""
 "Disturb and disable its notification history"
 msgstr ""
 "Чтобы напоминания о перерывах приходили вовремя, разрешите приложению "
-"показывать уведомления в режиме «Не беспокоить» и отключите для него "
-"историю уведомлений"
+"показывать уведомления в режиме «Не беспокоить» и отключите для него историю "
+"уведомлений"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 #, fuzzy
@@ -885,7 +886,7 @@ msgstr "Завершено!"
 
 #. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
 #: src/plugins/sni/indicator-provider.vala:43
-#, c-format, fuzzy
+#, fuzzy, c-format
 msgid "%u of %u"
 msgstr "%u / %u"
 
@@ -962,19 +963,19 @@ msgid "Donate"
 msgstr "Пожертвовать"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 msgid "Breaks"
 msgstr "Перерывы"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 msgid "Interruptions"
 msgstr "Прерывания"
 
@@ -1007,7 +1008,7 @@ msgstr "Здесь пока ничего нет"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "Завершите несколько помодоро, чтобы заполнить статистику!"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
@@ -1015,7 +1016,7 @@ msgstr[0] "Пропущен %u день"
 msgstr[1] "Пропущено %u дня"
 msgstr[2] "Пропущено %u дней"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
@@ -1023,7 +1024,7 @@ msgstr[0] "Пропущена %u неделя"
 msgstr[1] "Пропущено %u недели"
 msgstr[2] "Пропущено %u недель"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
@@ -1031,25 +1032,25 @@ msgstr[0] "Пропущен %u месяц"
 msgstr[1] "Пропущено %u месяца"
 msgstr[2] "Пропущено %u месяцев"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "Сегодня"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "Вчера"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "На этой неделе"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, c-format
 msgid "Week %u"
 msgstr "Неделя %u"
 
 #. translators: Placeholders are for the week number and a year.
-#: src/ui/main/stats/stats-view.vala:1089
+#: src/ui/main/stats/stats-view.vala:1088
 #, c-format
 msgid "Week %u of %u"
 msgstr "Неделя %u из %u"
@@ -1136,8 +1137,8 @@ msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
-"Таймер может продолжить работу в фоне: уведомления и комбинации клавиш "
-"будут работать."
+"Таймер может продолжить работу в фоне: уведомления и комбинации клавиш будут "
+"работать."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
@@ -1464,10 +1465,10 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
-"Пользовательские действия выполняют команды оболочки, для чего нужен "
-"доступ за пределами песочницы Flatpak. Предоставляйте его, только если "
-"понимаете, что делают ваши команды, и доверяете Focus Timer: он "
-"позволяет выполнять любые команды."
+"Пользовательские действия выполняют команды оболочки, для чего нужен доступ "
+"за пределами песочницы Flatpak. Предоставляйте его, только если понимаете, "
+"что делают ваши команды, и доверяете Focus Timer: он позволяет выполнять "
+"любые команды."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:53
 #, fuzzy
@@ -1475,9 +1476,8 @@ msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
-"В <a "
-"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>"
-" в разделе <b>Session Bus</b> добавьте:"
+"В <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a> в разделе <b>Session Bus</b> добавьте:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:91
 #, fuzzy
@@ -1510,8 +1510,8 @@ msgstr "Узнать больше"
 #, fuzzy
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
-"Автоматический запуск команд оболочки по событиям таймера или при "
-"выполнении условий"
+"Автоматический запуск команд оболочки по событиям таймера или при выполнении "
+"условий"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 #, fuzzy

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.1.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 09:08+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: Bo Li (bocai991)\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -50,8 +50,8 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
-"一款番茄钟计时器，几乎无需手动操作，并在休息时间到时提醒离开电脑。短时"
-"专注有助于迈出第一步、克服拖延，定时休息则有助于缓解疲劳。"
+"一款番茄钟计时器，几乎无需手动操作，并在休息时间到时提醒离开电脑。短时专注有"
+"助于迈出第一步、克服拖延，定时休息则有助于缓解疲劳。"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
@@ -117,8 +117,8 @@ msgstr "开始或停止"
 msgid "Start, Pause or Resume"
 msgstr "开始、暂停或继续"
 
-#: src/application.vala:216 src/core/notification-manager.vala:392
-#: src/core/notification-manager.vala:485
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
 #: src/plugins/sni/indicator-provider.vala:253
 #: src/plugins/sni/indicator-provider.vala:368
 #: src/plugins/sni/indicator-provider.vala:435
@@ -141,39 +141,39 @@ msgid "Start long break"
 msgstr "开始长休息"
 
 #. Actions
-#: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
 msgstr "开始"
 
-#: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
 #: src/plugins/sni/indicator-provider.vala:265
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
 msgstr "停止"
 
-#: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
 #: src/plugins/sni/indicator-provider.vala:256
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "暂停"
 
-#: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
 #: src/plugins/sni/indicator-provider.vala:259
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
 msgstr "继续"
 
-#: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 msgid "Skip"
 msgstr "跳过"
 
-#. translators: Rewind the timer by 1 minute.
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
 msgid "Rewind"
 msgstr "回退计时"
 
@@ -185,7 +185,7 @@ msgstr "秒数"
 msgid "Extend current Pomodoro or break"
 msgstr "延长当前番茄钟或休息"
 
-#: src/application.vala:249 src/core/event.vala:317
+#: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
 msgid "Reset"
@@ -226,8 +226,9 @@ msgstr "可在此反馈问题：%s"
 msgid "Bring to Focus"
 msgstr "显示主窗口"
 
+#. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
-#: src/application.vala:924 src/core/notification-manager.vala:134
+#: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
 #, c-format
 msgid "%s remaining"
@@ -291,189 +292,192 @@ msgstr "倒计时"
 msgid "Session"
 msgstr "计时周期"
 
-#: src/core/event.vala:189
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
 msgid "Other"
 msgstr "其他"
 
-#: src/core/event.vala:269
+#: src/core/event.vala:270
 msgid "Started the timer"
 msgstr "已启动计时器"
 
-#: src/core/event.vala:277
+#: src/core/event.vala:278
 msgid "Stopped the timer manually"
 msgstr "已手动停止计时器"
 
-#: src/core/event.vala:285
+#: src/core/event.vala:286
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
 msgstr "倒计时已手动暂停。锁定屏幕或挂起系统时不会触发。"
 
-#: src/core/event.vala:293
+#: src/core/event.vala:294
 msgid "The countdown has been manually resumed"
 msgstr "已手动继续倒计时"
 
-#: src/core/event.vala:301
+#: src/core/event.vala:302
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "在倒计时结束前跳转到下一个计时阶段"
 
-#: src/core/event.vala:310
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
 msgid "The rewind action has been used. It adds a pause in the past."
 msgstr "已使用回退动作，将此前的一段时间标记为暂停。"
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
-#: src/core/event.vala:319
+#: src/core/event.vala:322
 msgid "Manually cleared the session"
 msgstr "已手动清空计时周期"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
-#: src/core/event.vala:327
+#: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
 msgid "Finished"
 msgstr "已完成"
 
-#: src/core/event.vala:328
+#: src/core/event.vala:331
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr "倒计时已结束。等待确认期间，仍可调整当前计时阶段的时长。"
 
 #. translators: Event name. Past tense of "change".
-#: src/core/event.vala:336
+#: src/core/event.vala:339
 msgid "Changed"
 msgstr "已更改"
 
-#: src/core/event.vala:337
+#: src/core/event.vala:340
 msgid "Triggered on any change related to the countdown"
 msgstr "倒计时发生任何变化时触发"
 
 #. Session
-#: src/core/event.vala:345
+#: src/core/event.vala:348
 msgid "Confirm Advancement"
 msgstr "确认进入下一阶段"
 
-#: src/core/event.vala:346
+#: src/core/event.vala:349
 msgid "Manual confirmation is required to start the next time-block"
 msgstr "开始下一个计时阶段前需要手动确认"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
-#: src/core/event.vala:354
+#: src/core/event.vala:357
 msgid "Advanced"
 msgstr "已进入下一阶段"
 
-#: src/core/event.vala:355
+#: src/core/event.vala:358
 msgid "Transitioned or skipped to the next time-block"
 msgstr "已进入或跳转到下一个计时阶段"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
-#: src/core/event.vala:363
+#: src/core/event.vala:366
 msgid "State Changed"
 msgstr "状态已更改"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
-#: src/core/event.vala:365
+#: src/core/event.vala:368
 msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "进入下一个计时阶段或更改休息类型时触发"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
-#: src/core/event.vala:373
+#: src/core/event.vala:376
 msgid "Rescheduled"
 msgstr "已重新安排"
 
-#: src/core/event.vala:374
+#: src/core/event.vala:377
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "计划中的计时阶段发生变化时触发"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
-#: src/core/event.vala:382
+#: src/core/event.vala:385
 msgid "Expired"
 msgstr "已过期"
 
-#: src/core/event.vala:383
+#: src/core/event.vala:386
 msgid "Triggered when the session was reset after inactivity"
 msgstr "因长时间无活动而重置计时周期时触发"
 
-#: src/core/notification-manager.vala:313 src/core/state.vala:78
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "番茄钟"
 
-#: src/core/notification-manager.vala:317
+#: src/core/notification-manager.vala:318
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
 msgstr "休息一下吧"
 
-#: src/core/notification-manager.vala:321
+#: src/core/notification-manager.vala:322
 msgid "Take a short break"
 msgstr "开始短休息"
 
-#: src/core/notification-manager.vala:325
+#: src/core/notification-manager.vala:326
 msgid "Take a long break"
 msgstr "开始长休息"
 
-#: src/core/notification-manager.vala:384
+#: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
 msgstr "番茄钟即将结束"
 
-#: src/core/notification-manager.vala:385
-#: src/core/notification-manager.vala:490
-#: src/core/notification-manager.vala:495
-#: src/core/notification-manager.vala:500
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
 msgid "Take a Break"
 msgstr "休息一下"
 
-#: src/core/notification-manager.vala:391
+#: src/core/notification-manager.vala:392
 msgid "Break is about to end"
 msgstr "休息即将结束"
 
-#: src/core/notification-manager.vala:402
+#: src/core/notification-manager.vala:403
 msgid "+1 minute"
 msgstr "+1 分钟"
 
-#: src/core/notification-manager.vala:424
+#: src/core/notification-manager.vala:425
 msgid "Get ready…"
 msgstr "做好准备…"
 
-#: src/core/notification-manager.vala:429
-#: src/core/notification-manager.vala:468
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
 msgid "Pomodoro is over!"
 msgstr "番茄钟结束了！"
 
-#: src/core/notification-manager.vala:435
-#: src/core/notification-manager.vala:474
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
 msgid "Break is over!"
 msgstr "休息结束了！"
 
-#: src/core/notification-manager.vala:484
+#: src/core/notification-manager.vala:485
 msgid "Confirm the start of a Pomodoro…"
 msgstr "确认启动番茄钟…"
 
-#: src/core/notification-manager.vala:489
+#: src/core/notification-manager.vala:490
 msgid "Confirm the start of a break…"
 msgstr "确认开始休息…"
 
-#: src/core/notification-manager.vala:494
+#: src/core/notification-manager.vala:495
 msgid "Confirm the start of a short break…"
 msgstr "确认开始短休息…"
 
-#: src/core/notification-manager.vala:499
+#: src/core/notification-manager.vala:500
 msgid "Confirm the start of a long break…"
 msgstr "确认开始长休息…"
 
-#: src/core/notification-manager.vala:512
+#: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
 msgstr "跳过休息"
@@ -603,74 +607,75 @@ msgstr "倒计时开始的时间。"
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell 扩展"
 
-#: src/plugins/gnome/install-extension-dialog.ui:57
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
 msgid "Get the best experience!"
 msgstr "获得最佳体验！"
 
-#: src/plugins/gnome/install-extension-dialog.ui:68
+#: src/plugins/gnome/install-extension-dialog.ui:69
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr "启用 <b>GNOME Shell 扩展</b> 以获得无缝桌面集成"
 
-#: src/plugins/gnome/install-extension-dialog.ui:95
+#: src/plugins/gnome/install-extension-dialog.ui:96
 msgid "Always within reach"
 msgstr "触手可及"
 
-#: src/plugins/gnome/install-extension-dialog.ui:106
+#: src/plugins/gnome/install-extension-dialog.ui:107
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr "无需打开应用即可直接从顶栏控制计时器"
 
-#: src/plugins/gnome/install-extension-dialog.ui:132
+#: src/plugins/gnome/install-extension-dialog.ui:133
 msgid "Fewer distractions"
 msgstr "减少干扰"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
-#: src/plugins/gnome/install-extension-dialog.ui:144
+#: src/plugins/gnome/install-extension-dialog.ui:145
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr "计时期间，让<b>专注计时器</b>管理系统通知"
 
-#: src/plugins/gnome/install-extension-dialog.ui:171
+#: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
 msgstr "更完善的休息提醒"
 
-#: src/plugins/gnome/install-extension-dialog.ui:182
+#: src/plugins/gnome/install-extension-dialog.ui:183
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
 msgstr "通过简洁的全屏提醒，让休息体验更舒适"
 
-#. translators: "It" refers to installing GNOME Shell extension
-#: src/plugins/gnome/install-extension-dialog.ui:196
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
 msgid "Ready to try it?"
 msgstr "准备好尝试了吗？"
 
-#: src/plugins/gnome/install-extension-dialog.ui:220
-#: src/plugins/gnome/install-extension-dialog.ui:253
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
 msgid "_Install Extension"
 msgstr "安装扩展(_I)"
 
-#: src/plugins/gnome/install-extension-dialog.ui:230
-#: src/plugins/gnome/install-extension-dialog.ui:246
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
 msgid "_Not Now"
 msgstr "以后再说(_N)"
 
-#: src/plugins/gnome/install-extension-dialog.ui:318
+#: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
 msgid "Something went wrong"
 msgstr "出了点问题"
 
-#: src/plugins/gnome/install-extension-dialog.ui:365
+#: src/plugins/gnome/install-extension-dialog.ui:366
 msgid "Copy to clipboard"
 msgstr "复制到剪贴板"
 
-#: src/plugins/gnome/install-extension-dialog.ui:384
-#: src/plugins/gnome/install-extension-dialog.ui:417
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
 msgid "_Try Again"
 msgstr "重试(_T)"
 
-#: src/plugins/gnome/install-extension-dialog.ui:394
-#: src/plugins/gnome/install-extension-dialog.ui:410
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
 msgid "_Abort"
 msgstr "中止(_A)"
 
@@ -857,7 +862,7 @@ msgstr "启动计时器后，即可在这里查看记录"
 msgid "Context"
 msgstr "上下文"
 
-#. translators: Shell command
+#. translators: Shell command heading
 #: src/ui/log/log-window.ui:191
 #: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
@@ -893,19 +898,19 @@ msgid "Donate"
 msgstr "捐赠"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 msgid "Breaks"
 msgstr "休息"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 msgid "Interruptions"
 msgstr "中断"
 
@@ -938,41 +943,42 @@ msgstr "暂无统计信息"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "完成几轮番茄钟后，即可在这里查看统计。"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "已跳过 %u 天"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "已跳过 %u 周"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "已跳过 %u 个月"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "今天"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "昨天"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "本周"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, c-format
 msgid "Week %u"
 msgstr "第 %u 周"
 
+#. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
 #, c-format
 msgid "Week %u of %u"
@@ -1187,50 +1193,51 @@ msgstr "过滤器"
 msgid "Shell Command"
 msgstr "Shell 命令"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:202
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
 msgid "Commands"
 msgstr "命令"
 
-#. translators: Command run when the condition becomes true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:208
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
 msgid "Condition Met Command"
 msgstr "满足条件时的命令"
 
-#. translators: Command run when the condition stops being true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:215
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
 msgid "Condition Not Met Command"
 msgstr "未满足条件时的命令"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:226
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
 msgid "Working Directory"
 msgstr "工作目录"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:241
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 msgid "Use Subshell"
 msgstr "使用子 Shell"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "从子 Shell 运行程序，例如 sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
 msgid "Pass Input Data"
 msgstr "传递输入数据"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:249
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
 msgid "Instead of passing variables you can process a JSON object"
 msgstr "除了传递变量，也可以通过处理 JSON 对象获取信息"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:254
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 msgid "Wait For Completion"
 msgstr "等待完成"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:255
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
 msgid "Block execution of other commands until the command completes"
 msgstr "等待此命令执行完毕后，再执行其他命令"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:265
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
 msgid "_Delete Action"
 msgstr "删除动作(_D)"
 
@@ -1349,13 +1356,14 @@ msgstr "插入变量"
 msgid "Format"
 msgstr "格式"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:6
-#: src/ui/preferences/automation/permissions-dialog.ui:30
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
 msgstr "运行命令需要额外权限"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:41
+#: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
@@ -1364,7 +1372,7 @@ msgstr ""
 "自定义动作会运行 Shell 命令，需要访问 Flatpak 沙箱之外的环境。此权限允许执行"
 "任意命令，请仅在您了解这些命令并信任专注计时器时授予。"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:52
+#: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
@@ -1372,11 +1380,11 @@ msgstr ""
 "在 <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a> 的<b>会话总线</b>部分添加："
 
-#: src/ui/preferences/automation/permissions-dialog.ui:90
+#: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
 msgstr "或通过终端执行："
 
-#: src/ui/preferences/automation/permissions-dialog.ui:127
+#: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
 msgstr "重启专注计时器以使更改生效。"
 
@@ -1438,7 +1446,7 @@ msgstr "编辑(_E)"
 msgid "Rewind One Minute"
 msgstr "回退一分钟"
 
-#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 msgid "Announcements"
 msgstr "提前提醒"

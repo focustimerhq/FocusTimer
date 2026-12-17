@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:14+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 11:49+0000\n"
 "Last-Translator: Temuri Doghonadze "
 "<norwayfun@users.noreply.hosted.weblate.org>\n"
@@ -55,11 +55,10 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
-"Pomodoro ტაიმერს შეუძლია ფონურ რეჟიმში მუშაობა და ნაკლებ ჩარევას "
-"საჭიროებს. შესვენების დროს ის კომპიუტერთან მუშაობის შეწყვეტაში "
-"დაგეხმარებათ. მოკლე ფოკუსირებული ინტერვალები საქმის დაწყებასა და "
-"გადადების დაძლევას ამარტივებს, რეგულარული შესვენებები კი დაღლილობას "
-"ამცირებს."
+"Pomodoro ტაიმერს შეუძლია ფონურ რეჟიმში მუშაობა და ნაკლებ ჩარევას საჭიროებს. "
+"შესვენების დროს ის კომპიუტერთან მუშაობის შეწყვეტაში დაგეხმარებათ. მოკლე "
+"ფოკუსირებული ინტერვალები საქმის დაწყებასა და გადადების დაძლევას ამარტივებს, "
+"რეგულარული შესვენებები კი დაღლილობას ამცირებს."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 #, fuzzy
@@ -88,8 +87,8 @@ msgstr "ყოველდღიური, ყოველკვირეულ�
 #, fuzzy
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
-"მორგებული ბრძანებების გაშვება ტაიმერის მოვლენებზე; ავტომატიზაცია CLI-სა და "
-"D-Bus-ით"
+"მორგებული ბრძანებების გაშვება ტაიმერის მოვლენებზე; ავტომატიზაცია CLI-სა და D-"
+"Bus-ით"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 #, fuzzy
@@ -188,8 +187,8 @@ msgstr "გაგრძელება"
 msgid "Skip"
 msgstr "გამოტოვება"
 
-#. translators: Rewind the timer by 1 minute.
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
 msgid "Rewind"
 msgstr "გადახვევა"
 
@@ -385,7 +384,7 @@ msgid "Manual confirmation is required to start the next time-block"
 msgstr "შემდეგი დროის ბლოკის დასაწყებად საჭიროა ხელით დადასტურება"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
-#: src/core/event.vala:354
+#: src/core/event.vala:357
 msgid "Advanced"
 msgstr "დამატებით"
 
@@ -399,7 +398,7 @@ msgid "State Changed"
 msgstr "მდგომარეობა შეიცვალა"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
-#: src/core/event.vala:365
+#: src/core/event.vala:368
 msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "გადასვლა შემდეგ დროის ბლოკზე, ან როცა შესვენების ჭდე შეიცვლება"
 
@@ -417,18 +416,18 @@ msgstr "ირთვება, როცა დაგეგმილი დრ�
 msgid "Expired"
 msgstr "ვადაგასულია"
 
-#: src/core/event.vala:383
+#: src/core/event.vala:386
 msgid "Triggered when the session was reset after inactivity"
 msgstr "ირთვება, როცა ახლოვდება დრო, როცა მოხდება სესიის ჩამოყრა უქმეობის გამო"
 
 #: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "Pomodoro"
@@ -573,17 +572,18 @@ msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"Pomodoro-ის ციკლის მიმდინარე ფაზა. შესაძლო მნიშვნელობებია: <tt>stopped</"
-"tt> (გაჩერებულია), <tt>pomodoro</tt>, <tt>break</tt> (შესვენება), <tt>short-break</tt> (მოკლე-შესვენება), "
-"<tt>long-break</tt> (გრძელი შესვენება)."
+"Pomodoro-ის ციკლის მიმდინარე ფაზა. შესაძლო მნიშვნელობებია: <tt>stopped</tt> "
+"(გაჩერებულია), <tt>pomodoro</tt>, <tt>break</tt> (შესვენება), <tt>short-"
+"break</tt> (მოკლე-შესვენება), <tt>long-break</tt> (გრძელი შესვენება)."
 
 #: src/core/variables.vala:126
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 msgstr ""
-"მიმდინარე დროის ბლოკის სტატუსი. შესაძლო მნიშვნელობებია: <tt>scheduled</tt> (დაგეგმილია), "
-"<tt>in-progress</tt> (მიმდინარეობს), <tt>completed</tt> (დასრულდა), <tt>uncompleted</tt> (დაუსრულებელია)."
+"მიმდინარე დროის ბლოკის სტატუსი. შესაძლო მნიშვნელობებია: <tt>scheduled</tt> "
+"(დაგეგმილია), <tt>in-progress</tt> (მიმდინარეობს), <tt>completed</tt> "
+"(დასრულდა), <tt>uncompleted</tt> (დაუსრულებელია)."
 
 #: src/core/variables.vala:131
 msgid "A flag indicating whether the countdown has begun."
@@ -663,7 +663,7 @@ msgstr ""
 msgid "Refined break reminders"
 msgstr "დახვეწილი შესვენების შეხსენებები"
 
-#: src/plugins/gnome/install-extension-dialog.ui:182
+#: src/plugins/gnome/install-extension-dialog.ui:183
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
@@ -927,19 +927,19 @@ msgid "Donate"
 msgstr "შემოწირულობა"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 msgid "Breaks"
 msgstr "შესვენებები"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 msgid "Interruptions"
 msgstr "წყვეტები"
 
@@ -972,43 +972,43 @@ msgstr "ჯერჯერობით აქ არაფერია"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "დაასრულეთ რამდენიმე Pomodoros ამის შესავსებად!"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "გამოტოვებულია %u დღე"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "გამოტოვებულია %u კვირა"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "გამოტოვებულია %u თვე"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "დღეს"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "გუშინ"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "ამ კვირაში"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, c-format
 msgid "Week %u"
 msgstr "კვირა %u"
 
 #. translators: Placeholders are for the week number and a year.
-#: src/ui/main/stats/stats-view.vala:1089
+#: src/ui/main/stats/stats-view.vala:1088
 #, c-format
 msgid "Week %u of %u"
 msgstr "კვირა %u %u-დან"
@@ -1421,9 +1421,8 @@ msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
-"<a "
-"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>-ში, "
-"განყოფილება <b>Session Bus</b>-ში, დაამატეთ:"
+"<a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>-"
+"ში, განყოფილება <b>Session Bus</b>-ში, დაამატეთ:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"

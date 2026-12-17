@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:14+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/focus-timer/focus-"
@@ -413,11 +413,11 @@ msgstr "Spuštěno po resetování relace z důvodu nečinnosti"
 #: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "Pomodoro"
@@ -566,12 +566,10 @@ msgstr "Přesný čas aktuální události."
 #: src/core/variables.vala:121
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
-"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-"
-"break</tt>."
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"Aktuální fáze cyklu pomodoro. Možné hodnoty: <tt>stopped</tt>, "
-"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-"
-"break</tt>."
+"Aktuální fáze cyklu pomodoro. Možné hodnoty: <tt>stopped</tt>, <tt>pomodoro</"
+"tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 
 #: src/core/variables.vala:126
 msgid ""
@@ -920,19 +918,19 @@ msgid "Donate"
 msgstr "Přispět"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 msgid "Breaks"
 msgstr "Přestávky"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 msgid "Interruptions"
 msgstr "Přerušení"
 
@@ -965,7 +963,7 @@ msgstr "Zatím tu nic není"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "Dokončete pár pomodor, aby se to tu zaplnilo!"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
@@ -973,7 +971,7 @@ msgstr[0] "Přeskočen %u den"
 msgstr[1] "Přeskočeny %u dny"
 msgstr[2] "Přeskočeno %u dní"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
@@ -981,7 +979,7 @@ msgstr[0] "Přeskočen %u týden"
 msgstr[1] "Přeskočeny %u týdny"
 msgstr[2] "Přeskočeno %u týdnů"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
@@ -989,25 +987,25 @@ msgstr[0] "Přeskočen %u měsíc"
 msgstr[1] "Přeskočeny %u měsíce"
 msgstr[2] "Přeskočeno %u měsíců"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "Dnes"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "Včera"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "Tento týden"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, c-format
 msgid "Week %u"
 msgstr "Týden %u"
 
 #. translators: Placeholders are for the week number and a year.
-#: src/ui/main/stats/stats-view.vala:1089
+#: src/ui/main/stats/stats-view.vala:1088
 #, c-format
 msgid "Week %u of %u"
 msgstr "Týden %u, %u"
@@ -1408,13 +1406,12 @@ msgstr ""
 
 #: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
-"In <a "
-"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
-"under <b>Session Bus</b> section, add:"
+"In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a>, under <b>Session Bus</b> section, add:"
 msgstr ""
-"V aplikaci <a "
-"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a> "
-"přidejte do sekce <b>Session Bus</b>:"
+"V aplikaci <a href=\"https://flathub.org/apps/"
+"com.github.tchx84.Flatseal\">Flatseal</a> přidejte do sekce <b>Session Bus</"
+"b>:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"

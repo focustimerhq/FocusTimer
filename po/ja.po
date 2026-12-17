@@ -8,19 +8,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 08:55+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-12-11 08:57+0100\n"
 "Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
-"Language-Team: Japanese <https://hosted.weblate.org/projects/focus-timer/focus-timer/ja/>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/focus-timer/"
+"focus-timer/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#. translators: App name. Translate it if your language has a natural
-#. equivalent such as "Concentration Timer", and use the same form in all other
-#. strings.
+#. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
@@ -31,29 +30,28 @@ msgstr "Focus Timer"
 msgid "Work better with regular breaks"
 msgstr "定期的な休憩をとって作業する"
 
-#. Translators: Search terms to find this application. Do NOT translate or
-#. localize the semicolons! The list MUST also end with a semicolon!
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
 msgstr "ポモドーロ;タイマー;生産性;タイムトラッカー;時間管理;"
 
-#. translators: App description shown in software centers. "Stays out of your
-#. way"
-#. and "asks for little interaction" mean that the app does not distract and
-#. needs
+#. translators: App description shown in software centers. "Stays out of your way"
+#. and "asks for little interaction" mean that the app does not distract and needs
 #. little manual control: it runs in the background and, for example, pauses
 #. the countdown when the screen is locked and resumes it on return.
 #. "Short focus intervals" are the pomodoros (not whole sessions).
-#. Avoid literal renderings of idioms such as "get started" and "keep your mind
-#. fresh".
+#. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
 msgid ""
 "A Pomodoro timer that stays out of your way while you work. It asks for "
 "little interaction, and helps you step away from the computer when it's time "
-"for a break. Short focus intervals make it easier to get started, and regular"
-" breaks keep your mind fresh throughout the day."
+"for a break. Short focus intervals make it easier to get started, and "
+"regular breaks keep your mind fresh throughout the day."
 msgstr ""
-"作業中に目立たずバックグラウンドで動作するポモドーロタイマーです。操作はほとんど必要なく、休憩の時間になるとコンピューターから離れるよう促します。集中する時間が短いので作業を始めやすく、定期的な休憩をとることで一日中集中力を保てます。"
+"作業中に目立たずバックグラウンドで動作するポモドーロタイマーです。操作はほと"
+"んど必要なく、休憩の時間になるとコンピューターから離れるよう促します。集中す"
+"る時間が短いので作業を始めやすく、定期的な休憩をとることで一日中集中力を保て"
+"ます。"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
@@ -77,7 +75,9 @@ msgstr "日・週・月ごとの統計"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
-msgstr "タイマーのイベントに応じたカスタムコマンドの実行、CLI や D-Bus によるスクリプト操作"
+msgstr ""
+"タイマーのイベントに応じたカスタムコマンドの実行、CLI や D-Bus によるスクリプ"
+"ト操作"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
@@ -238,7 +238,9 @@ msgstr "残り %s"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
-msgstr "使い方が正しくありません。タイマーを操作するフラグは一度に 1 つだけ指定してください。"
+msgstr ""
+"使い方が正しくありません。タイマーを操作するフラグは一度に 1 つだけ指定してく"
+"ださい。"
 
 #: src/core/action-manager.vala:113
 #, c-format
@@ -309,9 +311,11 @@ msgstr "タイマーを手動で停止しました"
 
 #: src/core/event.vala:286
 msgid ""
-"The countdown has been manually paused. Not triggered when locking the screen"
-" or when suspending the system."
-msgstr "カウントダウンを手動で一時停止しました。画面のロック時やシステムのサスペンド時には発生しません。"
+"The countdown has been manually paused. Not triggered when locking the "
+"screen or when suspending the system."
+msgstr ""
+"カウントダウンを手動で一時停止しました。画面のロック時やシステムのサスペンド"
+"時には発生しません。"
 
 #: src/core/event.vala:294
 msgid "The countdown has been manually resumed"
@@ -327,8 +331,7 @@ msgstr "カウントダウンの終了前に次のタイムブロックへ移り
 msgid "The rewind action has been used. It adds a pause in the past."
 msgstr "「戻す」アクションが実行されました。過去の時点に一時停止を挿入します。"
 
-#. translators: Description of the Reset event: the user discarded the ongoing
-#. session.
+#. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:322
 msgid "Manually cleared the session"
 msgstr "セッションを手動でリセットしました"
@@ -345,7 +348,9 @@ msgstr "終了済み"
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
-msgstr "カウントダウンが終了しました。確認待ちの間は、タイムブロックの長さが変わることがあります。"
+msgstr ""
+"カウントダウンが終了しました。確認待ちの間は、タイムブロックの長さが変わるこ"
+"とがあります。"
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:339
@@ -365,8 +370,7 @@ msgstr "次へ進む確認"
 msgid "Manual confirmation is required to start the next time-block"
 msgstr "次のタイムブロックを開始するには手動での確認が必要です"
 
-#. translators: Event name. Past tense of "advance". The timer moved on to the
-#. next time-block.
+#. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:357
 msgid "Advanced"
 msgstr "次へ移行"
@@ -375,20 +379,17 @@ msgstr "次へ移行"
 msgid "Transitioned or skipped to the next time-block"
 msgstr "次のタイムブロックへ移行またはスキップしました"
 
-#. translators: Event name. Session transitioned to a new state (pomodoro,
-#. break, stopped).
+#. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:366
 msgid "State Changed"
 msgstr "状態の変更"
 
-#. translators: Break type change: a short break turns into a long break, or
-#. the reverse.
+#. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:368
 msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "次のタイムブロックへの移行時、または休憩の種類が変更されたとき"
 
-#. translators: Event name. The planned sequence of pomodoros and breaks
-#. changed. Think "change of plan".
+#. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:376
 msgid "Rescheduled"
 msgstr "再スケジュール済み"
@@ -397,8 +398,7 @@ msgstr "再スケジュール済み"
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "予定されたタイムブロックが変更されたときに発生します"
 
-#. translators: Event name. Use a form that works as a label (noun or
-#. participle).
+#. translators: Event name. Use a form that works as a label (noun or participle).
 #: src/core/event.vala:385
 msgid "Expired"
 msgstr "期限切れ"
@@ -410,11 +410,11 @@ msgstr "無操作が続いてセッションがリセットされたときに発
 #: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "ポモドーロ"
@@ -520,15 +520,13 @@ msgstr "短い休憩"
 msgid "Long Break"
 msgstr "長い休憩"
 
-#. translators: Short form for number of hours. Use your language's standard
-#. unit abbreviation, but prefer using single character.
+#. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
 #, c-format
 msgid "%uh"
 msgstr "%u時間"
 
-#. translators: Short form for number of minutes. Use your language's standard
-#. unit abbreviation, but prefer using single character.
+#. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
 #, c-format
 msgid "%um"
@@ -561,18 +559,18 @@ msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"ポモドーロサイクルの現在の段階。取りうる値: "
-"<tt>stopped</tt>（停止中）、<tt>pomodoro</tt>（ポモドーロ）、<tt>break</tt>（休憩）、"
-"<tt>short-break</tt>（短い休憩）、<tt>long-break</tt>（長い休憩）。"
+"ポモドーロサイクルの現在の段階。取りうる値: <tt>stopped</tt>（停止中）、"
+"<tt>pomodoro</tt>（ポモドーロ）、<tt>break</tt>（休憩）、<tt>short-break</tt>"
+"（短い休憩）、<tt>long-break</tt>（長い休憩）。"
 
 #: src/core/variables.vala:126
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 msgstr ""
-"現在のタイムブロックの状態。取りうる値: <tt>scheduled</tt>（予定）、"
-"<tt>in-progress</tt>（進行中）、<tt>completed</tt>（完了）、"
-"<tt>uncompleted</tt>（未完了）。"
+"現在のタイムブロックの状態。取りうる値: <tt>scheduled</tt>（予定）、<tt>in-"
+"progress</tt>（進行中）、<tt>completed</tt>（完了）、<tt>uncompleted</tt>（未"
+"完了）。"
 
 #: src/core/variables.vala:131
 msgid "A flag indicating whether the countdown has begun."
@@ -594,8 +592,7 @@ msgstr "タイマーがカウントダウン中かどうかを示すフラグ。
 msgid "Duration of the current countdown."
 msgstr "現在のカウントダウンの長さ。"
 
-#. translators: Time difference between displayed value on the timer and real
-#. time. Think of it as a lost time.
+#. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
 msgid "Discrepancy between elapsed time and the time passed."
 msgstr "タイマーに表示された経過時間と、実際に経過した時間との差。"
@@ -626,7 +623,8 @@ msgstr "アプリをもっと活用しましょう"
 
 #: src/plugins/gnome/install-extension-dialog.ui:69
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
-msgstr "デスクトップとシームレスに連携するために GNOME Shell 拡張機能を有効にする"
+msgstr ""
+"デスクトップとシームレスに連携するために GNOME Shell 拡張機能を有効にする"
 
 #: src/plugins/gnome/install-extension-dialog.ui:96
 msgid "Always within reach"
@@ -640,13 +638,14 @@ msgstr "アプリを開かなくても、トップバーからタイマーを直
 msgid "Fewer distractions"
 msgstr "気を散らすものを減らす"
 
-#. translators: "timer is running" here means the timer is in use, it may be
-#. paused
+#. translators: "timer is running" here means the timer is in use, it may be paused
 #: src/plugins/gnome/install-extension-dialog.ui:145
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
-msgstr "タイマーを使用している間は、<b>Focus Timer</b> がシステムの通知を表示しないようにします"
+msgstr ""
+"タイマーを使用している間は、<b>Focus Timer</b> がシステムの通知を表示しないよ"
+"うにします"
 
 #: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
@@ -658,8 +657,7 @@ msgid ""
 "experience"
 msgstr "休憩を心地よく過ごせる、美しいフルスクリーンのオーバーレイ"
 
-#. translators: "It" refers to GNOME Shell extension. Consider "Want to try
-#. it?".
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
 #: src/plugins/gnome/install-extension-dialog.ui:197
 msgid "Ready to try it?"
 msgstr "試してみますか？"
@@ -762,15 +760,13 @@ msgstr "更新"
 msgid "Log out to finish the update"
 msgstr "更新を完了するにはログアウトしてください"
 
-#. translators: Status of the GNOME Shell extension: installed extension is not
-#. compatible with the current Shell version.
+#. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 #, fuzzy
 msgid "Outdated"
 msgstr "非対応"
 
-#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's
-#. own translation.
+#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
@@ -811,7 +807,9 @@ msgstr "設定を開く"
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
-msgstr "休憩の通知を確実に受け取るため、マナーモード中もこのアプリの通知を許可し、通知履歴を無効にしてください"
+msgstr ""
+"休憩の通知を確実に受け取るため、マナーモード中もこのアプリの通知を許可し、通"
+"知履歴を無効にしてください"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
@@ -837,8 +835,7 @@ msgstr "未使用"
 msgid "Finished!"
 msgstr "完了！"
 
-#. translators: Cycle numer and the cycles count in a session. Consider `%u /
-#. %u`.
+#. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
@@ -910,19 +907,19 @@ msgid "Donate"
 msgstr "寄付"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 msgid "Breaks"
 msgstr "休憩"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 msgid "Interruptions"
 msgstr "中断"
 
@@ -955,41 +952,42 @@ msgstr "まだ表示するものがありません"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "ポモドーロをいくつか終えると、ここに表示されます"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "%u 日をスキップ"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "%u 週間をスキップ"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "%u か月をスキップ"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "今日"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "昨日"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "今週"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, c-format
 msgid "Week %u"
 msgstr "第%u週"
 
+#. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
 #, c-format
 msgid "Week %u of %u"
@@ -1069,7 +1067,9 @@ msgstr "タイマーを動かし続けますか？"
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
-msgstr "バックグラウンドで動かし続けられます。通知やキーボードショートカットもそのまま使えます。"
+msgstr ""
+"バックグラウンドで動かし続けられます。通知やキーボードショートカットもそのま"
+"ま使えます。"
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
@@ -1086,9 +1086,11 @@ msgstr "バックグラウンドで実行できません"
 
 #: src/ui/main/window.vala:405
 msgid ""
-"Focus Timer isn’t allowed to run in the background. To change this, check the"
-" app’s permissions in the system settings."
-msgstr "Focus Timer はバックグラウンドでの実行を許可されていません。変更するには、システム設定でアプリの権限を確認してください。"
+"Focus Timer isn’t allowed to run in the background. To change this, check "
+"the app’s permissions in the system settings."
+msgstr ""
+"Focus Timer はバックグラウンドでの実行を許可されていません。変更するには、シ"
+"ステム設定でアプリの権限を確認してください。"
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
@@ -1199,8 +1201,7 @@ msgstr "フィルター(_F)"
 msgid "Filter"
 msgstr "フィルター"
 
-#. translators: A toggle for running the command using shell syntax or to run
-#. as a program
+#. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
 msgid "Shell Command"
 msgstr "シェルコマンド"
@@ -1381,15 +1382,14 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
-"カスタムアクションはシェルコマンドを実行するため、Flatpak "
-"サンドボックスの外へのアクセスが必要です。許可するのは、コマンドの内容を理解し、Focus Timer "
-"を信頼できる場合だけにしてください。任意のコマンドが実行可能になります。"
+"カスタムアクションはシェルコマンドを実行するため、Flatpak サンドボックスの外"
+"へのアクセスが必要です。許可するのは、コマンドの内容を理解し、Focus Timer を"
+"信頼できる場合だけにしてください。任意のコマンドが実行可能になります。"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
-"In <a "
-"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
-"under <b>Session Bus</b> section, add:"
+"In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a>, under <b>Session Bus</b> section, add:"
 msgstr ""
 "<a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a> "
 "の <b>D-bus セッションバス</b> セクションに次を追加します:"
@@ -1432,9 +1432,11 @@ msgstr "ログイン時にアプリを自動で起動します"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
-"The app will start in the background. You'll be able to use the tray icon and"
-" keyboard shortcuts."
-msgstr "アプリはバックグラウンドで起動し、トレイアイコンとキーボードショートカットが使えます。"
+"The app will start in the background. You'll be able to use the tray icon "
+"and keyboard shortcuts."
+msgstr ""
+"アプリはバックグラウンドで起動し、トレイアイコンとキーボードショートカットが"
+"使えます。"
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1444,7 +1446,9 @@ msgstr "無効"
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
-msgstr "アプリが画面に表示されていなくても、グローバルショートカットで操作できます。アプリがバックグラウンドで動作していれば有効です。"
+msgstr ""
+"アプリが画面に表示されていなくても、グローバルショートカットで操作できます。"
+"アプリがバックグラウンドで動作していれば有効です。"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
@@ -1460,8 +1464,7 @@ msgstr "編集(_E)"
 msgid "Rewind One Minute"
 msgstr "1 分戻す"
 
-#. translators: Settings group for heads-up notifications that a pomodoro or
-#. break is about to start or end. No association with a warning or and ad.
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 msgid "Announcements"
 msgstr "お知らせ"
@@ -1470,8 +1473,7 @@ msgstr "お知らせ"
 msgid "About to End Notification"
 msgstr "終了直前の通知"
 
-#. translators: Duration setting: how long before the end the notification is
-#. shown. Think "lead time".
+#. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
 msgstr "事前通知"

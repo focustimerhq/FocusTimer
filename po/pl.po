@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 09:08+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-29 11:26+0100\n"
 "Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/focus-timer/focus-"
@@ -121,8 +121,8 @@ msgstr "Rozpocznij lub zatrzymaj"
 msgid "Start, Pause or Resume"
 msgstr "Rozpocznij, wstrzymaj lub wznów"
 
-#: src/application.vala:216 src/core/notification-manager.vala:392
-#: src/core/notification-manager.vala:485
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
 #: src/plugins/sni/indicator-provider.vala:253
 #: src/plugins/sni/indicator-provider.vala:368
 #: src/plugins/sni/indicator-provider.vala:435
@@ -145,39 +145,39 @@ msgid "Start long break"
 msgstr "Rozpocznij długą przerwę"
 
 #. Actions
-#: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
 msgstr "Rozpocznij"
 
-#: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
 #: src/plugins/sni/indicator-provider.vala:265
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
 msgstr "Zatrzymaj"
 
-#: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
 #: src/plugins/sni/indicator-provider.vala:256
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "Wstrzymaj"
 
-#: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
 #: src/plugins/sni/indicator-provider.vala:259
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
 msgstr "Wznów"
 
-#: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 msgid "Skip"
 msgstr "Pomiń"
 
-#. translators: Rewind the timer by 1 minute.
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
 msgid "Rewind"
 msgstr "Cofnij"
 
@@ -189,7 +189,7 @@ msgstr "SEKUNDY"
 msgid "Extend current Pomodoro or break"
 msgstr "Przedłuż bieżące pomodoro lub przerwę"
 
-#: src/application.vala:249 src/core/event.vala:317
+#: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
 msgid "Reset"
@@ -230,8 +230,9 @@ msgstr "Błędy można zgłaszać pod adresem: %s"
 msgid "Bring to Focus"
 msgstr "Przywołaj okno na wierzch"
 
+#. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
-#: src/application.vala:924 src/core/notification-manager.vala:134
+#: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
 #, c-format
 msgid "%s remaining"
@@ -296,19 +297,20 @@ msgstr "Odliczanie"
 msgid "Session"
 msgstr "Sesja"
 
-#: src/core/event.vala:189
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
 msgid "Other"
 msgstr "Inne"
 
-#: src/core/event.vala:269
+#: src/core/event.vala:270
 msgid "Started the timer"
 msgstr "Uruchomiono minutnik"
 
-#: src/core/event.vala:277
+#: src/core/event.vala:278
 msgid "Stopped the timer manually"
 msgstr "Minutnik został zatrzymany ręcznie"
 
-#: src/core/event.vala:285
+#: src/core/event.vala:286
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
@@ -316,32 +318,34 @@ msgstr ""
 "Odliczanie zostało wstrzymane ręcznie. Nie jest wywoływane podczas "
 "blokowania ekranu lub wstrzymywania systemu."
 
-#: src/core/event.vala:293
+#: src/core/event.vala:294
 msgid "The countdown has been manually resumed"
 msgstr "Odliczanie zostało wznowione ręcznie"
 
-#: src/core/event.vala:301
+#: src/core/event.vala:302
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "Przejście do następnego bloku czasu przed zakończeniem odliczania"
 
-#: src/core/event.vala:310
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
 msgid "The rewind action has been used. It adds a pause in the past."
 msgstr "Użyto akcji cofnięcia, która odpowiada wstrzymaniu w przeszłości."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
-#: src/core/event.vala:319
+#: src/core/event.vala:322
 msgid "Manually cleared the session"
 msgstr "Ręcznie porzucono sesję"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
-#: src/core/event.vala:327
+#: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
 msgid "Finished"
 msgstr "Zakończono"
 
-#: src/core/event.vala:328
+#: src/core/event.vala:331
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
@@ -350,139 +354,139 @@ msgstr ""
 "czasu nadal może ulec zmianie."
 
 #. translators: Event name. Past tense of "change".
-#: src/core/event.vala:336
+#: src/core/event.vala:339
 msgid "Changed"
 msgstr "Zmieniono"
 
-#: src/core/event.vala:337
+#: src/core/event.vala:340
 msgid "Triggered on any change related to the countdown"
 msgstr "Wywoływane przy każdej zmianie związanej z odliczaniem"
 
 #. Session
-#: src/core/event.vala:345
+#: src/core/event.vala:348
 msgid "Confirm Advancement"
 msgstr "Potwierdź przejście dalej"
 
-#: src/core/event.vala:346
+#: src/core/event.vala:349
 msgid "Manual confirmation is required to start the next time-block"
 msgstr "Rozpoczęcie następnego bloku czasu wymaga ręcznego potwierdzenia"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
-#: src/core/event.vala:354
+#: src/core/event.vala:357
 msgid "Advanced"
 msgstr "Przejście dalej"
 
-#: src/core/event.vala:355
+#: src/core/event.vala:358
 msgid "Transitioned or skipped to the next time-block"
 msgstr "Przejście lub przeskoczenie do następnego bloku czasu"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
-#: src/core/event.vala:363
+#: src/core/event.vala:366
 msgid "State Changed"
 msgstr "Zmiana stanu"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
-#: src/core/event.vala:365
+#: src/core/event.vala:368
 msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "Przejście do następnego bloku czasu lub zmiana rodzaju przerwy"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
-#: src/core/event.vala:373
+#: src/core/event.vala:376
 msgid "Rescheduled"
 msgstr "Zmiana planu"
 
-#: src/core/event.vala:374
+#: src/core/event.vala:377
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "Wywoływane po zmianie zaplanowanych bloków czasu"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
-#: src/core/event.vala:382
+#: src/core/event.vala:385
 msgid "Expired"
 msgstr "Wygaśnięcie"
 
-#: src/core/event.vala:383
+#: src/core/event.vala:386
 msgid "Triggered when the session was reset after inactivity"
 msgstr "Wywoływane po wygaśnięciu sesji z powodu braku aktywności"
 
-#: src/core/notification-manager.vala:313 src/core/state.vala:78
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "Pomodoro"
 
-#: src/core/notification-manager.vala:317
+#: src/core/notification-manager.vala:318
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
 msgstr "Zrób przerwę"
 
-#: src/core/notification-manager.vala:321
+#: src/core/notification-manager.vala:322
 msgid "Take a short break"
 msgstr "Zrób krótką przerwę"
 
-#: src/core/notification-manager.vala:325
+#: src/core/notification-manager.vala:326
 msgid "Take a long break"
 msgstr "Zrób długą przerwę"
 
-#: src/core/notification-manager.vala:384
+#: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
 msgstr "Pomodoro wkrótce się skończy"
 
-#: src/core/notification-manager.vala:385
-#: src/core/notification-manager.vala:490
-#: src/core/notification-manager.vala:495
-#: src/core/notification-manager.vala:500
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
 msgid "Take a Break"
 msgstr "Zrób przerwę"
 
-#: src/core/notification-manager.vala:391
+#: src/core/notification-manager.vala:392
 msgid "Break is about to end"
 msgstr "Przerwa wkrótce się skończy"
 
-#: src/core/notification-manager.vala:402
+#: src/core/notification-manager.vala:403
 msgid "+1 minute"
 msgstr "+1 minuta"
 
-#: src/core/notification-manager.vala:424
+#: src/core/notification-manager.vala:425
 msgid "Get ready…"
 msgstr "Przygotuj się…"
 
-#: src/core/notification-manager.vala:429
-#: src/core/notification-manager.vala:468
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
 msgid "Pomodoro is over!"
 msgstr "Koniec pomodoro!"
 
-#: src/core/notification-manager.vala:435
-#: src/core/notification-manager.vala:474
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
 msgid "Break is over!"
 msgstr "Koniec przerwy!"
 
-#: src/core/notification-manager.vala:484
+#: src/core/notification-manager.vala:485
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Potwierdź rozpoczęcie pomodoro…"
 
-#: src/core/notification-manager.vala:489
+#: src/core/notification-manager.vala:490
 msgid "Confirm the start of a break…"
 msgstr "Potwierdź rozpoczęcie przerwy…"
 
-#: src/core/notification-manager.vala:494
+#: src/core/notification-manager.vala:495
 msgid "Confirm the start of a short break…"
 msgstr "Potwierdź rozpoczęcie krótkiej przerwy…"
 
-#: src/core/notification-manager.vala:499
+#: src/core/notification-manager.vala:500
 msgid "Confirm the start of a long break…"
 msgstr "Potwierdź rozpoczęcie długiej przerwy…"
 
-#: src/core/notification-manager.vala:512
+#: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
 msgstr "Pomiń przerwę"
@@ -618,79 +622,80 @@ msgstr "Czas rozpoczęcia odliczania."
 msgid "GNOME Shell Extension"
 msgstr "Rozszerzenie GNOME Shell"
 
-#: src/plugins/gnome/install-extension-dialog.ui:57
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
 msgid "Get the best experience!"
 msgstr "Korzystaj z pełni możliwości!"
 
-#: src/plugins/gnome/install-extension-dialog.ui:68
+#: src/plugins/gnome/install-extension-dialog.ui:69
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr ""
 "Włącz <b>rozszerzenie GNOME Shell</b>, aby płynnie zintegrować aplikację z "
 "pulpitem"
 
-#: src/plugins/gnome/install-extension-dialog.ui:95
+#: src/plugins/gnome/install-extension-dialog.ui:96
 msgid "Always within reach"
 msgstr "Zawsze pod ręką"
 
-#: src/plugins/gnome/install-extension-dialog.ui:106
+#: src/plugins/gnome/install-extension-dialog.ui:107
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr ""
 "Steruj minutnikiem bezpośrednio z górnego paska bez otwierania aplikacji"
 
-#: src/plugins/gnome/install-extension-dialog.ui:132
+#: src/plugins/gnome/install-extension-dialog.ui:133
 msgid "Fewer distractions"
 msgstr "Mniej rozpraszaczy"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
-#: src/plugins/gnome/install-extension-dialog.ui:144
+#: src/plugins/gnome/install-extension-dialog.ui:145
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
-"Pozwól, by <b>Minutnik koncentracji</b> uciszał powiadomienia "
-"systemowe w trakcie działania"
+"Pozwól, by <b>Minutnik koncentracji</b> uciszał powiadomienia systemowe w "
+"trakcie działania"
 
-#: src/plugins/gnome/install-extension-dialog.ui:171
+#: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
 msgstr "Powiadomienia o przerwie"
 
-#: src/plugins/gnome/install-extension-dialog.ui:182
+#: src/plugins/gnome/install-extension-dialog.ui:183
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
 msgstr "Elegancka nakładka ekranowa, dzięki której przerwy są przyjemniejsze"
 
-#. translators: "It" refers to installing GNOME Shell extension
-#: src/plugins/gnome/install-extension-dialog.ui:196
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
 msgid "Ready to try it?"
 msgstr "Chcesz wypróbować?"
 
-#: src/plugins/gnome/install-extension-dialog.ui:220
-#: src/plugins/gnome/install-extension-dialog.ui:253
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
 msgid "_Install Extension"
 msgstr "_Zainstaluj rozszerzenie"
 
-#: src/plugins/gnome/install-extension-dialog.ui:230
-#: src/plugins/gnome/install-extension-dialog.ui:246
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
 msgid "_Not Now"
 msgstr "_Nie teraz"
 
-#: src/plugins/gnome/install-extension-dialog.ui:318
+#: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
 msgid "Something went wrong"
 msgstr "Coś poszło nie tak"
 
-#: src/plugins/gnome/install-extension-dialog.ui:365
+#: src/plugins/gnome/install-extension-dialog.ui:366
 msgid "Copy to clipboard"
 msgstr "Kopiuj do schowka"
 
-#: src/plugins/gnome/install-extension-dialog.ui:384
-#: src/plugins/gnome/install-extension-dialog.ui:417
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
 msgid "_Try Again"
 msgstr "_Spróbuj ponownie"
 
-#: src/plugins/gnome/install-extension-dialog.ui:394
-#: src/plugins/gnome/install-extension-dialog.ui:410
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
 msgid "_Abort"
 msgstr "_Przerwij"
 
@@ -877,7 +882,7 @@ msgstr "Wpisy pojawią się tutaj po uruchomieniu minutnika"
 msgid "Context"
 msgstr "Kontekst"
 
-#. translators: Shell command
+#. translators: Shell command heading
 #: src/ui/log/log-window.ui:191
 #: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
@@ -909,19 +914,19 @@ msgid "Donate"
 msgstr "Przekaż darowiznę"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 msgid "Breaks"
 msgstr "Przerwy"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 msgid "Interruptions"
 msgstr "Rozproszenia"
 
@@ -954,7 +959,7 @@ msgstr "Nic tu jeszcze nie ma"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "Ukończ kilka pomodoro, aby zobaczyć podsumowanie!"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
@@ -962,7 +967,7 @@ msgstr[0] "Pominięto %u dzień"
 msgstr[1] "Pominięto %u dni"
 msgstr[2] "Pominięto %u dni"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
@@ -970,7 +975,7 @@ msgstr[0] "Pominięto %u tydzień"
 msgstr[1] "Pominięto %u tygodnie"
 msgstr[2] "Pominięto %u tygodni"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
@@ -978,23 +983,24 @@ msgstr[0] "Pominięto %u miesiąc"
 msgstr[1] "Pominięto %u miesiące"
 msgstr[2] "Pominięto %u miesięcy"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "Dzisiaj"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "Wczoraj"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "Ten tydzień"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, c-format
 msgid "Week %u"
 msgstr "Tydzień %u"
 
+#. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
 #, c-format
 msgid "Week %u of %u"
@@ -1213,51 +1219,52 @@ msgstr "Filtr"
 msgid "Shell Command"
 msgstr "Polecenie powłoki"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:202
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
 msgid "Commands"
 msgstr "Polecenia"
 
-#. translators: Command run when the condition becomes true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:208
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
 msgid "Condition Met Command"
 msgstr "Polecenie dla spełnionego warunku"
 
-#. translators: Command run when the condition stops being true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:215
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
 msgid "Condition Not Met Command"
 msgstr "Polecenie dla niespełnionego warunku"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:226
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
 msgid "Working Directory"
 msgstr "Ścieżka robocza"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:241
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 msgid "Use Subshell"
 msgstr "Użyj podpowłoki"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "Uruchom program w podpowłoce, np. sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
 msgid "Pass Input Data"
 msgstr "Przekaż dane wejściowe"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:249
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
 msgid "Instead of passing variables you can process a JSON object"
 msgstr ""
 "Zamiast przekazywania zmiennych w argumentach, możesz przekazać obiekt JSON"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:254
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 msgid "Wait For Completion"
 msgstr "Czekaj na zakończenie"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:255
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
 msgid "Block execution of other commands until the command completes"
 msgstr "Opóźnij wykonanie innych poleceń, aż to zostanie ukończone"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:265
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
 msgid "_Delete Action"
 msgstr "_Usuń akcję"
 
@@ -1376,13 +1383,14 @@ msgstr "Wstaw zmienną"
 msgid "Format"
 msgstr "Format"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:6
-#: src/ui/preferences/automation/permissions-dialog.ui:30
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
 msgstr "Do uruchamiania poleceń wymagane są dodatkowe uprawnienia"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:41
+#: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
@@ -1393,7 +1401,7 @@ msgstr ""
 "polecenia i ufasz aplikacji Minutnik koncentracji – umożliwia ona bowiem "
 "uruchamianie dowolnych poleceń."
 
-#: src/ui/preferences/automation/permissions-dialog.ui:52
+#: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
@@ -1401,11 +1409,11 @@ msgstr ""
 "W <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, w sekcji <b>D-Bus sesji</b>, dodaj:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:90
+#: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
 msgstr "lub w konsoli:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:127
+#: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
 msgstr "Uruchom ponownie Minutnik koncentracji, aby zmiana odniosła skutek."
 
@@ -1428,8 +1436,8 @@ msgstr "Czytaj więcej"
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
-"Uruchamiaj polecenia powłoki przy zdarzeniach minutnika lub "
-"spełnieniu warunków"
+"Uruchamiaj polecenia powłoki przy zdarzeniach minutnika lub spełnieniu "
+"warunków"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
@@ -1473,7 +1481,7 @@ msgstr "_Edytuj"
 msgid "Rewind One Minute"
 msgstr "Cofnij o jedną minutę"
 
-#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 msgid "Announcements"
 msgstr "Zapowiedzi"

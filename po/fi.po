@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 09:08+0100\n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
 "Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/focus-timer/"
@@ -52,8 +52,8 @@ msgid ""
 msgstr ""
 "Taustalla toimiva Pomodoro-ajastin, joka vaatii vain vähän ohjausta. Se "
 "muistuttaa nousemaan koneen äärestä, kun on tauon aika. Lyhyet työjaksot "
-"helpottavat aloittamista, ja säännölliset tauot pitävät mielen virkeänä "
-"koko päivän."
+"helpottavat aloittamista, ja säännölliset tauot pitävät mielen virkeänä koko "
+"päivän."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
@@ -121,8 +121,8 @@ msgstr "Käynnistä tai lopeta"
 msgid "Start, Pause or Resume"
 msgstr "Käynnistä, keskeytä tai jatka"
 
-#: src/application.vala:216 src/core/notification-manager.vala:392
-#: src/core/notification-manager.vala:485
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
 #: src/plugins/sni/indicator-provider.vala:253
 #: src/plugins/sni/indicator-provider.vala:368
 #: src/plugins/sni/indicator-provider.vala:435
@@ -145,39 +145,39 @@ msgid "Start long break"
 msgstr "Käynnistä pitkä tauko"
 
 #. Actions
-#: src/application.vala:228 src/application.vala:703 src/core/event.vala:268
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
 msgid "Start"
 msgstr "Käynnistä"
 
-#: src/application.vala:231 src/application.vala:705 src/core/event.vala:276
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
 #: src/plugins/sni/indicator-provider.vala:265
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:139
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
 msgid "Stop"
 msgstr "Lopeta"
 
-#: src/application.vala:234 src/application.vala:707 src/core/event.vala:284
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
 #: src/plugins/sni/indicator-provider.vala:256
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
 msgstr "Keskeytä"
 
-#: src/application.vala:237 src/application.vala:709 src/core/event.vala:292
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
 #: src/plugins/sni/indicator-provider.vala:259
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
 msgstr "Jatka"
 
-#: src/application.vala:240 src/application.vala:711 src/core/event.vala:300
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
 msgid "Skip"
 msgstr "Ohita"
 
-#. translators: Rewind the timer by 1 minute.
-#: src/application.vala:243 src/application.vala:713 src/core/event.vala:309
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
 msgid "Rewind"
 msgstr "Siirry taaksepäin"
 
@@ -189,7 +189,7 @@ msgstr "SEKUNTIA"
 msgid "Extend current Pomodoro or break"
 msgstr "Pidennä nykyistä pomodoroa tai taukoa"
 
-#: src/application.vala:249 src/core/event.vala:317
+#: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
 msgid "Reset"
@@ -230,8 +230,9 @@ msgstr "Virheistä voi ilmoittaa osoitteessa: %s"
 msgid "Bring to Focus"
 msgstr "Tuo etualalle"
 
+#. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
-#: src/application.vala:924 src/core/notification-manager.vala:134
+#: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
 #, c-format
 msgid "%s remaining"
@@ -240,7 +241,8 @@ msgstr "%s jäljellä"
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
-"Virheellinen käyttö. Anna kerrallaan vain yksi valitsin ajastimen ohjaamiseen."
+"Virheellinen käyttö. Anna kerrallaan vain yksi valitsin ajastimen "
+"ohjaamiseen."
 
 #: src/core/action-manager.vala:113
 #, c-format
@@ -296,19 +298,20 @@ msgstr "Lähtölaskenta"
 msgid "Session"
 msgstr "Istunto"
 
-#: src/core/event.vala:189
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
 msgid "Other"
 msgstr "Muu"
 
-#: src/core/event.vala:269
+#: src/core/event.vala:270
 msgid "Started the timer"
 msgstr "Ajastin käynnistetty"
 
-#: src/core/event.vala:277
+#: src/core/event.vala:278
 msgid "Stopped the timer manually"
 msgstr "Ajastin lopetettu manuaalisesti"
 
-#: src/core/event.vala:285
+#: src/core/event.vala:286
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
@@ -316,175 +319,176 @@ msgstr ""
 "Lähtölaskenta on keskeytetty manuaalisesti. Ei aktivoidu näytön lukituksen "
 "tai järjestelmän valmiustilaan siirtymisen yhteydessä."
 
-#: src/core/event.vala:293
+#: src/core/event.vala:294
 msgid "The countdown has been manually resumed"
 msgstr "Lähtölaskentaa on jatkettu manuaalisesti"
 
-#: src/core/event.vala:301
+#: src/core/event.vala:302
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "Siirrytty seuraavaan aikajaksoon ennen lähtölaskennan päättymistä"
 
-#: src/core/event.vala:310
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
 msgid "The rewind action has been used. It adds a pause in the past."
 msgstr ""
-"Taaksepäin siirtymisen toimintoa on käytetty. Se lisää tauon "
-"takautuvasti."
+"Taaksepäin siirtymisen toimintoa on käytetty. Se lisää tauon takautuvasti."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
-#: src/core/event.vala:319
+#: src/core/event.vala:322
 msgid "Manually cleared the session"
 msgstr "Istunto nollattu manuaalisesti"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
-#: src/core/event.vala:327
+#: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
 msgid "Finished"
 msgstr "Päättynyt"
 
-#: src/core/event.vala:328
+#: src/core/event.vala:331
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr ""
-"Lähtölaskenta on päättynyt. Jos odotetaan vahvistusta, aikajakson kestoa voi"
-" vielä muuttaa."
+"Lähtölaskenta on päättynyt. Jos odotetaan vahvistusta, aikajakson kestoa voi "
+"vielä muuttaa."
 
 #. translators: Event name. Past tense of "change".
-#: src/core/event.vala:336
+#: src/core/event.vala:339
 msgid "Changed"
 msgstr "Muuttunut"
 
-#: src/core/event.vala:337
+#: src/core/event.vala:340
 msgid "Triggered on any change related to the countdown"
 msgstr "Aktivoituu kaikista lähtölaskentaan liittyvistä muutoksista"
 
 #. Session
-#: src/core/event.vala:345
+#: src/core/event.vala:348
 msgid "Confirm Advancement"
 msgstr "Vahvista siirtyminen"
 
-#: src/core/event.vala:346
+#: src/core/event.vala:349
 msgid "Manual confirmation is required to start the next time-block"
 msgstr "Seuraavan aikajakson aloittaminen vaatii manuaalisen vahvistuksen"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
-#: src/core/event.vala:354
+#: src/core/event.vala:357
 msgid "Advanced"
 msgstr "Siirrytty eteenpäin"
 
-#: src/core/event.vala:355
+#: src/core/event.vala:358
 msgid "Transitioned or skipped to the next time-block"
 msgstr "Siirrytty seuraavaan aikajaksoon normaalisti tai ohittamalla"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
-#: src/core/event.vala:363
+#: src/core/event.vala:366
 msgid "State Changed"
 msgstr "Tila muuttunut"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
-#: src/core/event.vala:365
+#: src/core/event.vala:368
 msgid "Transitioned to the next time-block or when a break type changed"
 msgstr "Siirrytty seuraavaan aikajaksoon tai taukotyyppi on vaihtunut"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
-#: src/core/event.vala:373
+#: src/core/event.vala:376
 msgid "Rescheduled"
 msgstr "Aikataulu muuttunut"
 
-#: src/core/event.vala:374
+#: src/core/event.vala:377
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "Aktivoituu, kun aikataulutetut aikajaksot ovat muuttuneet"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
-#: src/core/event.vala:382
+#: src/core/event.vala:385
 msgid "Expired"
 msgstr "Vanhentunut"
 
-#: src/core/event.vala:383
+#: src/core/event.vala:386
 msgid "Triggered when the session was reset after inactivity"
 msgstr "Aktivoituu, kun istunto on nollattu käyttämättömyyden vuoksi"
 
-#: src/core/notification-manager.vala:313 src/core/state.vala:78
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
 #: src/ui/main/stats/stats-day-page.ui:98
-#: src/ui/main/stats/stats-day-page.vala:87
+#: src/ui/main/stats/stats-day-page.vala:83
 #: src/ui/main/stats/stats-month-page.ui:35
-#: src/ui/main/stats/stats-month-page.vala:43
+#: src/ui/main/stats/stats-month-page.vala:36
 #: src/ui/main/stats/stats-week-page.ui:39
-#: src/ui/main/stats/stats-week-page.vala:41 src/ui/main/window.vala:203
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
 #: src/ui/preferences/automation/action/condition-widget.ui:56
 msgid "Pomodoro"
 msgstr "Pomodoro"
 
-#: src/core/notification-manager.vala:317
+#: src/core/notification-manager.vala:318
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
 msgstr "Pidä tauko"
 
-#: src/core/notification-manager.vala:321
+#: src/core/notification-manager.vala:322
 msgid "Take a short break"
 msgstr "Pidä lyhyt tauko"
 
-#: src/core/notification-manager.vala:325
+#: src/core/notification-manager.vala:326
 msgid "Take a long break"
 msgstr "Pidä pitkä tauko"
 
-#: src/core/notification-manager.vala:384
+#: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
 msgstr "Pomodoro on päättymässä"
 
-#: src/core/notification-manager.vala:385
-#: src/core/notification-manager.vala:490
-#: src/core/notification-manager.vala:495
-#: src/core/notification-manager.vala:500
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
 msgid "Take a Break"
 msgstr "Pidä tauko"
 
-#: src/core/notification-manager.vala:391
+#: src/core/notification-manager.vala:392
 msgid "Break is about to end"
 msgstr "Tauko on päättymässä"
 
-#: src/core/notification-manager.vala:402
+#: src/core/notification-manager.vala:403
 msgid "+1 minute"
 msgstr "+1 minuutti"
 
-#: src/core/notification-manager.vala:424
+#: src/core/notification-manager.vala:425
 msgid "Get ready…"
 msgstr "Valmistaudu…"
 
-#: src/core/notification-manager.vala:429
-#: src/core/notification-manager.vala:468
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
 msgid "Pomodoro is over!"
 msgstr "Pomodoro on ohi!"
 
-#: src/core/notification-manager.vala:435
-#: src/core/notification-manager.vala:474
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
 msgid "Break is over!"
 msgstr "Tauko on ohi!"
 
-#: src/core/notification-manager.vala:484
+#: src/core/notification-manager.vala:485
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Vahvista pomodoron aloitus…"
 
-#: src/core/notification-manager.vala:489
+#: src/core/notification-manager.vala:490
 msgid "Confirm the start of a break…"
 msgstr "Vahvista tauon aloitus…"
 
-#: src/core/notification-manager.vala:494
+#: src/core/notification-manager.vala:495
 msgid "Confirm the start of a short break…"
 msgstr "Vahvista lyhyen tauon aloitus…"
 
-#: src/core/notification-manager.vala:499
+#: src/core/notification-manager.vala:500
 msgid "Confirm the start of a long break…"
 msgstr "Vahvista pitkän tauon aloitus…"
 
-#: src/core/notification-manager.vala:512
+#: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
 msgstr "Ohita tauko"
@@ -616,30 +620,31 @@ msgstr "Aika, jolloin lähtölaskenta alkoi."
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell -laajennus"
 
-#: src/plugins/gnome/install-extension-dialog.ui:57
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
 msgid "Get the best experience!"
 msgstr "Kaikki hyöty irti sovelluksesta!"
 
-#: src/plugins/gnome/install-extension-dialog.ui:68
+#: src/plugins/gnome/install-extension-dialog.ui:69
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
 msgstr ""
 "Ota <b>GNOME Shell -laajennus</b> käyttöön, niin sovellus sulautuu "
 "työpöytään paremmin"
 
-#: src/plugins/gnome/install-extension-dialog.ui:95
+#: src/plugins/gnome/install-extension-dialog.ui:96
 msgid "Always within reach"
 msgstr "Aina ulottuvilla"
 
-#: src/plugins/gnome/install-extension-dialog.ui:106
+#: src/plugins/gnome/install-extension-dialog.ui:107
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr "Hallitse ajastinta suoraan yläpalkista avaamatta sovellusta"
 
-#: src/plugins/gnome/install-extension-dialog.ui:132
+#: src/plugins/gnome/install-extension-dialog.ui:133
 msgid "Fewer distractions"
 msgstr "Vähemmän häiriötekijöitä"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
-#: src/plugins/gnome/install-extension-dialog.ui:144
+#: src/plugins/gnome/install-extension-dialog.ui:145
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
@@ -647,11 +652,11 @@ msgstr ""
 "Anna <b>Focus Timer</b> -sovelluksen hiljentää järjestelmän ilmoitukset "
 "ajastimen ollessa käytössä"
 
-#: src/plugins/gnome/install-extension-dialog.ui:171
+#: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
 msgstr "Tyylikkäät taukomuistutukset"
 
-#: src/plugins/gnome/install-extension-dialog.ui:182
+#: src/plugins/gnome/install-extension-dialog.ui:183
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
@@ -659,37 +664,37 @@ msgstr ""
 "Huoliteltu koko näytön peittokuva, joka tekee taukojen pitämisestä "
 "miellyttävämpää"
 
-#. translators: "It" refers to installing GNOME Shell extension
-#: src/plugins/gnome/install-extension-dialog.ui:196
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
 msgid "Ready to try it?"
 msgstr "Haluatko kokeilla?"
 
-#: src/plugins/gnome/install-extension-dialog.ui:220
-#: src/plugins/gnome/install-extension-dialog.ui:253
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
 msgid "_Install Extension"
 msgstr "_Asenna laajennus"
 
-#: src/plugins/gnome/install-extension-dialog.ui:230
-#: src/plugins/gnome/install-extension-dialog.ui:246
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
 msgid "_Not Now"
 msgstr "_Ei nyt"
 
-#: src/plugins/gnome/install-extension-dialog.ui:318
+#: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
 msgid "Something went wrong"
 msgstr "Jokin meni vikaan"
 
-#: src/plugins/gnome/install-extension-dialog.ui:365
+#: src/plugins/gnome/install-extension-dialog.ui:366
 msgid "Copy to clipboard"
 msgstr "Kopioi leikepöydälle"
 
-#: src/plugins/gnome/install-extension-dialog.ui:384
-#: src/plugins/gnome/install-extension-dialog.ui:417
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
 msgid "_Try Again"
 msgstr "_Yritä uudelleen"
 
-#: src/plugins/gnome/install-extension-dialog.ui:394
-#: src/plugins/gnome/install-extension-dialog.ui:410
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
 msgid "_Abort"
 msgstr "_Keskeytä"
 
@@ -876,7 +881,7 @@ msgstr "Merkinnät näkyvät tässä, kun käynnistät ajastimen"
 msgid "Context"
 msgstr "Konteksti"
 
-#. translators: Shell command
+#. translators: Shell command heading
 #: src/ui/log/log-window.ui:191
 #: src/ui/preferences/automation/action/action-edit-window.ui:188
 msgid "Command"
@@ -908,19 +913,19 @@ msgid "Donate"
 msgstr "Lahjoita"
 
 #: src/ui/main/stats/stats-day-page.ui:105
-#: src/ui/main/stats/stats-day-page.vala:92
+#: src/ui/main/stats/stats-day-page.vala:88
 #: src/ui/main/stats/stats-month-page.ui:42
-#: src/ui/main/stats/stats-month-page.vala:48
+#: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
-#: src/ui/main/stats/stats-week-page.vala:46
+#: src/ui/main/stats/stats-week-page.vala:39
 msgid "Breaks"
 msgstr "Tauot"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
-#: src/ui/main/stats/stats-month-page.vala:53
+#: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
-#: src/ui/main/stats/stats-week-page.vala:51
+#: src/ui/main/stats/stats-week-page.vala:44
 msgid "Interruptions"
 msgstr "Keskeytykset"
 
@@ -953,44 +958,45 @@ msgstr "Täällä ei ole vielä mitään"
 msgid "Finish a few Pomodoros to fill this up!"
 msgstr "Suorita muutama pomodoro, niin tämä näkymä täyttyy!"
 
-#: src/ui/main/stats/stats-view.vala:831
+#: src/ui/main/stats/stats-view.vala:830
 #, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "Hypätty %u päivän yli"
 msgstr[1] "Hypätty %u päivän yli"
 
-#: src/ui/main/stats/stats-view.vala:837
+#: src/ui/main/stats/stats-view.vala:836
 #, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "Hypätty %u viikon yli"
 msgstr[1] "Hypätty %u viikon yli"
 
-#: src/ui/main/stats/stats-view.vala:843
+#: src/ui/main/stats/stats-view.vala:842
 #, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "Hypätty %u kuukauden yli"
 msgstr[1] "Hypätty %u kuukauden yli"
 
-#: src/ui/main/stats/stats-view.vala:1041
+#: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "Tänään"
 
-#: src/ui/main/stats/stats-view.vala:1046
+#: src/ui/main/stats/stats-view.vala:1045
 msgid "Yesterday"
 msgstr "Eilen"
 
-#: src/ui/main/stats/stats-view.vala:1067
+#: src/ui/main/stats/stats-view.vala:1066
 msgid "This week"
 msgstr "Tällä viikolla"
 
-#: src/ui/main/stats/stats-view.vala:1087
+#: src/ui/main/stats/stats-view.vala:1086
 #, c-format
 msgid "Week %u"
 msgstr "Viikko %u"
 
+#. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
 #, c-format
 msgid "Week %u of %u"
@@ -1092,8 +1098,8 @@ msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
-"Focus Timer ei ole lupaa toimia taustalla. Muuta asetusta "
-"sovelluksen käyttöoikeuksista järjestelmän asetuksissa."
+"Focus Timer ei ole lupaa toimia taustalla. Muuta asetusta sovelluksen "
+"käyttöoikeuksista järjestelmän asetuksissa."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
@@ -1209,50 +1215,51 @@ msgstr "Suodatin"
 msgid "Shell Command"
 msgstr "Shell-komento"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:202
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
 msgid "Commands"
 msgstr "Komennot"
 
-#. translators: Command run when the condition becomes true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:208
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
 msgid "Condition Met Command"
 msgstr "Komento, kun ehto täyttyy"
 
-#. translators: Command run when the condition stops being true.
-#: src/ui/preferences/automation/action/action-edit-window.ui:215
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
 msgid "Condition Not Met Command"
 msgstr "Komento, kun ehto ei täyty"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:226
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
 msgid "Working Directory"
 msgstr "Työhakemisto"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:241
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
 msgid "Use Subshell"
 msgstr "Käytä alikuorta"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:242
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "Suorita ohjelma alikuoresta, kuten sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
-#: src/ui/preferences/automation/action/action-edit-window.ui:248
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
 msgid "Pass Input Data"
 msgstr "Välitä syötetiedot"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:249
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
 msgid "Instead of passing variables you can process a JSON object"
 msgstr "Muuttujien välittämisen sijaan voit käsitellä JSON-oliota"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:254
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
 msgid "Wait For Completion"
 msgstr "Odota valmistumista"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:255
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
 msgid "Block execution of other commands until the command completes"
 msgstr "Estä muiden komentojen suoritus, kunnes komento on valmis"
 
-#: src/ui/preferences/automation/action/action-edit-window.ui:265
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
 msgid "_Delete Action"
 msgstr "P_oista toiminto"
 
@@ -1371,13 +1378,14 @@ msgstr "Lisää muuttuja"
 msgid "Format"
 msgstr "Muoto"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:6
-#: src/ui/preferences/automation/permissions-dialog.ui:30
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
 msgstr "Komentojen suorittamiseen tarvitaan lisäoikeuksia"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:41
+#: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
@@ -1388,20 +1396,20 @@ msgstr ""
 "tekevät, ja luotat Focus Timer -sovellukseen – lupa mahdollistaa "
 "mielivaltaisten komentojen suorittamisen."
 
-#: src/ui/preferences/automation/permissions-dialog.ui:52
+#: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
-"Lisää <a "
-"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>-sovelluksessa"
-" <b>Session Bus</b> -osioon:"
+"Lisää <a href=\"https://flathub.org/apps/"
+"com.github.tchx84.Flatseal\">Flatseal</a>-sovelluksessa <b>Session Bus</b> "
+"-osioon:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:90
+#: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
 msgstr "tai päätteen kautta:"
 
-#: src/ui/preferences/automation/permissions-dialog.ui:127
+#: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
 msgstr "Käynnistä Focus Timer uudelleen, jotta muutos tulee voimaan."
 
@@ -1469,7 +1477,7 @@ msgstr "_Muokkaa"
 msgid "Rewind One Minute"
 msgstr "Siirry minuutti taaksepäin"
 
-#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end.
+#. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
 msgid "Announcements"
 msgstr "Ennakkoilmoitukset"
