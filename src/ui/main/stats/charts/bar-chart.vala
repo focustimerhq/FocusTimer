@@ -227,7 +227,7 @@ namespace Ft
 
         public uint get_bars_count ()
         {
-            return this.buckets.length;
+            return this.buckets == null ? 0U : this.buckets.length;
         }
 
         public uint get_categories_count ()

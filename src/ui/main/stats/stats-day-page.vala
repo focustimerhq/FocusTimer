@@ -230,66 +230,92 @@ namespace Ft
                     (double) bucket_start_index);
         }
 
-        protected override async Gom.ResourceGroup? fetch ()
-        {
-            var repository = Ft.Database.get_repository ();
-
-            var date_value = GLib.Value (typeof (string));
-            date_value.set_string (Ft.Database.serialize_date (this.date));
-
-            var date_filter = new Gom.Filter.eq (
-                    typeof (Ft.StatsEntry),
-                    "date",
-                    date_value);
-
-            var sorting = (Gom.Sorting) GLib.Object.@new (typeof (Gom.Sorting));
-            sorting.add (typeof (Ft.StatsEntry), "time", Gom.SortingMode.ASCENDING);
-
-            try {
-                var entries = yield repository.find_sorted_async (typeof (Ft.StatsEntry),
-                                                                  date_filter,
-                                                                  sorting);
-                yield entries.fetch_async (0U, entries.count);
-
-                return entries;
-            }
-            catch (GLib.Error error) {
-                GLib.critical ("Error while fetching daily stats: %s", error.message);
-
-                return null;
-            }
-        }
-
-        protected override bool should_process_entry (Ft.StatsEntry entry)
-        {
-            return entry.date == Ft.Database.serialize_date (this.date);
-        }
-
         private void extend_time_range (int64 entry_start_time,
                                         int64 entry_end_time)
         {
             var changed = false;
 
-            if (this.entries_start_time > entry_start_time) {
+            if (Ft.Timestamp.is_undefined (this.entries_start_time) ||
+                this.entries_start_time > entry_start_time)
+            {
                 this.entries_start_time = entry_start_time;
                 changed = true;
             }
 
-            if (this.entries_end_time < entry_end_time) {
+            if (Ft.Timestamp.is_undefined (this.entries_end_time) ||
+                this.entries_end_time < entry_end_time)
+            {
                 this.entries_end_time = entry_end_time;
                 changed = true;
             }
 
             if (changed) {
+                var start_time = this.start_time;
+
                 this.update_time_range ();
                 this.update_histogram_transform ();
+
+                if (this._interval > 0) {
+                    this.shift_bars ((int) ((start_time - this.start_time) / this._interval));
+                }
+
                 this.update_histogram_buckets ();
             }
         }
 
-        protected override void process_entry (Ft.StatsEntry entry,
-                                               int           sign)
-                                               requires (sign == 1 || sign == -1)
+        /**
+         * Move existing bar values by `offset` bars.
+         * A positive offset moves values toward higher indexes.
+         */
+        private void shift_bars (int offset)
+        {
+            if (offset == 0) {
+                return;
+            }
+
+            var bar_count = (int) this.histogram.get_bars_count ();
+            var categories = (int) this.histogram.get_categories_count ();
+
+            if (bar_count <= 0 || categories <= 0) {
+                return;
+            }
+
+            // Walk away from the destination so a moved value is not overwritten.
+            var start = offset > 0 ? bar_count - 1 : 0;
+            var end = offset > 0 ? -1 : bar_count;
+            var step = offset > 0 ? -1 : 1;
+
+            for (var bar = start; bar != end; bar += step)
+            {
+                var destination = bar + offset;
+
+                for (var category = 0; category < categories; category++)
+                {
+                    var value = this.histogram.get_value ((uint) bar, (uint) category);
+
+                    if (destination >= 0) {
+                        this.histogram.set_value ((uint) destination,
+                                                  (uint) category,
+                                                  value);
+                    }
+
+                    this.histogram.set_value ((uint) bar,
+                                              (uint) category,
+                                              0.0);
+                }
+            }
+        }
+
+        /**
+         * Add one slice to `histogram_data` and the cards.
+         *
+         * A live update also edits the visible bars. A full load passes
+         * `update_bars` false and rebuilds the bars once afterwards.
+         */
+        private void process_entry_internal (Ft.StatsEntry entry,
+                                             int           sign,
+                                             bool          update_bars)
+                                             requires (sign == 1 || sign == -1)
         {
             GLib.return_if_fail (this.histogram_data != null);
 
@@ -309,8 +335,8 @@ namespace Ft
                 this.extend_time_range (entry_time, entry_time + entry_duration);
             }
 
-            // Update histogram
-            // Quantize entry range into buckets
+            // Update histogram bars for incremental update.
+            // Quantize entry range into buckets.
             var bucket_index       = (int) ((entry_time - this.timestamp) / MIN_INTERVAL);
             var category_index     = (int) entry_category;
             var bars_per_bucket    = (int) (this._interval / MIN_INTERVAL);
@@ -329,11 +355,15 @@ namespace Ft
 
                 this.histogram_data.add_value (bucket_index, category_index, bucket_value);
 
-                if (bucket_index >= bucket_start_index)
+                if (update_bars &&
+                    bars_per_bucket > 0 &&
+                    bucket_index >= bucket_start_index)
                 {
                     var bar_index = (bucket_index - bucket_start_index) / bars_per_bucket;
 
-                    this.histogram.add_value (bar_index, category_index, bucket_value);
+                    this.histogram.add_value ((uint) bar_index,
+                                              (uint) category_index,
+                                              bucket_value);
                 }
 
                 remaining_duration -= consumed_duration;
@@ -504,24 +534,6 @@ namespace Ft
             this.break_ratio_card.value = double.NAN;
         }
 
-        protected override void process_entries (Gom.ResourceGroup? entries)
-        {
-            this.update_entries_time_range (entries);
-            this.update_time_range ();
-            this.update_histogram_y_spacing ();
-            this.update_histogram_transform ();
-            this.update_histogram_buckets ();
-
-            this.reset ();
-
-            if (entries != null)
-            {
-                for (var index = 0U; index < entries.count; index++) {
-                    this.process_entry ((Ft.StatsEntry) entries.get_index (index), 1);
-                }
-            }
-        }
-
         private void invalidate_histogram_data ()
         {
             this.histogram_data = null;
@@ -576,6 +588,68 @@ namespace Ft
         private void on_histogram_leave ()
         {
             this.toolbar_revealer.reveal_child = false;
+        }
+
+        protected override async Gom.ResourceGroup? fetch ()
+        {
+            var repository = Ft.Database.get_repository ();
+
+            var date_value = GLib.Value (typeof (string));
+            date_value.set_string (Ft.Database.serialize_date (this.date));
+
+            var date_filter = new Gom.Filter.eq (
+                    typeof (Ft.StatsEntry),
+                    "date",
+                    date_value);
+
+            var sorting = (Gom.Sorting) GLib.Object.@new (typeof (Gom.Sorting));
+            sorting.add (typeof (Ft.StatsEntry), "time", Gom.SortingMode.ASCENDING);
+
+            try {
+                var entries = yield repository.find_sorted_async (typeof (Ft.StatsEntry),
+                                                                  date_filter,
+                                                                  sorting);
+                yield entries.fetch_async (0U, entries.count);
+
+                return entries;
+            }
+            catch (GLib.Error error) {
+                GLib.critical ("Error while fetching daily stats: %s", error.message);
+
+                return null;
+            }
+        }
+
+        protected override bool should_process_entry (Ft.StatsEntry entry)
+        {
+            return entry.date == Ft.Database.serialize_date (this.date);
+        }
+
+        protected override void process_entries (Gom.ResourceGroup? entries)
+        {
+            this.update_entries_time_range (entries);
+            this.update_time_range ();
+            this.update_histogram_y_spacing ();
+            this.update_histogram_transform ();
+            this.update_histogram_buckets ();
+
+            this.reset ();
+
+            if (entries != null)
+            {
+                for (var index = 0U; index < entries.count; index++) {
+                    this.process_entry_internal ((Ft.StatsEntry) entries.get_index (index), 1, false);
+                }
+            }
+
+            this.aggregate_data ();
+        }
+
+        protected override void process_entry (Ft.StatsEntry entry,
+                                               int           sign)
+                                               requires (sign == 1 || sign == -1)
+        {
+            this.process_entry_internal (entry, sign, true);
         }
 
         public override void css_changed (Gtk.CssStyleChange change)
