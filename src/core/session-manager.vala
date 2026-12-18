@@ -1157,6 +1157,13 @@ namespace Ft
                 gap_mapping.@foreach (
                     (gap, gap_entry) => {
                         assert (gap_entry.time_block_id != 0);
+
+                        // HACK: Gom is eager to erase is-from-table flag,
+                        //       which leads entries to being inserted again, not updated.
+                        //       gaps.start-time is UNIQUE, so the second insert fails
+                        //       the whole save, including a pause gap added on quit.
+                        gap_entry.set_data<bool> ("is-from-table", gap_entry.id != 0);
+
                         gap_entries.append (gap_entry);
                     });
 
