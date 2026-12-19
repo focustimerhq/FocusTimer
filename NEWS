@@ -1,3 +1,24 @@
+2026-12-19  Kamil Prusko  <kamilprusko@gmail.com>
+	Release version 1.1.7
+
+	Improved:
+
+	* Update statistics live while the timer is running
+	* Make the tick cadence smoother during the last second of the countdown
+	* Tighter rules for counting overdue time
+	* Show timer progress in the tray icon on COSMIC
+	* Allow running in the background when the Background portal is missing
+
+	Translations:
+
+	* Added Japanese, Portuguese and British English translations
+	* Updated Croatian translation (thanks Milo Ivir)
+	* Updated Kazakh translation (thanks Baurzhan Muftakhidinov)
+	* Updated Italian translation (thanks @francescoNuzzoDev)
+	* Updated Georgian (thanks Temuri Doghonadze)
+	* Updated Brazilian Portuguese, German, Spanish, French, Dutch,
+	  Indonesian, Polish, Finnish, Czech translations
+
 2026-11-27  Kamil Prusko  <kamilprusko@gmail.com>
 	Release version 1.1.6
 

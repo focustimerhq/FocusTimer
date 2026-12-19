@@ -91,6 +91,27 @@
 
   <!-- Releases -->
   <releases>
+    <release version="1.1.7" date="2026-12-19">
+      <description its:translate="no">
+        <p>Improved:</p>
+        <ul>
+          <li>Update statistics live while the timer is running</li>
+          <li>Make the tick cadence smoother during the last second of the countdown</li>
+          <li>Tighter rules for counting overdue time</li>
+          <li>Show timer progress in the tray icon on COSMIC</li>
+          <li>Allow running in the background when the Background portal is missing</li>
+        </ul>
+        <p>Translations:</p>
+        <ul>
+          <li>Added Japanese, Portuguese and British English translations</li>
+          <li>Updated Croatian translation (thanks Milo Ivir)</li>
+          <li>Updated Kazakh translation (thanks Baurzhan Muftakhidinov)</li>
+          <li>Updated Italian translation (thanks @francescoNuzzoDev)</li>
+          <li>Updated Georgian (thanks Temuri Doghonadze)</li>
+          <li>Updated Brazilian Portuguese, German, Spanish, French, Dutch, Indonesian, Polish, Finnish, Czech translations</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.1.6" date="2026-11-27">
       <description its:translate="no">
         <p>New:</p>
