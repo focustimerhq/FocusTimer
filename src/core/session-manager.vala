@@ -1996,20 +1996,6 @@ namespace Ft
             return !this._lockscreen_active;
         }
 
-        private bool should_auto_advance ()
-        {
-            if (!this._timer.is_finished () ||
-                this._current_time_block == null ||
-                this.next_time_block == null)
-            {
-                return false;
-            }
-
-            return this._current_time_block.state == Ft.State.POMODORO &&
-                   this.next_time_block.state.is_break () &&
-                   !this._lockscreen_active;
-        }
-
         private void pause ()
         {
             if (!this.auto_paused)
@@ -2051,9 +2037,6 @@ namespace Ft
             }
             else if (this.should_auto_resume ()) {
                 this.resume ();
-            }
-            else if (this.should_auto_advance ()) {
-                this.advance ();
             }
         }
 
