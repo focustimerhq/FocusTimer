@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2025 focus-timer contributors
+ * Copyright (c) 2025-2026 focus-timer contributors
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  *
@@ -19,6 +19,7 @@ namespace Ft
         private const int    MIN_BAR_SPACING = 2;
         private const float  ASPECT_RATIO = 1.66f;
         private const float  BAR_HIT_ZONE_PADDING = 10.0f;
+        private const double SCROLL_PADDING = 40.0;  // match the undershoot size
         private const double EPSILON = 0.00001;
         private const double DEFAULT_VALUE = 0.0;
 
@@ -76,6 +77,8 @@ namespace Ft
         private int         bar_height;
         private int         bar_radius;
         private int         tooltip_bar_index = -1;
+        private int         current_bar_index = -1;
+        private bool        fit_range = true;
         private Gtk.Widget? tooltip_widget;
 
         construct
@@ -208,6 +211,10 @@ namespace Ft
 
         private bool is_bucket_empty (uint bucket_index)
         {
+            if (this.data == null) {
+                return true;
+            }
+
             var category_count = int.min ((int) this.data.shape[1], this.categories.length);
             var total_abs_value = 0.0;
 
@@ -228,6 +235,21 @@ namespace Ft
         public uint get_bars_count ()
         {
             return this.buckets == null ? 0U : this.buckets.length;
+        }
+
+        /**
+         * Keep filled bars in view on the next allocation.
+         * `current_bar_index` is included even when that slot is still empty.
+         * When `fit_range` is false, the view moves only if the focus bar is off-screen.
+         */
+        public void scroll_to_visible_bars (int  current_bar_index,
+                                            bool fit_range = true,
+                                            bool animate = true)
+        {
+            this.current_bar_index = current_bar_index;
+            this.fit_range = fit_range;
+
+            this.request_scroll (animate);
         }
 
         public uint get_categories_count ()
@@ -765,6 +787,158 @@ namespace Ft
 
                 child = next_child;
             }
+        }
+
+        private bool get_bar_bounds (uint       bar_index,
+                                     out double left,
+                                     out double right)
+        {
+            var child = this.contents.canvas.get_first_child ();
+            var index = 0U;
+
+            left = 0.0;
+            right = 0.0;
+
+            while (child != null)
+            {
+                if (index == bar_index) {
+                    Graphene.Rect bounds;
+
+                    if (!child.compute_bounds (this.contents, out bounds)) {
+                        return false;
+                    }
+
+                    left = bounds.origin.x;
+                    right = bounds.origin.x + bounds.size.width;
+
+                    return true;
+                }
+
+                child = child.get_next_sibling ();
+                index++;
+            }
+
+            return false;
+        }
+
+        private void find_filled_bar_range (out int first_index,
+                                            out int last_index)
+        {
+            first_index = -1;
+            last_index = -1;
+
+            if (this.data == null) {
+                return;
+            }
+
+            var bars_count = this.get_bars_count ();
+
+            for (var bar_index = 0U; bar_index < bars_count; bar_index++)
+            {
+                if (this.is_bucket_empty (bar_index)) {
+                    continue;
+                }
+
+                if (first_index < 0) {
+                    first_index = (int) bar_index;
+                }
+
+                last_index = (int) bar_index;
+            }
+        }
+
+        private bool is_span_visible (double left,
+                                      double right,
+                                      double value,
+                                      double page_size)
+        {
+            return left >= value - EPSILON &&
+                   right <= value + page_size + EPSILON;
+        }
+
+        protected override bool calculate_scroll_target (Gtk.Adjustment hadjustment,
+                                                         out double     value)
+        {
+            var page_size = hadjustment.page_size;
+            var bars_count = (int) this.get_bars_count ();
+            int first_index;
+            int last_index;
+            int from_index;
+            int to_index;
+            int focus_index;
+            double from_left;
+            double to_right;
+            double focus_left;
+            double focus_right;
+            double ignored;
+
+            value = hadjustment.value;
+
+            if (page_size <= 0.0 || bars_count <= 0) {
+                return false;
+            }
+
+            this.find_filled_bar_range (out first_index, out last_index);
+
+            focus_index = last_index;
+
+            if (this.current_bar_index >= 0 &&
+                this.current_bar_index < bars_count)
+            {
+                focus_index = int.max (focus_index, this.current_bar_index);
+            }
+
+            if (focus_index < 0) {
+                value = hadjustment.lower;
+
+                return true;
+            }
+
+            from_index = first_index >= 0 ? first_index : focus_index;
+            to_index = focus_index;
+
+            if (!this.get_bar_bounds ((uint) from_index, out from_left, out ignored) ||
+                !this.get_bar_bounds ((uint) to_index, out ignored, out to_right) ||
+                !this.get_bar_bounds ((uint) focus_index, out focus_left, out focus_right))
+            {
+                return false;
+            }
+
+            from_left -= SCROLL_PADDING;
+            to_right += SCROLL_PADDING;
+            focus_left -= SCROLL_PADDING;
+            focus_right += SCROLL_PADDING;
+
+            if (!this.fit_range &&
+                this.is_span_visible (focus_left, focus_right, hadjustment.value, page_size))
+            {
+                return true;
+            }
+
+            if (to_right - from_left <= page_size) {
+                if (this.is_span_visible (from_left, to_right, hadjustment.value, page_size)) {
+                    return true;
+                }
+
+                value = hadjustment.value;
+
+                if (from_left < value) {
+                    value = from_left;
+                }
+
+                if (to_right > value + page_size) {
+                    value = to_right - page_size;
+                }
+            }
+            else {
+                value = focus_right - page_size;
+
+                if (focus_left < value) {
+                    value = focus_left;
+                }
+            }
+
+            return true;
         }
 
 

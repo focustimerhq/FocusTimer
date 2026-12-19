@@ -251,7 +251,6 @@ namespace Ft
 
             if (changed) {
                 var start_time = this.start_time;
-                var end_time = this.end_time;
 
                 this.update_time_range ();
                 this.update_histogram_transform ();
@@ -261,10 +260,6 @@ namespace Ft
                 }
 
                 this.update_histogram_buckets ();
-
-                if (this.start_time != start_time || this.end_time != end_time) {
-                    this.histogram.scroll_to_end ();
-                }
             }
         }
 
@@ -324,6 +319,8 @@ namespace Ft
         {
             GLib.return_if_fail (this.histogram_data != null);
 
+            var previous_start_time = this.start_time;
+            var previous_end_time = this.end_time;
             var entry_category = Ft.StatsCategory.from_string (entry.category);
             var entry_time     = entry.time;
             var entry_duration = entry.duration;
@@ -401,6 +398,12 @@ namespace Ft
             this.break_ratio_card.value = total >= 3600.0
                     ? this.breaks_card.value / total
                     : double.NAN;
+
+            if (update_bars) {
+                this.scroll_histogram_to_visible_bars (
+                        this.start_time != previous_start_time ||
+                        this.end_time != previous_end_time);
+            }
         }
 
         /**
@@ -527,6 +530,44 @@ namespace Ft
             this.end_time = end_time;
         }
 
+        /**
+         * Bar that contains the current time on today's chart.
+         * A past day has no current bar.
+         */
+        private int get_current_bar_index ()
+        {
+            if (this.date.compare (this.stats_manager.get_today ()) != 0) {
+                return -1;
+            }
+
+            var bar_count = (int) this.histogram.get_bars_count ();
+
+            if (bar_count <= 0 || this._interval <= 0) {
+                return -1;
+            }
+
+            var now = Ft.Timestamp.from_now ();
+
+            if (now < this.start_time) {
+                return -1;
+            }
+
+            if (now >= this.end_time) {
+                return bar_count - 1;
+            }
+
+            return (int) ((now - this.start_time) / this._interval);
+        }
+
+        private void scroll_histogram_to_visible_bars (bool fit_range,
+                                                       bool animate = true)
+        {
+            this.histogram.scroll_to_visible_bars (
+                    this.get_current_bar_index (),
+                    fit_range,
+                    animate);
+        }
+
         private void reset ()
         {
             this.ensure_histogram_data ();
@@ -637,7 +678,6 @@ namespace Ft
             this.update_histogram_y_spacing ();
             this.update_histogram_transform ();
             this.update_histogram_buckets ();
-            this.histogram.scroll_to_end ();
 
             this.reset ();
 
@@ -649,6 +689,7 @@ namespace Ft
             }
 
             this.aggregate_data ();
+            this.scroll_histogram_to_visible_bars (true, false);
         }
 
         protected override void process_entry (Ft.StatsEntry entry,
@@ -656,6 +697,13 @@ namespace Ft
                                                requires (sign == 1 || sign == -1)
         {
             this.process_entry_internal (entry, sign, true);
+        }
+
+        public override void map ()
+        {
+            this.scroll_histogram_to_visible_bars (true, false);
+
+            base.map ();
         }
 
         public override void css_changed (Gtk.CssStyleChange change)

@@ -138,8 +138,8 @@ namespace Ft
         private float               _aspect_ratio = 1.0f;
         private double              drag_start_x;
         private bool                panning = false;
-        private bool                scroll_to_end_pending = false;
-        private bool                scroll_to_end_animate = false;
+        private bool                scroll_pending = false;
+        private bool                scroll_animate = false;
         private Adw.TimedAnimation? scroll_animation = null;
         private bool                zooming = false;
         private double              zoom_x_value;
@@ -195,20 +195,33 @@ namespace Ft
         }
 
         /**
-         * Show the last bar on the next allocation.
+         * Apply the chart's scroll target on the next allocation.
          * A pan in progress keeps the position the user is dragging.
-         * An unmapped chart jumps. A visible chart eases there.
+         * An unmapped chart jumps. A visible chart eases there unless
+         * `animate` is false.
          */
-        public void scroll_to_end ()
+        protected void request_scroll (bool animate = true)
         {
             if (this.panning) {
                 return;
             }
 
-            this.scroll_to_end_pending = true;
-            this.scroll_to_end_animate = this.get_mapped ();
+            this.scroll_pending = true;
+            this.scroll_animate = animate && this.get_mapped ();
 
             this.queue_allocate ();
+        }
+
+        /**
+         * Choose the horizontal scroll offset for a pending request.
+         * Return false to leave the current position unchanged.
+         */
+        protected virtual bool calculate_scroll_target (Gtk.Adjustment hadjustment,
+                                                        out double     value)
+        {
+            value = hadjustment.value;
+
+            return false;
         }
 
         private void animate_scroll (double value)
@@ -255,7 +268,7 @@ namespace Ft
                                     double start_y)
         {
             this.panning = true;
-            this.scroll_to_end_pending = false;
+            this.scroll_pending = false;
             this.stop_scroll_animation ();
             this.drag_start_x = this.scrolled_window.hadjustment.value;
         }
@@ -493,20 +506,34 @@ namespace Ft
             };
             this.scrolled_window.allocate_size (scrolled_window_allocation, -1);
 
-            if (this.scroll_to_end_pending && !this.panning) {
+            if (this.scroll_pending && !this.panning) {
                 var hadjustment = this.scrolled_window.hadjustment;
-                var value = hadjustment.upper - hadjustment.page_size;
+                double value;
 
-                if (this.scroll_to_end_animate && this.get_mapped ()) {
-                    this.animate_scroll (value);
+                if (this.calculate_scroll_target (hadjustment, out value)) {
+                    var max_value = double.max (
+                            hadjustment.lower,
+                            hadjustment.upper - hadjustment.page_size);
+
+                    value = value.clamp (hadjustment.lower, max_value);
+
+                    if (this.scroll_animate && this.get_mapped ()) {
+                        this.animate_scroll (value);
+                    }
+                    else {
+                        this.stop_scroll_animation ();
+                        hadjustment.value = value;
+                    }
+
+                    this.scroll_pending = false;
                 }
-                else {
-                    this.stop_scroll_animation ();
-                    hadjustment.value = value;
+                else if (hadjustment.page_size > 0.0) {
+                    this.scroll_pending = false;
                 }
             }
-
-            this.scroll_to_end_pending = false;
+            else {
+                this.scroll_pending = false;
+            }
 
             if (this.y_axis != null)
             {
