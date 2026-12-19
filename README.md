@@ -64,12 +64,6 @@ sudo dnf install focus-timer gnome-shell-extension-focus-timer
 
 *Thanks to [Ankur Sinha](https://github.com/sanjayankur31) for maintaining the packages.*
 
-#### Arch Linux
-
-Install `gnome-shell-pomodoro` from the [AUR](https://aur.archlinux.org/packages/gnome-shell-pomodoro).
-
-*Thanks to [Liam Timms](https://github.com/liamtimms) for maintaining the package.*
-
 ### Building from source
 
 To build the application from source, you will need `meson`, `ninja`, and the necessary development headers (GLib, GTK+, etc.).
