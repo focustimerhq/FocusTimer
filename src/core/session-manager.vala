@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2021-2025 focus-timer contributors
+ * Copyright (c) 2021-2026 focus-timer contributors
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  *
@@ -27,7 +27,8 @@ namespace Ft
         /**
          * Time limit when waiting for activity or confirmation.
          */
-        private const int64 OVERDUE_TIMEOUT = Ft.Interval.HOUR;
+        public const int64 OVERDUE_POMODORO_LIMIT = 10 * Ft.Interval.MINUTE;
+        public const int64 OVERDUE_BREAK_LIMIT = Ft.Interval.HOUR;
 
         private static Ft.SessionManager? instance = null;
 
@@ -843,7 +844,7 @@ namespace Ft
         }
 
         private Ft.AdvancementMode resolve_advancement_mode (Ft.State next_state,
-                                                             int64          timestamp)
+                                                             int64    timestamp)
                                                              requires (this.idle_monitor != null)
         {
             // Pick appropriate advancement mode according to current state.
@@ -1029,8 +1030,8 @@ namespace Ft
                 });
         }
 
-        private async void save_session (Gom.Repository   repository,
-                                         Ft.Session session)
+        private async void save_session (Gom.Repository repository,
+                                         Ft.Session     session)
                                          throws GLib.Error
         {
             if (!session.should_create_entry ())
@@ -1491,9 +1492,20 @@ namespace Ft
                         }
                     });
 
+                var confirm_advancement = false;
+
                 if (restored_time_block != null &&
-                    restored_time_block.end_time > timestamp &&
-                    restored_gap == null)
+                    restored_time_block.end_time < timestamp)
+                {
+                    confirm_advancement |= restored_time_block.state == Ft.State.POMODORO &&
+                                           this.settings.get_boolean ("confirm-starting-break");
+                    confirm_advancement |= restored_time_block.state.is_break () &&
+                                           this.settings.get_boolean ("confirm-starting-pomodoro");
+                }
+
+                // An in-progress block with no open gap was not paused on shutdown. Rewind to
+                // the last known position or drop it. Relax this check when using confirmations.
+                if (restored_time_block != null && restored_gap == null && !confirm_advancement)
                 {
                     GLib.warning ("Restoring a time-block that hasn't been paused. Rewinding to last known position...");
 
@@ -1601,10 +1613,15 @@ namespace Ft
 
             if (this._timer.is_finished () && this._timer.user_data == time_block)
             {
-                // Count overdue time when confirming advancement
-                time_block.end_time = int64.min (
-                        this._timer.state.finished_time + OVERDUE_TIMEOUT,
-                        timestamp);
+                // Extend time-block trying to align it with real time spent, but within reasonable
+                // limits. Abandon this method if user steps away from the session.
+                var overdue_limit = time_block.state == Ft.State.POMODORO
+                        ? OVERDUE_POMODORO_LIMIT
+                        : OVERDUE_BREAK_LIMIT;
+
+                time_block.end_time = timestamp - this._timer.state.finished_time < overdue_limit
+                        ? timestamp
+                        : this._timer.state.finished_time;
             }
             else {
                 time_block.end_time = timestamp;
@@ -1732,7 +1749,6 @@ namespace Ft
                 this.is_current_session_completed (timestamp)))
             {
                 session = this.initialize_next_session (timestamp);
-
             }
 
             this.set_current_time_block_full (session, time_block, timestamp);
@@ -2070,9 +2086,7 @@ namespace Ft
                 current_state.is_started () &&
                 !previous_state.is_started ())
             {
-                var overdue = current_state.started_time - previous_time_block.end_time;
-
-                if (previous_time_block != null && overdue < OVERDUE_TIMEOUT) {
+                if (previous_time_block != null) {
                     this.mark_time_block_end (previous_time_block, timestamp);
                 }
 

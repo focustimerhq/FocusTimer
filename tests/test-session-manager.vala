@@ -2041,7 +2041,7 @@ namespace Tests
                 4U
             );
 
-            // Confirm after 30 minutes.
+            // Confirm after overdue limit.
             session_manager.advance_to_state (Ft.State.POMODORO);
 
             var time_block_3 = session_manager.current_time_block;
@@ -2058,7 +2058,8 @@ namespace Tests
             assert_true (timer.user_data == time_block_3);
             assert_true (timer.is_finished ());
 
-            var confirmation_time_2 = Ft.Timestamp.advance (30 * Ft.Interval.MINUTE);
+            var confirmation_time_2 = Ft.Timestamp.advance (
+                    Ft.SessionManager.OVERDUE_POMODORO_LIMIT);
             session_manager.advance (confirmation_time_2);
 
             var time_block_4 = session_manager.current_time_block;
@@ -2075,18 +2076,11 @@ namespace Tests
             );
             assert_cmpvariant (
                 new GLib.Variant.int64 (time_block_3.end_time),
-                new GLib.Variant.int64 (confirmation_time_2)
+                new GLib.Variant.int64 (finished_time_2)
             );
             assert_cmpvariant (
                 new GLib.Variant.int64 (time_block_4.start_time),
                 new GLib.Variant.int64 (confirmation_time_2)
-            );
-
-            // Because we extended previous pomodoro, expect one less cycle
-            assert_cmpuint (
-                session.count_visible_cycles (),
-                GLib.CompareOperator.EQ,
-                3U
             );
         }
 
