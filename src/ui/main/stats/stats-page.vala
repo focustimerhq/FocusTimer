@@ -230,7 +230,25 @@ namespace Ft
                 return;
             }
 
-            if (this.is_previous_unsaved_entry (entry))
+            // The open tail is still on the chart when the saved row arrives.
+            // Take that tail off before adding the row, or the same time is counted twice.
+            if (this.unsaved_entry != null &&
+                entry.source_id != 0 &&
+                this.unsaved_entry.source_id == entry.source_id &&
+                this.unsaved_entry.time == entry.time)
+            {
+                var applied_duration = this.applied_duration;
+                var current_entry = this.unsaved_entry;
+
+                this.set_unsaved_entry (null);
+
+                if (applied_duration > 0 && current_entry != null) {
+                    var removed_entry = current_entry.copy ();
+                    removed_entry.duration = applied_duration;
+                    this.process_entry (removed_entry, -1);
+                }
+            }
+            else if (this.is_previous_unsaved_entry (entry))
             {
                 var previous_entry = this.previous_unsaved_entry;
 

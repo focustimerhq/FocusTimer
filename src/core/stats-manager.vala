@@ -828,8 +828,23 @@ namespace Ft
 
             if (time_block_entry == null || time_block_entry.id == 0)
             {
-                if (!update_unsaved)
+                // The next block is often tracked before its row is saved.
+                // The open tail still has to move off the block that just ended,
+                // or the saved row is added on top of that tail.
+                if (update_unsaved)
                 {
+                    Segment[] closed;
+                    bool      has_open;
+                    Segment   open_segment;
+
+                    this.collect_segments (time_block,
+                                           now,
+                                           out closed,
+                                           out has_open,
+                                           out open_segment);
+                    this.update_unsaved_entry (time_block, closed, has_open, open_segment);
+                }
+                else {
                     GLib.warning ("Skip tracking %s: Missing source entry.",
                                   time_block.state.to_string ());
                 }

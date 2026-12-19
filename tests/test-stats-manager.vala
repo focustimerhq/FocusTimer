@@ -2121,6 +2121,8 @@ namespace Tests
                            this.test_save__interruption);
             this.add_test ("save__pomodoro_with_interruptions",
                            this.test_save__pomodoro_with_interruptions);
+            this.add_test ("save__finish_moves_unsaved",
+                           this.test_save__finish_moves_unsaved);
         }
 
         public override void setup ()
@@ -2364,6 +2366,44 @@ namespace Tests
                 assert_cmpuint (this.count_aggregated ("2000-01-01", "interruption"),
                                 GLib.CompareOperator.EQ,
                                 2U);
+            }
+            catch (GLib.Error error) {
+                assert_no_error (error);
+            }
+        }
+
+        public void test_save__finish_moves_unsaved ()
+        {
+            var timestamp = Ft.Timestamp.from_datetime (
+                    new GLib.DateTime (this.new_york_timezone, 2000, 1, 1, 12, 0, 0));
+
+            Ft.Timestamp.freeze_to (timestamp);
+            this.session_manager.advance_to_state (Ft.State.POMODORO);
+            this.run_save ();
+
+            var pomodoro = this.session_manager.current_time_block;
+            var unsaved = this.stats_manager.unsaved_entry;
+
+            assert_nonnull (unsaved);
+            assert_cmpstr (unsaved.category, GLib.CompareOperator.EQ, "pomodoro");
+
+            var pomodoro_source_id = unsaved.source_id;
+
+            Ft.Timestamp.freeze_to (pomodoro.end_time);
+            this.timer.finish (pomodoro.end_time);
+
+            unsaved = this.stats_manager.unsaved_entry;
+            assert_true (unsaved == null || unsaved.source_id != pomodoro_source_id);
+
+            this.run_save ();
+
+            try {
+                assert_cmpuint (this.count ("2000-01-01", "pomodoro"),
+                                GLib.CompareOperator.EQ,
+                                1U);
+                assert_cmpvariant (
+                        new GLib.Variant.int64 (this.sum ("2000-01-01", "pomodoro")),
+                        new GLib.Variant.int64 (pomodoro.duration));
             }
             catch (GLib.Error error) {
                 assert_no_error (error);
