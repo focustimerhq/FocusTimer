@@ -141,6 +141,7 @@
                             </child>
                             <child>
                               <object class="GtkLabel">
+                                <!-- TODO: Change to: Let <b>Focus Timer</b> hide non-critical notifications while the timer is running -->
                                 <!-- translators: "timer is running" here means the timer is in use, it may be paused -->
                                 <property name="label" translatable="yes"><![CDATA[Let <b>Focus Timer</b> silence system notifications while the timer is running]]></property>
                                 <property name="use-markup">true</property>

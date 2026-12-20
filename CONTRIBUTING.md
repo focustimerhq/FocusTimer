@@ -137,7 +137,7 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
     6. **Standard platform terms** (Quit, Preferences, Settings, Do Not Disturb, Sidebar, Follow System, etc.): reuse the wording from GNOME's own translations in the target language (GTK, libadwaita, GNOME Shell).
     7. **Follow the GNOME HIG writing style.** Use one quote style throughout.
     8. **Compact formats such as "%uh"** stay compact. Use the target language's standard unit abbreviation.
-    9. **Desktop search keywords:** translate or replace each term with the common search word in the target language, and keep the list ending with a semicolon.
+    9. **Desktop search keywords:** translate or replace each term with the common search word in the target language, include "pomodoro", "timer" and "focus" untranslated; keep the list ending with a semicolon.
     10. **translator-credits** (libadwaita AboutDialog format): one person per line, as "Name", "Name <email>" or "Name https://website". Keep existing lines. If the string is empty, use the name from the Last-Translator header. Never invent an email address or website.
     11. **App summary** in `data/io.github.focustimerhq.FocusTimer.metainfo.xml`: a crisp, action-oriented, one-line phrase without marketing fluff.
     12. **App description** in `data/io.github.focustimerhq.FocusTimer.metainfo.xml`: do not imply that other apps are distracting; emphasize the app can run in background without much interaction; that it helps stepping away during breaks - don't focus on the precise timing; short focus intervals help starting the work (and beat procrastination); do not over-exaggerate the benefits - it helps reducing fatigue primarily.
@@ -155,6 +155,7 @@ All original English strings are stored in `po/focus-timer.pot`. Translations ar
           - Any **Terminology** items with multiple plausible options or near-synonym collisions (e.g., *break* vs. *pause* vs. *interruption*, or *stop* vs. *reset*), listing the candidate translations for me to pick from.
           - Conflicts between existing non-fuzzy translations and the **Terminology** list.
           - Specific strings where context is unclear (e.g., noun vs. verb on a short label) or where natural phrasing depends on native-speaker preference.
+          - Your recommended choices.
       - End with a clear prompt asking me to approve the glossary table and reply to the numbered items (e.g., `"1a, 2b, 3: ..."`) before you proceed to Step 2.
     2. Translate & Validate:
       - Once I confirm or adjust your choices, translate all missing and fuzzy entries following the rules above, skipping obsolete entries (`#~`).
