@@ -2,20 +2,23 @@
 # Copyright © 2017, 2025, 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the focus-timer package.
 # Anders Jonsson <anders.jonsson@norsjovallen.se>, 2017, 2025, 2026.
+# Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 22:15+0100\n"
-"PO-Revision-Date: 2026-11-28 09:09+0000\n"
-"Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
-"Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
+"PO-Revision-Date: 2026-12-20 21:09+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/focus-timer/"
+"focus-timer/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. translators: App name. Translate it if your language has a natural equivalent such as "Concentration Timer", and use the same form in all other strings.
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
@@ -25,15 +28,13 @@ msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
-#, fuzzy
 msgid "Work better with regular breaks"
-msgstr "Arbeta bättre med regelbundna raster"
+msgstr "Arbeta bättre med regelbundna pauser"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
-#, fuzzy
 msgid "pomodoro;timer;productivity;time tracker;time management;"
-msgstr "pomodoro;timer;tidtagare;produktivitet;tidsspårning;tidshantering;"
+msgstr "pomodoro;timer;produktivitet;tidtagning;tidshantering;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -42,20 +43,18 @@ msgstr "pomodoro;timer;tidtagare;produktivitet;tidsspårning;tidshantering;"
 #. "Short focus intervals" are the pomodoros (not whole sessions).
 #. Avoid literal renderings of idioms such as "get started" and "keep your mind fresh".
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
-#, fuzzy
 msgid ""
 "A Pomodoro timer that stays out of your way while you work. It asks for "
 "little interaction, and helps you step away from the computer when it's time "
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
-"En pomodorotidtagare som kan köras i bakgrunden medan du arbetar och kräver "
-"minimal hantering. Den hjälper dig att lämna datorn när det är dags för "
-"rast. Korta fokusintervaller gör det lättare att komma igång, och "
-"regelbundna raster minskar tröttheten under dagen."
+"En pomodorotimer som inte är i vägen när du arbetar. Den kräver få åtgärder "
+"och hjälper dig att lämna datorn när det är dags för paus. Korta "
+"fokusintervall gör det lättare att komma igång och regelbundna pauser håller "
+"tankarna klara hela dagen."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
-#, fuzzy
 msgid "Features:"
 msgstr "Funktioner:"
 
@@ -64,29 +63,22 @@ msgid "Screen overlay during breaks"
 msgstr "Skärmöverlägg under raster"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
-#, fuzzy
 msgid "System tray icon"
-msgstr "Systemfältsikon"
+msgstr "Ikon i systemfältet"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
-#, fuzzy
 msgid "Keyboard shortcuts to control the timer"
-msgstr "Tangentbordsgenvägar för att styra tidtagaren"
+msgstr "Kortkommandon för att styra timern"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
-#, fuzzy
 msgid "Daily, weekly, and monthly statistics"
-msgstr "Daglig, veckovis och månatlig statistik"
+msgstr "Daglig, veckovis och månadsvis statistik"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
-#, fuzzy
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
-msgstr ""
-"Kör anpassade kommandon vid tidtagarhändelser, eller styr tidtagaren med "
-"skript via CLI och D-Bus"
+msgstr "Kör egna kommandon vid timerhändelser eller styr den via CLI och D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
-#, fuzzy
 msgid "GNOME Shell extension for deeper desktop integration"
 msgstr "GNOME Shell-tillägg för djupare skrivbordsintegration"
 
@@ -648,13 +640,10 @@ msgstr "Färre distraktioner"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
 #: src/plugins/gnome/install-extension-dialog.ui:145
-#, fuzzy
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
-msgstr ""
-"Låt <b>Focus Timer</b> dölja oviktiga systemaviseringar medan tidtagaren "
-"används"
+msgstr "Låt <b>Focus Timer</b> tysta systemaviseringar medan timern körs"
 
 #: src/plugins/gnome/install-extension-dialog.ui:172
 msgid "Refined break reminders"
@@ -719,22 +708,18 @@ msgstr "Misslyckades med att hämta tillägget"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
-#, fuzzy
 msgid "Tray Icon"
-msgstr "Systemfältsikon"
+msgstr "Ikon i systemfältet"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
-#, fuzzy
 msgid "Icon"
 msgstr "Ikon"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
-#, fuzzy
 msgid "Text"
 msgstr "Text"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
-#, fuzzy
 msgid "Display As"
 msgstr "Visa som"
 
@@ -749,112 +734,93 @@ msgstr "Skärmöverlägg"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
-#, fuzzy
 msgid "Blur Effect"
 msgstr "Oskärpeeffekt"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
-#, fuzzy
 msgid "Dismiss Gesture"
-msgstr "Stängningsgest"
+msgstr "Avfärdningsgest"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
-#, fuzzy
 msgid "Desktop"
 msgstr "Skrivbord"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
-#, fuzzy
 msgid "Install"
 msgstr "Installera"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
-#, fuzzy
 msgid "Update"
 msgstr "Uppdatera"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
-#, fuzzy
 msgid "Log out to finish the update"
 msgstr "Logga ut för att slutföra uppdateringen"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
-#, fuzzy
 msgid "Outdated"
-msgstr "Föråldrad"
+msgstr "Inaktuell"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
-#, fuzzy
 msgid "Do Not Disturb"
 msgstr "Stör ej"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
-#, fuzzy
 msgid "Hide non-critical notifications while using the timer"
-msgstr "Dölj icke-kritiska aviseringar medan tidtagaren används"
+msgstr "Dölj oviktiga aviseringar när timern används"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
-#, fuzzy
 msgid "Screen overlay is open"
-msgstr "Skärmöverlägget är öppet"
+msgstr "Skärmöverlagringen är öppen"
 
 #: src/plugins/gnome/window-extension.vala:38
-#, fuzzy
 msgid "Try the GNOME extension"
 msgstr "Prova GNOME-tillägget"
 
 #: src/plugins/gnome/window-extension.vala:39
-#, fuzzy
 msgid "Details"
 msgstr "Detaljer"
 
 #: src/plugins/gnome/window-extension.vala:75
-#, fuzzy
 msgid "GNOME extension is disabled"
 msgstr "GNOME-tillägget är inaktiverat"
 
 #: src/plugins/gnome/window-extension.vala:76
-#, fuzzy
 msgid "Enable"
 msgstr "Aktivera"
 
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
-#, fuzzy
 msgid "Open Settings"
-msgstr "Inställningar"
+msgstr "Öppna inställningarna"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
-#, fuzzy
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
-"Tillåt programmets aviseringar i läget Stör ej och inaktivera dess "
-"aviseringshistorik för tillförlitliga rastpåminnelser"
+"För tillförlitliga påminnelser, tillåt appens aviseringar under Stör ej och "
+"inaktivera dess aviseringshistorik"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
-#, fuzzy
 msgid "Media Playback"
-msgstr "Mediauppspelning"
+msgstr "Medieuppspelning"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
-#, fuzzy
 msgid "Auto-Pause Media"
-msgstr "Pausa media automatiskt"
+msgstr "Pausa medier automatiskt"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
-#, fuzzy
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr "Pausar under raster och återupptar vid nästa pomodoro"
+msgstr "Pausar under pauser och återupptar vid nästa pomodoro"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
@@ -870,7 +836,7 @@ msgstr "Färdig!"
 
 #. translators: Cycle numer and the cycles count in a session. Consider `%u / %u`.
 #: src/plugins/sni/indicator-provider.vala:43
-#, fuzzy, c-format
+#, c-format
 msgid "%u of %u"
 msgstr "%u av %u"
 
@@ -885,14 +851,12 @@ msgid "Quit"
 msgstr "Avsluta"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
-#, fuzzy
 msgid "Show Tray Icon"
-msgstr "Visa systemfältsikon"
+msgstr "Visa ikon i systemfältet"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
-#, fuzzy
 msgid "Closing the window keeps the app running in the background"
-msgstr "Programmet fortsätter köra i bakgrunden när fönstret stängs"
+msgstr "När fönstret stängs fortsätter appen i bakgrunden"
 
 #: src/ui/log/log-window.ui:6
 msgid "Log"
@@ -1066,31 +1030,26 @@ msgid "Rewind one minute"
 msgstr "Spola tillbaka en minut"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
-#, fuzzy
 msgid "Skip break"
-msgstr "Hoppa över rast"
+msgstr "Hoppa över paus"
 
 #: src/ui/main/window.ui:8
-#, fuzzy
 msgid "_Compact Mode"
 msgstr "_Kompakt läge"
 
 #: src/ui/main/window.ui:14
-#, fuzzy
 msgid "Leave _Compact Mode"
 msgstr "Lämna _kompakt läge"
 
 #: src/ui/main/window.ui:22
-#, fuzzy
 msgid "_Screen Overlay"
-msgstr "_Skärmöverlägg"
+msgstr "_Skärmöverlagring"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
 msgstr "_Inställningar"
 
 #: src/ui/main/window.ui:32
-#, fuzzy
 msgid "_About Focus Timer"
 msgstr "_Om Focus Timer"
 
@@ -1103,58 +1062,49 @@ msgid "Primary Menu"
 msgstr "Primär meny"
 
 #: src/ui/main/window.vala:350
-#, fuzzy
 msgid "Keep Timer Running?"
-msgstr "Håll igång tidtagaren?"
+msgstr "Fortsätta köra timern?"
 
 #: src/ui/main/window.vala:351
-#, fuzzy
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
-"Den kan fortsätta köra i bakgrunden. Aviseringar och tangentbordsgenvägar "
-"fungerar fortfarande."
+"Du kan låta den köra i bakgrunden. Aviseringar och kortkommandon fungerar "
+"fortfarande."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
-#, fuzzy
 msgid "Run in Background"
 msgstr "Kör i bakgrunden"
 
 #: src/ui/main/window.vala:365
-#, fuzzy
 msgid "Minimize Window"
 msgstr "Minimera fönstret"
 
 #: src/ui/main/window.vala:404
-#, fuzzy
 msgid "Can’t Run in Background"
 msgstr "Kan inte köra i bakgrunden"
 
 #: src/ui/main/window.vala:405
-#, fuzzy
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
-"Focus Timer får inte köra i bakgrunden. Kontrollera programmets behörigheter "
-"i systeminställningarna för att ändra detta."
+"Focus Timer har inte tillåtelse att köra i bakgrunden. Kontrollera appens "
+"behörigheter i systeminställningarna för att ändra detta."
 
 #: src/ui/main/window.vala:409
-#, fuzzy
 msgid "Cancel"
 msgstr "Avbryt"
 
 #: src/ui/main/window.vala:502
-#, fuzzy
 msgid "Sounds turned on"
-msgstr "Ljudet har slagits på"
+msgstr "Ljud aktiverade"
 
 #: src/ui/main/window.vala:502
-#, fuzzy
 msgid "Sounds turned off"
-msgstr "Ljudet har stängts av"
+msgstr "Ljud avaktiverade"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1166,27 +1116,22 @@ msgid "Main Window"
 msgstr "Huvudfönster"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
-#, fuzzy
 msgid "Style"
 msgstr "Stil"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
-#, fuzzy
 msgid "Follow System"
 msgstr "Följ systemet"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
-#, fuzzy
 msgid "Light"
 msgstr "Ljust"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
-#, fuzzy
 msgid "Dark"
 msgstr "Mörkt"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
-#, fuzzy
 msgid "Open in Compact Mode"
 msgstr "Öppna i kompakt läge"
 
@@ -1431,42 +1376,36 @@ msgstr "Format"
 #: src/ui/preferences/automation/permissions-dialog.ui:7
 #: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
-#, fuzzy
 msgid "Extra permissions needed to run commands"
 msgstr "Extra behörigheter krävs för att köra kommandon"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:42
-#, fuzzy
 msgid ""
 "Custom Actions run shell commands, requiring access outside the Flatpak "
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
-"Anpassade åtgärder kör skalkommandon, vilket kräver åtkomst utanför Flatpak-"
-"sandlådan. Bevilja detta bara om du förstår dina kommandon och litar på "
-"Focus Timer. Det tillåter körning av godtyckliga kommandon."
+"Egna åtgärder kör skalkommandon och kräver åtkomst utanför Flatpaks "
+"sandlåda. Ge bara åtkomst om du förstår dina kommandon och litar på Focus "
+"Timer – det tillåter körning av godtyckliga kommandon."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:53
-#, fuzzy
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
 "Lägg till följande i <a href=\"https://flathub.org/apps/"
-"com.github.tchx84.Flatseal\">Flatseal</a> under avsnittet <b>Session Bus</b>:"
+"com.github.tchx84.Flatseal\">Flatseal</a>, under <b>Sessionsbuss</b>:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:91
-#, fuzzy
 msgid "or via terminal:"
 msgstr "eller via terminalen:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:128
-#, fuzzy
 msgid "Restart Focus Timer for the change to take effect."
-msgstr "Starta om Focus Timer för att ändringen ska börja gälla."
+msgstr "Starta om Focus Timer för att ändringen ska träda i kraft."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
-#, fuzzy
 msgid "Copied"
 msgstr "Kopierat"
 
@@ -1483,28 +1422,24 @@ msgid "Learn More"
 msgstr "Läs mer"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
-#, fuzzy
 msgid "Run shell commands automatically on timer events or conditions"
-msgstr "Kör skalkommandon automatiskt vid tidtagarhändelser eller villkor"
+msgstr "Kör skalkommandon automatiskt vid timerhändelser eller villkor"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
-#, fuzzy
 msgid "Autostart"
 msgstr "Autostart"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
-#, fuzzy
 msgid "Automatically launch the app when you log in"
-msgstr "Starta programmet automatiskt vid inloggning"
+msgstr "Starta appen automatiskt när du loggar in"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
-#, fuzzy
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
-"Programmet startar i bakgrunden. Systemfältsikonen och "
-"tangentbordsgenvägarna går att använda."
+"Appen startar i bakgrunden. Du kan använda ikonen i systemfältet och "
+"kortkommandon."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
 msgid "Disabled"
@@ -1538,20 +1473,17 @@ msgid "Announcements"
 msgstr "Förhandsaviseringar"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
-#, fuzzy
 msgid "About to End Notification"
-msgstr "Avisering före slut"
+msgstr "Avisering strax före slutet"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
-#, fuzzy
 msgid "Early Notice"
-msgstr "Tid i förväg"
+msgstr "Tidigt meddelande"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
-#, fuzzy
 msgid "Full-screen notification to help you step away from the computer"
-msgstr "Helskärmsavisering som hjälper dig att lämna datorn"
+msgstr "Helskärmsavisering som hjälper dig att lämna datorn en stund"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
 msgid "Lock Delay"
@@ -1591,7 +1523,6 @@ msgid "Keyboard Shortcuts"
 msgstr "Tangentbordsgenvägar"
 
 #: src/ui/preferences/preferences-window.vala:71
-#, fuzzy
 msgid "Integrations"
 msgstr "Integrationer"
 
@@ -1629,12 +1560,10 @@ msgid "Clock Ticking"
 msgstr "Tickande klocka"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
-#, fuzzy
 msgid "Metronome"
 msgstr "Metronom"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
-#, fuzzy
 msgid "Brown Noise"
 msgstr "Brunt brus"
 
@@ -1672,7 +1601,6 @@ msgid "Behavior"
 msgstr "Beteende"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
-#, fuzzy
 msgid "Pause When Locking the Screen"
 msgstr "Pausa när skärmen låses"
 
