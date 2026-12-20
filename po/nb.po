@@ -1,16 +1,17 @@
 # Norwegian translation for focus-timer
-# Copyright (c) 2020 focus-timer contributors
+# Copyright (c) 2020 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Arno Teigseth <arnotixe@gmail.com>, 2020.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: focus-timer 1.0-alpha\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
-"Last-Translator: Arno Teigseth <arnotixe@gmail.com>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/focus-"
 "timer/focus-timer/nb/>\n"
 "Language: nb\n"
@@ -24,17 +25,18 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr ""
+msgstr "Focus Timer"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "Jobb bedre med jevnlige pauser"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
 msgstr ""
+"pomodoro;tidtaker;timer;produktivitet;tidsregistrering;tidsstyring;fokus;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -49,35 +51,40 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"En pomodoro-tidtaker som går stille i bakgrunnen mens du jobber. Den krever "
+"lite betjening og hjelper deg å gå bort fra datamaskinen når det er tid for "
+"pause. Korte fokusintervaller gjør det lettere å komme i gang, og jevnlige "
+"pauser hjelper mot tretthet gjennom dagen."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "Funksjoner:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
-#, fuzzy
 msgid "Screen overlay during breaks"
-msgstr "Skjermoverlegg under pauser"
+msgstr "Pauseoverlegg som dekker skjermen"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "Statusikon"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "Hurtigtaster for å styre tidtakeren"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "Daglig, ukentlig og månedlig statistikk"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"Kjør egne kommandoer ved hendelser i tidtakeren, eller skript den via "
+"kommandolinjen og D-Bus"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "GNOME Shell-utvidelse for tettere skrivebordsintegrasjon"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -87,14 +94,12 @@ msgid "Timer"
 msgstr "Tidtaker"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
-#, fuzzy
 msgid "Daily stats"
-msgstr "Daglig statistikk"
+msgstr "Dagsstatistikk"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
-#, fuzzy
 msgid "Monthly stats"
-msgstr "Månedlig statistikk"
+msgstr "Månedsstatistikk"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:84
 #: src/plugins/sni/indicator-provider.vala:303
@@ -104,21 +109,18 @@ msgid "Preferences"
 msgstr "Innstillinger"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
-#, fuzzy
 msgid "Screen overlay"
-msgstr "Skjermoverlegg"
+msgstr "Pauseoverlegg"
 
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
-#, fuzzy
 msgid "Start or Stop"
-msgstr "Start eller Stopp"
+msgstr "Start eller stopp"
 
 #: src/application.vala:213 src/application.vala:701
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
-#, fuzzy
 msgid "Start, Pause or Resume"
-msgstr "Start, Pause eller Fortsett"
+msgstr "Start, sett på pause eller fortsett"
 
 #: src/application.vala:216 src/core/notification-manager.vala:393
 #: src/core/notification-manager.vala:486
@@ -133,15 +135,15 @@ msgstr "Start Pomodoro"
 
 #: src/application.vala:219
 msgid "Start break"
-msgstr ""
+msgstr "Start pause"
 
 #: src/application.vala:222
 msgid "Start short break"
-msgstr ""
+msgstr "Start kort pause"
 
 #: src/application.vala:225
 msgid "Start long break"
-msgstr ""
+msgstr "Start lang pause"
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
@@ -161,7 +163,7 @@ msgstr "Stopp"
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:83
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
 msgid "Pause"
-msgstr "Pause"
+msgstr "Sett på pause"
 
 #: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
 #: src/plugins/sni/indicator-provider.vala:259
@@ -177,13 +179,12 @@ msgstr "Hopp over"
 
 #. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
 #: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
-#, fuzzy
 msgid "Rewind"
-msgstr "Spol tilbake"
+msgstr "Gå tilbake"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
-msgstr ""
+msgstr "SEKUNDER"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
@@ -192,13 +193,12 @@ msgstr "Forleng gjeldende pomodoro eller pause"
 #: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
-#, fuzzy
 msgid "Reset"
 msgstr "Tilbakestill"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr ""
+msgstr "Vis status for tidtakeren"
 
 #: src/application.vala:257
 msgid "Show preferences"
@@ -214,80 +214,74 @@ msgstr "Vis versjonsinformasjon og avslutt"
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr ""
+msgstr "Alternativer for tidtakeren:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
-msgstr ""
+msgstr "Vis alternativer for å styre tidtakeren"
 
 #: src/application.vala:326
 #, c-format
 msgid "Bugs may be reported at: %s"
-msgstr ""
+msgstr "Feil kan rapporteres på: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
-#, fuzzy
 msgid "Bring to Focus"
-msgstr "Hent til forgrunnen"
+msgstr "Vis vinduet"
 
 #. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
-#, fuzzy, c-format
+#, c-format
 msgid "%s remaining"
 msgstr "%s igjen"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
-msgstr ""
+msgstr "Ugyldig bruk. Bruk bare ett flagg om gangen for å styre tidtakeren."
 
 #: src/core/action-manager.vala:113
-#, fuzzy, c-format
+#, c-format
 msgid "Custom action \"%s\" has failed"
-msgstr "Egendefinert handling \"%s\" feilet"
+msgstr "Egendefinert handling «%s» mislyktes"
 
 #: src/core/command.vala:379
-#, fuzzy
 msgid "Reached timeout"
-msgstr "Tidsavbrudd nådd"
+msgstr "Tidsgrensen ble nådd"
 
 #: src/core/command.vala:408
-#, fuzzy
 msgid "Failed to execute command"
-msgstr "Kunne ikke utføre kommando"
+msgstr "Kunne ikke utføre kommandoen"
 
 #: src/core/command.vala:491 src/core/command.vala:506
-#, fuzzy
 msgid "Command is empty"
 msgstr "Kommandoen er tom"
 
 #: src/core/command.vala:510
-#, fuzzy
 msgid "Unclosed quotation mark"
-msgstr "Ulukket hermetegn"
+msgstr "Anførselstegn er ikke lukket"
 
 #: src/core/command.vala:515
-#, fuzzy
 msgid "Invalid command"
 msgstr "Ugyldig kommando"
 
 #: src/core/command.vala:540 src/core/expression.vala:859
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown variable \"%s\""
-msgstr "Ukjent variabel \"%s\""
+msgstr "Ukjent variabel «%s»"
 
 #: src/core/command.vala:546 src/core/expression.vala:236
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown format \"%s\""
-msgstr "Ukjent format \"%s\""
+msgstr "Ukjent format «%s»"
 
 #: src/core/command.vala:619
-#, fuzzy, c-format
+#, c-format
 msgid "Program \"%s\" not found"
-msgstr "Programmet \"%s\" ble ikke funnet"
+msgstr "Fant ikke programmet «%s»"
 
 #: src/core/event.vala:180
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
@@ -295,149 +289,125 @@ msgid "Actions"
 msgstr "Handlinger"
 
 #: src/core/event.vala:183
-#, fuzzy
 msgid "Countdown"
 msgstr "Nedtelling"
 
 #: src/core/event.vala:186
 #: src/ui/preferences/timer/preferences-panel-timer.ui:17
-#, fuzzy
 msgid "Session"
 msgstr "Økt"
 
 #. translators: Plural. List of events without a category.
 #: src/core/event.vala:190
-#, fuzzy
 msgid "Other"
-msgstr "Annet"
+msgstr "Andre"
 
 #: src/core/event.vala:270
-#, fuzzy
 msgid "Started the timer"
 msgstr "Startet tidtakeren"
 
 #: src/core/event.vala:278
-#, fuzzy
 msgid "Stopped the timer manually"
 msgstr "Stoppet tidtakeren manuelt"
 
 #: src/core/event.vala:286
-#, fuzzy
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
 msgstr ""
-"Nedtellingen har blitt satt på pause manuelt. Utløses ikke ved låsing av "
-"skjermen eller ved dvalemodus."
+"Nedtellingen er satt på pause manuelt. Utløses ikke når skjermen låses eller "
+"systemet settes i hvilemodus."
 
 #: src/core/event.vala:294
-#, fuzzy
 msgid "The countdown has been manually resumed"
-msgstr "Nedtellingen har blitt gjenopptatt manuelt"
+msgstr "Nedtellingen er fortsatt manuelt"
 
 #: src/core/event.vala:302
-#, fuzzy
 msgid "Jumped to the next time-block before the countdown has finished"
 msgstr "Hoppet til neste tidsblokk før nedtellingen var ferdig"
 
 #. TODO change to "It pauses the timer retroactively"
 #. translators: It works by inserting a pause retroactively.
 #: src/core/event.vala:313
-#, fuzzy
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr "Tilbakespoling har blitt brukt. Det legger til en pause bakover i tid."
+msgstr ""
+"Handlingen «Gå tilbake» er brukt. Den legger inn en pause bakover i tid."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:322
-#, fuzzy
 msgid "Manually cleared the session"
-msgstr "Tømte økten manuelt"
+msgstr "Økten ble forkastet manuelt"
 
 #. Countdown
 #. translators: Whether the timer has finished countdown, followed by Yes/No.
 #: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
-#, fuzzy
 msgid "Finished"
 msgstr "Ferdig"
 
 #: src/core/event.vala:331
-#, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr ""
-"Nedtellingen er ferdig. Hvis det ventes på bekreftelse, kan varigheten av "
-"tidsblokken fortsatt endres."
+"Nedtellingen er ferdig. Hvis tidtakeren venter på bekreftelse, kan varigheten"
+" av tidsblokken fortsatt endres."
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:339
-#, fuzzy
 msgid "Changed"
 msgstr "Endret"
 
 #: src/core/event.vala:340
-#, fuzzy
 msgid "Triggered on any change related to the countdown"
-msgstr "Utløses ved enhver endring relatert til nedtellingen"
+msgstr "Utløses ved enhver endring i nedtellingen"
 
 #. Session
 #: src/core/event.vala:348
-#, fuzzy
 msgid "Confirm Advancement"
-msgstr "Bekreft fremdrift"
+msgstr "Bekreft overgang"
 
 #: src/core/event.vala:349
-#, fuzzy
 msgid "Manual confirmation is required to start the next time-block"
-msgstr "En manuell bekreftelse kreves for å starte neste tidsblokk"
+msgstr "Neste tidsblokk krever manuell bekreftelse for å starte"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:357
-#, fuzzy
 msgid "Advanced"
 msgstr "Gått videre"
 
 #: src/core/event.vala:358
-#, fuzzy
 msgid "Transitioned or skipped to the next time-block"
-msgstr "Gikk over til eller hoppet over til neste tidsblokk"
+msgstr "Gikk over til eller hoppet til neste tidsblokk"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:366
-#, fuzzy
 msgid "State Changed"
-msgstr "Tilstand endret"
+msgstr "Status endret"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:368
-#, fuzzy
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr "Gikk over til neste tidsblokk eller når en pause endrer navn"
+msgstr "Gikk over til neste tidsblokk, eller pausetypen ble endret"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:376
-#, fuzzy
 msgid "Rescheduled"
-msgstr "Planlagt på nytt"
+msgstr "Omplanlagt"
 
 #: src/core/event.vala:377
-#, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
-msgstr "Utløses når planlagte tidsblokker har endret seg"
+msgstr "Utløses når planlagte tidsblokker er endret"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
 #: src/core/event.vala:385
-#, fuzzy
 msgid "Expired"
 msgstr "Utløpt"
 
 #: src/core/event.vala:386
-#, fuzzy
 msgid "Triggered when the session was reset after inactivity"
-msgstr ""
-"Utløses når økten er i ferd med å bli tilbakestilt på grunn av inaktivitet"
+msgstr "Utløses når økten ble tilbakestilt på grunn av inaktivitet"
 
 #: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -459,7 +429,7 @@ msgstr "Ta en pause"
 
 #: src/core/notification-manager.vala:322
 msgid "Take a short break"
-msgstr "Ta en liten pause"
+msgstr "Ta en kort pause"
 
 #: src/core/notification-manager.vala:326
 msgid "Take a long break"
@@ -476,7 +446,6 @@ msgstr "Pomodoro snart slutt"
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
-#, fuzzy
 msgid "Take a Break"
 msgstr "Ta en pause"
 
@@ -485,7 +454,6 @@ msgid "Break is about to end"
 msgstr "Pausen er snart slutt"
 
 #: src/core/notification-manager.vala:403
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 minutt"
 
@@ -495,35 +463,29 @@ msgstr "Gjør deg klar…"
 
 #: src/core/notification-manager.vala:430
 #: src/core/notification-manager.vala:469
-#, fuzzy
 msgid "Pomodoro is over!"
-msgstr "Pomodoro er ferdig!"
+msgstr "Pomodoroen er over!"
 
 #: src/core/notification-manager.vala:436
 #: src/core/notification-manager.vala:475
-#, fuzzy
 msgid "Break is over!"
 msgstr "Pausen er over!"
 
 #: src/core/notification-manager.vala:485
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
-msgstr "Bekreft start av en Pomodoro…"
+msgstr "Bekreft start av pomodoro…"
 
 #: src/core/notification-manager.vala:490
-#, fuzzy
 msgid "Confirm the start of a break…"
-msgstr "Bekreft start av en pause…"
+msgstr "Bekreft start av pause…"
 
 #: src/core/notification-manager.vala:495
-#, fuzzy
 msgid "Confirm the start of a short break…"
-msgstr "Bekreft start av en kort pause…"
+msgstr "Bekreft start av kort pause…"
 
 #: src/core/notification-manager.vala:500
-#, fuzzy
 msgid "Confirm the start of a long break…"
-msgstr "Bekreft start av en lang pause…"
+msgstr "Bekreft start av lang pause…"
 
 #: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
@@ -531,23 +493,19 @@ msgid "Skip Break"
 msgstr "Hopp over pause"
 
 #: src/core/sound-player.vala:101
-#, fuzzy
 msgid "Failed to initialize playback"
 msgstr "Kunne ikke starte avspilling"
 
 #: src/core/sounds.vala:112
-#, fuzzy
 msgid "File not found"
-msgstr "Filen ble ikke funnet"
+msgstr "Fant ikke filen"
 
 #: src/core/sounds.vala:116
-#, fuzzy
 msgid "File type not supported"
 msgstr "Filtypen støttes ikke"
 
 #: src/core/state.vala:75
 #: src/ui/preferences/automation/action/condition-widget.ui:58
-#, fuzzy
 msgid "Stopped"
 msgstr "Stoppet"
 
@@ -566,53 +524,50 @@ msgstr "Lang pause"
 
 #. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
-#, fuzzy, c-format
+#, c-format
 msgid "%uh"
 msgstr "%ut"
 
 #. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
-#, fuzzy, c-format
+#, c-format
 msgid "%um"
 msgstr "%um"
 
 #: src/core/utils.vala:72
-#, fuzzy, c-format
+#, c-format
 msgid "%u hour"
 msgid_plural "%u hours"
 msgstr[0] "%u time"
 msgstr[1] "%u timer"
 
 #: src/core/utils.vala:81
-#, fuzzy, c-format
+#, c-format
 msgid "%u minute"
 msgid_plural "%u minutes"
 msgstr[0] "%u minutt"
 msgstr[1] "%u minutter"
 
 #: src/core/utils.vala:90
-#, fuzzy, c-format
+#, c-format
 msgid "%u second"
 msgid_plural "%u seconds"
 msgstr[0] "%u sekund"
 msgstr[1] "%u sekunder"
 
 #: src/core/variables.vala:116
-#, fuzzy
 msgid "The exact time of the current event."
-msgstr "Det nøyaktige tidspunktet for gjeldende hendelse."
+msgstr "Nøyaktig tidspunkt for gjeldende hendelse."
 
 #: src/core/variables.vala:121
-#, fuzzy
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 msgstr ""
-"Gjeldende fase i Pomodoro-syklusen. Mulige verdier: <tt>stopped</tt>, "
+"Gjeldende fase i pomodoro-syklusen. Mulige verdier: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 
 #: src/core/variables.vala:126
-#, fuzzy
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
@@ -621,179 +576,152 @@ msgstr ""
 "progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 
 #: src/core/variables.vala:131
-#, fuzzy
 msgid "A flag indicating whether the countdown has begun."
-msgstr "Et flagg som indikerer om nedtellingen har startet."
+msgstr "Et flagg som viser om nedtellingen har startet."
 
 #: src/core/variables.vala:136
-#, fuzzy
 msgid "A flag indicating whether the countdown is paused."
-msgstr "Et flagg som indikerer om nedtellingen er satt på pause."
+msgstr "Et flagg som viser om nedtellingen er satt på pause."
 
 #: src/core/variables.vala:141
-#, fuzzy
 msgid "A flag indicating whether the countdown has finished."
-msgstr "Et flagg som indikerer om nedtellingen er ferdig."
+msgstr "Et flagg som viser om nedtellingen er ferdig."
 
 #: src/core/variables.vala:146
-#, fuzzy
 msgid "A flag indicating whether the timer is actively counting down."
-msgstr "Et flagg som indikerer om tidtakeren teller ned aktivt."
+msgstr "Et flagg som viser om tidtakeren teller ned akkurat nå."
 
 #: src/core/variables.vala:151
-#, fuzzy
 msgid "Duration of the current countdown."
-msgstr "Varigheten på gjeldende nedtelling."
+msgstr "Varigheten av gjeldende nedtelling."
 
 #. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
-#, fuzzy
 msgid "Discrepancy between elapsed time and the time passed."
-msgstr "Avvik mellom medgått tid og tiden som har passert."
+msgstr "Differansen mellom tiden som er talt og tiden som faktisk har gått."
 
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
-#, fuzzy
 msgid "The amount of time spent on the countdown."
 msgstr "Tiden som er brukt på nedtellingen."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
-#, fuzzy
 msgid "The amount of time left before the countdown ends."
-msgstr "Tiden som er igjen før nedtellingen slutter."
+msgstr "Tiden som gjenstår før nedtellingen er over."
 
 #: src/core/variables.vala:174
-#, fuzzy
 msgid "Time when the countdown has started."
-msgstr "Tidspunktet når nedtellingen startet."
+msgstr "Tidspunktet nedtellingen startet."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
 #: src/plugins/gnome/preferences-window-extension.vala:172
-#, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell-utvidelse"
 
 #. translators: Consider "Get most out of the app"
 #: src/plugins/gnome/install-extension-dialog.ui:58
-#, fuzzy
 msgid "Get the best experience!"
-msgstr "Få den beste opplevelsen!"
+msgstr "Få mer ut av appen!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:69
-#, fuzzy
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
-msgstr "Aktiver <b>GNOME Shell-utvidelse</b> for sømløs integrasjon"
+msgstr "Slå på <b>GNOME Shell-utvidelsen</b> for sømløs skrivebordsintegrasjon"
 
 #: src/plugins/gnome/install-extension-dialog.ui:96
-#, fuzzy
 msgid "Always within reach"
-msgstr "Alltid innen rekkevidde"
+msgstr "Alltid lett tilgjengelig"
 
 #: src/plugins/gnome/install-extension-dialog.ui:107
-#, fuzzy
 msgid "Control the timer directly from the top bar without opening the app"
-msgstr "Kontroller tidtakeren direkte fra topplinjen uten å åpne appen"
+msgstr "Styr tidtakeren rett fra toppfeltet uten å åpne appen"
 
 #: src/plugins/gnome/install-extension-dialog.ui:133
-#, fuzzy
 msgid "Fewer distractions"
-msgstr "Færre distraksjoner"
+msgstr "Færre forstyrrelser"
 
 #. translators: "timer is running" here means the timer is in use, it may be paused
 #: src/plugins/gnome/install-extension-dialog.ui:145
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
-msgstr ""
+msgstr "La <b>Focus Timer</b> skjule ikke-kritiske systemvarsler mens tidtakeren er i gang"
 
 #: src/plugins/gnome/install-extension-dialog.ui:172
-#, fuzzy
 msgid "Refined break reminders"
-msgstr "Forbedrede pausepåminnelser"
+msgstr "Bedre pausepåminnelser"
 
 #: src/plugins/gnome/install-extension-dialog.ui:183
-#, fuzzy
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
-msgstr "Elegant fullskjermsoverlegg som gjør det mer behagelig å ta pauser"
+msgstr "Elegant fullskjermsoverlegg som gjør pauser mer behagelige"
 
 #. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
 #: src/plugins/gnome/install-extension-dialog.ui:197
-#, fuzzy
 msgid "Ready to try it?"
-msgstr "Klar til å prøve?"
+msgstr "Vil du prøve den?"
 
 #: src/plugins/gnome/install-extension-dialog.ui:221
 #: src/plugins/gnome/install-extension-dialog.ui:254
-#, fuzzy
 msgid "_Install Extension"
-msgstr "_Installer utvidelse"
+msgstr "_Installer utvidelsen"
 
 #: src/plugins/gnome/install-extension-dialog.ui:231
 #: src/plugins/gnome/install-extension-dialog.ui:247
-#, fuzzy
 msgid "_Not Now"
-msgstr "_Ikke nå"
+msgstr "Ikke _nå"
 
 #: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
-#, fuzzy
 msgid "Something went wrong"
 msgstr "Noe gikk galt"
 
 #: src/plugins/gnome/install-extension-dialog.ui:366
-#, fuzzy
 msgid "Copy to clipboard"
-msgstr "Kopier til utklippstavle"
+msgstr "Kopier til utklippstavlen"
 
 #: src/plugins/gnome/install-extension-dialog.ui:385
 #: src/plugins/gnome/install-extension-dialog.ui:418
-#, fuzzy
 msgid "_Try Again"
 msgstr "_Prøv igjen"
 
 #: src/plugins/gnome/install-extension-dialog.ui:395
 #: src/plugins/gnome/install-extension-dialog.ui:411
-#, fuzzy
 msgid "_Abort"
 msgstr "_Avbryt"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
 #: src/plugins/gnome/preferences-window-extension.vala:392
-#, fuzzy
 msgid "Time-out reached"
-msgstr "Tidsavbrudd nådd"
+msgstr "Tidsgrensen ble nådd"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
 #: src/plugins/gnome/preferences-window-extension.vala:396
-#, fuzzy
 msgid "Installing extensions is not allowed"
-msgstr "Installasjon av utvidelser er ikke tillatt"
+msgstr "Det er ikke tillatt å installere utvidelser"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
 #: src/plugins/gnome/preferences-window-extension.vala:400
-#, fuzzy
 msgid "Failed to download the extension"
 msgstr "Kunne ikke laste ned utvidelsen"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "Statusikon"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "Ikon"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "Tekst"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "Vis som"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -802,17 +730,17 @@ msgstr ""
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
 msgid "Screen Overlay"
-msgstr "Skjermoverlegg"
+msgstr "Pauseoverlegg"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "Uskarphetseffekt"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Lukkegest"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -821,49 +749,49 @@ msgstr "Skrivebord"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "Installer"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "Oppdater"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "Logg ut for å fullføre oppdateringen"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
-msgstr ""
+msgstr "Utdatert"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Ikke forstyrr"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Skjul ikke-kritiske varsler mens tidtakeren er i bruk"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "Pauseoverlegget er åpent"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "Prøv GNOME-utvidelsen"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "Detaljer"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "GNOME-utvidelsen er slått av"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -872,29 +800,30 @@ msgstr "Slå på"
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "Innstillinger"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"For pålitelige pausepåminnelser: tillat varsler fra denne appen i Ikke "
+"forstyrr, og slå av varselhistorikken for den"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "Mediaavspilling"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "Sett medier automatisk på pause"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "Settes på pause under pauser og fortsetter ved neste pomodoro"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
-#, fuzzy
 msgid "Unused"
 msgstr "Ubrukt"
 
@@ -902,7 +831,6 @@ msgstr "Ubrukt"
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
 #: src/ui/main/timer/timer-view.vala:131
-#, fuzzy
 msgid "Finished!"
 msgstr "Ferdig!"
 
@@ -910,7 +838,7 @@ msgstr "Ferdig!"
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u av %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -924,29 +852,25 @@ msgstr "Avslutt"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "Vis statusikon"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "Appen fortsetter å kjøre i bakgrunnen når vinduet lukkes"
 
 #: src/ui/log/log-window.ui:6
-#, fuzzy
 msgid "Log"
 msgstr "Logg"
 
 #: src/ui/log/log-window.ui:38
-#, fuzzy
 msgid "Empty Log"
 msgstr "Tom logg"
 
 #: src/ui/log/log-window.ui:39
-#, fuzzy
 msgid "Entries will show up here once you start the timer"
-msgstr "Oppføringer vil vises her når du starter tidtakeren"
+msgstr "Oppføringer vises her når du starter tidtakeren"
 
 #: src/ui/log/log-window.ui:166
-#, fuzzy
 msgid "Context"
 msgstr "Kontekst"
 
@@ -957,32 +881,29 @@ msgid "Command"
 msgstr "Kommando"
 
 #: src/ui/log/log-window.ui:215
-#, fuzzy
 msgid "Output"
 msgstr "Utdata"
 
 #: src/ui/log/log-window.ui:239
-#, fuzzy
 msgid "Error"
 msgstr "Feil"
 
 #: src/ui/log/log-window.ui:268
-#, fuzzy
 msgid "Exit Code:"
 msgstr "Avslutningskode:"
 
 #: src/ui/log/log-window.ui:279
-#, fuzzy
 msgid "Execution Time:"
 msgstr "Kjøretid:"
 
 #. translators: Replace this string with your names, one name per line.
 #: src/ui/main/dialogs/about-dialog.vala:30
 msgid "translator-credits"
-msgstr "Arno Teigseth <arnotixe@gmail.com>"
+msgstr ""
+"Arno Teigseth <arnotixe@gmail.com>\n"
+"Kamil Prusko <kamilprusko@gmail.com>"
 
 #: src/ui/main/dialogs/about-dialog.vala:36
-#, fuzzy
 msgid "Donate"
 msgstr "Doner"
 
@@ -992,7 +913,6 @@ msgstr "Doner"
 #: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
 #: src/ui/main/stats/stats-week-page.vala:39
-#, fuzzy
 msgid "Breaks"
 msgstr "Pauser"
 
@@ -1001,14 +921,12 @@ msgstr "Pauser"
 #: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
 #: src/ui/main/stats/stats-week-page.vala:44
-#, fuzzy
 msgid "Interruptions"
-msgstr "Avbrytelser"
+msgstr "Avbrudd"
 
 #: src/ui/main/stats/stats-day-page.ui:119
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
-#, fuzzy
 msgid "Break Ratio"
 msgstr "Pauseandel"
 
@@ -1028,31 +946,29 @@ msgid "Month"
 msgstr "Måned"
 
 #: src/ui/main/stats/stats-view.ui:39
-#, fuzzy
 msgid "Nothing to see here yet"
 msgstr "Ingenting å se her ennå"
 
 #: src/ui/main/stats/stats-view.ui:40
-#, fuzzy
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "Fullfør noen Pomodoroer for å fylle denne!"
+msgstr "Fullfør noen pomodoroer for å fylle opp dette!"
 
 #: src/ui/main/stats/stats-view.vala:830
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "Hoppet over %u dag"
 msgstr[1] "Hoppet over %u dager"
 
 #: src/ui/main/stats/stats-view.vala:836
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "Hoppet over %u uke"
 msgstr[1] "Hoppet over %u uker"
 
 #: src/ui/main/stats/stats-view.vala:842
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "Hoppet over %u måned"
@@ -1071,15 +987,15 @@ msgid "This week"
 msgstr "Denne uken"
 
 #: src/ui/main/stats/stats-view.vala:1086
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u"
 msgstr "Uke %u"
 
 #. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u of %u"
-msgstr "Uke %u av %u"
+msgstr "Uke %u i %u"
 
 #: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
 #: src/ui/main/timer/menus.ui:22
@@ -1095,45 +1011,41 @@ msgid "_Long Break"
 msgstr "_Lang pause"
 
 #: src/ui/main/timer/menus.ui:26
-#, fuzzy
 msgid "_Break"
-msgstr "_Pause"
+msgstr "P_ause"
 
 #: src/ui/main/timer/timer-view.ui:24
-#, fuzzy
 msgid "Open screen overlay"
-msgstr "Åpne skjermoverlegg"
+msgstr "Åpne pauseoverlegg"
 
 #: src/ui/main/timer/timer-view.vala:301
-#, fuzzy
 msgid "Session has expired"
-msgstr "Økten har utløpt"
+msgstr "Økten er utløpt"
 
 #: src/ui/main/timer/widgets/session-progress-bar.vala:1496
-#, fuzzy, c-format
+#, c-format
 msgid "Long break due in <b>%s</b>"
 msgstr "Lang pause om <b>%s</b>"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:25
-#, fuzzy
 msgid "Rewind one minute"
-msgstr "Spol tilbake ett minutt"
+msgstr "Gå ett minutt tilbake"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "Hopp over pause"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
-msgstr ""
+msgstr "_Kompaktmodus"
 
 #: src/ui/main/window.ui:14
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "Forlat _kompaktmodus"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "_Pauseoverlegg"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
@@ -1141,57 +1053,60 @@ msgstr "_Innstillinger"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "_Om Focus Timer"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
 msgstr "_Avslutt"
 
 #: src/ui/main/window.ui:75
-#, fuzzy
 msgid "Primary Menu"
 msgstr "Hovedmeny"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "Holde tidtakeren i gang?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"Den kan fortsette å kjøre i bakgrunnen. Varsler og hurtigtaster fungerer "
+"fortsatt."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "Kjør i bakgrunnen"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "Minimer vinduet"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "Kan ikke kjøre i bakgrunnen"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"Focus Timer har ikke lov til å kjøre i bakgrunnen. Du kan endre dette under "
+"tillatelsene til appen i systeminnstillingene."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "Lyd slått på"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "Lyd slått av"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1199,34 +1114,32 @@ msgstr "På tide med en pause"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
-#, fuzzy
 msgid "Main Window"
 msgstr "Hovedvindu"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "Stil"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "Følg systemet"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "Lys"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "Mørk"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "Åpne i kompaktmodus"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
 #: src/ui/preferences/automation/action/condition-widget.vala:119
-#, fuzzy
 msgid "Started"
 msgstr "Startet"
 
@@ -1237,7 +1150,6 @@ msgid "Paused"
 msgstr "Satt på pause"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:26
-#, fuzzy
 msgid "Edit Custom Action"
 msgstr "Rediger egendefinert handling"
 
@@ -1246,7 +1158,6 @@ msgid "_Cancel"
 msgstr "A_vbryt"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:46
-#, fuzzy
 msgid "_Save"
 msgstr "_Lagre"
 
@@ -1255,136 +1166,112 @@ msgid "Name"
 msgstr "Navn"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:76
-#, fuzzy
 msgid "Trigger"
 msgstr "Utløser"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:80
-#, fuzzy
 msgid "Event"
 msgstr "Hendelse"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
-#, fuzzy
 msgid "Execute a command after an event"
-msgstr "Utfør kommando etter en hendelse"
+msgstr "Kjør en kommando etter en hendelse"
 
 #. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
 #: src/ui/preferences/automation/action/action-edit-window.ui:175
-#, fuzzy
 msgid "Condition"
-msgstr "Vilkår"
+msgstr "Betingelse"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
-#, fuzzy
 msgid "Ensure execution of a second command once condition is no longer met"
-msgstr "Sikre kjøring av en andre kommando når vilkåret ikke lenger er oppfylt"
+msgstr ""
+"Sørg for at en ny kommando kjøres når betingelsen ikke lenger er oppfylt"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
-#, fuzzy
 msgid "Events"
 msgstr "Hendelser"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:125
-#, fuzzy
 msgid "Add _Event"
 msgstr "Legg til _hendelse"
 
 #. translators: Filter (verb)
 #: src/ui/preferences/automation/action/action-edit-window.ui:140
-#, fuzzy
 msgid "_Filter"
 msgstr "_Filter"
 
 #. translators: Filter (noun)
 #: src/ui/preferences/automation/action/action-edit-window.ui:160
-#, fuzzy
 msgid "Filter"
 msgstr "Filter"
 
 #. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
-#, fuzzy
 msgid "Shell Command"
-msgstr "Shell-kommando"
+msgstr "Skallkommando"
 
 #. translators: Shell commands group heading
 #: src/ui/preferences/automation/action/action-edit-window.ui:203
-#, fuzzy
 msgid "Commands"
 msgstr "Kommandoer"
 
 #. translators: Shell command ran when the condition becomes true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:209
-#, fuzzy
 msgid "Condition Met Command"
-msgstr "Kommando ved oppfylt vilkår"
+msgstr "Kommando når betingelsen er oppfylt"
 
 #. translators: Shell command ran when the condition stops being true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:216
-#, fuzzy
 msgid "Condition Not Met Command"
-msgstr "Kommando ved ikke oppfylt vilkår"
+msgstr "Kommando når betingelsen ikke er oppfylt"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:227
-#, fuzzy
 msgid "Working Directory"
 msgstr "Arbeidsmappe"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:242
-#, fuzzy
 msgid "Use Subshell"
 msgstr "Bruk undershell"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:243
-#, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
-msgstr "Kjør programmet fra et undershell som f.eks. sh -c ''"
+msgstr "Kjør programmet fra en undershell, for eksempel sh -c ''"
 
 #. translators: Toggle for passing JSON when running a shell command
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
-#, fuzzy
 msgid "Pass Input Data"
 msgstr "Send inndata"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:250
-#, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
-msgstr "I stedet for å sende variabler kan du prosessere et JSON-objekt"
+msgstr "I stedet for å sende variabler kan du behandle et JSON-objekt"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:255
-#, fuzzy
 msgid "Wait For Completion"
 msgstr "Vent på fullføring"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:256
-#, fuzzy
 msgid "Block execution of other commands until the command completes"
 msgstr "Blokker kjøring av andre kommandoer til kommandoen er ferdig"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:266
-#, fuzzy
 msgid "_Delete Action"
 msgstr "_Slett handling"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:230
-#, fuzzy
 msgid "No events specified yet."
-msgstr "Ingen hendelser er spesifisert ennå."
+msgstr "Ingen hendelser er angitt ennå."
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:248
-#, fuzzy
 msgid "Add Custom Action"
 msgstr "Legg til egendefinert handling"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:249
-#, fuzzy
 msgid "_Add"
 msgstr "_Legg til"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:438
-#, fuzzy
 msgid "Select Working Directory"
 msgstr "Velg arbeidsmappe"
 
@@ -1394,17 +1281,14 @@ msgid "_Select"
 msgstr "_Velg"
 
 #: src/ui/preferences/automation/action/action-listboxrow.vala:67
-#, fuzzy
 msgid "Untitled action"
-msgstr "Navnløs handling"
+msgstr "Handling uten navn"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:28
-#, fuzzy
 msgid "Add Condition"
-msgstr "Legg til vilkår"
+msgstr "Legg til betingelse"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:45
-#, fuzzy
 msgid "Add Group"
 msgstr "Legg til gruppe"
 
@@ -1420,60 +1304,49 @@ msgstr "ELLER"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
-#, fuzzy
 msgid "Is"
 msgstr "Er"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
-#, fuzzy
 msgid "Is Not"
 msgstr "Er ikke"
 
 #. translators: Comparison operator for numbers.
 #: src/ui/preferences/automation/action/condition-widget.ui:42
-#, fuzzy
 msgid "Equals"
 msgstr "Er lik"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:43
-#, fuzzy
 msgid "Greater Than"
 msgstr "Større enn"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:44
-#, fuzzy
 msgid "Less Than"
 msgstr "Mindre enn"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:70
-#, fuzzy
 msgid "Yes"
 msgstr "Ja"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:71
-#, fuzzy
 msgid "No"
 msgstr "Nei"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:98
-#, fuzzy
 msgid "Minutes"
 msgstr "Minutter"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:99
-#, fuzzy
 msgid "Seconds"
 msgstr "Sekunder"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:100
-#, fuzzy
 msgid "Hours"
 msgstr "Timer"
 
 #. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
-#, fuzzy
 msgid "Select Field…"
 msgstr "Velg felt…"
 
@@ -1484,24 +1357,20 @@ msgstr "Status"
 
 #. translators: Whether the timer is running, followed by Yes/No.
 #: src/ui/preferences/automation/action/condition-widget.vala:123
-#, fuzzy
 msgid "Running"
 msgstr "Kjører"
 
 #. translators: Timer duration, followed by a value.
 #: src/ui/preferences/automation/action/condition-widget.vala:127
-#, fuzzy
 msgid "Duration"
 msgstr "Varighet"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:19
 #: src/ui/preferences/automation/action/variable-popover.ui:161
-#, fuzzy
 msgid "Insert Variable"
 msgstr "Sett inn variabel"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:132
-#, fuzzy
 msgid "Format"
 msgstr "Format"
 
@@ -1510,7 +1379,7 @@ msgstr "Format"
 #: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "Det trengs ekstra tillatelser for å kjøre kommandoer"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
@@ -1518,131 +1387,125 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"Egendefinerte handlinger kjører skallkommandoer, noe som krever tilgang "
+"utenfor Flatpak-sandkassen. Gi denne tilgangen bare hvis du forstår "
+"kommandoene dine og stoler på Focus Timer – den tillater kjøring av "
+"vilkårlige kommandoer."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"Legg til følgende i <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
+"under <b>Session Bus</b>:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
-msgstr ""
+msgstr "eller via terminalen:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "Start Focus Timer på nytt for at endringen skal tre i kraft."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "Kopiert"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
-#, fuzzy
 msgid "_Log"
 msgstr "_Logg"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:15
-#, fuzzy
 msgid "Show execution log"
-msgstr "Vis kjørelogg"
+msgstr "Vis kjøringslogg"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:28
-#, fuzzy
 msgid "Learn More"
-msgstr "Lær mer"
+msgstr "Les mer"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
 msgstr ""
+"Kjør skallkommandoer automatisk ved hendelser eller betingelser i tidtakeren"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "Autostart"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "Start appen automatisk når du logger inn"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"Appen starter i bakgrunnen. Statusikonet og hurtigtastene er tilgjengelige."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
-#, fuzzy
 msgid "Disabled"
-msgstr "Deaktivert"
+msgstr "Slått av"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
-#, fuzzy
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
 msgstr ""
-"Globale hurtigtaster lar deg kontrollere appen selv når den ikke er på "
-"skjermen. De virker så lenge appen kjører i bakgrunnen."
+"Globale hurtigtaster styrer appen selv når den ikke er på skjermen. De "
+"fungerer så lenge appen kjører i bakgrunnen."
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
-#, fuzzy
 msgid "Open app settings for editing global shortcuts"
-msgstr "Åpne appinnstillinger for å redigere globale hurtigtaster"
+msgstr "Åpne appinnstillingene for å redigere globale hurtigtaster"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
-#, fuzzy
 msgid "_Edit"
 msgstr "_Rediger"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
-#, fuzzy
 msgid "Rewind One Minute"
-msgstr "Spol tilbake ett minutt"
+msgstr "Gå ett minutt tilbake"
 
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
-#, fuzzy
 msgid "Announcements"
-msgstr "Kunngjøringer"
+msgstr "Forhåndsvarsler"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "Varsel før slutt"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "Varslingstid"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "Fullskjermsvarsel som hjelper deg å gå bort fra datamaskinen"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
-#, fuzzy
 msgid "Lock Delay"
-msgstr "Forsinkelse for låsing"
+msgstr "Forsinkelse før låsing"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
-#, fuzzy
 msgid "Period of inactivity to lock the screen"
-msgstr "Periode med inaktivitet før skjermen låses"
+msgstr "Inaktivitetsperiode før skjermen låses"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
-#, fuzzy
 msgid "Reopen Delay"
-msgstr "Forsinkelse for gjenåpning"
+msgstr "Forsinkelse før gjenåpning"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
-#, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
-msgstr ""
-"Periode med inaktivitet før overlegget gjenåpnes etter at det er fjernet"
+msgstr "Inaktivitetsperiode før overlegget åpnes igjen etter at det er lukket"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
-#, fuzzy
 msgid "Never"
 msgstr "Aldri"
 
@@ -1651,47 +1514,39 @@ msgid "Notifications"
 msgstr "Varsler"
 
 #: src/ui/preferences/preferences-window.vala:44
-#, fuzzy
 msgid "Sounds"
 msgstr "Lyder"
 
 #: src/ui/preferences/preferences-window.vala:51
-#, fuzzy
 msgid "Appearance"
 msgstr "Utseende"
 
 #: src/ui/preferences/preferences-window.vala:58
-#, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "Hurtigtaster"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "Integrasjoner"
 
 #: src/ui/preferences/preferences-window.vala:78
-#, fuzzy
 msgid "Automation"
-msgstr "Automasjon"
+msgstr "Automatisering"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
-#, fuzzy
 msgid "Alert Sounds"
 msgstr "Varsellyder"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
-#, fuzzy
 msgid "Pomodoro Finished Sound"
-msgstr "Lyd ved ferdig Pomodoro"
+msgstr "Lyd når pomodoro er ferdig"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
-#, fuzzy
 msgid "Break Finished Sound"
-msgstr "Lyd ved ferdig pause"
+msgstr "Lyd når pause er ferdig"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
-#, fuzzy
 msgid "Background Sound"
 msgstr "Bakgrunnslyd"
 
@@ -1709,15 +1564,14 @@ msgstr "Tikking av klokke"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "Metronom"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "Brun støy"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
-#, fuzzy
 msgid "None"
 msgstr "Ingen"
 
@@ -1730,67 +1584,57 @@ msgid "Select Custom Sound"
 msgstr "Velg egendefinert lyd"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
-#, fuzzy
 msgid "Pomodoro Duration"
-msgstr "Varighet for Pomodoro"
+msgstr "Varighet for pomodoro"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
-#, fuzzy
 msgid "Short Break Duration"
 msgstr "Varighet for kort pause"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:44
-#, fuzzy
 msgid "Long Break Duration"
 msgstr "Varighet for lang pause"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:56
-#, fuzzy
 msgid "Number of Cycles"
 msgstr "Antall sykluser"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:95
-#, fuzzy
 msgid "Behavior"
 msgstr "Oppførsel"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "Sett på pause når skjermen låses"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
-#, fuzzy
 msgid "Confirm Starting a Break"
-msgstr "Bekreft start av en pause"
+msgstr "Bekreft start av pause"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
-#, fuzzy
 msgid "Confirm Starting a Pomodoro"
-msgstr "Bekreft start av en Pomodoro"
+msgstr "Bekreft start av pomodoro"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
-#, fuzzy, c-format
+#, c-format
 msgid "A single session will take <b>%s</b>"
-msgstr "En enkelt økt vil ta <b>%s</b>"
+msgstr "Én økt varer <b>%s</b>"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:123
-#, fuzzy, c-format
+#, c-format
 msgid "<b>%u%%</b> of the time will be allocated for breaks"
-msgstr "<b>%u%%</b> av tiden vil bli satt av til pauser"
+msgstr "<b>%u%%</b> av tiden settes av til pauser"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
-#, fuzzy
 msgid "Apply changes to ongoing Pomodoro?"
-msgstr "Bruk endringer på pågående Pomodoro?"
+msgstr "Bruke endringene på pågående pomodoro?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
-#, fuzzy
 msgid "Apply changes to ongoing break?"
-msgstr "Bruk endringer på pågående pause?"
+msgstr "Bruke endringene på pågående pause?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
-#, fuzzy
 msgid "Apply"
 msgstr "Bruk"
 
