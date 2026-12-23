@@ -44,19 +44,15 @@
 
 ### Flatpak (recommended)
 
-To get latest releases we recommend installing the app from [Flathub](https://flathub.org/apps/io.github.focustimerhq.FocusTimer):
+Install from [Flathub](https://flathub.org/apps/io.github.focustimerhq.FocusTimer) to get the latest releases:
 
 ```bash
 flatpak install --user flathub io.github.focustimerhq.FocusTimer
 ```
 
-If you're switching from the gnome-pomodoro and want to keep your data, copy `~/.local/share/gnome-pomodoro/database.sqlite` to `~/.var/app/io.github.focustimerhq.FocusTimer/data/focus-timer/database.sqlite`.
+If you're switching from gnome-pomodoro and want to keep your data, copy the database file `~/.local/share/gnome-pomodoro/database.sqlite` to `~/.var/app/io.github.focustimerhq.FocusTimer/data/focus-timer/database.sqlite`.
 
-### Distributions
-
-Find a community-maintained package in your distro repos:
-
-#### Fedora
+### Fedora
 
 ```bash
 sudo dnf install focus-timer gnome-shell-extension-focus-timer
