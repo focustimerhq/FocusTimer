@@ -1355,7 +1355,9 @@ namespace Ft
                                                   "time-block-id",
                                                   time_block_id_value);
 
-                session.append (time_block);
+                // Session.append aligns scheduled blocks and would erase time away between saved blocks.
+                session.time_blocks.append (time_block);
+                session.emit_added (time_block);
             }
 
             // Fetch all gaps for this session
