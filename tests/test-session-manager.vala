@@ -5510,7 +5510,6 @@ namespace Tests
             var session = new Ft.Session ();
             session.append (time_block_1);
             session.append (time_block_2);
-            // A new block can start well after the previous one if the user stepped away.
             time_block_2.move_by (10 * Ft.Interval.MINUTE);
 
             Ft.Timestamp.freeze_to (gap.start_time);
