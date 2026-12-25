@@ -6,7 +6,7 @@
 
 namespace Gnome
 {
-    public class IdleMonitorProvider : Ft.Provider, Ft.IdleMonitorProvider
+    public class IdleMonitorProvider : Ft.Provider, Ft.IdleMonitorProvider, Ft.InputIdleProvider
     {
         /**
          * We typically define the timeout relative to a given reference-time. Mutter counts idle-time from the
@@ -87,7 +87,7 @@ namespace Gnome
             }
         }
 
-        private int64 get_idle_time () throws GLib.Error
+        public int64 get_idle_time () throws GLib.Error
         {
             if (this.idle_time_freeze_count > 0 && this.idle_time >= 0) {
                 return this.idle_time;
