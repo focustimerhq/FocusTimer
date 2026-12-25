@@ -662,24 +662,19 @@ namespace Ft
                     this.mark_gap_end (previous_gap, timestamp);
                 }
 
-                // The next Pomodoro is selected before the first input after a break.
-                var unstarted = this._timer.user_data == previous_time_block && !this._timer.is_started ();
                 if (previous_time_block.get_status () == Ft.TimeBlockStatus.IN_PROGRESS) {
-                    var end_time = unstarted ? previous_time_block.start_time : timestamp;
-                    this.mark_time_block_end (previous_time_block, end_time);
+                    this.mark_time_block_end (previous_time_block, timestamp);
                 }
 
                 if (this.current_time_block_entered) {
                     this.leave_time_block (previous_time_block);
                 }
 
-                if (this._current_time_block != previous_time_block || this._current_session != previous_session) {
+                if (this._current_time_block != previous_time_block ||
+                    this._current_session != previous_session)
+                {
                     GLib.debug ("The time-block was changed during `leave-time-block` emission.");
                     return;
-                }
-
-                if (unstarted) {
-                    previous_session.remove (previous_time_block);
                 }
             }
 
@@ -1629,6 +1624,9 @@ namespace Ft
                 time_block.end_time = timestamp - this._timer.state.finished_time < overdue_limit
                         ? timestamp
                         : this._timer.state.finished_time;
+            }
+            else if (!this._timer.is_started () && this._timer.user_data == time_block) {
+                time_block.end_time = time_block.start_time;
             }
             else {
                 time_block.end_time = timestamp;
