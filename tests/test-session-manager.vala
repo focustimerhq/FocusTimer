@@ -87,6 +87,8 @@ namespace Tests
 
             this.add_test ("reset__empty_session", this.test_reset__empty_session);
             this.add_test ("reset", this.test_reset);
+            this.add_test ("expire_session__waiting_for_activity",
+                           this.test_expire_session__waiting_for_activity);
             this.add_test ("expire_session__after_timeout", this.test_expire_session__after_timeout);
             this.add_test ("expire_session__after_suspend", this.test_expire_session__after_suspend);
 
@@ -2205,6 +2207,36 @@ namespace Tests
             });
             assert_cmpuint (session_changed_emitted, GLib.CompareOperator.EQ, 1);
             assert_cmpuint (notify_expiry_time_emitted, GLib.CompareOperator.EQ, 1);
+        }
+
+        private void finish_block (Ft.TimeBlock block)
+        {
+            Ft.Timestamp.freeze_to (block.end_time);
+            this.timer.finish (block.end_time);
+        }
+
+        public void test_expire_session__waiting_for_activity ()
+        {
+            var session_manager = new Ft.SessionManager.with_timer (this.timer);
+            this.timer.start ();
+            var session = session_manager.current_session;
+            var pomodoro = session_manager.current_time_block;
+            this.finish_block (pomodoro);
+            var short_break = session_manager.current_time_block;
+            this.finish_block (short_break);
+
+            var waiting = session_manager.current_time_block;
+            assert_true (waiting.state == Ft.State.POMODORO);
+            assert_false (this.timer.is_started ());
+            Ft.Timestamp.freeze_to (session.expiry_time);
+            session_manager.check_current_session_expired ();
+
+            assert_true (session_manager.current_state == Ft.State.STOPPED);
+            assert_true (session_manager.current_session != session);
+            assert_true (pomodoro.get_status () == Ft.TimeBlockStatus.COMPLETED);
+            assert_true (session.get_last_time_block () == short_break);
+            assert_true (waiting.duration == 0);
+            assert_cmpfloat_with_epsilon (waiting.get_weight (), 0.0, EPSILON);
         }
 
         /**
