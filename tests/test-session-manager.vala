@@ -2209,34 +2209,36 @@ namespace Tests
             assert_cmpuint (notify_expiry_time_emitted, GLib.CompareOperator.EQ, 1);
         }
 
-        private void finish_block (Ft.TimeBlock block)
-        {
-            Ft.Timestamp.freeze_to (block.end_time);
-            this.timer.finish (block.end_time);
-        }
-
         public void test_expire_session__waiting_for_activity ()
         {
             var session_manager = new Ft.SessionManager.with_timer (this.timer);
-            this.timer.start ();
-            var session = session_manager.current_session;
-            var pomodoro = session_manager.current_time_block;
-            this.finish_block (pomodoro);
-            var short_break = session_manager.current_time_block;
-            this.finish_block (short_break);
 
-            var waiting = session_manager.current_time_block;
-            assert_true (waiting.state == Ft.State.POMODORO);
+            this.timer.start ();
+
+            var session = session_manager.current_session;
+            var pomodoro_1 = session_manager.current_time_block;
+            Ft.Timestamp.freeze_to (pomodoro_1.end_time);
+            this.timer.finish (pomodoro_1.end_time);
+
+            var short_break = session_manager.current_time_block;
+            Ft.Timestamp.freeze_to (short_break.end_time);
+            this.timer.finish (short_break.end_time);
+
+            var pomodoro_2 = session_manager.current_time_block;
+            assert_true (pomodoro_2.state == Ft.State.POMODORO);
             assert_false (this.timer.is_started ());
+
             Ft.Timestamp.freeze_to (session.expiry_time);
             session_manager.check_current_session_expired ();
-
             assert_true (session_manager.current_state == Ft.State.STOPPED);
             assert_true (session_manager.current_session != session);
-            assert_true (pomodoro.get_status () == Ft.TimeBlockStatus.COMPLETED);
-            assert_true (session.get_last_time_block () == short_break);
-            assert_true (waiting.duration == 0);
-            assert_cmpfloat_with_epsilon (waiting.get_weight (), 0.0, EPSILON);
+
+            assert_true (pomodoro_2.get_status () == Ft.TimeBlockStatus.UNCOMPLETED);
+            assert_cmpvariant (
+                new GLib.Variant.int64 (pomodoro_2.duration),
+                new GLib.Variant.int64 (0)
+            );
+            assert_cmpfloat_with_epsilon (pomodoro_2.get_weight (), 0.0, EPSILON);
         }
 
         /**
