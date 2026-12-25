@@ -5527,6 +5527,10 @@ namespace Tests
             assert_nonnull (new_session_manager.current_gap);
             assert_true (new_session_manager.current_state == Ft.State.SHORT_BREAK);
             assert_true (new_timer.is_paused ());
+            assert_cmpvariant (
+                new GLib.Variant.int64 (new_timer.calculate_remaining (gap.start_time)),
+                new GLib.Variant.int64 (4 * Ft.Interval.MINUTE)
+            );
 
             var restored_session = new_session_manager.current_session;
             var restored_time_block_1 = restored_session.get_nth_time_block (0);
