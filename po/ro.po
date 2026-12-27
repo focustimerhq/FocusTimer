@@ -1,0 +1,1685 @@
+# Romanian translation for focus-timer
+# Copyright (c) 2026 focus-timer contributors
+# This file is distributed under the same license as the focus-timer package.
+#
+# Authors:
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: focus-timer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
+"PO-Revision-Date: 2026-12-27 12:00+0100\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
+"Language-Team: Romanian <https://hosted.weblate.org/projects/focus-timer/focus-timer/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2;\n"
+
+#. translators: App name. Translate it if your language has a natural
+#. equivalent such as "Concentration Timer", and use the same form in all other
+#. strings.
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
+msgid "Focus Timer"
+msgstr "Focus Timer"
+
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
+msgid "Work better with regular breaks"
+msgstr "Lucrează mai bine cu pauze regulate"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
+msgid "pomodoro;timer;productivity;time tracker;time management;"
+msgstr ""
+"pomodoro;timer;focus;temporizator;cronometru;productivitate;monitorizare "
+"timp;gestionarea timpului;"
+
+#. translators: App description shown in software centers. "Stays out of your
+#. way"
+#. and "asks for little interaction" mean that the app does not distract and
+#. needs
+#. little manual control: it runs in the background and, for example, pauses
+#. the countdown when the screen is locked and resumes it on return.
+#. "Short focus intervals" are the pomodoros (not whole sessions).
+#. Avoid literal renderings of idioms such as "get started" and "keep your mind
+#. fresh".
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
+msgid ""
+"A Pomodoro timer that stays out of your way while you work. It asks for "
+"little interaction, and helps you step away from the computer when it's time "
+"for a break. Short focus intervals make it easier to get started, and regular"
+" breaks keep your mind fresh throughout the day."
+msgstr ""
+"Un temporizator pomodoro care rulează discret în fundal cât timp lucrezi. Are"
+" nevoie de puțină atenție și te ajută să te ridici de la calculator când vine"
+" pauza. Intervalele scurte de concentrare te ajută să te apuci de treabă fără"
+" amânări, iar pauzele regulate reduc oboseala de peste zi."
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+msgid "Features:"
+msgstr "Funcționalități:"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
+msgid "Screen overlay during breaks"
+msgstr "Ecran de pauză în timpul pauzelor"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
+msgid "System tray icon"
+msgstr "Pictogramă în zona de notificare"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
+msgid "Keyboard shortcuts to control the timer"
+msgstr "Scurtături de tastatură pentru controlul temporizatorului"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
+msgid "Daily, weekly, and monthly statistics"
+msgstr "Statistici zilnice, săptămânale și lunare"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
+msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
+msgstr ""
+"Comenzi personalizate la evenimentele temporizatorului și control prin linia "
+"de comandă și D-Bus"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
+msgid "GNOME Shell extension for deeper desktop integration"
+msgstr "Extensie GNOME Shell pentru o integrare mai bună cu mediul desktop"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
+#: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
+#: src/ui/preferences/preferences-window.vala:30
+msgid "Timer"
+msgstr "Temporizator"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
+msgid "Daily stats"
+msgstr "Statistici zilnice"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
+msgid "Monthly stats"
+msgstr "Statistici lunare"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:84
+#: src/plugins/sni/indicator-provider.vala:303
+#: src/plugins/sni/indicator-provider.vala:309
+#: src/ui/preferences/preferences-window.ui:6
+msgid "Preferences"
+msgstr "Preferințe"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
+msgid "Screen overlay"
+msgstr "Ecran de pauză"
+
+#: src/application.vala:210 src/application.vala:698
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
+msgid "Start or Stop"
+msgstr "Pornește sau oprește"
+
+#: src/application.vala:213 src/application.vala:701
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
+msgid "Start, Pause or Resume"
+msgstr "Pornește, suspendă sau reia"
+
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
+#: src/plugins/sni/indicator-provider.vala:253
+#: src/plugins/sni/indicator-provider.vala:368
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:69
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:239
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Start Pomodoro"
+msgstr "Pornește un pomodoro"
+
+#: src/application.vala:219
+msgid "Start break"
+msgstr "Pornește o pauză"
+
+#: src/application.vala:222
+msgid "Start short break"
+msgstr "Pornește o pauză scurtă"
+
+#: src/application.vala:225
+msgid "Start long break"
+msgstr "Pornește o pauză lungă"
+
+#. Actions
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
+msgid "Start"
+msgstr "Pornește"
+
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
+#: src/plugins/sni/indicator-provider.vala:265
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:139
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
+msgid "Stop"
+msgstr "Oprește"
+
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
+#: src/plugins/sni/indicator-provider.vala:256
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:83
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
+msgid "Pause"
+msgstr "Suspendă"
+
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
+#: src/plugins/sni/indicator-provider.vala:259
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:97
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
+msgid "Resume"
+msgstr "Reia"
+
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
+msgid "Skip"
+msgstr "Omite"
+
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
+msgid "Rewind"
+msgstr "Dă înapoi"
+
+#: src/application.vala:244 src/application.vala:247
+msgid "SECONDS"
+msgstr "SECUNDE"
+
+#: src/application.vala:246
+msgid "Extend current Pomodoro or break"
+msgstr "Prelungește pomodoro-ul sau pauza curentă"
+
+#: src/application.vala:249 src/core/event.vala:320
+#: src/plugins/sni/indicator-provider.vala:271
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:39
+msgid "Reset"
+msgstr "Resetează"
+
+#: src/application.vala:253
+msgid "Print timer status"
+msgstr "Afișează starea temporizatorului"
+
+#: src/application.vala:257
+msgid "Show preferences"
+msgstr "Afișează preferințele"
+
+#: src/application.vala:261
+msgid "Quit application"
+msgstr "Închide aplicația"
+
+#: src/application.vala:264
+msgid "Print version information and exit"
+msgstr "Afișează informațiile despre versiune și iese"
+
+#: src/application.vala:318
+msgid "Timer Options:"
+msgstr "Opțiuni pentru temporizator:"
+
+#: src/application.vala:319
+msgid "Show options for controlling the timer"
+msgstr "Afișează opțiunile de control al temporizatorului"
+
+#: src/application.vala:326
+#, c-format
+msgid "Bugs may be reported at: %s"
+msgstr "Erorile pot fi raportate la: %s"
+
+#. translators: Raise the app's main window and give it keyboard focus.
+#: src/application.vala:715
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
+msgid "Bring to Focus"
+msgstr "Adu în prim-plan"
+
+#. TODO: use ngettext, pass first formatted number
+#. translators: time remaining eg. "3 minutes 50 seconds remaining"
+#: src/application.vala:924 src/core/notification-manager.vala:135
+#: src/plugins/sni/indicator-provider.vala:25
+#, c-format
+msgid "%s remaining"
+msgstr "Timp rămas: %s"
+
+#: src/application.vala:969
+msgid "Invalid use. Pass one flag for controlling the timer at a time."
+msgstr ""
+"Utilizare nevalidă. Specifică o singură opțiune de control al "
+"temporizatorului odată."
+
+#: src/core/action-manager.vala:113
+#, c-format
+msgid "Custom action \"%s\" has failed"
+msgstr "Acțiunea personalizată „%s” a eșuat"
+
+#: src/core/command.vala:379
+msgid "Reached timeout"
+msgstr "Timpul de așteptare a expirat"
+
+#: src/core/command.vala:408
+msgid "Failed to execute command"
+msgstr "Comanda nu a putut fi executată"
+
+#: src/core/command.vala:491 src/core/command.vala:506
+msgid "Command is empty"
+msgstr "Comanda este goală"
+
+#: src/core/command.vala:510
+msgid "Unclosed quotation mark"
+msgstr "Ghilimele neînchise"
+
+#: src/core/command.vala:515
+msgid "Invalid command"
+msgstr "Comandă nevalidă"
+
+#: src/core/command.vala:540 src/core/expression.vala:859
+#, c-format
+msgid "Unknown variable \"%s\""
+msgstr "Variabilă necunoscută „%s”"
+
+#: src/core/command.vala:546 src/core/expression.vala:236
+#, c-format
+msgid "Unknown format \"%s\""
+msgstr "Format necunoscut „%s”"
+
+#: src/core/command.vala:619
+#, c-format
+msgid "Program \"%s\" not found"
+msgstr "Programul „%s” nu a fost găsit"
+
+#: src/core/event.vala:180
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
+msgid "Actions"
+msgstr "Acțiuni"
+
+#: src/core/event.vala:183
+msgid "Countdown"
+msgstr "Numărătoare inversă"
+
+#: src/core/event.vala:186
+#: src/ui/preferences/timer/preferences-panel-timer.ui:17
+msgid "Session"
+msgstr "Sesiune"
+
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
+msgid "Other"
+msgstr "Altele"
+
+#: src/core/event.vala:270
+msgid "Started the timer"
+msgstr "Temporizatorul a fost pornit"
+
+#: src/core/event.vala:278
+msgid "Stopped the timer manually"
+msgstr "Temporizatorul a fost oprit manual"
+
+#: src/core/event.vala:286
+msgid ""
+"The countdown has been manually paused. Not triggered when locking the screen"
+" or when suspending the system."
+msgstr ""
+"Numărătoarea inversă a fost suspendată manual. Nu se declanșează la blocarea "
+"ecranului sau la suspendarea sistemului."
+
+#: src/core/event.vala:294
+msgid "The countdown has been manually resumed"
+msgstr "Numărătoarea inversă a fost reluată manual"
+
+#: src/core/event.vala:302
+msgid "Jumped to the next time-block before the countdown has finished"
+msgstr ""
+"S-a trecut la următorul interval înainte de finalizarea numărătorii inverse"
+
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
+msgid "The rewind action has been used. It adds a pause in the past."
+msgstr ""
+"A fost folosită acțiunea de dare înapoi. Aceasta adaugă o suspendare în "
+"trecut."
+
+#. translators: Description of the Reset event: the user discarded the ongoing
+#. session.
+#: src/core/event.vala:322
+msgid "Manually cleared the session"
+msgstr "Sesiunea a fost ștearsă manual"
+
+#. Countdown
+#. translators: Whether the timer has finished countdown, followed by Yes/No.
+#: src/core/event.vala:330
+#: src/ui/preferences/automation/action/action-edit-window.ui:20
+#: src/ui/preferences/automation/action/condition-widget.vala:125
+msgid "Finished"
+msgstr "Finalizat"
+
+#: src/core/event.vala:331
+msgid ""
+"The countdown has finished. If waiting for confirmation, the duration of the "
+"time-block may still be altered."
+msgstr ""
+"Numărătoarea inversă s-a finalizat. Dacă se așteaptă confirmarea, durata "
+"intervalului mai poate fi modificată."
+
+#. translators: Event name. Past tense of "change".
+#: src/core/event.vala:339
+msgid "Changed"
+msgstr "Modificat"
+
+#: src/core/event.vala:340
+msgid "Triggered on any change related to the countdown"
+msgstr "Se declanșează la orice modificare legată de numărătoarea inversă"
+
+#. Session
+#: src/core/event.vala:348
+msgid "Confirm Advancement"
+msgstr "Confirmare trecere mai departe"
+
+#: src/core/event.vala:349
+msgid "Manual confirmation is required to start the next time-block"
+msgstr "Este necesară confirmarea manuală pentru pornirea următorului interval"
+
+#. translators: Event name. Past tense of "advance". The timer moved on to the
+#. next time-block.
+#: src/core/event.vala:357
+msgid "Advanced"
+msgstr "Avansare"
+
+#: src/core/event.vala:358
+msgid "Transitioned or skipped to the next time-block"
+msgstr "S-a trecut sau s-a sărit la următorul interval"
+
+#. translators: Event name. Session transitioned to a new state (pomodoro,
+#. break, stopped).
+#: src/core/event.vala:366
+msgid "State Changed"
+msgstr "Stare modificată"
+
+#. translators: Break type change: a short break turns into a long break, or
+#. the reverse.
+#: src/core/event.vala:368
+msgid "Transitioned to the next time-block or when a break type changed"
+msgstr "S-a trecut la următorul interval sau s-a schimbat tipul pauzei"
+
+#. translators: Event name. The planned sequence of pomodoros and breaks
+#. changed. Think "change of plan".
+#: src/core/event.vala:376
+msgid "Rescheduled"
+msgstr "Reprogramat"
+
+#: src/core/event.vala:377
+msgid "Triggered when scheduled time-blocks have changed"
+msgstr "Se declanșează când intervalele programate se modifică"
+
+#. translators: Event name. Use a form that works as a label (noun or
+#. participle).
+#: src/core/event.vala:385
+msgid "Expired"
+msgstr "Expirat"
+
+#: src/core/event.vala:386
+msgid "Triggered when the session was reset after inactivity"
+msgstr ""
+"Se declanșează când sesiunea este resetată după o perioadă de inactivitate"
+
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
+#: src/plugins/sni/indicator-provider.vala:274
+#: src/ui/main/stats/stats-day-page.ui:98
+#: src/ui/main/stats/stats-day-page.vala:83
+#: src/ui/main/stats/stats-month-page.ui:35
+#: src/ui/main/stats/stats-month-page.vala:36
+#: src/ui/main/stats/stats-week-page.ui:39
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
+#: src/ui/preferences/automation/action/condition-widget.ui:56
+msgid "Pomodoro"
+msgstr "Pomodoro"
+
+#: src/core/notification-manager.vala:318
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:243
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Take a break"
+msgstr "Ia o pauză"
+
+#: src/core/notification-manager.vala:322
+msgid "Take a short break"
+msgstr "Ia o pauză scurtă"
+
+#: src/core/notification-manager.vala:326
+msgid "Take a long break"
+msgstr "Ia o pauză lungă"
+
+#: src/core/notification-manager.vala:385
+msgid "Pomodoro is about to end"
+msgstr "Pomodoro-ul se încheie curând"
+
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
+#: src/plugins/sni/indicator-provider.vala:372
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/overlays/screen-overlay.ui:5
+msgid "Take a Break"
+msgstr "Ia o pauză"
+
+#: src/core/notification-manager.vala:392
+msgid "Break is about to end"
+msgstr "Pauza se încheie curând"
+
+#: src/core/notification-manager.vala:403
+msgid "+1 minute"
+msgstr "+1 minut"
+
+#: src/core/notification-manager.vala:425
+msgid "Get ready…"
+msgstr "Pregătește-te…"
+
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
+msgid "Pomodoro is over!"
+msgstr "Pomodoro-ul s-a încheiat!"
+
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
+msgid "Break is over!"
+msgstr "Pauza s-a încheiat!"
+
+#: src/core/notification-manager.vala:485
+msgid "Confirm the start of a Pomodoro…"
+msgstr "Confirmă pornirea unui pomodoro…"
+
+#: src/core/notification-manager.vala:490
+msgid "Confirm the start of a break…"
+msgstr "Confirmă pornirea unei pauze…"
+
+#: src/core/notification-manager.vala:495
+msgid "Confirm the start of a short break…"
+msgstr "Confirmă pornirea unei pauze scurte…"
+
+#: src/core/notification-manager.vala:500
+msgid "Confirm the start of a long break…"
+msgstr "Confirmă pornirea unei pauze lungi…"
+
+#: src/core/notification-manager.vala:513
+#: src/plugins/sni/indicator-provider.vala:369
+msgid "Skip Break"
+msgstr "Omite pauza"
+
+#: src/core/sound-player.vala:101
+msgid "Failed to initialize playback"
+msgstr "Redarea nu a putut fi inițializată"
+
+#: src/core/sounds.vala:112
+msgid "File not found"
+msgstr "Fișierul nu a fost găsit"
+
+#: src/core/sounds.vala:116
+msgid "File type not supported"
+msgstr "Tip de fișier neacceptat"
+
+#: src/core/state.vala:75
+#: src/ui/preferences/automation/action/condition-widget.ui:58
+msgid "Stopped"
+msgstr "Oprit"
+
+#: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
+#: src/ui/preferences/automation/action/condition-widget.ui:57
+msgid "Break"
+msgstr "Pauză"
+
+#: src/core/state.vala:84 src/plugins/sni/indicator-provider.vala:275
+msgid "Short Break"
+msgstr "Pauză scurtă"
+
+#: src/core/state.vala:87 src/plugins/sni/indicator-provider.vala:276
+msgid "Long Break"
+msgstr "Pauză lungă"
+
+#. translators: Short form for number of hours. Use your language's standard
+#. unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:117
+#, c-format
+msgid "%uh"
+msgstr "%u h"
+
+#. translators: Short form for number of minutes. Use your language's standard
+#. unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:126
+#, c-format
+msgid "%um"
+msgstr "%u min"
+
+#: src/core/utils.vala:72
+#, c-format
+msgid "%u hour"
+msgid_plural "%u hours"
+msgstr[0] "%u oră"
+msgstr[1] "%u ore"
+msgstr[2] "%u de ore"
+
+#: src/core/utils.vala:81
+#, c-format
+msgid "%u minute"
+msgid_plural "%u minutes"
+msgstr[0] "%u minut"
+msgstr[1] "%u minute"
+msgstr[2] "%u de minute"
+
+#: src/core/utils.vala:90
+#, c-format
+msgid "%u second"
+msgid_plural "%u seconds"
+msgstr[0] "%u secundă"
+msgstr[1] "%u secunde"
+msgstr[2] "%u de secunde"
+
+#: src/core/variables.vala:116
+msgid "The exact time of the current event."
+msgstr "Ora exactă a evenimentului curent."
+
+#: src/core/variables.vala:121
+msgid ""
+"The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
+msgstr ""
+"Faza curentă a ciclului pomodoro. Valori posibile: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
+
+#: src/core/variables.vala:126
+msgid ""
+"Status of the current time-block. Possible values: <tt>scheduled</tt>, "
+"<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+msgstr ""
+"Starea intervalului curent. Valori posibile: <tt>scheduled</tt>, <tt>in-"
+"progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+
+#: src/core/variables.vala:131
+msgid "A flag indicating whether the countdown has begun."
+msgstr "Indică dacă numărătoarea inversă a început."
+
+#: src/core/variables.vala:136
+msgid "A flag indicating whether the countdown is paused."
+msgstr "Indică dacă numărătoarea inversă este suspendată."
+
+#: src/core/variables.vala:141
+msgid "A flag indicating whether the countdown has finished."
+msgstr "Indică dacă numărătoarea inversă s-a finalizat."
+
+#: src/core/variables.vala:146
+msgid "A flag indicating whether the timer is actively counting down."
+msgstr "Indică dacă temporizatorul numără invers în acest moment."
+
+#: src/core/variables.vala:151
+msgid "Duration of the current countdown."
+msgstr "Durata numărătorii inverse curente."
+
+#. translators: Time difference between displayed value on the timer and real
+#. time. Think of it as a lost time.
+#: src/core/variables.vala:157
+msgid "Discrepancy between elapsed time and the time passed."
+msgstr "Diferența dintre timpul contorizat și timpul scurs în realitate."
+
+#. translators: Time since the start of countdown
+#: src/core/variables.vala:163
+msgid "The amount of time spent on the countdown."
+msgstr "Timpul petrecut în numărătoarea inversă."
+
+#. translators: Displayed timer value.
+#: src/core/variables.vala:169
+msgid "The amount of time left before the countdown ends."
+msgstr "Timpul rămas până la încheierea numărătorii inverse."
+
+#: src/core/variables.vala:174
+msgid "Time when the countdown has started."
+msgstr "Momentul la care a început numărătoarea inversă."
+
+#: src/plugins/gnome/install-extension-dialog.ui:6
+#: src/plugins/gnome/preferences-window-extension.vala:172
+msgid "GNOME Shell Extension"
+msgstr "Extensie GNOME Shell"
+
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
+msgid "Get the best experience!"
+msgstr "Profită la maximum de aplicație!"
+
+#: src/plugins/gnome/install-extension-dialog.ui:69
+msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
+msgstr ""
+"Activează <b>extensia GNOME Shell</b> pentru o integrare completă cu mediul "
+"desktop"
+
+#: src/plugins/gnome/install-extension-dialog.ui:96
+msgid "Always within reach"
+msgstr "Mereu la îndemână"
+
+#: src/plugins/gnome/install-extension-dialog.ui:107
+msgid "Control the timer directly from the top bar without opening the app"
+msgstr ""
+"Controlează temporizatorul direct din partea de sus, fără să deschizi "
+"aplicația"
+
+#: src/plugins/gnome/install-extension-dialog.ui:133
+msgid "Fewer distractions"
+msgstr "Mai puține distrageri"
+
+#. translators: "timer is running" here means the timer is in use, it may be
+#. paused
+#: src/plugins/gnome/install-extension-dialog.ui:145
+msgid ""
+"Let <b>Focus Timer</b> silence system notifications while the timer is "
+"running"
+msgstr ""
+"Permite ca <b>Focus Timer</b> să oprească notificările sistemului cât timp "
+"temporizatorul este în funcțiune"
+
+#: src/plugins/gnome/install-extension-dialog.ui:172
+msgid "Refined break reminders"
+msgstr "Mementouri de pauză mai plăcute"
+
+#: src/plugins/gnome/install-extension-dialog.ui:183
+msgid ""
+"Elegant full-screen overlay that makes taking breaks a more pleasant "
+"experience"
+msgstr "Un ecran de pauză elegant, care face pauzele mai plăcute"
+
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try
+#. it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
+msgid "Ready to try it?"
+msgstr "Vrei să o încerci?"
+
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
+msgid "_Install Extension"
+msgstr "_Instalează extensia"
+
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
+msgid "_Not Now"
+msgstr "_Nu acum"
+
+#: src/plugins/gnome/install-extension-dialog.ui:319
+#: src/plugins/gnome/preferences-window-extension.vala:404
+msgid "Something went wrong"
+msgstr "Ceva nu a mers bine"
+
+#: src/plugins/gnome/install-extension-dialog.ui:366
+msgid "Copy to clipboard"
+msgstr "Copiază în clipboard"
+
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
+msgid "_Try Again"
+msgstr "_Reîncearcă"
+
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
+msgid "_Abort"
+msgstr "_Abandonează"
+
+#: src/plugins/gnome/install-extension-dialog.vala:85
+#: src/plugins/gnome/preferences-window-extension.vala:392
+msgid "Time-out reached"
+msgstr "Timpul de așteptare a expirat"
+
+#: src/plugins/gnome/install-extension-dialog.vala:90
+#: src/plugins/gnome/preferences-window-extension.vala:396
+msgid "Installing extensions is not allowed"
+msgstr "Instalarea extensiilor nu este permisă"
+
+#: src/plugins/gnome/install-extension-dialog.vala:95
+#: src/plugins/gnome/preferences-window-extension.vala:400
+msgid "Failed to download the extension"
+msgstr "Extensia nu a putut fi descărcată"
+
+#: src/plugins/gnome/preferences-window-extension.vala:56
+#: src/plugins/sni/preferences-window-extension.vala:41
+msgid "Tray Icon"
+msgstr "Pictogramă de notificare"
+
+#: src/plugins/gnome/preferences-window-extension.vala:63
+msgid "Icon"
+msgstr "Pictogramă"
+
+#: src/plugins/gnome/preferences-window-extension.vala:64
+msgid "Text"
+msgstr "Text"
+
+#: src/plugins/gnome/preferences-window-extension.vala:71
+msgid "Display As"
+msgstr "Afișare ca"
+
+#. translators: Full-screen notification during breaks.
+#: src/plugins/gnome/preferences-window-extension.vala:82
+#: src/plugins/sni/indicator-provider.vala:300
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
+msgid "Screen Overlay"
+msgstr "Ecran de pauză"
+
+#: src/plugins/gnome/preferences-window-extension.vala:91
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
+msgid "Blur Effect"
+msgstr "Efect de estompare"
+
+#: src/plugins/gnome/preferences-window-extension.vala:99
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
+msgid "Dismiss Gesture"
+msgstr "Gest de închidere"
+
+#: src/plugins/gnome/preferences-window-extension.vala:129
+#: src/plugins/kde/preferences-window-extension.vala:81
+msgid "Desktop"
+msgstr "Mediu desktop"
+
+#: src/plugins/gnome/preferences-window-extension.vala:132
+msgid "Install"
+msgstr "Instalează"
+
+#. translators: verb
+#: src/plugins/gnome/preferences-window-extension.vala:137
+msgid "Update"
+msgstr "Actualizează"
+
+#: src/plugins/gnome/preferences-window-extension.vala:140
+msgid "Log out to finish the update"
+msgstr "Termină sesiunea pentru a finaliza actualizarea"
+
+#. translators: Status of the GNOME Shell extension: installed extension is not
+#. compatible with the current Shell version.
+#: src/plugins/gnome/preferences-window-extension.vala:159
+msgid "Outdated"
+msgstr "Învechită"
+
+#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's
+#. own translation.
+#: src/plugins/gnome/preferences-window-extension.vala:179
+#: src/plugins/kde/preferences-window-extension.vala:85
+msgid "Do Not Disturb"
+msgstr "Nu deranja"
+
+#: src/plugins/gnome/preferences-window-extension.vala:180
+#: src/plugins/kde/preferences-window-extension.vala:86
+msgid "Hide non-critical notifications while using the timer"
+msgstr "Ascunde notificările necritice cât timp folosești temporizatorul"
+
+#: src/plugins/gnome/screen-overlay-provider.vala:81
+#: src/ui/screen-overlay-provider.vala:59
+msgid "Screen overlay is open"
+msgstr "Ecranul de pauză este deschis"
+
+#: src/plugins/gnome/window-extension.vala:38
+msgid "Try the GNOME extension"
+msgstr "Încearcă extensia GNOME"
+
+#: src/plugins/gnome/window-extension.vala:39
+msgid "Details"
+msgstr "Detalii"
+
+#: src/plugins/gnome/window-extension.vala:75
+msgid "GNOME extension is disabled"
+msgstr "Extensia GNOME este dezactivată"
+
+#: src/plugins/gnome/window-extension.vala:76
+msgid "Enable"
+msgstr "Activează"
+
+#. translators: abbreviate it to just "Settings" if it gets too long
+#: src/plugins/kde/preferences-window-extension.vala:30
+msgid "Open Settings"
+msgstr "Deschide configurările"
+
+#: src/plugins/kde/preferences-window-extension.vala:55
+msgid ""
+"For reliable break reminders, allow this app's notifications during Do Not "
+"Disturb and disable its notification history"
+msgstr ""
+"Pentru mementouri de pauză fiabile, permite notificările acestei aplicații în"
+" modul „Nu deranja” și dezactivează istoricul notificărilor ei"
+
+#: src/plugins/mpris/preferences-window-extension.vala:32
+msgid "Media Playback"
+msgstr "Redare multimedia"
+
+#: src/plugins/mpris/preferences-window-extension.vala:36
+msgid "Auto-Pause Media"
+msgstr "Suspendare automată a redării"
+
+#: src/plugins/mpris/preferences-window-extension.vala:37
+msgid "Pauses during breaks, resumes at the next Pomodoro"
+msgstr "Se suspendă în pauze și se reia la următorul pomodoro"
+
+#. translators: A placeholder for a keyboard shortcut that is no longer in use.
+#: src/plugins/portal/global-shortcuts-provider.vala:373
+msgid "Unused"
+msgstr "Nefolosită"
+
+#. translators: The countdown of the current time-block has ended
+#: src/plugins/sni/indicator-provider.vala:35
+#: src/ui/main/timer/compact-timer-view.vala:73
+#: src/ui/main/timer/timer-view.vala:131
+msgid "Finished!"
+msgstr "Finalizat!"
+
+#. translators: Cycle numer and the cycles count in a session. Consider `%u /
+#. %u`.
+#: src/plugins/sni/indicator-provider.vala:43
+#, c-format
+msgid "%u of %u"
+msgstr "%u din %u"
+
+#: src/plugins/sni/indicator-provider.vala:304
+#: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
+msgid "Stats"
+msgstr "Statistici"
+
+#: src/plugins/sni/indicator-provider.vala:313 src/ui/main/window.vala:355
+#: src/ui/main/window.vala:412
+msgid "Quit"
+msgstr "Închide"
+
+#: src/plugins/sni/preferences-window-extension.vala:45
+msgid "Show Tray Icon"
+msgstr "Afișează pictograma de notificare"
+
+#: src/plugins/sni/preferences-window-extension.vala:46
+msgid "Closing the window keeps the app running in the background"
+msgstr "La închiderea ferestrei, aplicația rulează în continuare în fundal"
+
+#: src/ui/log/log-window.ui:6
+msgid "Log"
+msgstr "Jurnal"
+
+#: src/ui/log/log-window.ui:38
+msgid "Empty Log"
+msgstr "Jurnal gol"
+
+#: src/ui/log/log-window.ui:39
+msgid "Entries will show up here once you start the timer"
+msgstr "Intrările vor apărea aici după ce pornești temporizatorul"
+
+#: src/ui/log/log-window.ui:166
+msgid "Context"
+msgstr "Context"
+
+#. translators: Shell command heading
+#: src/ui/log/log-window.ui:191
+#: src/ui/preferences/automation/action/action-edit-window.ui:188
+msgid "Command"
+msgstr "Comandă"
+
+#: src/ui/log/log-window.ui:215
+msgid "Output"
+msgstr "Ieșire"
+
+#: src/ui/log/log-window.ui:239
+msgid "Error"
+msgstr "Eroare"
+
+#: src/ui/log/log-window.ui:268
+msgid "Exit Code:"
+msgstr "Cod de ieșire:"
+
+#: src/ui/log/log-window.ui:279
+msgid "Execution Time:"
+msgstr "Timp de execuție:"
+
+#. translators: Replace this string with your names, one name per line.
+#: src/ui/main/dialogs/about-dialog.vala:30
+msgid "translator-credits"
+msgstr "Kamil Prusko <kamilprusko@gmail.com>"
+
+#: src/ui/main/dialogs/about-dialog.vala:36
+msgid "Donate"
+msgstr "Donează"
+
+#: src/ui/main/stats/stats-day-page.ui:105
+#: src/ui/main/stats/stats-day-page.vala:88
+#: src/ui/main/stats/stats-month-page.ui:42
+#: src/ui/main/stats/stats-month-page.vala:41
+#: src/ui/main/stats/stats-week-page.ui:46
+#: src/ui/main/stats/stats-week-page.vala:39
+msgid "Breaks"
+msgstr "Pauze"
+
+#: src/ui/main/stats/stats-day-page.ui:112
+#: src/ui/main/stats/stats-month-page.ui:49
+#: src/ui/main/stats/stats-month-page.vala:46
+#: src/ui/main/stats/stats-week-page.ui:53
+#: src/ui/main/stats/stats-week-page.vala:44
+msgid "Interruptions"
+msgstr "Întreruperi"
+
+#: src/ui/main/stats/stats-day-page.ui:119
+#: src/ui/main/stats/stats-month-page.ui:56
+#: src/ui/main/stats/stats-week-page.ui:60
+msgid "Break Ratio"
+msgstr "Proporția pauzelor"
+
+#: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
+#: src/ui/main/stats/widgets/stats-date-popover.ui:22
+msgid "Day"
+msgstr "Zi"
+
+#: src/ui/main/stats/stats-view.ui:13 src/ui/main/stats/stats-view.vala:62
+#: src/ui/main/stats/widgets/stats-date-popover.ui:28
+msgid "Week"
+msgstr "Săptămână"
+
+#: src/ui/main/stats/stats-view.ui:18 src/ui/main/stats/stats-view.vala:65
+#: src/ui/main/stats/widgets/stats-date-popover.ui:34
+msgid "Month"
+msgstr "Lună"
+
+#: src/ui/main/stats/stats-view.ui:39
+msgid "Nothing to see here yet"
+msgstr "Încă nu e nimic de văzut aici"
+
+#: src/ui/main/stats/stats-view.ui:40
+msgid "Finish a few Pomodoros to fill this up!"
+msgstr "Finalizează câteva pomodoro ca să se umple!"
+
+#: src/ui/main/stats/stats-view.vala:830
+#, c-format
+msgid "Skipped %u day"
+msgid_plural "Skipped %u days"
+msgstr[0] "%u zi omisă"
+msgstr[1] "%u zile omise"
+msgstr[2] "%u de zile omise"
+
+#: src/ui/main/stats/stats-view.vala:836
+#, c-format
+msgid "Skipped %u week"
+msgid_plural "Skipped %u weeks"
+msgstr[0] "%u săptămână omisă"
+msgstr[1] "%u săptămâni omise"
+msgstr[2] "%u de săptămâni omise"
+
+#: src/ui/main/stats/stats-view.vala:842
+#, c-format
+msgid "Skipped %u month"
+msgid_plural "Skipped %u months"
+msgstr[0] "%u lună omisă"
+msgstr[1] "%u luni omise"
+msgstr[2] "%u de luni omise"
+
+#: src/ui/main/stats/stats-view.vala:1040
+msgid "Today"
+msgstr "Astăzi"
+
+#: src/ui/main/stats/stats-view.vala:1045
+msgid "Yesterday"
+msgstr "Ieri"
+
+#: src/ui/main/stats/stats-view.vala:1066
+msgid "This week"
+msgstr "Săptămâna aceasta"
+
+#: src/ui/main/stats/stats-view.vala:1086
+#, c-format
+msgid "Week %u"
+msgstr "Săptămâna %u"
+
+#. translators: Placeholders are for the week number and a year.
+#: src/ui/main/stats/stats-view.vala:1088
+#, c-format
+msgid "Week %u of %u"
+msgstr "Săptămâna %u din %u"
+
+#: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
+#: src/ui/main/timer/menus.ui:22
+msgid "_Pomodoro"
+msgstr "_Pomodoro"
+
+#: src/ui/main/timer/compact-timer-view.ui:13 src/ui/main/timer/menus.ui:10
+msgid "_Short Break"
+msgstr "Pauză _scurtă"
+
+#: src/ui/main/timer/compact-timer-view.ui:18 src/ui/main/timer/menus.ui:14
+msgid "_Long Break"
+msgstr "Pauză _lungă"
+
+#: src/ui/main/timer/menus.ui:26
+msgid "_Break"
+msgstr "Pau_ză"
+
+#: src/ui/main/timer/timer-view.ui:24
+msgid "Open screen overlay"
+msgstr "Deschide ecranul de pauză"
+
+#: src/ui/main/timer/timer-view.vala:301
+msgid "Session has expired"
+msgstr "Sesiunea a expirat"
+
+#: src/ui/main/timer/widgets/session-progress-bar.vala:1496
+#, c-format
+msgid "Long break due in <b>%s</b>"
+msgstr "Pauză lungă peste <b>%s</b>"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:25
+msgid "Rewind one minute"
+msgstr "Dă înapoi un minut"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:240
+msgid "Skip break"
+msgstr "Omite pauza"
+
+#: src/ui/main/window.ui:8
+msgid "_Compact Mode"
+msgstr "Mod _compact"
+
+#: src/ui/main/window.ui:14
+msgid "Leave _Compact Mode"
+msgstr "Ieși din modul _compact"
+
+#: src/ui/main/window.ui:22
+msgid "_Screen Overlay"
+msgstr "_Ecran de pauză"
+
+#: src/ui/main/window.ui:28
+msgid "_Preferences"
+msgstr "_Preferințe"
+
+#: src/ui/main/window.ui:32
+msgid "_About Focus Timer"
+msgstr "_Despre Focus Timer"
+
+#: src/ui/main/window.ui:38
+msgid "_Quit"
+msgstr "Înc_hide"
+
+#: src/ui/main/window.ui:75
+msgid "Primary Menu"
+msgstr "Meniu principal"
+
+#: src/ui/main/window.vala:350
+msgid "Keep Timer Running?"
+msgstr "Temporizatorul să rămână pornit?"
+
+#: src/ui/main/window.vala:351
+msgid ""
+"You can keep it running in the background. Notifications and keyboard "
+"shortcuts will still work."
+msgstr ""
+"Îl poți lăsa să ruleze în fundal. Notificările și scurtăturile de tastatură "
+"vor funcționa în continuare."
+
+#. translators: Keep the app running in background.
+#: src/ui/main/window.vala:360
+msgid "Run in Background"
+msgstr "Rulează în fundal"
+
+#: src/ui/main/window.vala:365
+msgid "Minimize Window"
+msgstr "Minimizează fereastra"
+
+#: src/ui/main/window.vala:404
+msgid "Can’t Run in Background"
+msgstr "Nu poate rula în fundal"
+
+#: src/ui/main/window.vala:405
+msgid ""
+"Focus Timer isn’t allowed to run in the background. To change this, check the"
+" app’s permissions in the system settings."
+msgstr ""
+"Focus Timer nu are permisiunea de a rula în fundal. Pentru a schimba acest "
+"lucru, verifică permisiunile aplicației în configurările sistemului."
+
+#: src/ui/main/window.vala:409
+msgid "Cancel"
+msgstr "Anulează"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned on"
+msgstr "Sunete activate"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned off"
+msgstr "Sunete dezactivate"
+
+#: src/ui/overlays/screen-overlay.ui:64
+msgid "It's time to take a break"
+msgstr "E timpul pentru o pauză"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
+msgid "Main Window"
+msgstr "Fereastra principală"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
+msgid "Style"
+msgstr "Stil"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
+msgid "Follow System"
+msgstr "Folosește stilul sistemului"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
+msgid "Light"
+msgstr "Luminos"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
+msgid "Dark"
+msgstr "Întunecos"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
+msgid "Open in Compact Mode"
+msgstr "Deschide în modul compact"
+
+#. translators: Whether the timer is started, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:12
+#: src/ui/preferences/automation/action/condition-widget.vala:119
+msgid "Started"
+msgstr "Pornit"
+
+#. translators: Whether the timer is paused, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:16
+#: src/ui/preferences/automation/action/condition-widget.vala:121
+msgid "Paused"
+msgstr "Suspendat"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:26
+msgid "Edit Custom Action"
+msgstr "Editare acțiune personalizată"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:39
+msgid "_Cancel"
+msgstr "_Anulează"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:46
+msgid "_Save"
+msgstr "_Salvează"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:62
+msgid "Name"
+msgstr "Nume"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:76
+msgid "Trigger"
+msgstr "Declanșator"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:80
+msgid "Event"
+msgstr "Eveniment"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:81
+msgid "Execute a command after an event"
+msgstr "Execută o comandă după un eveniment"
+
+#. translators: User-defined rule
+#: src/ui/preferences/automation/action/action-edit-window.ui:96
+#: src/ui/preferences/automation/action/action-edit-window.ui:175
+msgid "Condition"
+msgstr "Condiție"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:97
+msgid "Ensure execution of a second command once condition is no longer met"
+msgstr ""
+"Asigură executarea unei a doua comenzi când condiția nu mai este îndeplinită"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:114
+msgid "Events"
+msgstr "Evenimente"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:125
+msgid "Add _Event"
+msgstr "Adaugă _eveniment"
+
+#. translators: Filter (verb)
+#: src/ui/preferences/automation/action/action-edit-window.ui:140
+msgid "_Filter"
+msgstr "_Filtrează"
+
+#. translators: Filter (noun)
+#: src/ui/preferences/automation/action/action-edit-window.ui:160
+msgid "Filter"
+msgstr "Filtru"
+
+#. translators: A toggle for running the command using shell syntax or to run
+#. as a program
+#: src/ui/preferences/automation/action/action-edit-window.ui:194
+msgid "Shell Command"
+msgstr "Comandă shell"
+
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
+msgid "Commands"
+msgstr "Comenzi"
+
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
+msgid "Condition Met Command"
+msgstr "Comandă la îndeplinirea condiției"
+
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
+msgid "Condition Not Met Command"
+msgstr "Comandă la neîndeplinirea condiției"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
+msgid "Working Directory"
+msgstr "Director de lucru"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
+msgid "Use Subshell"
+msgstr "Folosește un subshell"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
+msgid "Run the program from a subshell such as sh -c ''"
+msgstr "Rulează programul într-un subshell, de exemplu sh -c ''"
+
+#. translators: Toggle for passing JSON when running a shell command
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
+msgid "Pass Input Data"
+msgstr "Transmite date de intrare"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
+msgid "Instead of passing variables you can process a JSON object"
+msgstr "În loc să transmiți variabile, poți procesa un obiect JSON"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
+msgid "Wait For Completion"
+msgstr "Așteaptă finalizarea"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
+msgid "Block execution of other commands until the command completes"
+msgstr "Blochează executarea altor comenzi până la finalizarea comenzii"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
+msgid "_Delete Action"
+msgstr "Ș_terge acțiunea"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:230
+msgid "No events specified yet."
+msgstr "Niciun eveniment specificat încă."
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:248
+msgid "Add Custom Action"
+msgstr "Adăugare acțiune personalizată"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:249
+msgid "_Add"
+msgstr "A_daugă"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:438
+msgid "Select Working Directory"
+msgstr "Selectare director de lucru"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:440
+#: src/ui/preferences/sounds/sound-chooser-window.vala:251
+msgid "_Select"
+msgstr "_Selectează"
+
+#: src/ui/preferences/automation/action/action-listboxrow.vala:67
+msgid "Untitled action"
+msgstr "Acțiune fără titlu"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:28
+msgid "Add Condition"
+msgstr "Adaugă o condiție"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:45
+msgid "Add Group"
+msgstr "Adaugă un grup"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:345
+msgid "AND"
+msgstr "ȘI"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:347
+msgid "OR"
+msgstr "SAU"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:27
+msgid "Is"
+msgstr "Este"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:29
+msgid "Is Not"
+msgstr "Nu este"
+
+#. translators: Comparison operator for numbers.
+#: src/ui/preferences/automation/action/condition-widget.ui:42
+msgid "Equals"
+msgstr "Egal cu"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:43
+msgid "Greater Than"
+msgstr "Mai mare decât"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:44
+msgid "Less Than"
+msgstr "Mai mic decât"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:70
+msgid "Yes"
+msgstr "Da"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:71
+msgid "No"
+msgstr "Nu"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:98
+msgid "Minutes"
+msgstr "Minute"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:99
+msgid "Seconds"
+msgstr "Secunde"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:100
+msgid "Hours"
+msgstr "Ore"
+
+#. translators: Placeholder label for defining a condition.
+#: src/ui/preferences/automation/action/condition-widget.vala:115
+msgid "Select Field…"
+msgstr "Selectează un câmp…"
+
+#. translators: Session state / phase (pomodoro, break, stopped).
+#: src/ui/preferences/automation/action/condition-widget.vala:117
+msgid "State"
+msgstr "Stare"
+
+#. translators: Whether the timer is running, followed by Yes/No.
+#: src/ui/preferences/automation/action/condition-widget.vala:123
+msgid "Running"
+msgstr "În funcțiune"
+
+#. translators: Timer duration, followed by a value.
+#: src/ui/preferences/automation/action/condition-widget.vala:127
+msgid "Duration"
+msgstr "Durată"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:19
+#: src/ui/preferences/automation/action/variable-popover.ui:161
+msgid "Insert Variable"
+msgstr "Inserare variabilă"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:132
+msgid "Format"
+msgstr "Format"
+
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
+#: src/ui/preferences/automation/preferences-panel-automation.ui:27
+msgid "Extra permissions needed to run commands"
+msgstr "Sunt necesare permisiuni suplimentare pentru a rula comenzi"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:42
+msgid ""
+"Custom Actions run shell commands, requiring access outside the Flatpak "
+"sandbox. Grant this only if you understand your commands and trust Focus "
+"Timer — it allows arbitrary command execution."
+msgstr ""
+"Acțiunile personalizate rulează comenzi shell, care necesită acces în afara "
+"mediului izolat Flatpak. Acordă acest acces doar dacă înțelegi ce fac "
+"comenzile tale și ai încredere în Focus Timer, deoarece permite executarea "
+"oricărei comenzi."
+
+#: src/ui/preferences/automation/permissions-dialog.ui:53
+msgid ""
+"In <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
+"under <b>Session Bus</b> section, add:"
+msgstr ""
+"În <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, la"
+" secțiunea <b>Session Bus</b>, adaugă:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:91
+msgid "or via terminal:"
+msgstr "sau din terminal:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:128
+msgid "Restart Focus Timer for the change to take effect."
+msgstr "Repornește Focus Timer pentru ca modificarea să aibă efect."
+
+#: src/ui/preferences/automation/permissions-dialog.vala:34
+msgid "Copied"
+msgstr "Copiat"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:13
+msgid "_Log"
+msgstr "_Jurnal"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:15
+msgid "Show execution log"
+msgstr "Afișează jurnalul de execuție"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:28
+msgid "Learn More"
+msgstr "Află mai multe"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:36
+msgid "Run shell commands automatically on timer events or conditions"
+msgstr ""
+"Rulează automat comenzi shell la evenimente sau condiții ale temporizatorului"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
+msgid "Autostart"
+msgstr "Pornire automată"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
+msgid "Automatically launch the app when you log in"
+msgstr "Lansează automat aplicația la autentificare"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
+msgid ""
+"The app will start in the background. You'll be able to use the tray icon and"
+" keyboard shortcuts."
+msgstr ""
+"Aplicația va porni în fundal. Vei putea folosi pictograma de notificare și "
+"scurtăturile de tastatură."
+
+#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
+msgid "Disabled"
+msgstr "Dezactivată"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
+msgid ""
+"Global shortcuts let you control the app even when it’s not on screen. They "
+"work as long as the app is running in the background."
+msgstr ""
+"Scurtăturile globale îți permit să controlezi aplicația chiar și când nu este"
+" pe ecran. Funcționează cât timp aplicația rulează în fundal."
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
+msgid "Open app settings for editing global shortcuts"
+msgstr ""
+"Deschide configurările aplicației pentru editarea scurtăturilor globale"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
+msgid "_Edit"
+msgstr "_Editează"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
+msgid "Rewind One Minute"
+msgstr "Dă înapoi un minut"
+
+#. translators: Settings group for heads-up notifications that a pomodoro or
+#. break is about to start or end. No association with a warning or and ad.
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
+msgid "Announcements"
+msgstr "Înștiințări"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
+msgid "About to End Notification"
+msgstr "Notificare de încheiere apropiată"
+
+#. translators: Duration setting: how long before the end the notification is
+#. shown. Think "lead time".
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
+msgid "Early Notice"
+msgstr "Timp de avertizare"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+msgid "Full-screen notification to help you step away from the computer"
+msgstr "Notificare pe tot ecranul care te ajută să te ridici de la calculator"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
+msgid "Lock Delay"
+msgstr "Întârziere la blocare"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
+msgid "Period of inactivity to lock the screen"
+msgstr "Perioada de inactivitate după care se blochează ecranul"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
+msgid "Reopen Delay"
+msgstr "Întârziere la redeschidere"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
+msgid "Period of inactivity to reopen the overlay after it gets dismissed"
+msgstr ""
+"Perioada de inactivitate după care ecranul de pauză se redeschide dacă a fost"
+" închis"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
+msgid "Never"
+msgstr "Niciodată"
+
+#: src/ui/preferences/preferences-window.vala:37
+msgid "Notifications"
+msgstr "Notificări"
+
+#: src/ui/preferences/preferences-window.vala:44
+msgid "Sounds"
+msgstr "Sunete"
+
+#: src/ui/preferences/preferences-window.vala:51
+msgid "Appearance"
+msgstr "Aspect"
+
+#: src/ui/preferences/preferences-window.vala:58
+msgid "Keyboard Shortcuts"
+msgstr "Scurtături de tastatură"
+
+#: src/ui/preferences/preferences-window.vala:71
+msgid "Integrations"
+msgstr "Integrări"
+
+#: src/ui/preferences/preferences-window.vala:78
+msgid "Automation"
+msgstr "Automatizare"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
+msgid "Alert Sounds"
+msgstr "Sunete de alertă"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
+msgid "Pomodoro Finished Sound"
+msgstr "Sunet la finalizarea unui pomodoro"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
+msgid "Break Finished Sound"
+msgstr "Sunet la finalizarea pauzei"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
+msgid "Background Sound"
+msgstr "Sunet de fundal"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:20
+msgid "Bell"
+msgstr "Clopoțel"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:21
+msgid "Loud Bell"
+msgstr "Clopoțel puternic"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:24
+msgid "Clock Ticking"
+msgstr "Ticăit de ceas"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
+msgid "Metronome"
+msgstr "Metronom"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
+msgid "Brown Noise"
+msgstr "Zgomot brun"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
+#: src/ui/preferences/sounds/sound-chooser-window.ui:25
+msgid "None"
+msgstr "Niciunul"
+
+#: src/ui/preferences/sounds/sound-chooser-window.ui:63
+msgid "Volume:"
+msgstr "Volum:"
+
+#: src/ui/preferences/sounds/sound-chooser-window.vala:249
+msgid "Select Custom Sound"
+msgstr "Selectare sunet personalizat"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:20
+msgid "Pomodoro Duration"
+msgstr "Durata unui pomodoro"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:32
+msgid "Short Break Duration"
+msgstr "Durata pauzei scurte"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:44
+msgid "Long Break Duration"
+msgstr "Durata pauzei lungi"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:56
+msgid "Number of Cycles"
+msgstr "Numărul de cicluri"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:95
+msgid "Behavior"
+msgstr "Comportament"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:98
+msgid "Pause When Locking the Screen"
+msgstr "Suspendă la blocarea ecranului"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:103
+msgid "Confirm Starting a Break"
+msgstr "Confirmă pornirea pauzei"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:108
+msgid "Confirm Starting a Pomodoro"
+msgstr "Confirmă pornirea unui pomodoro"
+
+#. translators: time formatted as text: "5 minutes 30 seconds"
+#: src/ui/preferences/timer/preferences-panel-timer.vala:122
+#, c-format
+msgid "A single session will take <b>%s</b>"
+msgstr "O sesiune va dura <b>%s</b>"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:123
+#, c-format
+msgid "<b>%u%%</b> of the time will be allocated for breaks"
+msgstr "<b>%u%%</b> din timp va fi alocat pauzelor"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:170
+msgid "Apply changes to ongoing Pomodoro?"
+msgstr "Aplici modificările la pomodoro-ul în curs?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:171
+msgid "Apply changes to ongoing break?"
+msgstr "Aplici modificările la pauza în curs?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:173
+msgid "Apply"
+msgstr "Aplică"
+
+#: src/ui/preferences/widgets/preferences-sidebar.vala:73
+msgctxt "accessibility"
+msgid "Sidebar"
+msgstr "Panoul lateral"
