@@ -1,0 +1,1659 @@
+# Hindi translation for focus-timer
+# Copyright (c) 2026 focus-timer contributors
+# This file is distributed under the same license as the focus-timer package.
+
+# Authors:
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: focus-timer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
+"PO-Revision-Date: 2026-12-27 12:00+0100\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
+"Language-Team: Hindi <https://hosted.weblate.org/projects/focus-timer/"
+"focus-timer/hi/>\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. translators: App name. Translate it if your language has a natural
+#. equivalent such as "Concentration Timer", and use the same form in all other
+#. strings.
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
+msgid "Focus Timer"
+msgstr "फ़ोकस टाइमर"
+
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
+msgid "Work better with regular breaks"
+msgstr "नियमित ब्रेक के साथ बेहतर काम करें"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
+msgid "pomodoro;timer;productivity;time tracker;time management;"
+msgstr ""
+"pomodoro;timer;focus;पोमोडोरो;टाइमर;फ़ोकस;उत्पादकता;समय ट्रैकर;समय प्रबंधन;"
+
+#. translators: App description shown in software centers. "Stays out of your
+#. way"
+#. and "asks for little interaction" mean that the app does not distract and
+#. needs
+#. little manual control: it runs in the background and, for example, pauses
+#. the countdown when the screen is locked and resumes it on return.
+#. "Short focus intervals" are the pomodoros (not whole sessions).
+#. Avoid literal renderings of idioms such as "get started" and "keep your mind
+#. fresh".
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
+msgid ""
+"A Pomodoro timer that stays out of your way while you work. It asks for "
+"little interaction, and helps you step away from the computer when it's time "
+"for a break. Short focus intervals make it easier to get started, and regular"
+" breaks keep your mind fresh throughout the day."
+msgstr ""
+"काम के दौरान बैकग्राउंड में चुपचाप चलने वाला पोमोडोरो टाइमर। इसे बहुत कम "
+"संचालन की ज़रूरत होती है और ब्रेक का समय होने पर यह कंप्यूटर से उठने में मदद "
+"करता है। छोटे फ़ोकस अंतराल काम शुरू करना और टालमटोल से बचना आसान बनाते हैं, "
+"और नियमित ब्रेक दिन भर की थकान कम करने में मदद करते हैं।"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+msgid "Features:"
+msgstr "विशेषताएँ:"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
+msgid "Screen overlay during breaks"
+msgstr "ब्रेक के दौरान ब्रेक स्क्रीन"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
+msgid "System tray icon"
+msgstr "सिस्टम ट्रे आइकन"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
+msgid "Keyboard shortcuts to control the timer"
+msgstr "टाइमर नियंत्रित करने के लिए कीबोर्ड शॉर्टकट"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
+msgid "Daily, weekly, and monthly statistics"
+msgstr "दैनिक, साप्ताहिक और मासिक आँकड़े"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
+msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
+msgstr "टाइमर के इवेंट पर अपनी कमांड चलाएँ, या CLI और D-Bus से स्क्रिप्ट करें"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
+msgid "GNOME Shell extension for deeper desktop integration"
+msgstr "डेस्कटॉप के साथ गहरे एकीकरण के लिए GNOME Shell एक्सटेंशन"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
+#: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
+#: src/ui/preferences/preferences-window.vala:30
+msgid "Timer"
+msgstr "टाइमर"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
+msgid "Daily stats"
+msgstr "दैनिक आँकड़े"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
+msgid "Monthly stats"
+msgstr "मासिक आँकड़े"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:84
+#: src/plugins/sni/indicator-provider.vala:303
+#: src/plugins/sni/indicator-provider.vala:309
+#: src/ui/preferences/preferences-window.ui:6
+msgid "Preferences"
+msgstr "प्राथमिकताएँ"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
+msgid "Screen overlay"
+msgstr "ब्रेक स्क्रीन"
+
+#: src/application.vala:210 src/application.vala:698
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
+msgid "Start or Stop"
+msgstr "शुरू करें या रोकें"
+
+#: src/application.vala:213 src/application.vala:701
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
+msgid "Start, Pause or Resume"
+msgstr "शुरू करें, पॉज़ करें या जारी रखें"
+
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
+#: src/plugins/sni/indicator-provider.vala:253
+#: src/plugins/sni/indicator-provider.vala:368
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:69
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:239
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Start Pomodoro"
+msgstr "पोमोडोरो शुरू करें"
+
+#: src/application.vala:219
+msgid "Start break"
+msgstr "ब्रेक शुरू करें"
+
+#: src/application.vala:222
+msgid "Start short break"
+msgstr "छोटा ब्रेक शुरू करें"
+
+#: src/application.vala:225
+msgid "Start long break"
+msgstr "लंबा ब्रेक शुरू करें"
+
+#. Actions
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
+msgid "Start"
+msgstr "शुरू करें"
+
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
+#: src/plugins/sni/indicator-provider.vala:265
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:139
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
+msgid "Stop"
+msgstr "रोकें"
+
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
+#: src/plugins/sni/indicator-provider.vala:256
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:83
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
+msgid "Pause"
+msgstr "पॉज़ करें"
+
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
+#: src/plugins/sni/indicator-provider.vala:259
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:97
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
+msgid "Resume"
+msgstr "जारी रखें"
+
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
+msgid "Skip"
+msgstr "छोड़ें"
+
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
+msgid "Rewind"
+msgstr "पीछे करें"
+
+#: src/application.vala:244 src/application.vala:247
+msgid "SECONDS"
+msgstr "सेकंड"
+
+#: src/application.vala:246
+msgid "Extend current Pomodoro or break"
+msgstr "मौजूदा पोमोडोरो या ब्रेक बढ़ाएँ"
+
+#: src/application.vala:249 src/core/event.vala:320
+#: src/plugins/sni/indicator-provider.vala:271
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:39
+msgid "Reset"
+msgstr "रीसेट करें"
+
+#: src/application.vala:253
+msgid "Print timer status"
+msgstr "टाइमर की स्थिति प्रिंट करें"
+
+#: src/application.vala:257
+msgid "Show preferences"
+msgstr "प्राथमिकताएँ दिखाएँ"
+
+#: src/application.vala:261
+msgid "Quit application"
+msgstr "ऐप बंद करें"
+
+#: src/application.vala:264
+msgid "Print version information and exit"
+msgstr "संस्करण की जानकारी प्रिंट करके बाहर निकलें"
+
+#: src/application.vala:318
+msgid "Timer Options:"
+msgstr "टाइमर विकल्प:"
+
+#: src/application.vala:319
+msgid "Show options for controlling the timer"
+msgstr "टाइमर नियंत्रित करने के विकल्प दिखाएँ"
+
+#: src/application.vala:326
+#, c-format
+msgid "Bugs may be reported at: %s"
+msgstr "बग की रिपोर्ट यहाँ करें: %s"
+
+#. translators: Raise the app's main window and give it keyboard focus.
+#: src/application.vala:715
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
+msgid "Bring to Focus"
+msgstr "विंडो सामने लाएँ"
+
+#. TODO: use ngettext, pass first formatted number
+#. translators: time remaining eg. "3 minutes 50 seconds remaining"
+#: src/application.vala:924 src/core/notification-manager.vala:135
+#: src/plugins/sni/indicator-provider.vala:25
+#, c-format
+msgid "%s remaining"
+msgstr "%s शेष"
+
+#: src/application.vala:969
+msgid "Invalid use. Pass one flag for controlling the timer at a time."
+msgstr "अमान्य उपयोग। टाइमर नियंत्रित करने के लिए एक बार में एक ही फ़्लैग दें।"
+
+#: src/core/action-manager.vala:113
+#, c-format
+msgid "Custom action \"%s\" has failed"
+msgstr "कस्टम कार्रवाई “%s” विफल रही"
+
+#: src/core/command.vala:379
+msgid "Reached timeout"
+msgstr "समय-सीमा समाप्त हो गई"
+
+#: src/core/command.vala:408
+msgid "Failed to execute command"
+msgstr "कमांड चलाने में विफल"
+
+#: src/core/command.vala:491 src/core/command.vala:506
+msgid "Command is empty"
+msgstr "कमांड खाली है"
+
+#: src/core/command.vala:510
+msgid "Unclosed quotation mark"
+msgstr "उद्धरण चिह्न बंद नहीं किया गया"
+
+#: src/core/command.vala:515
+msgid "Invalid command"
+msgstr "अमान्य कमांड"
+
+#: src/core/command.vala:540 src/core/expression.vala:859
+#, c-format
+msgid "Unknown variable \"%s\""
+msgstr "अज्ञात वेरिएबल “%s”"
+
+#: src/core/command.vala:546 src/core/expression.vala:236
+#, c-format
+msgid "Unknown format \"%s\""
+msgstr "अज्ञात फ़ॉर्मैट “%s”"
+
+#: src/core/command.vala:619
+#, c-format
+msgid "Program \"%s\" not found"
+msgstr "प्रोग्राम “%s” नहीं मिला"
+
+#: src/core/event.vala:180
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
+msgid "Actions"
+msgstr "कार्रवाइयाँ"
+
+#: src/core/event.vala:183
+msgid "Countdown"
+msgstr "उलटी गिनती"
+
+#: src/core/event.vala:186
+#: src/ui/preferences/timer/preferences-panel-timer.ui:17
+msgid "Session"
+msgstr "सत्र"
+
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
+msgid "Other"
+msgstr "अन्य"
+
+#: src/core/event.vala:270
+msgid "Started the timer"
+msgstr "टाइमर शुरू किया गया"
+
+#: src/core/event.vala:278
+msgid "Stopped the timer manually"
+msgstr "टाइमर मैन्युअल रूप से रोका गया"
+
+#: src/core/event.vala:286
+msgid ""
+"The countdown has been manually paused. Not triggered when locking the screen"
+" or when suspending the system."
+msgstr ""
+"उलटी गिनती मैन्युअल रूप से पॉज़ की गई। स्क्रीन लॉक होने या सिस्टम सस्पेंड "
+"होने पर यह इवेंट नहीं होता।"
+
+#: src/core/event.vala:294
+msgid "The countdown has been manually resumed"
+msgstr "उलटी गिनती मैन्युअल रूप से जारी की गई"
+
+#: src/core/event.vala:302
+msgid "Jumped to the next time-block before the countdown has finished"
+msgstr "उलटी गिनती पूरी होने से पहले अगले समय-खंड पर जाया गया"
+
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
+msgid "The rewind action has been used. It adds a pause in the past."
+msgstr ""
+"“पीछे करें” कार्रवाई का उपयोग हुआ। इससे बीते समय में एक पॉज़ जुड़ता है।"
+
+#. translators: Description of the Reset event: the user discarded the ongoing
+#. session.
+#: src/core/event.vala:322
+msgid "Manually cleared the session"
+msgstr "सत्र मैन्युअल रूप से साफ़ किया गया"
+
+#. Countdown
+#. translators: Whether the timer has finished countdown, followed by Yes/No.
+#: src/core/event.vala:330
+#: src/ui/preferences/automation/action/action-edit-window.ui:20
+#: src/ui/preferences/automation/action/condition-widget.vala:125
+msgid "Finished"
+msgstr "पूरा हुआ"
+
+#: src/core/event.vala:331
+msgid ""
+"The countdown has finished. If waiting for confirmation, the duration of the "
+"time-block may still be altered."
+msgstr ""
+"उलटी गिनती पूरी हो गई है। पुष्टि की प्रतीक्षा के दौरान समय-खंड की अवधि अब भी "
+"बदल सकती है।"
+
+#. translators: Event name. Past tense of "change".
+#: src/core/event.vala:339
+msgid "Changed"
+msgstr "बदला गया"
+
+#: src/core/event.vala:340
+msgid "Triggered on any change related to the countdown"
+msgstr "उलटी गिनती से जुड़े किसी भी बदलाव पर होता है"
+
+#. Session
+#: src/core/event.vala:348
+msgid "Confirm Advancement"
+msgstr "आगे बढ़ने की पुष्टि"
+
+#: src/core/event.vala:349
+msgid "Manual confirmation is required to start the next time-block"
+msgstr "अगला समय-खंड शुरू करने के लिए पुष्टि आवश्यक है"
+
+#. translators: Event name. Past tense of "advance". The timer moved on to the
+#. next time-block.
+#: src/core/event.vala:357
+msgid "Advanced"
+msgstr "आगे बढ़ा"
+
+#: src/core/event.vala:358
+msgid "Transitioned or skipped to the next time-block"
+msgstr "अगले समय-खंड पर पहुँचा या छोड़कर गया"
+
+#. translators: Event name. Session transitioned to a new state (pomodoro,
+#. break, stopped).
+#: src/core/event.vala:366
+msgid "State Changed"
+msgstr "अवस्था बदली"
+
+#. translators: Break type change: a short break turns into a long break, or
+#. the reverse.
+#: src/core/event.vala:368
+msgid "Transitioned to the next time-block or when a break type changed"
+msgstr "अगले समय-खंड पर जाने या ब्रेक का प्रकार बदलने पर"
+
+#. translators: Event name. The planned sequence of pomodoros and breaks
+#. changed. Think "change of plan".
+#: src/core/event.vala:376
+msgid "Rescheduled"
+msgstr "कार्यक्रम बदला"
+
+#: src/core/event.vala:377
+msgid "Triggered when scheduled time-blocks have changed"
+msgstr "निर्धारित समय-खंड बदलने पर होता है"
+
+#. translators: Event name. Use a form that works as a label (noun or
+#. participle).
+#: src/core/event.vala:385
+msgid "Expired"
+msgstr "अवधि समाप्त"
+
+#: src/core/event.vala:386
+msgid "Triggered when the session was reset after inactivity"
+msgstr "निष्क्रियता के बाद सत्र रीसेट होने पर होता है"
+
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
+#: src/plugins/sni/indicator-provider.vala:274
+#: src/ui/main/stats/stats-day-page.ui:98
+#: src/ui/main/stats/stats-day-page.vala:83
+#: src/ui/main/stats/stats-month-page.ui:35
+#: src/ui/main/stats/stats-month-page.vala:36
+#: src/ui/main/stats/stats-week-page.ui:39
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
+#: src/ui/preferences/automation/action/condition-widget.ui:56
+msgid "Pomodoro"
+msgstr "पोमोडोरो"
+
+#: src/core/notification-manager.vala:318
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:243
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Take a break"
+msgstr "ब्रेक लें"
+
+#: src/core/notification-manager.vala:322
+msgid "Take a short break"
+msgstr "छोटा ब्रेक लें"
+
+#: src/core/notification-manager.vala:326
+msgid "Take a long break"
+msgstr "लंबा ब्रेक लें"
+
+#: src/core/notification-manager.vala:385
+msgid "Pomodoro is about to end"
+msgstr "पोमोडोरो समाप्त होने वाला है"
+
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
+#: src/plugins/sni/indicator-provider.vala:372
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/overlays/screen-overlay.ui:5
+msgid "Take a Break"
+msgstr "ब्रेक लें"
+
+#: src/core/notification-manager.vala:392
+msgid "Break is about to end"
+msgstr "ब्रेक समाप्त होने वाला है"
+
+#: src/core/notification-manager.vala:403
+msgid "+1 minute"
+msgstr "+1 मिनट"
+
+#: src/core/notification-manager.vala:425
+msgid "Get ready…"
+msgstr "तैयार हो जाएँ…"
+
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
+msgid "Pomodoro is over!"
+msgstr "पोमोडोरो समाप्त!"
+
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
+msgid "Break is over!"
+msgstr "ब्रेक समाप्त!"
+
+#: src/core/notification-manager.vala:485
+msgid "Confirm the start of a Pomodoro…"
+msgstr "पोमोडोरो शुरू करने की पुष्टि करें…"
+
+#: src/core/notification-manager.vala:490
+msgid "Confirm the start of a break…"
+msgstr "ब्रेक शुरू करने की पुष्टि करें…"
+
+#: src/core/notification-manager.vala:495
+msgid "Confirm the start of a short break…"
+msgstr "छोटा ब्रेक शुरू करने की पुष्टि करें…"
+
+#: src/core/notification-manager.vala:500
+msgid "Confirm the start of a long break…"
+msgstr "लंबा ब्रेक शुरू करने की पुष्टि करें…"
+
+#: src/core/notification-manager.vala:513
+#: src/plugins/sni/indicator-provider.vala:369
+msgid "Skip Break"
+msgstr "ब्रेक छोड़ें"
+
+#: src/core/sound-player.vala:101
+msgid "Failed to initialize playback"
+msgstr "प्लेबैक आरंभ करने में विफल"
+
+#: src/core/sounds.vala:112
+msgid "File not found"
+msgstr "फ़ाइल नहीं मिली"
+
+#: src/core/sounds.vala:116
+msgid "File type not supported"
+msgstr "इस प्रकार की फ़ाइल समर्थित नहीं है"
+
+#: src/core/state.vala:75
+#: src/ui/preferences/automation/action/condition-widget.ui:58
+msgid "Stopped"
+msgstr "रुका हुआ"
+
+#: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
+#: src/ui/preferences/automation/action/condition-widget.ui:57
+msgid "Break"
+msgstr "ब्रेक"
+
+#: src/core/state.vala:84 src/plugins/sni/indicator-provider.vala:275
+msgid "Short Break"
+msgstr "छोटा ब्रेक"
+
+#: src/core/state.vala:87 src/plugins/sni/indicator-provider.vala:276
+msgid "Long Break"
+msgstr "लंबा ब्रेक"
+
+#. translators: Short form for number of hours. Use your language's standard
+#. unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:117
+#, c-format
+msgid "%uh"
+msgstr "%uघं"
+
+#. translators: Short form for number of minutes. Use your language's standard
+#. unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:126
+#, c-format
+msgid "%um"
+msgstr "%uमि"
+
+#: src/core/utils.vala:72
+#, c-format
+msgid "%u hour"
+msgid_plural "%u hours"
+msgstr[0] "%u घंटा"
+msgstr[1] "%u घंटे"
+
+#: src/core/utils.vala:81
+#, c-format
+msgid "%u minute"
+msgid_plural "%u minutes"
+msgstr[0] "%u मिनट"
+msgstr[1] "%u मिनट"
+
+#: src/core/utils.vala:90
+#, c-format
+msgid "%u second"
+msgid_plural "%u seconds"
+msgstr[0] "%u सेकंड"
+msgstr[1] "%u सेकंड"
+
+#: src/core/variables.vala:116
+msgid "The exact time of the current event."
+msgstr "मौजूदा इवेंट का सटीक समय।"
+
+#: src/core/variables.vala:121
+msgid ""
+"The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
+msgstr ""
+"पोमोडोरो चक्र की मौजूदा अवस्था। संभावित मान: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>।"
+
+#: src/core/variables.vala:126
+msgid ""
+"Status of the current time-block. Possible values: <tt>scheduled</tt>, "
+"<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+msgstr ""
+"मौजूदा समय-खंड की स्थिति। संभावित मान: <tt>scheduled</tt>, <tt>in-"
+"progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>।"
+
+#: src/core/variables.vala:131
+msgid "A flag indicating whether the countdown has begun."
+msgstr "बताता है कि उलटी गिनती शुरू हुई है या नहीं।"
+
+#: src/core/variables.vala:136
+msgid "A flag indicating whether the countdown is paused."
+msgstr "बताता है कि उलटी गिनती पॉज़ है या नहीं।"
+
+#: src/core/variables.vala:141
+msgid "A flag indicating whether the countdown has finished."
+msgstr "बताता है कि उलटी गिनती पूरी हुई है या नहीं।"
+
+#: src/core/variables.vala:146
+msgid "A flag indicating whether the timer is actively counting down."
+msgstr "बताता है कि टाइमर अभी गिनती कर रहा है या नहीं।"
+
+#: src/core/variables.vala:151
+msgid "Duration of the current countdown."
+msgstr "मौजूदा उलटी गिनती की अवधि।"
+
+#. translators: Time difference between displayed value on the timer and real
+#. time. Think of it as a lost time.
+#: src/core/variables.vala:157
+msgid "Discrepancy between elapsed time and the time passed."
+msgstr "गिने गए समय और वास्तव में बीते समय का अंतर।"
+
+#. translators: Time since the start of countdown
+#: src/core/variables.vala:163
+msgid "The amount of time spent on the countdown."
+msgstr "उलटी गिनती में अब तक लगा समय।"
+
+#. translators: Displayed timer value.
+#: src/core/variables.vala:169
+msgid "The amount of time left before the countdown ends."
+msgstr "उलटी गिनती समाप्त होने में बचा समय।"
+
+#: src/core/variables.vala:174
+msgid "Time when the countdown has started."
+msgstr "उलटी गिनती शुरू होने का समय।"
+
+#: src/plugins/gnome/install-extension-dialog.ui:6
+#: src/plugins/gnome/preferences-window-extension.vala:172
+msgid "GNOME Shell Extension"
+msgstr "GNOME Shell एक्सटेंशन"
+
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
+msgid "Get the best experience!"
+msgstr "ऐप का पूरा लाभ उठाएँ!"
+
+#: src/plugins/gnome/install-extension-dialog.ui:69
+msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
+msgstr ""
+"डेस्कटॉप के साथ बेहतर तालमेल के लिए <b>GNOME Shell एक्सटेंशन</b> सक्षम करें"
+
+#: src/plugins/gnome/install-extension-dialog.ui:96
+msgid "Always within reach"
+msgstr "हमेशा पास में"
+
+#: src/plugins/gnome/install-extension-dialog.ui:107
+msgid "Control the timer directly from the top bar without opening the app"
+msgstr "ऐप खोले बिना सीधे ऊपरी पट्टी से टाइमर नियंत्रित करें"
+
+#: src/plugins/gnome/install-extension-dialog.ui:133
+msgid "Fewer distractions"
+msgstr "ध्यान कम भटके"
+
+#. translators: "timer is running" here means the timer is in use, it may be
+#. paused
+#: src/plugins/gnome/install-extension-dialog.ui:145
+msgid ""
+"Let <b>Focus Timer</b> silence system notifications while the timer is "
+"running"
+msgstr "टाइमर चलते समय <b>फ़ोकस टाइमर</b> को सिस्टम की सूचनाएँ शांत करने दें"
+
+#: src/plugins/gnome/install-extension-dialog.ui:172
+msgid "Refined break reminders"
+msgstr "बेहतर ब्रेक रिमाइंडर"
+
+#: src/plugins/gnome/install-extension-dialog.ui:183
+msgid ""
+"Elegant full-screen overlay that makes taking breaks a more pleasant "
+"experience"
+msgstr "सुंदर फ़ुल-स्क्रीन ब्रेक स्क्रीन, जिससे ब्रेक लेना और सुखद हो जाता है"
+
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try
+#. it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
+msgid "Ready to try it?"
+msgstr "आज़माना चाहेंगे?"
+
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
+msgid "_Install Extension"
+msgstr "एक्सटेंशन इंस्टॉल करें (_I)"
+
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
+msgid "_Not Now"
+msgstr "अभी नहीं (_N)"
+
+#: src/plugins/gnome/install-extension-dialog.ui:319
+#: src/plugins/gnome/preferences-window-extension.vala:404
+msgid "Something went wrong"
+msgstr "कुछ गड़बड़ हो गई"
+
+#: src/plugins/gnome/install-extension-dialog.ui:366
+msgid "Copy to clipboard"
+msgstr "क्लिपबोर्ड पर कॉपी करें"
+
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
+msgid "_Try Again"
+msgstr "फिर कोशिश करें (_T)"
+
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
+msgid "_Abort"
+msgstr "निरस्त करें (_A)"
+
+#: src/plugins/gnome/install-extension-dialog.vala:85
+#: src/plugins/gnome/preferences-window-extension.vala:392
+msgid "Time-out reached"
+msgstr "समय-सीमा समाप्त"
+
+#: src/plugins/gnome/install-extension-dialog.vala:90
+#: src/plugins/gnome/preferences-window-extension.vala:396
+msgid "Installing extensions is not allowed"
+msgstr "एक्सटेंशन इंस्टॉल करने की अनुमति नहीं है"
+
+#: src/plugins/gnome/install-extension-dialog.vala:95
+#: src/plugins/gnome/preferences-window-extension.vala:400
+msgid "Failed to download the extension"
+msgstr "एक्सटेंशन डाउनलोड करने में विफल"
+
+#: src/plugins/gnome/preferences-window-extension.vala:56
+#: src/plugins/sni/preferences-window-extension.vala:41
+msgid "Tray Icon"
+msgstr "ट्रे आइकन"
+
+#: src/plugins/gnome/preferences-window-extension.vala:63
+msgid "Icon"
+msgstr "आइकन"
+
+#: src/plugins/gnome/preferences-window-extension.vala:64
+msgid "Text"
+msgstr "पाठ"
+
+#: src/plugins/gnome/preferences-window-extension.vala:71
+msgid "Display As"
+msgstr "प्रदर्शन का रूप"
+
+#. translators: Full-screen notification during breaks.
+#: src/plugins/gnome/preferences-window-extension.vala:82
+#: src/plugins/sni/indicator-provider.vala:300
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
+msgid "Screen Overlay"
+msgstr "ब्रेक स्क्रीन"
+
+#: src/plugins/gnome/preferences-window-extension.vala:91
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
+msgid "Blur Effect"
+msgstr "धुंधला प्रभाव"
+
+#: src/plugins/gnome/preferences-window-extension.vala:99
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
+msgid "Dismiss Gesture"
+msgstr "हटाने का जेस्चर"
+
+#: src/plugins/gnome/preferences-window-extension.vala:129
+#: src/plugins/kde/preferences-window-extension.vala:81
+msgid "Desktop"
+msgstr "डेस्कटॉप"
+
+#: src/plugins/gnome/preferences-window-extension.vala:132
+msgid "Install"
+msgstr "इंस्टॉल करें"
+
+#. translators: verb
+#: src/plugins/gnome/preferences-window-extension.vala:137
+msgid "Update"
+msgstr "अपडेट करें"
+
+#: src/plugins/gnome/preferences-window-extension.vala:140
+msgid "Log out to finish the update"
+msgstr "अपडेट पूरा करने के लिए लॉग आउट करें"
+
+#. translators: Status of the GNOME Shell extension: installed extension is not
+#. compatible with the current Shell version.
+#: src/plugins/gnome/preferences-window-extension.vala:159
+msgid "Outdated"
+msgstr "पुराना संस्करण"
+
+#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's
+#. own translation.
+#: src/plugins/gnome/preferences-window-extension.vala:179
+#: src/plugins/kde/preferences-window-extension.vala:85
+msgid "Do Not Disturb"
+msgstr "आकुल न करें"
+
+#: src/plugins/gnome/preferences-window-extension.vala:180
+#: src/plugins/kde/preferences-window-extension.vala:86
+msgid "Hide non-critical notifications while using the timer"
+msgstr "टाइमर के उपयोग के दौरान गैर-ज़रूरी सूचनाएँ छिपाएँ"
+
+#: src/plugins/gnome/screen-overlay-provider.vala:81
+#: src/ui/screen-overlay-provider.vala:59
+msgid "Screen overlay is open"
+msgstr "ब्रेक स्क्रीन खुली है"
+
+#: src/plugins/gnome/window-extension.vala:38
+msgid "Try the GNOME extension"
+msgstr "GNOME एक्सटेंशन आज़माएँ"
+
+#: src/plugins/gnome/window-extension.vala:39
+msgid "Details"
+msgstr "विवरण"
+
+#: src/plugins/gnome/window-extension.vala:75
+msgid "GNOME extension is disabled"
+msgstr "GNOME एक्सटेंशन अक्षम है"
+
+#: src/plugins/gnome/window-extension.vala:76
+msgid "Enable"
+msgstr "सक्षम करें"
+
+#. translators: abbreviate it to just "Settings" if it gets too long
+#: src/plugins/kde/preferences-window-extension.vala:30
+msgid "Open Settings"
+msgstr "सेटिंग खोलें"
+
+#: src/plugins/kde/preferences-window-extension.vala:55
+msgid ""
+"For reliable break reminders, allow this app's notifications during Do Not "
+"Disturb and disable its notification history"
+msgstr ""
+"भरोसेमंद ब्रेक रिमाइंडर के लिए “आकुल न करें” के दौरान इस ऐप की सूचनाओं को "
+"अनुमति दें और इसका सूचना इतिहास अक्षम करें"
+
+#: src/plugins/mpris/preferences-window-extension.vala:32
+msgid "Media Playback"
+msgstr "मीडिया प्लेबैक"
+
+#: src/plugins/mpris/preferences-window-extension.vala:36
+msgid "Auto-Pause Media"
+msgstr "मीडिया अपने-आप पॉज़ करें"
+
+#: src/plugins/mpris/preferences-window-extension.vala:37
+msgid "Pauses during breaks, resumes at the next Pomodoro"
+msgstr "ब्रेक के दौरान पॉज़, अगले पोमोडोरो पर फिर शुरू"
+
+#. translators: A placeholder for a keyboard shortcut that is no longer in use.
+#: src/plugins/portal/global-shortcuts-provider.vala:373
+msgid "Unused"
+msgstr "अप्रयुक्त"
+
+#. translators: The countdown of the current time-block has ended
+#: src/plugins/sni/indicator-provider.vala:35
+#: src/ui/main/timer/compact-timer-view.vala:73
+#: src/ui/main/timer/timer-view.vala:131
+msgid "Finished!"
+msgstr "पूरा हुआ!"
+
+#. translators: Cycle numer and the cycles count in a session. Consider `%u /
+#. %u`.
+#: src/plugins/sni/indicator-provider.vala:43
+#, c-format
+msgid "%u of %u"
+msgstr "%2$u में से %1$u"
+
+#: src/plugins/sni/indicator-provider.vala:304
+#: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
+msgid "Stats"
+msgstr "आँकड़े"
+
+#: src/plugins/sni/indicator-provider.vala:313 src/ui/main/window.vala:355
+#: src/ui/main/window.vala:412
+msgid "Quit"
+msgstr "बंद करें"
+
+#: src/plugins/sni/preferences-window-extension.vala:45
+msgid "Show Tray Icon"
+msgstr "ट्रे आइकन दिखाएँ"
+
+#: src/plugins/sni/preferences-window-extension.vala:46
+msgid "Closing the window keeps the app running in the background"
+msgstr "विंडो बंद करने पर भी ऐप बैकग्राउंड में चलता रहता है"
+
+#: src/ui/log/log-window.ui:6
+msgid "Log"
+msgstr "लॉग"
+
+#: src/ui/log/log-window.ui:38
+msgid "Empty Log"
+msgstr "लॉग खाली है"
+
+#: src/ui/log/log-window.ui:39
+msgid "Entries will show up here once you start the timer"
+msgstr "टाइमर शुरू करने पर प्रविष्टियाँ यहाँ दिखाई देंगी"
+
+#: src/ui/log/log-window.ui:166
+msgid "Context"
+msgstr "संदर्भ"
+
+#. translators: Shell command heading
+#: src/ui/log/log-window.ui:191
+#: src/ui/preferences/automation/action/action-edit-window.ui:188
+msgid "Command"
+msgstr "कमांड"
+
+#: src/ui/log/log-window.ui:215
+msgid "Output"
+msgstr "आउटपुट"
+
+#: src/ui/log/log-window.ui:239
+msgid "Error"
+msgstr "त्रुटि"
+
+#: src/ui/log/log-window.ui:268
+msgid "Exit Code:"
+msgstr "एग्ज़िट कोड:"
+
+#: src/ui/log/log-window.ui:279
+msgid "Execution Time:"
+msgstr "निष्पादन समय:"
+
+#. translators: Replace this string with your names, one name per line.
+#: src/ui/main/dialogs/about-dialog.vala:30
+msgid "translator-credits"
+msgstr "Kamil Prusko <kamilprusko@gmail.com>"
+
+#: src/ui/main/dialogs/about-dialog.vala:36
+msgid "Donate"
+msgstr "दान करें"
+
+#: src/ui/main/stats/stats-day-page.ui:105
+#: src/ui/main/stats/stats-day-page.vala:88
+#: src/ui/main/stats/stats-month-page.ui:42
+#: src/ui/main/stats/stats-month-page.vala:41
+#: src/ui/main/stats/stats-week-page.ui:46
+#: src/ui/main/stats/stats-week-page.vala:39
+msgid "Breaks"
+msgstr "ब्रेक"
+
+#: src/ui/main/stats/stats-day-page.ui:112
+#: src/ui/main/stats/stats-month-page.ui:49
+#: src/ui/main/stats/stats-month-page.vala:46
+#: src/ui/main/stats/stats-week-page.ui:53
+#: src/ui/main/stats/stats-week-page.vala:44
+msgid "Interruptions"
+msgstr "व्यवधान"
+
+#: src/ui/main/stats/stats-day-page.ui:119
+#: src/ui/main/stats/stats-month-page.ui:56
+#: src/ui/main/stats/stats-week-page.ui:60
+msgid "Break Ratio"
+msgstr "ब्रेक अनुपात"
+
+#: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
+#: src/ui/main/stats/widgets/stats-date-popover.ui:22
+msgid "Day"
+msgstr "दिन"
+
+#: src/ui/main/stats/stats-view.ui:13 src/ui/main/stats/stats-view.vala:62
+#: src/ui/main/stats/widgets/stats-date-popover.ui:28
+msgid "Week"
+msgstr "सप्ताह"
+
+#: src/ui/main/stats/stats-view.ui:18 src/ui/main/stats/stats-view.vala:65
+#: src/ui/main/stats/widgets/stats-date-popover.ui:34
+msgid "Month"
+msgstr "महीना"
+
+#: src/ui/main/stats/stats-view.ui:39
+msgid "Nothing to see here yet"
+msgstr "अभी यहाँ कुछ नहीं है"
+
+#: src/ui/main/stats/stats-view.ui:40
+msgid "Finish a few Pomodoros to fill this up!"
+msgstr "इसे भरने के लिए कुछ पोमोडोरो पूरे करें!"
+
+#: src/ui/main/stats/stats-view.vala:830
+#, c-format
+msgid "Skipped %u day"
+msgid_plural "Skipped %u days"
+msgstr[0] "%u दिन छोड़ा गया"
+msgstr[1] "%u दिन छोड़े गए"
+
+#: src/ui/main/stats/stats-view.vala:836
+#, c-format
+msgid "Skipped %u week"
+msgid_plural "Skipped %u weeks"
+msgstr[0] "%u सप्ताह छोड़ा गया"
+msgstr[1] "%u सप्ताह छोड़े गए"
+
+#: src/ui/main/stats/stats-view.vala:842
+#, c-format
+msgid "Skipped %u month"
+msgid_plural "Skipped %u months"
+msgstr[0] "%u महीना छोड़ा गया"
+msgstr[1] "%u महीने छोड़े गए"
+
+#: src/ui/main/stats/stats-view.vala:1040
+msgid "Today"
+msgstr "आज"
+
+#: src/ui/main/stats/stats-view.vala:1045
+msgid "Yesterday"
+msgstr "कल"
+
+#: src/ui/main/stats/stats-view.vala:1066
+msgid "This week"
+msgstr "इस सप्ताह"
+
+#: src/ui/main/stats/stats-view.vala:1086
+#, c-format
+msgid "Week %u"
+msgstr "सप्ताह %u"
+
+#. translators: Placeholders are for the week number and a year.
+#: src/ui/main/stats/stats-view.vala:1088
+#, c-format
+msgid "Week %u of %u"
+msgstr "सप्ताह %u, %u"
+
+#: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
+#: src/ui/main/timer/menus.ui:22
+msgid "_Pomodoro"
+msgstr "पोमोडोरो (_P)"
+
+#: src/ui/main/timer/compact-timer-view.ui:13 src/ui/main/timer/menus.ui:10
+msgid "_Short Break"
+msgstr "छोटा ब्रेक (_S)"
+
+#: src/ui/main/timer/compact-timer-view.ui:18 src/ui/main/timer/menus.ui:14
+msgid "_Long Break"
+msgstr "लंबा ब्रेक (_L)"
+
+#: src/ui/main/timer/menus.ui:26
+msgid "_Break"
+msgstr "ब्रेक (_B)"
+
+#: src/ui/main/timer/timer-view.ui:24
+msgid "Open screen overlay"
+msgstr "ब्रेक स्क्रीन खोलें"
+
+#: src/ui/main/timer/timer-view.vala:301
+msgid "Session has expired"
+msgstr "सत्र की अवधि समाप्त हो गई है"
+
+#: src/ui/main/timer/widgets/session-progress-bar.vala:1496
+#, c-format
+msgid "Long break due in <b>%s</b>"
+msgstr "<b>%s</b> में लंबा ब्रेक"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:25
+msgid "Rewind one minute"
+msgstr "एक मिनट पीछे करें"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:240
+msgid "Skip break"
+msgstr "ब्रेक छोड़ें"
+
+#: src/ui/main/window.ui:8
+msgid "_Compact Mode"
+msgstr "कॉम्पैक्ट मोड (_C)"
+
+#: src/ui/main/window.ui:14
+msgid "Leave _Compact Mode"
+msgstr "कॉम्पैक्ट मोड से बाहर निकलें (_C)"
+
+#: src/ui/main/window.ui:22
+msgid "_Screen Overlay"
+msgstr "ब्रेक स्क्रीन (_S)"
+
+#: src/ui/main/window.ui:28
+msgid "_Preferences"
+msgstr "प्राथमिकताएँ (_P)"
+
+#: src/ui/main/window.ui:32
+msgid "_About Focus Timer"
+msgstr "फ़ोकस टाइमर के बारे में (_A)"
+
+#: src/ui/main/window.ui:38
+msgid "_Quit"
+msgstr "बंद करें (_Q)"
+
+#: src/ui/main/window.ui:75
+msgid "Primary Menu"
+msgstr "मुख्य मेनू"
+
+#: src/ui/main/window.vala:350
+msgid "Keep Timer Running?"
+msgstr "टाइमर चालू रखें?"
+
+#: src/ui/main/window.vala:351
+msgid ""
+"You can keep it running in the background. Notifications and keyboard "
+"shortcuts will still work."
+msgstr ""
+"इसे बैकग्राउंड में चालू रखा जा सकता है। सूचनाएँ और कीबोर्ड शॉर्टकट काम करते "
+"रहेंगे।"
+
+#. translators: Keep the app running in background.
+#: src/ui/main/window.vala:360
+msgid "Run in Background"
+msgstr "बैकग्राउंड में चलाएँ"
+
+#: src/ui/main/window.vala:365
+msgid "Minimize Window"
+msgstr "विंडो छोटी करें"
+
+#: src/ui/main/window.vala:404
+msgid "Can’t Run in Background"
+msgstr "बैकग्राउंड में नहीं चल सकता"
+
+#: src/ui/main/window.vala:405
+msgid ""
+"Focus Timer isn’t allowed to run in the background. To change this, check the"
+" app’s permissions in the system settings."
+msgstr ""
+"फ़ोकस टाइमर को बैकग्राउंड में चलने की अनुमति नहीं है। इसे बदलने के लिए सिस्टम"
+" सेटिंग में ऐप की अनुमतियाँ देखें।"
+
+#: src/ui/main/window.vala:409
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned on"
+msgstr "ध्वनियाँ चालू की गईं"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned off"
+msgstr "ध्वनियाँ बंद की गईं"
+
+#: src/ui/overlays/screen-overlay.ui:64
+msgid "It's time to take a break"
+msgstr "ब्रेक लेने का समय हो गया है"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
+msgid "Main Window"
+msgstr "मुख्य विंडो"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
+msgid "Style"
+msgstr "शैली"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
+msgid "Follow System"
+msgstr "सिस्टम के अनुसार"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
+msgid "Light"
+msgstr "हल्की"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
+msgid "Dark"
+msgstr "गहरी"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
+msgid "Open in Compact Mode"
+msgstr "कॉम्पैक्ट मोड में खोलें"
+
+#. translators: Whether the timer is started, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:12
+#: src/ui/preferences/automation/action/condition-widget.vala:119
+msgid "Started"
+msgstr "शुरू हुआ"
+
+#. translators: Whether the timer is paused, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:16
+#: src/ui/preferences/automation/action/condition-widget.vala:121
+msgid "Paused"
+msgstr "पॉज़ है"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:26
+msgid "Edit Custom Action"
+msgstr "कस्टम कार्रवाई संपादित करें"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:39
+msgid "_Cancel"
+msgstr "रद्द करें (_C)"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:46
+msgid "_Save"
+msgstr "सहेजें (_S)"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:62
+msgid "Name"
+msgstr "नाम"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:76
+msgid "Trigger"
+msgstr "ट्रिगर"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:80
+msgid "Event"
+msgstr "इवेंट"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:81
+msgid "Execute a command after an event"
+msgstr "किसी इवेंट के बाद कमांड चलाएँ"
+
+#. translators: User-defined rule
+#: src/ui/preferences/automation/action/action-edit-window.ui:96
+#: src/ui/preferences/automation/action/action-edit-window.ui:175
+msgid "Condition"
+msgstr "शर्त"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:97
+msgid "Ensure execution of a second command once condition is no longer met"
+msgstr "शर्त पूरी न रहने पर दूसरी कमांड का चलना सुनिश्चित करें"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:114
+msgid "Events"
+msgstr "इवेंट"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:125
+msgid "Add _Event"
+msgstr "इवेंट जोड़ें (_E)"
+
+#. translators: Filter (verb)
+#: src/ui/preferences/automation/action/action-edit-window.ui:140
+msgid "_Filter"
+msgstr "फ़िल्टर करें (_F)"
+
+#. translators: Filter (noun)
+#: src/ui/preferences/automation/action/action-edit-window.ui:160
+msgid "Filter"
+msgstr "फ़िल्टर"
+
+#. translators: A toggle for running the command using shell syntax or to run
+#. as a program
+#: src/ui/preferences/automation/action/action-edit-window.ui:194
+msgid "Shell Command"
+msgstr "शेल कमांड"
+
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
+msgid "Commands"
+msgstr "कमांड"
+
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
+msgid "Condition Met Command"
+msgstr "शर्त पूरी होने पर कमांड"
+
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
+msgid "Condition Not Met Command"
+msgstr "शर्त पूरी न रहने पर कमांड"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
+msgid "Working Directory"
+msgstr "कार्यशील डायरेक्टरी"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
+msgid "Use Subshell"
+msgstr "सबशेल का उपयोग करें"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
+msgid "Run the program from a subshell such as sh -c ''"
+msgstr "प्रोग्राम को sh -c '' जैसे सबशेल से चलाएँ"
+
+#. translators: Toggle for passing JSON when running a shell command
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
+msgid "Pass Input Data"
+msgstr "इनपुट डेटा भेजें"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
+msgid "Instead of passing variables you can process a JSON object"
+msgstr "वेरिएबल भेजने के बजाय JSON ऑब्जेक्ट को प्रोसेस किया जा सकता है"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
+msgid "Wait For Completion"
+msgstr "पूरा होने की प्रतीक्षा करें"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
+msgid "Block execution of other commands until the command completes"
+msgstr "इस कमांड के पूरा होने तक अन्य कमांड रोके रखें"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
+msgid "_Delete Action"
+msgstr "कार्रवाई मिटाएँ (_D)"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:230
+msgid "No events specified yet."
+msgstr "अभी तक कोई इवेंट नहीं चुना गया।"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:248
+msgid "Add Custom Action"
+msgstr "कस्टम कार्रवाई जोड़ें"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:249
+msgid "_Add"
+msgstr "जोड़ें (_A)"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:438
+msgid "Select Working Directory"
+msgstr "कार्यशील डायरेक्टरी चुनें"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:440
+#: src/ui/preferences/sounds/sound-chooser-window.vala:251
+msgid "_Select"
+msgstr "चुनें (_S)"
+
+#: src/ui/preferences/automation/action/action-listboxrow.vala:67
+msgid "Untitled action"
+msgstr "अनाम कार्रवाई"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:28
+msgid "Add Condition"
+msgstr "शर्त जोड़ें"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:45
+msgid "Add Group"
+msgstr "समूह जोड़ें"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:345
+msgid "AND"
+msgstr "और"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:347
+msgid "OR"
+msgstr "या"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:27
+msgid "Is"
+msgstr "है"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:29
+msgid "Is Not"
+msgstr "नहीं है"
+
+#. translators: Comparison operator for numbers.
+#: src/ui/preferences/automation/action/condition-widget.ui:42
+msgid "Equals"
+msgstr "बराबर है"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:43
+msgid "Greater Than"
+msgstr "से अधिक"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:44
+msgid "Less Than"
+msgstr "से कम"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:70
+msgid "Yes"
+msgstr "हाँ"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:71
+msgid "No"
+msgstr "नहीं"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:98
+msgid "Minutes"
+msgstr "मिनट"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:99
+msgid "Seconds"
+msgstr "सेकंड"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:100
+msgid "Hours"
+msgstr "घंटे"
+
+#. translators: Placeholder label for defining a condition.
+#: src/ui/preferences/automation/action/condition-widget.vala:115
+msgid "Select Field…"
+msgstr "फ़ील्ड चुनें…"
+
+#. translators: Session state / phase (pomodoro, break, stopped).
+#: src/ui/preferences/automation/action/condition-widget.vala:117
+msgid "State"
+msgstr "अवस्था"
+
+#. translators: Whether the timer is running, followed by Yes/No.
+#: src/ui/preferences/automation/action/condition-widget.vala:123
+msgid "Running"
+msgstr "चालू"
+
+#. translators: Timer duration, followed by a value.
+#: src/ui/preferences/automation/action/condition-widget.vala:127
+msgid "Duration"
+msgstr "अवधि"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:19
+#: src/ui/preferences/automation/action/variable-popover.ui:161
+msgid "Insert Variable"
+msgstr "वेरिएबल डालें"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:132
+msgid "Format"
+msgstr "फ़ॉर्मैट"
+
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
+#: src/ui/preferences/automation/preferences-panel-automation.ui:27
+msgid "Extra permissions needed to run commands"
+msgstr "कमांड चलाने के लिए अतिरिक्त अनुमतियाँ चाहिए"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:42
+msgid ""
+"Custom Actions run shell commands, requiring access outside the Flatpak "
+"sandbox. Grant this only if you understand your commands and trust Focus "
+"Timer — it allows arbitrary command execution."
+msgstr ""
+"कस्टम कार्रवाइयाँ शेल कमांड चलाती हैं, जिसके लिए Flatpak सैंडबॉक्स के बाहर "
+"पहुँच चाहिए। यह अनुमति तभी दें जब आप अपनी कमांड समझते हों और फ़ोकस टाइमर पर "
+"भरोसा करते हों — इससे कोई भी कमांड चलाई जा सकती है।"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:53
+msgid ""
+"In <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
+"under <b>Session Bus</b> section, add:"
+msgstr ""
+"<a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a> "
+"में <b>Session Bus</b> अनुभाग के अंतर्गत यह जोड़ें:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:91
+msgid "or via terminal:"
+msgstr "या टर्मिनल से:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:128
+msgid "Restart Focus Timer for the change to take effect."
+msgstr "बदलाव लागू करने के लिए फ़ोकस टाइमर को फिर से शुरू करें।"
+
+#: src/ui/preferences/automation/permissions-dialog.vala:34
+msgid "Copied"
+msgstr "कॉपी किया गया"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:13
+msgid "_Log"
+msgstr "लॉग (_L)"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:15
+msgid "Show execution log"
+msgstr "निष्पादन लॉग दिखाएँ"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:28
+msgid "Learn More"
+msgstr "और जानें"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:36
+msgid "Run shell commands automatically on timer events or conditions"
+msgstr "टाइमर के इवेंट या शर्तों पर शेल कमांड अपने-आप चलाएँ"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
+msgid "Autostart"
+msgstr "स्वतः आरंभ"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
+msgid "Automatically launch the app when you log in"
+msgstr "लॉग इन करने पर ऐप अपने-आप चालू करें"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
+msgid ""
+"The app will start in the background. You'll be able to use the tray icon and"
+" keyboard shortcuts."
+msgstr ""
+"ऐप बैकग्राउंड में शुरू होगा। ट्रे आइकन और कीबोर्ड शॉर्टकट उपलब्ध रहेंगे।"
+
+#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
+msgid "Disabled"
+msgstr "अक्षम"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
+msgid ""
+"Global shortcuts let you control the app even when it’s not on screen. They "
+"work as long as the app is running in the background."
+msgstr ""
+"ग्लोबल शॉर्टकट से ऐप स्क्रीन पर न होने पर भी नियंत्रित होता है। ये तब तक काम "
+"करते हैं जब तक ऐप बैकग्राउंड में चल रहा हो।"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
+msgid "Open app settings for editing global shortcuts"
+msgstr "ग्लोबल शॉर्टकट संपादित करने के लिए ऐप सेटिंग खोलें"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
+msgid "_Edit"
+msgstr "संपादित करें (_E)"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
+msgid "Rewind One Minute"
+msgstr "एक मिनट पीछे करें"
+
+#. translators: Settings group for heads-up notifications that a pomodoro or
+#. break is about to start or end. No association with a warning or and ad.
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
+msgid "Announcements"
+msgstr "पूर्व-सूचनाएँ"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
+msgid "About to End Notification"
+msgstr "समाप्त होने से पहले की सूचना"
+
+#. translators: Duration setting: how long before the end the notification is
+#. shown. Think "lead time".
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
+msgid "Early Notice"
+msgstr "कितनी देर पहले"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+msgid "Full-screen notification to help you step away from the computer"
+msgstr "कंप्यूटर से उठने में मदद के लिए फ़ुल-स्क्रीन सूचना"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
+msgid "Lock Delay"
+msgstr "लॉक होने में देरी"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
+msgid "Period of inactivity to lock the screen"
+msgstr "स्क्रीन लॉक होने से पहले निष्क्रियता की अवधि"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
+msgid "Reopen Delay"
+msgstr "दोबारा खुलने में देरी"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
+msgid "Period of inactivity to reopen the overlay after it gets dismissed"
+msgstr "ब्रेक स्क्रीन हटाने के बाद उसे दोबारा खोलने के लिए निष्क्रियता की अवधि"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
+msgid "Never"
+msgstr "कभी नहीं"
+
+#: src/ui/preferences/preferences-window.vala:37
+msgid "Notifications"
+msgstr "सूचनाएँ"
+
+#: src/ui/preferences/preferences-window.vala:44
+msgid "Sounds"
+msgstr "ध्वनियाँ"
+
+#: src/ui/preferences/preferences-window.vala:51
+msgid "Appearance"
+msgstr "दिखावट"
+
+#: src/ui/preferences/preferences-window.vala:58
+msgid "Keyboard Shortcuts"
+msgstr "कीबोर्ड शॉर्टकट"
+
+#: src/ui/preferences/preferences-window.vala:71
+msgid "Integrations"
+msgstr "एकीकरण"
+
+#: src/ui/preferences/preferences-window.vala:78
+msgid "Automation"
+msgstr "स्वचालन"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
+msgid "Alert Sounds"
+msgstr "अलर्ट ध्वनियाँ"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
+msgid "Pomodoro Finished Sound"
+msgstr "पोमोडोरो पूरा होने की ध्वनि"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
+msgid "Break Finished Sound"
+msgstr "ब्रेक पूरा होने की ध्वनि"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
+msgid "Background Sound"
+msgstr "पृष्ठ ध्वनि"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:20
+msgid "Bell"
+msgstr "घंटी"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:21
+msgid "Loud Bell"
+msgstr "तेज़ घंटी"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:24
+msgid "Clock Ticking"
+msgstr "घड़ी की टिक-टिक"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
+msgid "Metronome"
+msgstr "मेट्रोनोम"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
+msgid "Brown Noise"
+msgstr "ब्राउन नॉइज़"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
+#: src/ui/preferences/sounds/sound-chooser-window.ui:25
+msgid "None"
+msgstr "कोई नहीं"
+
+#: src/ui/preferences/sounds/sound-chooser-window.ui:63
+msgid "Volume:"
+msgstr "आवाज़:"
+
+#: src/ui/preferences/sounds/sound-chooser-window.vala:249
+msgid "Select Custom Sound"
+msgstr "कस्टम ध्वनि चुनें"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:20
+msgid "Pomodoro Duration"
+msgstr "पोमोडोरो की अवधि"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:32
+msgid "Short Break Duration"
+msgstr "छोटे ब्रेक की अवधि"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:44
+msgid "Long Break Duration"
+msgstr "लंबे ब्रेक की अवधि"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:56
+msgid "Number of Cycles"
+msgstr "चक्रों की संख्या"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:95
+msgid "Behavior"
+msgstr "व्यवहार"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:98
+msgid "Pause When Locking the Screen"
+msgstr "स्क्रीन लॉक करने पर पॉज़ करें"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:103
+msgid "Confirm Starting a Break"
+msgstr "ब्रेक शुरू करने से पहले पुष्टि"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:108
+msgid "Confirm Starting a Pomodoro"
+msgstr "पोमोडोरो शुरू करने से पहले पुष्टि"
+
+#. translators: time formatted as text: "5 minutes 30 seconds"
+#: src/ui/preferences/timer/preferences-panel-timer.vala:122
+#, c-format
+msgid "A single session will take <b>%s</b>"
+msgstr "एक सत्र में <b>%s</b> लगेंगे"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:123
+#, c-format
+msgid "<b>%u%%</b> of the time will be allocated for breaks"
+msgstr "<b>%u%%</b> समय ब्रेक के लिए रहेगा"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:170
+msgid "Apply changes to ongoing Pomodoro?"
+msgstr "बदलाव चल रहे पोमोडोरो पर लागू करें?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:171
+msgid "Apply changes to ongoing break?"
+msgstr "बदलाव चल रहे ब्रेक पर लागू करें?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:173
+msgid "Apply"
+msgstr "लागू करें"
+
+#: src/ui/preferences/widgets/preferences-sidebar.vala:73
+msgctxt "accessibility"
+msgid "Sidebar"
+msgstr "पार्श्वपट्टी"
