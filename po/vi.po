@@ -1,0 +1,1658 @@
+# Vietnamese translation for focus-timer
+# Copyright (c) 2026 focus-timer contributors
+# This file is distributed under the same license as the focus-timer package.
+#
+# Authors:
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: focus-timer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
+"PO-Revision-Date: 2026-12-26 12:56+0100\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/focus-timer/focus-timer/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. translators: App name. Translate it if your language has a natural
+#. equivalent such as "Concentration Timer", and use the same form in all other
+#. strings.
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
+msgid "Focus Timer"
+msgstr "Focus Timer"
+
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
+msgid "Work better with regular breaks"
+msgstr "Nghỉ đều đặn, làm việc hiệu quả hơn"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
+msgid "pomodoro;timer;productivity;time tracker;time management;"
+msgstr ""
+"pomodoro;timer;focus;hẹn giờ;đồng hồ;tập trung;năng suất;theo dõi thời "
+"gian;quản lý thời gian;"
+
+#. translators: App description shown in software centers. "Stays out of your
+#. way"
+#. and "asks for little interaction" mean that the app does not distract and
+#. needs
+#. little manual control: it runs in the background and, for example, pauses
+#. the countdown when the screen is locked and resumes it on return.
+#. "Short focus intervals" are the pomodoros (not whole sessions).
+#. Avoid literal renderings of idioms such as "get started" and "keep your mind
+#. fresh".
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:16
+msgid ""
+"A Pomodoro timer that stays out of your way while you work. It asks for "
+"little interaction, and helps you step away from the computer when it's time "
+"for a break. Short focus intervals make it easier to get started, and regular"
+" breaks keep your mind fresh throughout the day."
+msgstr ""
+"Đồng hồ Pomodoro chạy lặng lẽ trong lúc bạn làm việc, hầu như không cần thao "
+"tác và nhắc bạn rời máy tính khi đến giờ nghỉ. Những quãng tập trung ngắn "
+"giúp bạn dễ bắt tay vào việc, còn nghỉ đều đặn giúp đỡ mệt mỏi trong ngày."
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
+msgid "Features:"
+msgstr "Tính năng:"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
+msgid "Screen overlay during breaks"
+msgstr "Màn hình nghỉ trong giờ nghỉ"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
+msgid "System tray icon"
+msgstr "Biểu tượng khay hệ thống"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
+msgid "Keyboard shortcuts to control the timer"
+msgstr "Phím tắt điều khiển đồng hồ"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
+msgid "Daily, weekly, and monthly statistics"
+msgstr "Thống kê theo ngày, tuần và tháng"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
+msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
+msgstr ""
+"Chạy lệnh tùy chỉnh theo sự kiện của đồng hồ, hoặc viết tập lệnh qua CLI và "
+"D-Bus"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
+msgid "GNOME Shell extension for deeper desktop integration"
+msgstr "Phần mở rộng GNOME Shell giúp tích hợp sâu hơn vào môi trường làm việc"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
+#: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:57
+#: src/ui/preferences/preferences-window.vala:30
+msgid "Timer"
+msgstr "Đồng hồ"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
+msgid "Daily stats"
+msgstr "Thống kê ngày"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
+msgid "Monthly stats"
+msgstr "Thống kê tháng"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:84
+#: src/plugins/sni/indicator-provider.vala:303
+#: src/plugins/sni/indicator-provider.vala:309
+#: src/ui/preferences/preferences-window.ui:6
+msgid "Preferences"
+msgstr "Tùy thích"
+
+#: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
+msgid "Screen overlay"
+msgstr "Màn hình nghỉ"
+
+#: src/application.vala:210 src/application.vala:698
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
+msgid "Start or Stop"
+msgstr "Bắt đầu hoặc dừng"
+
+#: src/application.vala:213 src/application.vala:701
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
+msgid "Start, Pause or Resume"
+msgstr "Bắt đầu, tạm dừng hoặc tiếp tục"
+
+#: src/application.vala:216 src/core/notification-manager.vala:393
+#: src/core/notification-manager.vala:486
+#: src/plugins/sni/indicator-provider.vala:253
+#: src/plugins/sni/indicator-provider.vala:368
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:69
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:239
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Start Pomodoro"
+msgstr "Bắt đầu Pomodoro"
+
+#: src/application.vala:219
+msgid "Start break"
+msgstr "Bắt đầu giờ nghỉ"
+
+#: src/application.vala:222
+msgid "Start short break"
+msgstr "Bắt đầu giờ nghỉ ngắn"
+
+#: src/application.vala:225
+msgid "Start long break"
+msgstr "Bắt đầu giờ nghỉ dài"
+
+#. Actions
+#: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:73
+msgid "Start"
+msgstr "Bắt đầu"
+
+#: src/application.vala:231 src/application.vala:705 src/core/event.vala:277
+#: src/plugins/sni/indicator-provider.vala:265
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:139
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:78
+msgid "Stop"
+msgstr "Dừng"
+
+#: src/application.vala:234 src/application.vala:707 src/core/event.vala:285
+#: src/plugins/sni/indicator-provider.vala:256
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:83
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:83
+msgid "Pause"
+msgstr "Tạm dừng"
+
+#: src/application.vala:237 src/application.vala:709 src/core/event.vala:293
+#: src/plugins/sni/indicator-provider.vala:259
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:97
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
+msgid "Resume"
+msgstr "Tiếp tục"
+
+#: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
+msgid "Skip"
+msgstr "Bỏ qua"
+
+#. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
+#: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
+msgid "Rewind"
+msgstr "Lùi lại"
+
+#: src/application.vala:244 src/application.vala:247
+msgid "SECONDS"
+msgstr "GIÂY"
+
+#: src/application.vala:246
+msgid "Extend current Pomodoro or break"
+msgstr "Kéo dài Pomodoro hoặc giờ nghỉ hiện tại"
+
+#: src/application.vala:249 src/core/event.vala:320
+#: src/plugins/sni/indicator-provider.vala:271
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:39
+msgid "Reset"
+msgstr "Đặt lại"
+
+#: src/application.vala:253
+msgid "Print timer status"
+msgstr "In trạng thái đồng hồ"
+
+#: src/application.vala:257
+msgid "Show preferences"
+msgstr "Hiện tùy thích"
+
+#: src/application.vala:261
+msgid "Quit application"
+msgstr "Thoát ứng dụng"
+
+#: src/application.vala:264
+msgid "Print version information and exit"
+msgstr "In thông tin phiên bản rồi thoát"
+
+#: src/application.vala:318
+msgid "Timer Options:"
+msgstr "Tùy chọn đồng hồ:"
+
+#: src/application.vala:319
+msgid "Show options for controlling the timer"
+msgstr "Hiện các tùy chọn điều khiển đồng hồ"
+
+#: src/application.vala:326
+#, c-format
+msgid "Bugs may be reported at: %s"
+msgstr "Báo lỗi tại: %s"
+
+#. translators: Raise the app's main window and give it keyboard focus.
+#: src/application.vala:715
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
+msgid "Bring to Focus"
+msgstr "Đưa cửa sổ lên trước"
+
+#. TODO: use ngettext, pass first formatted number
+#. translators: time remaining eg. "3 minutes 50 seconds remaining"
+#: src/application.vala:924 src/core/notification-manager.vala:135
+#: src/plugins/sni/indicator-provider.vala:25
+#, c-format
+msgid "%s remaining"
+msgstr "Còn %s"
+
+#: src/application.vala:969
+msgid "Invalid use. Pass one flag for controlling the timer at a time."
+msgstr "Cách dùng không hợp lệ. Mỗi lần chỉ truyền một cờ điều khiển đồng hồ."
+
+#: src/core/action-manager.vala:113
+#, c-format
+msgid "Custom action \"%s\" has failed"
+msgstr "Hành động tùy chỉnh “%s” đã thất bại"
+
+#: src/core/command.vala:379
+msgid "Reached timeout"
+msgstr "Đã quá thời gian chờ"
+
+#: src/core/command.vala:408
+msgid "Failed to execute command"
+msgstr "Không thể thực thi lệnh"
+
+#: src/core/command.vala:491 src/core/command.vala:506
+msgid "Command is empty"
+msgstr "Lệnh trống"
+
+#: src/core/command.vala:510
+msgid "Unclosed quotation mark"
+msgstr "Thiếu dấu ngoặc kép đóng"
+
+#: src/core/command.vala:515
+msgid "Invalid command"
+msgstr "Lệnh không hợp lệ"
+
+#: src/core/command.vala:540 src/core/expression.vala:859
+#, c-format
+msgid "Unknown variable \"%s\""
+msgstr "Biến không xác định “%s”"
+
+#: src/core/command.vala:546 src/core/expression.vala:236
+#, c-format
+msgid "Unknown format \"%s\""
+msgstr "Định dạng không xác định “%s”"
+
+#: src/core/command.vala:619
+#, c-format
+msgid "Program \"%s\" not found"
+msgstr "Không tìm thấy chương trình “%s”"
+
+#: src/core/event.vala:180
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
+msgid "Actions"
+msgstr "Hành động"
+
+#: src/core/event.vala:183
+msgid "Countdown"
+msgstr "Đếm ngược"
+
+#: src/core/event.vala:186
+#: src/ui/preferences/timer/preferences-panel-timer.ui:17
+msgid "Session"
+msgstr "Phiên"
+
+#. translators: Plural. List of events without a category.
+#: src/core/event.vala:190
+msgid "Other"
+msgstr "Khác"
+
+#: src/core/event.vala:270
+msgid "Started the timer"
+msgstr "Đã bắt đầu đồng hồ"
+
+#: src/core/event.vala:278
+msgid "Stopped the timer manually"
+msgstr "Đã dừng đồng hồ theo cách thủ công"
+
+#: src/core/event.vala:286
+msgid ""
+"The countdown has been manually paused. Not triggered when locking the screen"
+" or when suspending the system."
+msgstr ""
+"Đếm ngược đã được tạm dừng thủ công. Không kích hoạt khi khóa màn hình hoặc "
+"khi hệ thống tạm ngưng."
+
+#: src/core/event.vala:294
+msgid "The countdown has been manually resumed"
+msgstr "Đếm ngược đã được tiếp tục thủ công"
+
+#: src/core/event.vala:302
+msgid "Jumped to the next time-block before the countdown has finished"
+msgstr "Đã chuyển sang lượt tiếp theo trước khi hết giờ"
+
+#. TODO change to "It pauses the timer retroactively"
+#. translators: It works by inserting a pause retroactively.
+#: src/core/event.vala:313
+msgid "The rewind action has been used. It adds a pause in the past."
+msgstr ""
+"Đã dùng hành động lùi lại. Thao tác này chèn một quãng tạm dừng vào thời gian"
+" đã qua."
+
+#. translators: Description of the Reset event: the user discarded the ongoing
+#. session.
+#: src/core/event.vala:322
+msgid "Manually cleared the session"
+msgstr "Đã xóa phiên theo cách thủ công"
+
+#. Countdown
+#. translators: Whether the timer has finished countdown, followed by Yes/No.
+#: src/core/event.vala:330
+#: src/ui/preferences/automation/action/action-edit-window.ui:20
+#: src/ui/preferences/automation/action/condition-widget.vala:125
+msgid "Finished"
+msgstr "Đã hết giờ"
+
+#: src/core/event.vala:331
+msgid ""
+"The countdown has finished. If waiting for confirmation, the duration of the "
+"time-block may still be altered."
+msgstr ""
+"Đếm ngược đã hết giờ. Nếu đang chờ xác nhận, thời lượng của lượt vẫn có thể "
+"thay đổi."
+
+#. translators: Event name. Past tense of "change".
+#: src/core/event.vala:339
+msgid "Changed"
+msgstr "Đã thay đổi"
+
+#: src/core/event.vala:340
+msgid "Triggered on any change related to the countdown"
+msgstr "Kích hoạt khi có bất kỳ thay đổi nào liên quan đến đếm ngược"
+
+#. Session
+#: src/core/event.vala:348
+msgid "Confirm Advancement"
+msgstr "Xác nhận chuyển tiếp"
+
+#: src/core/event.vala:349
+msgid "Manual confirmation is required to start the next time-block"
+msgstr "Cần xác nhận thủ công để bắt đầu lượt tiếp theo"
+
+#. translators: Event name. Past tense of "advance". The timer moved on to the
+#. next time-block.
+#: src/core/event.vala:357
+msgid "Advanced"
+msgstr "Đã chuyển tiếp"
+
+#: src/core/event.vala:358
+msgid "Transitioned or skipped to the next time-block"
+msgstr "Đã chuyển tiếp hoặc bỏ qua sang lượt tiếp theo"
+
+#. translators: Event name. Session transitioned to a new state (pomodoro,
+#. break, stopped).
+#: src/core/event.vala:366
+msgid "State Changed"
+msgstr "Đã đổi trạng thái"
+
+#. translators: Break type change: a short break turns into a long break, or
+#. the reverse.
+#: src/core/event.vala:368
+msgid "Transitioned to the next time-block or when a break type changed"
+msgstr "Khi chuyển sang lượt tiếp theo hoặc khi loại giờ nghỉ thay đổi"
+
+#. translators: Event name. The planned sequence of pomodoros and breaks
+#. changed. Think "change of plan".
+#: src/core/event.vala:376
+msgid "Rescheduled"
+msgstr "Đã đổi lịch"
+
+#: src/core/event.vala:377
+msgid "Triggered when scheduled time-blocks have changed"
+msgstr "Kích hoạt khi các lượt đã lên lịch thay đổi"
+
+#. translators: Event name. Use a form that works as a label (noun or
+#. participle).
+#: src/core/event.vala:385
+msgid "Expired"
+msgstr "Đã hết hạn"
+
+#: src/core/event.vala:386
+msgid "Triggered when the session was reset after inactivity"
+msgstr "Kích hoạt khi phiên được đặt lại sau thời gian không hoạt động"
+
+#: src/core/notification-manager.vala:314 src/core/state.vala:78
+#: src/plugins/sni/indicator-provider.vala:274
+#: src/ui/main/stats/stats-day-page.ui:98
+#: src/ui/main/stats/stats-day-page.vala:83
+#: src/ui/main/stats/stats-month-page.ui:35
+#: src/ui/main/stats/stats-month-page.vala:36
+#: src/ui/main/stats/stats-week-page.ui:39
+#: src/ui/main/stats/stats-week-page.vala:34 src/ui/main/window.vala:203
+#: src/ui/preferences/automation/action/condition-widget.ui:56
+msgid "Pomodoro"
+msgstr "Pomodoro"
+
+#: src/core/notification-manager.vala:318
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:243
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:323
+msgid "Take a break"
+msgstr "Nghỉ giải lao"
+
+#: src/core/notification-manager.vala:322
+msgid "Take a short break"
+msgstr "Nghỉ giải lao ngắn"
+
+#: src/core/notification-manager.vala:326
+msgid "Take a long break"
+msgstr "Nghỉ giải lao dài"
+
+#: src/core/notification-manager.vala:385
+msgid "Pomodoro is about to end"
+msgstr "Pomodoro sắp kết thúc"
+
+#: src/core/notification-manager.vala:386
+#: src/core/notification-manager.vala:491
+#: src/core/notification-manager.vala:496
+#: src/core/notification-manager.vala:501
+#: src/plugins/sni/indicator-provider.vala:372
+#: src/plugins/sni/indicator-provider.vala:435
+#: src/ui/overlays/screen-overlay.ui:5
+msgid "Take a Break"
+msgstr "Nghỉ giải lao"
+
+#: src/core/notification-manager.vala:392
+msgid "Break is about to end"
+msgstr "Giờ nghỉ sắp kết thúc"
+
+#: src/core/notification-manager.vala:403
+msgid "+1 minute"
+msgstr "+1 phút"
+
+#: src/core/notification-manager.vala:425
+msgid "Get ready…"
+msgstr "Chuẩn bị nhé…"
+
+#: src/core/notification-manager.vala:430
+#: src/core/notification-manager.vala:469
+msgid "Pomodoro is over!"
+msgstr "Pomodoro đã kết thúc!"
+
+#: src/core/notification-manager.vala:436
+#: src/core/notification-manager.vala:475
+msgid "Break is over!"
+msgstr "Hết giờ nghỉ rồi!"
+
+#: src/core/notification-manager.vala:485
+msgid "Confirm the start of a Pomodoro…"
+msgstr "Xác nhận bắt đầu Pomodoro…"
+
+#: src/core/notification-manager.vala:490
+msgid "Confirm the start of a break…"
+msgstr "Xác nhận bắt đầu giờ nghỉ…"
+
+#: src/core/notification-manager.vala:495
+msgid "Confirm the start of a short break…"
+msgstr "Xác nhận bắt đầu giờ nghỉ ngắn…"
+
+#: src/core/notification-manager.vala:500
+msgid "Confirm the start of a long break…"
+msgstr "Xác nhận bắt đầu giờ nghỉ dài…"
+
+#: src/core/notification-manager.vala:513
+#: src/plugins/sni/indicator-provider.vala:369
+msgid "Skip Break"
+msgstr "Bỏ qua giờ nghỉ"
+
+#: src/core/sound-player.vala:101
+msgid "Failed to initialize playback"
+msgstr "Không thể khởi tạo trình phát âm thanh"
+
+#: src/core/sounds.vala:112
+msgid "File not found"
+msgstr "Không tìm thấy tập tin"
+
+#: src/core/sounds.vala:116
+msgid "File type not supported"
+msgstr "Loại tập tin không được hỗ trợ"
+
+#: src/core/state.vala:75
+#: src/ui/preferences/automation/action/condition-widget.ui:58
+msgid "Stopped"
+msgstr "Đã dừng"
+
+#: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
+#: src/ui/preferences/automation/action/condition-widget.ui:57
+msgid "Break"
+msgstr "Nghỉ"
+
+#: src/core/state.vala:84 src/plugins/sni/indicator-provider.vala:275
+msgid "Short Break"
+msgstr "Nghỉ ngắn"
+
+#: src/core/state.vala:87 src/plugins/sni/indicator-provider.vala:276
+msgid "Long Break"
+msgstr "Nghỉ dài"
+
+#. translators: Short form for number of hours. Use your language's standard
+#. unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:117
+#, c-format
+msgid "%uh"
+msgstr "%uh"
+
+#. translators: Short form for number of minutes. Use your language's standard
+#. unit abbreviation, but prefer using single character.
+#: src/core/timestamp.vala:126
+#, c-format
+msgid "%um"
+msgstr "%up"
+
+#: src/core/utils.vala:72
+#, c-format
+msgid "%u hour"
+msgid_plural "%u hours"
+msgstr[0] "%u giờ"
+
+#: src/core/utils.vala:81
+#, c-format
+msgid "%u minute"
+msgid_plural "%u minutes"
+msgstr[0] "%u phút"
+
+#: src/core/utils.vala:90
+#, c-format
+msgid "%u second"
+msgid_plural "%u seconds"
+msgstr[0] "%u giây"
+
+#: src/core/variables.vala:116
+msgid "The exact time of the current event."
+msgstr "Thời điểm chính xác của sự kiện hiện tại."
+
+#: src/core/variables.vala:121
+msgid ""
+"The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
+msgstr ""
+"Giai đoạn hiện tại của chu kỳ Pomodoro. Các giá trị có thể: <tt>stopped</tt>,"
+" <tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-"
+"break</tt>."
+
+#: src/core/variables.vala:126
+msgid ""
+"Status of the current time-block. Possible values: <tt>scheduled</tt>, "
+"<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+msgstr ""
+"Trạng thái của lượt hiện tại. Các giá trị có thể: <tt>scheduled</tt>, <tt>in-"
+"progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
+
+#: src/core/variables.vala:131
+msgid "A flag indicating whether the countdown has begun."
+msgstr "Cờ cho biết đếm ngược đã bắt đầu hay chưa."
+
+#: src/core/variables.vala:136
+msgid "A flag indicating whether the countdown is paused."
+msgstr "Cờ cho biết đếm ngược có đang tạm dừng hay không."
+
+#: src/core/variables.vala:141
+msgid "A flag indicating whether the countdown has finished."
+msgstr "Cờ cho biết đếm ngược đã hết giờ hay chưa."
+
+#: src/core/variables.vala:146
+msgid "A flag indicating whether the timer is actively counting down."
+msgstr "Cờ cho biết đồng hồ có đang đếm ngược hay không."
+
+#: src/core/variables.vala:151
+msgid "Duration of the current countdown."
+msgstr "Thời lượng của lần đếm ngược hiện tại."
+
+#. translators: Time difference between displayed value on the timer and real
+#. time. Think of it as a lost time.
+#: src/core/variables.vala:157
+msgid "Discrepancy between elapsed time and the time passed."
+msgstr "Chênh lệch giữa thời gian đã tính và thời gian thực đã trôi qua."
+
+#. translators: Time since the start of countdown
+#: src/core/variables.vala:163
+msgid "The amount of time spent on the countdown."
+msgstr "Thời gian đã dành cho lần đếm ngược."
+
+#. translators: Displayed timer value.
+#: src/core/variables.vala:169
+msgid "The amount of time left before the countdown ends."
+msgstr "Thời gian còn lại trước khi đếm ngược kết thúc."
+
+#: src/core/variables.vala:174
+msgid "Time when the countdown has started."
+msgstr "Thời điểm bắt đầu đếm ngược."
+
+#: src/plugins/gnome/install-extension-dialog.ui:6
+#: src/plugins/gnome/preferences-window-extension.vala:172
+msgid "GNOME Shell Extension"
+msgstr "Phần mở rộng GNOME Shell"
+
+#. translators: Consider "Get most out of the app"
+#: src/plugins/gnome/install-extension-dialog.ui:58
+msgid "Get the best experience!"
+msgstr "Khai thác tối đa ứng dụng!"
+
+#: src/plugins/gnome/install-extension-dialog.ui:69
+msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
+msgstr ""
+"Bật <b>phần mở rộng GNOME Shell</b> để ứng dụng hòa hợp với môi trường làm "
+"việc"
+
+#: src/plugins/gnome/install-extension-dialog.ui:96
+msgid "Always within reach"
+msgstr "Luôn sẵn trong tầm tay"
+
+#: src/plugins/gnome/install-extension-dialog.ui:107
+msgid "Control the timer directly from the top bar without opening the app"
+msgstr "Điều khiển đồng hồ ngay trên thanh đỉnh mà không cần mở ứng dụng"
+
+#: src/plugins/gnome/install-extension-dialog.ui:133
+msgid "Fewer distractions"
+msgstr "Ít bị xao nhãng hơn"
+
+#. translators: "timer is running" here means the timer is in use, it may be
+#. paused
+#: src/plugins/gnome/install-extension-dialog.ui:145
+msgid ""
+"Let <b>Focus Timer</b> silence system notifications while the timer is "
+"running"
+msgstr ""
+"Để <b>Focus Timer</b> tắt tiếng thông báo hệ thống khi đang dùng đồng hồ"
+
+#: src/plugins/gnome/install-extension-dialog.ui:172
+msgid "Refined break reminders"
+msgstr "Nhắc nghỉ tinh tế"
+
+#: src/plugins/gnome/install-extension-dialog.ui:183
+msgid ""
+"Elegant full-screen overlay that makes taking breaks a more pleasant "
+"experience"
+msgstr "Màn hình nghỉ toàn màn hình trang nhã, giúp giờ nghỉ dễ chịu hơn"
+
+#. translators: "It" refers to GNOME Shell extension. Consider "Want to try
+#. it?".
+#: src/plugins/gnome/install-extension-dialog.ui:197
+msgid "Ready to try it?"
+msgstr "Bạn muốn dùng thử?"
+
+#: src/plugins/gnome/install-extension-dialog.ui:221
+#: src/plugins/gnome/install-extension-dialog.ui:254
+msgid "_Install Extension"
+msgstr "_Cài phần mở rộng"
+
+#: src/plugins/gnome/install-extension-dialog.ui:231
+#: src/plugins/gnome/install-extension-dialog.ui:247
+msgid "_Not Now"
+msgstr "Để _sau"
+
+#: src/plugins/gnome/install-extension-dialog.ui:319
+#: src/plugins/gnome/preferences-window-extension.vala:404
+msgid "Something went wrong"
+msgstr "Đã xảy ra lỗi"
+
+#: src/plugins/gnome/install-extension-dialog.ui:366
+msgid "Copy to clipboard"
+msgstr "Chép vào clipboard"
+
+#: src/plugins/gnome/install-extension-dialog.ui:385
+#: src/plugins/gnome/install-extension-dialog.ui:418
+msgid "_Try Again"
+msgstr "_Thử lại"
+
+#: src/plugins/gnome/install-extension-dialog.ui:395
+#: src/plugins/gnome/install-extension-dialog.ui:411
+msgid "_Abort"
+msgstr "_Hủy bỏ"
+
+#: src/plugins/gnome/install-extension-dialog.vala:85
+#: src/plugins/gnome/preferences-window-extension.vala:392
+msgid "Time-out reached"
+msgstr "Đã quá thời gian chờ"
+
+#: src/plugins/gnome/install-extension-dialog.vala:90
+#: src/plugins/gnome/preferences-window-extension.vala:396
+msgid "Installing extensions is not allowed"
+msgstr "Không được phép cài đặt phần mở rộng"
+
+#: src/plugins/gnome/install-extension-dialog.vala:95
+#: src/plugins/gnome/preferences-window-extension.vala:400
+msgid "Failed to download the extension"
+msgstr "Không thể tải về phần mở rộng"
+
+#: src/plugins/gnome/preferences-window-extension.vala:56
+#: src/plugins/sni/preferences-window-extension.vala:41
+msgid "Tray Icon"
+msgstr "Biểu tượng khay"
+
+#: src/plugins/gnome/preferences-window-extension.vala:63
+msgid "Icon"
+msgstr "Biểu tượng"
+
+#: src/plugins/gnome/preferences-window-extension.vala:64
+msgid "Text"
+msgstr "Văn bản"
+
+#: src/plugins/gnome/preferences-window-extension.vala:71
+msgid "Display As"
+msgstr "Hiển thị dạng"
+
+#. translators: Full-screen notification during breaks.
+#: src/plugins/gnome/preferences-window-extension.vala:82
+#: src/plugins/sni/indicator-provider.vala:300
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
+msgid "Screen Overlay"
+msgstr "Màn hình nghỉ"
+
+#: src/plugins/gnome/preferences-window-extension.vala:91
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
+msgid "Blur Effect"
+msgstr "Hiệu ứng làm mờ"
+
+#: src/plugins/gnome/preferences-window-extension.vala:99
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
+msgid "Dismiss Gesture"
+msgstr "Cử chỉ đóng"
+
+#: src/plugins/gnome/preferences-window-extension.vala:129
+#: src/plugins/kde/preferences-window-extension.vala:81
+msgid "Desktop"
+msgstr "Môi trường làm việc"
+
+#: src/plugins/gnome/preferences-window-extension.vala:132
+msgid "Install"
+msgstr "Cài đặt"
+
+#. translators: verb
+#: src/plugins/gnome/preferences-window-extension.vala:137
+msgid "Update"
+msgstr "Cập nhật"
+
+#: src/plugins/gnome/preferences-window-extension.vala:140
+msgid "Log out to finish the update"
+msgstr "Đăng xuất để hoàn tất cập nhật"
+
+#. translators: Status of the GNOME Shell extension: installed extension is not
+#. compatible with the current Shell version.
+#: src/plugins/gnome/preferences-window-extension.vala:159
+msgid "Outdated"
+msgstr "Đã lỗi thời"
+
+#. translators: Name of the GNOME Shell feature. Use the same term as GNOME's
+#. own translation.
+#: src/plugins/gnome/preferences-window-extension.vala:179
+#: src/plugins/kde/preferences-window-extension.vala:85
+msgid "Do Not Disturb"
+msgstr "Không làm phiền"
+
+#: src/plugins/gnome/preferences-window-extension.vala:180
+#: src/plugins/kde/preferences-window-extension.vala:86
+msgid "Hide non-critical notifications while using the timer"
+msgstr "Ẩn thông báo không quan trọng khi dùng đồng hồ"
+
+#: src/plugins/gnome/screen-overlay-provider.vala:81
+#: src/ui/screen-overlay-provider.vala:59
+msgid "Screen overlay is open"
+msgstr "Màn hình nghỉ đang mở"
+
+#: src/plugins/gnome/window-extension.vala:38
+msgid "Try the GNOME extension"
+msgstr "Dùng thử phần mở rộng GNOME"
+
+#: src/plugins/gnome/window-extension.vala:39
+msgid "Details"
+msgstr "Chi tiết"
+
+#: src/plugins/gnome/window-extension.vala:75
+msgid "GNOME extension is disabled"
+msgstr "Phần mở rộng GNOME đang tắt"
+
+#: src/plugins/gnome/window-extension.vala:76
+msgid "Enable"
+msgstr "Bật"
+
+#. translators: abbreviate it to just "Settings" if it gets too long
+#: src/plugins/kde/preferences-window-extension.vala:30
+msgid "Open Settings"
+msgstr "Mở Cài đặt"
+
+#: src/plugins/kde/preferences-window-extension.vala:55
+msgid ""
+"For reliable break reminders, allow this app's notifications during Do Not "
+"Disturb and disable its notification history"
+msgstr ""
+"Để không lỡ lời nhắc nghỉ, hãy cho phép thông báo của ứng dụng này khi bật "
+"Không làm phiền và tắt lịch sử thông báo của ứng dụng"
+
+#: src/plugins/mpris/preferences-window-extension.vala:32
+msgid "Media Playback"
+msgstr "Phát đa phương tiện"
+
+#: src/plugins/mpris/preferences-window-extension.vala:36
+msgid "Auto-Pause Media"
+msgstr "Tự tạm dừng đa phương tiện"
+
+#: src/plugins/mpris/preferences-window-extension.vala:37
+msgid "Pauses during breaks, resumes at the next Pomodoro"
+msgstr "Tạm dừng trong giờ nghỉ, phát tiếp ở Pomodoro kế tiếp"
+
+#. translators: A placeholder for a keyboard shortcut that is no longer in use.
+#: src/plugins/portal/global-shortcuts-provider.vala:373
+msgid "Unused"
+msgstr "Không dùng"
+
+#. translators: The countdown of the current time-block has ended
+#: src/plugins/sni/indicator-provider.vala:35
+#: src/ui/main/timer/compact-timer-view.vala:73
+#: src/ui/main/timer/timer-view.vala:131
+msgid "Finished!"
+msgstr "Hết giờ!"
+
+#. translators: Cycle numer and the cycles count in a session. Consider `%u /
+#. %u`.
+#: src/plugins/sni/indicator-provider.vala:43
+#, c-format
+msgid "%u of %u"
+msgstr "%u/%u"
+
+#: src/plugins/sni/indicator-provider.vala:304
+#: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
+msgid "Stats"
+msgstr "Thống kê"
+
+#: src/plugins/sni/indicator-provider.vala:313 src/ui/main/window.vala:355
+#: src/ui/main/window.vala:412
+msgid "Quit"
+msgstr "Thoát"
+
+#: src/plugins/sni/preferences-window-extension.vala:45
+msgid "Show Tray Icon"
+msgstr "Hiện biểu tượng khay"
+
+#: src/plugins/sni/preferences-window-extension.vala:46
+msgid "Closing the window keeps the app running in the background"
+msgstr "Ứng dụng vẫn chạy nền sau khi đóng cửa sổ"
+
+#: src/ui/log/log-window.ui:6
+msgid "Log"
+msgstr "Nhật ký"
+
+#: src/ui/log/log-window.ui:38
+msgid "Empty Log"
+msgstr "Nhật ký trống"
+
+#: src/ui/log/log-window.ui:39
+msgid "Entries will show up here once you start the timer"
+msgstr "Các mục sẽ xuất hiện ở đây sau khi đồng hồ bắt đầu chạy"
+
+#: src/ui/log/log-window.ui:166
+msgid "Context"
+msgstr "Ngữ cảnh"
+
+#. translators: Shell command heading
+#: src/ui/log/log-window.ui:191
+#: src/ui/preferences/automation/action/action-edit-window.ui:188
+msgid "Command"
+msgstr "Lệnh"
+
+#: src/ui/log/log-window.ui:215
+msgid "Output"
+msgstr "Đầu ra"
+
+#: src/ui/log/log-window.ui:239
+msgid "Error"
+msgstr "Lỗi"
+
+#: src/ui/log/log-window.ui:268
+msgid "Exit Code:"
+msgstr "Mã thoát:"
+
+#: src/ui/log/log-window.ui:279
+msgid "Execution Time:"
+msgstr "Thời gian thực thi:"
+
+#. translators: Replace this string with your names, one name per line.
+#: src/ui/main/dialogs/about-dialog.vala:30
+msgid "translator-credits"
+msgstr "Kamil Prusko <kamilprusko@gmail.com>"
+
+#: src/ui/main/dialogs/about-dialog.vala:36
+msgid "Donate"
+msgstr "Quyên góp"
+
+#: src/ui/main/stats/stats-day-page.ui:105
+#: src/ui/main/stats/stats-day-page.vala:88
+#: src/ui/main/stats/stats-month-page.ui:42
+#: src/ui/main/stats/stats-month-page.vala:41
+#: src/ui/main/stats/stats-week-page.ui:46
+#: src/ui/main/stats/stats-week-page.vala:39
+msgid "Breaks"
+msgstr "Giờ nghỉ"
+
+#: src/ui/main/stats/stats-day-page.ui:112
+#: src/ui/main/stats/stats-month-page.ui:49
+#: src/ui/main/stats/stats-month-page.vala:46
+#: src/ui/main/stats/stats-week-page.ui:53
+#: src/ui/main/stats/stats-week-page.vala:44
+msgid "Interruptions"
+msgstr "Gián đoạn"
+
+#: src/ui/main/stats/stats-day-page.ui:119
+#: src/ui/main/stats/stats-month-page.ui:56
+#: src/ui/main/stats/stats-week-page.ui:60
+msgid "Break Ratio"
+msgstr "Tỷ lệ nghỉ"
+
+#: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
+#: src/ui/main/stats/widgets/stats-date-popover.ui:22
+msgid "Day"
+msgstr "Ngày"
+
+#: src/ui/main/stats/stats-view.ui:13 src/ui/main/stats/stats-view.vala:62
+#: src/ui/main/stats/widgets/stats-date-popover.ui:28
+msgid "Week"
+msgstr "Tuần"
+
+#: src/ui/main/stats/stats-view.ui:18 src/ui/main/stats/stats-view.vala:65
+#: src/ui/main/stats/widgets/stats-date-popover.ui:34
+msgid "Month"
+msgstr "Tháng"
+
+#: src/ui/main/stats/stats-view.ui:39
+msgid "Nothing to see here yet"
+msgstr "Chưa có gì để xem"
+
+#: src/ui/main/stats/stats-view.ui:40
+msgid "Finish a few Pomodoros to fill this up!"
+msgstr "Hoàn thành vài Pomodoro để có số liệu!"
+
+#: src/ui/main/stats/stats-view.vala:830
+#, c-format
+msgid "Skipped %u day"
+msgid_plural "Skipped %u days"
+msgstr[0] "Bỏ lỡ %u ngày"
+
+#: src/ui/main/stats/stats-view.vala:836
+#, c-format
+msgid "Skipped %u week"
+msgid_plural "Skipped %u weeks"
+msgstr[0] "Bỏ lỡ %u tuần"
+
+#: src/ui/main/stats/stats-view.vala:842
+#, c-format
+msgid "Skipped %u month"
+msgid_plural "Skipped %u months"
+msgstr[0] "Bỏ lỡ %u tháng"
+
+#: src/ui/main/stats/stats-view.vala:1040
+msgid "Today"
+msgstr "Hôm nay"
+
+#: src/ui/main/stats/stats-view.vala:1045
+msgid "Yesterday"
+msgstr "Hôm qua"
+
+#: src/ui/main/stats/stats-view.vala:1066
+msgid "This week"
+msgstr "Tuần này"
+
+#: src/ui/main/stats/stats-view.vala:1086
+#, c-format
+msgid "Week %u"
+msgstr "Tuần %u"
+
+#. translators: Placeholders are for the week number and a year.
+#: src/ui/main/stats/stats-view.vala:1088
+#, c-format
+msgid "Week %u of %u"
+msgstr "Tuần %u năm %u"
+
+#: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
+#: src/ui/main/timer/menus.ui:22
+msgid "_Pomodoro"
+msgstr "_Pomodoro"
+
+#: src/ui/main/timer/compact-timer-view.ui:13 src/ui/main/timer/menus.ui:10
+msgid "_Short Break"
+msgstr "Nghỉ _ngắn"
+
+#: src/ui/main/timer/compact-timer-view.ui:18 src/ui/main/timer/menus.ui:14
+msgid "_Long Break"
+msgstr "Nghỉ _dài"
+
+#: src/ui/main/timer/menus.ui:26
+msgid "_Break"
+msgstr "_Nghỉ"
+
+#: src/ui/main/timer/timer-view.ui:24
+msgid "Open screen overlay"
+msgstr "Mở màn hình nghỉ"
+
+#: src/ui/main/timer/timer-view.vala:301
+msgid "Session has expired"
+msgstr "Phiên đã hết hạn"
+
+#: src/ui/main/timer/widgets/session-progress-bar.vala:1496
+#, c-format
+msgid "Long break due in <b>%s</b>"
+msgstr "Còn <b>%s</b> đến giờ nghỉ dài"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.ui:25
+msgid "Rewind one minute"
+msgstr "Lùi lại một phút"
+
+#: src/ui/main/timer/widgets/timer-control-buttons.vala:240
+msgid "Skip break"
+msgstr "Bỏ qua giờ nghỉ"
+
+#: src/ui/main/window.ui:8
+msgid "_Compact Mode"
+msgstr "_Chế độ thu gọn"
+
+#: src/ui/main/window.ui:14
+msgid "Leave _Compact Mode"
+msgstr "Thoát _chế độ thu gọn"
+
+#: src/ui/main/window.ui:22
+msgid "_Screen Overlay"
+msgstr "_Màn hình nghỉ"
+
+#: src/ui/main/window.ui:28
+msgid "_Preferences"
+msgstr "_Tùy thích"
+
+#: src/ui/main/window.ui:32
+msgid "_About Focus Timer"
+msgstr "_Giới thiệu Focus Timer"
+
+#: src/ui/main/window.ui:38
+msgid "_Quit"
+msgstr "T_hoát"
+
+#: src/ui/main/window.ui:75
+msgid "Primary Menu"
+msgstr "Trình đơn chính"
+
+#: src/ui/main/window.vala:350
+msgid "Keep Timer Running?"
+msgstr "Để đồng hồ tiếp tục chạy?"
+
+#: src/ui/main/window.vala:351
+msgid ""
+"You can keep it running in the background. Notifications and keyboard "
+"shortcuts will still work."
+msgstr "Đồng hồ có thể chạy nền. Thông báo và phím tắt vẫn hoạt động."
+
+#. translators: Keep the app running in background.
+#: src/ui/main/window.vala:360
+msgid "Run in Background"
+msgstr "Chạy nền"
+
+#: src/ui/main/window.vala:365
+msgid "Minimize Window"
+msgstr "Thu nhỏ cửa sổ"
+
+#: src/ui/main/window.vala:404
+msgid "Can’t Run in Background"
+msgstr "Không thể chạy nền"
+
+#: src/ui/main/window.vala:405
+msgid ""
+"Focus Timer isn’t allowed to run in the background. To change this, check the"
+" app’s permissions in the system settings."
+msgstr ""
+"Focus Timer không được phép chạy nền. Để thay đổi, hãy kiểm tra quyền của ứng"
+" dụng trong cài đặt hệ thống."
+
+#: src/ui/main/window.vala:409
+msgid "Cancel"
+msgstr "Thôi"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned on"
+msgstr "Đã bật âm thanh"
+
+#: src/ui/main/window.vala:502
+msgid "Sounds turned off"
+msgstr "Đã tắt âm thanh"
+
+#: src/ui/overlays/screen-overlay.ui:64
+msgid "It's time to take a break"
+msgstr "Đến giờ nghỉ giải lao rồi"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
+msgid "Main Window"
+msgstr "Cửa sổ chính"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
+msgid "Style"
+msgstr "Kiểu"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
+msgid "Follow System"
+msgstr "Theo hệ thống"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
+msgid "Light"
+msgstr "Sáng"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
+msgid "Dark"
+msgstr "Tối"
+
+#: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
+msgid "Open in Compact Mode"
+msgstr "Mở ở chế độ thu gọn"
+
+#. translators: Whether the timer is started, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:12
+#: src/ui/preferences/automation/action/condition-widget.vala:119
+msgid "Started"
+msgstr "Đã bắt đầu"
+
+#. translators: Whether the timer is paused, followed by Yes/No.
+#: src/ui/preferences/automation/action/action-edit-window.ui:16
+#: src/ui/preferences/automation/action/condition-widget.vala:121
+msgid "Paused"
+msgstr "Đã tạm dừng"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:26
+msgid "Edit Custom Action"
+msgstr "Sửa hành động tùy chỉnh"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:39
+msgid "_Cancel"
+msgstr "_Thôi"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:46
+msgid "_Save"
+msgstr "_Lưu"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:62
+msgid "Name"
+msgstr "Tên"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:76
+msgid "Trigger"
+msgstr "Kích hoạt"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:80
+msgid "Event"
+msgstr "Sự kiện"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:81
+msgid "Execute a command after an event"
+msgstr "Thực thi lệnh sau một sự kiện"
+
+#. translators: User-defined rule
+#: src/ui/preferences/automation/action/action-edit-window.ui:96
+#: src/ui/preferences/automation/action/action-edit-window.ui:175
+msgid "Condition"
+msgstr "Điều kiện"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:97
+msgid "Ensure execution of a second command once condition is no longer met"
+msgstr "Bảo đảm lệnh thứ hai được thực thi khi điều kiện không còn thỏa mãn"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:114
+msgid "Events"
+msgstr "Sự kiện"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:125
+msgid "Add _Event"
+msgstr "Thêm _sự kiện"
+
+#. translators: Filter (verb)
+#: src/ui/preferences/automation/action/action-edit-window.ui:140
+msgid "_Filter"
+msgstr "Lọ_c"
+
+#. translators: Filter (noun)
+#: src/ui/preferences/automation/action/action-edit-window.ui:160
+msgid "Filter"
+msgstr "Bộ lọc"
+
+#. translators: A toggle for running the command using shell syntax or to run
+#. as a program
+#: src/ui/preferences/automation/action/action-edit-window.ui:194
+msgid "Shell Command"
+msgstr "Lệnh shell"
+
+#. translators: Shell commands group heading
+#: src/ui/preferences/automation/action/action-edit-window.ui:203
+msgid "Commands"
+msgstr "Lệnh"
+
+#. translators: Shell command ran when the condition becomes true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:209
+msgid "Condition Met Command"
+msgstr "Lệnh khi thỏa điều kiện"
+
+#. translators: Shell command ran when the condition stops being true.
+#: src/ui/preferences/automation/action/action-edit-window.ui:216
+msgid "Condition Not Met Command"
+msgstr "Lệnh khi không thỏa điều kiện"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:227
+msgid "Working Directory"
+msgstr "Thư mục làm việc"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:242
+msgid "Use Subshell"
+msgstr "Dùng shell con"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:243
+msgid "Run the program from a subshell such as sh -c ''"
+msgstr "Chạy chương trình từ shell con, ví dụ sh -c ''"
+
+#. translators: Toggle for passing JSON when running a shell command
+#: src/ui/preferences/automation/action/action-edit-window.ui:249
+msgid "Pass Input Data"
+msgstr "Truyền dữ liệu đầu vào"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:250
+msgid "Instead of passing variables you can process a JSON object"
+msgstr "Xử lý một đối tượng JSON thay cho việc truyền biến"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:255
+msgid "Wait For Completion"
+msgstr "Chờ hoàn tất"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:256
+msgid "Block execution of other commands until the command completes"
+msgstr "Chặn các lệnh khác cho đến khi lệnh này hoàn tất"
+
+#: src/ui/preferences/automation/action/action-edit-window.ui:266
+msgid "_Delete Action"
+msgstr "_Xóa hành động"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:230
+msgid "No events specified yet."
+msgstr "Chưa chỉ định sự kiện nào."
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:248
+msgid "Add Custom Action"
+msgstr "Thêm hành động tùy chỉnh"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:249
+msgid "_Add"
+msgstr "T_hêm"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:438
+msgid "Select Working Directory"
+msgstr "Chọn thư mục làm việc"
+
+#: src/ui/preferences/automation/action/action-edit-window.vala:440
+#: src/ui/preferences/sounds/sound-chooser-window.vala:251
+msgid "_Select"
+msgstr "_Chọn"
+
+#: src/ui/preferences/automation/action/action-listboxrow.vala:67
+msgid "Untitled action"
+msgstr "Hành động chưa đặt tên"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:28
+msgid "Add Condition"
+msgstr "Thêm điều kiện"
+
+#: src/ui/preferences/automation/action/condition-group-widget.ui:45
+msgid "Add Group"
+msgstr "Thêm nhóm"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:345
+msgid "AND"
+msgstr "VÀ"
+
+#. translators: Logical operator joining conditions. Short, shown uppercase.
+#: src/ui/preferences/automation/action/condition-group-widget.vala:347
+msgid "OR"
+msgstr "HOẶC"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:27
+msgid "Is"
+msgstr "Là"
+
+#. translators: Comparison operator for enums.
+#: src/ui/preferences/automation/action/condition-widget.ui:29
+msgid "Is Not"
+msgstr "Không phải là"
+
+#. translators: Comparison operator for numbers.
+#: src/ui/preferences/automation/action/condition-widget.ui:42
+msgid "Equals"
+msgstr "Bằng"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:43
+msgid "Greater Than"
+msgstr "Lớn hơn"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:44
+msgid "Less Than"
+msgstr "Nhỏ hơn"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:70
+msgid "Yes"
+msgstr "Có"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:71
+msgid "No"
+msgstr "Không"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:98
+msgid "Minutes"
+msgstr "Phút"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:99
+msgid "Seconds"
+msgstr "Giây"
+
+#: src/ui/preferences/automation/action/condition-widget.ui:100
+msgid "Hours"
+msgstr "Giờ"
+
+#. translators: Placeholder label for defining a condition.
+#: src/ui/preferences/automation/action/condition-widget.vala:115
+msgid "Select Field…"
+msgstr "Chọn trường…"
+
+#. translators: Session state / phase (pomodoro, break, stopped).
+#: src/ui/preferences/automation/action/condition-widget.vala:117
+msgid "State"
+msgstr "Trạng thái"
+
+#. translators: Whether the timer is running, followed by Yes/No.
+#: src/ui/preferences/automation/action/condition-widget.vala:123
+msgid "Running"
+msgstr "Đang chạy"
+
+#. translators: Timer duration, followed by a value.
+#: src/ui/preferences/automation/action/condition-widget.vala:127
+msgid "Duration"
+msgstr "Thời lượng"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:19
+#: src/ui/preferences/automation/action/variable-popover.ui:161
+msgid "Insert Variable"
+msgstr "Chèn biến"
+
+#: src/ui/preferences/automation/action/variable-popover.ui:132
+msgid "Format"
+msgstr "Định dạng"
+
+#. translators: It refers to shell commands
+#: src/ui/preferences/automation/permissions-dialog.ui:7
+#: src/ui/preferences/automation/permissions-dialog.ui:31
+#: src/ui/preferences/automation/preferences-panel-automation.ui:27
+msgid "Extra permissions needed to run commands"
+msgstr "Cần thêm quyền để chạy lệnh"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:42
+msgid ""
+"Custom Actions run shell commands, requiring access outside the Flatpak "
+"sandbox. Grant this only if you understand your commands and trust Focus "
+"Timer — it allows arbitrary command execution."
+msgstr ""
+"Hành động tùy chỉnh chạy lệnh shell nên cần quyền truy cập bên ngoài hộp cát "
+"Flatpak. Chỉ cấp quyền này nếu bạn hiểu rõ các lệnh của mình và tin tưởng "
+"Focus Timer, vì quyền này cho phép thực thi lệnh bất kỳ."
+
+#: src/ui/preferences/automation/permissions-dialog.ui:53
+msgid ""
+"In <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
+"under <b>Session Bus</b> section, add:"
+msgstr ""
+"Trong <a "
+"href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a>, "
+"tại mục <b>Session Bus</b>, thêm:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:91
+msgid "or via terminal:"
+msgstr "hoặc qua dòng lệnh:"
+
+#: src/ui/preferences/automation/permissions-dialog.ui:128
+msgid "Restart Focus Timer for the change to take effect."
+msgstr "Khởi động lại Focus Timer để áp dụng thay đổi."
+
+#: src/ui/preferences/automation/permissions-dialog.vala:34
+msgid "Copied"
+msgstr "Đã chép"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:13
+msgid "_Log"
+msgstr "_Nhật ký"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:15
+msgid "Show execution log"
+msgstr "Hiện nhật ký thực thi"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:28
+msgid "Learn More"
+msgstr "Tìm hiểu thêm"
+
+#: src/ui/preferences/automation/preferences-panel-automation.ui:36
+msgid "Run shell commands automatically on timer events or conditions"
+msgstr "Tự động chạy lệnh shell theo sự kiện hoặc điều kiện của đồng hồ"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
+msgid "Autostart"
+msgstr "Tự khởi chạy"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
+msgid "Automatically launch the app when you log in"
+msgstr "Tự động mở ứng dụng khi đăng nhập"
+
+#: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
+msgid ""
+"The app will start in the background. You'll be able to use the tray icon and"
+" keyboard shortcuts."
+msgstr ""
+"Ứng dụng sẽ khởi động ở chế độ nền. Vẫn dùng được biểu tượng khay và phím "
+"tắt."
+
+#: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
+msgid "Disabled"
+msgstr "Đã tắt"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
+msgid ""
+"Global shortcuts let you control the app even when it’s not on screen. They "
+"work as long as the app is running in the background."
+msgstr ""
+"Phím tắt toàn cục điều khiển được ứng dụng cả khi ứng dụng không hiện trên "
+"màn hình, miễn là ứng dụng đang chạy nền."
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
+msgid "Open app settings for editing global shortcuts"
+msgstr "Mở cài đặt ứng dụng để sửa phím tắt toàn cục"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
+msgid "_Edit"
+msgstr "_Sửa"
+
+#: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
+msgid "Rewind One Minute"
+msgstr "Lùi lại một phút"
+
+#. translators: Settings group for heads-up notifications that a pomodoro or
+#. break is about to start or end. No association with a warning or and ad.
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
+msgid "Announcements"
+msgstr "Báo trước"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
+msgid "About to End Notification"
+msgstr "Thông báo sắp kết thúc"
+
+#. translators: Duration setting: how long before the end the notification is
+#. shown. Think "lead time".
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
+msgid "Early Notice"
+msgstr "Thời gian báo trước"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
+msgid "Full-screen notification to help you step away from the computer"
+msgstr "Thông báo toàn màn hình nhắc bạn rời máy tính"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
+msgid "Lock Delay"
+msgstr "Độ trễ khóa"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
+msgid "Period of inactivity to lock the screen"
+msgstr "Thời gian không hoạt động trước khi khóa màn hình"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
+msgid "Reopen Delay"
+msgstr "Độ trễ mở lại"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
+msgid "Period of inactivity to reopen the overlay after it gets dismissed"
+msgstr "Thời gian không hoạt động trước khi mở lại màn hình nghỉ đã đóng"
+
+#: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
+msgid "Never"
+msgstr "Không bao giờ"
+
+#: src/ui/preferences/preferences-window.vala:37
+msgid "Notifications"
+msgstr "Thông báo"
+
+#: src/ui/preferences/preferences-window.vala:44
+msgid "Sounds"
+msgstr "Âm thanh"
+
+#: src/ui/preferences/preferences-window.vala:51
+msgid "Appearance"
+msgstr "Diện mạo"
+
+#: src/ui/preferences/preferences-window.vala:58
+msgid "Keyboard Shortcuts"
+msgstr "Phím tắt"
+
+#: src/ui/preferences/preferences-window.vala:71
+msgid "Integrations"
+msgstr "Tích hợp"
+
+#: src/ui/preferences/preferences-window.vala:78
+msgid "Automation"
+msgstr "Tự động hóa"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
+msgid "Alert Sounds"
+msgstr "Âm báo"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
+msgid "Pomodoro Finished Sound"
+msgstr "Âm báo hết Pomodoro"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
+msgid "Break Finished Sound"
+msgstr "Âm báo hết giờ nghỉ"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
+#: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
+msgid "Background Sound"
+msgstr "Âm thanh nền"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:20
+msgid "Bell"
+msgstr "Chuông"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:21
+msgid "Loud Bell"
+msgstr "Chuông to"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:24
+msgid "Clock Ticking"
+msgstr "Tiếng tích tắc"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
+msgid "Metronome"
+msgstr "Máy đếm nhịp"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
+msgid "Brown Noise"
+msgstr "Tiếng ồn nâu"
+
+#: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
+#: src/ui/preferences/sounds/sound-chooser-window.ui:25
+msgid "None"
+msgstr "Không có"
+
+#: src/ui/preferences/sounds/sound-chooser-window.ui:63
+msgid "Volume:"
+msgstr "Âm lượng:"
+
+#: src/ui/preferences/sounds/sound-chooser-window.vala:249
+msgid "Select Custom Sound"
+msgstr "Chọn âm thanh tùy chỉnh"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:20
+msgid "Pomodoro Duration"
+msgstr "Thời lượng Pomodoro"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:32
+msgid "Short Break Duration"
+msgstr "Thời lượng nghỉ ngắn"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:44
+msgid "Long Break Duration"
+msgstr "Thời lượng nghỉ dài"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:56
+msgid "Number of Cycles"
+msgstr "Số chu kỳ"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:95
+msgid "Behavior"
+msgstr "Hành vi"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:98
+msgid "Pause When Locking the Screen"
+msgstr "Tạm dừng khi khóa màn hình"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:103
+msgid "Confirm Starting a Break"
+msgstr "Xác nhận khi bắt đầu giờ nghỉ"
+
+#: src/ui/preferences/timer/preferences-panel-timer.ui:108
+msgid "Confirm Starting a Pomodoro"
+msgstr "Xác nhận khi bắt đầu Pomodoro"
+
+#. translators: time formatted as text: "5 minutes 30 seconds"
+#: src/ui/preferences/timer/preferences-panel-timer.vala:122
+#, c-format
+msgid "A single session will take <b>%s</b>"
+msgstr "Một phiên sẽ kéo dài <b>%s</b>"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:123
+#, c-format
+msgid "<b>%u%%</b> of the time will be allocated for breaks"
+msgstr "<b>%u%%</b> thời gian sẽ dành cho giờ nghỉ"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:170
+msgid "Apply changes to ongoing Pomodoro?"
+msgstr "Áp dụng thay đổi cho Pomodoro đang chạy?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:171
+msgid "Apply changes to ongoing break?"
+msgstr "Áp dụng thay đổi cho giờ nghỉ đang diễn ra?"
+
+#: src/ui/preferences/timer/preferences-panel-timer.vala:173
+msgid "Apply"
+msgstr "Áp dụng"
+
+#: src/ui/preferences/widgets/preferences-sidebar.vala:73
+msgctxt "accessibility"
+msgid "Sidebar"
+msgstr "Thanh bên"
