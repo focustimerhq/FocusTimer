@@ -19,6 +19,7 @@ pt
 pt_BR
 ru
 sv
+te
 zh_CN
 
 # Disabled translations due to coverage below 60%
@@ -27,4 +28,3 @@ zh_CN
 # eo
 # he
 # ta
-# te

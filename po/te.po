@@ -1,16 +1,17 @@
 # Telugu translation for focus-timer
-# Copyright (c) 2024 focus-timer contributors
+# Copyright (c) 2024 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Aryan Karamtoth <aryankmmiv@outlook.com>, 2024.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: focus-timer 1.0-alpha\n"
+"Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
-"Last-Translator: Aryan Karamtoth <aryankmmiv@outlook.com>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Telugu <https://hosted.weblate.org/projects/focus-timer/focus-"
 "timer/te/>\n"
 "Language: te\n"
@@ -24,17 +25,17 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr ""
+msgstr "ఫోకస్ టైమర్"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "క్రమమైన విరామాలతో మెరుగ్గా పనిచేయండి"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
-msgstr ""
+msgstr "pomodoro;timer;focus;పోమోడోరో;టైమర్;ఏకాగ్రత;ఉత్పాదకత;టైమ్ ట్రాకర్;సమయ నిర్వహణ;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -49,35 +50,37 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"మీరు పని చేస్తున్నప్పుడు బ్యాక్‌గ్రౌండ్‌లో నడిచే పోమోడోరో టైమర్. దీన్ని పెద్దగా చూసుకోవాల్సిన అవసరం ఉండదు, "
+"విరామ సమయంలో కంప్యూటర్ ముందు నుండి లేవడానికి సహాయపడుతుంది. చిన్న చిన్న ఏకాగ్రత వ్యవధులతో వాయిదా "
+"వేయకుండా పని మొదలుపెట్టడం సులువవుతుంది, క్రమమైన విరామాలు అలసటను తగ్గిస్తాయి."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "విశేషాలు:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
-#, fuzzy
 msgid "Screen overlay during breaks"
-msgstr "విరామ సమయంలో స్క్రీన్ ఓవర్లే"
+msgstr "విరామ సమయంలో ఫుల్-స్క్రీన్ నోటిఫికేషన్"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "సిస్టమ్ ట్రే ఐకాన్"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "టైమర్‌ను నియంత్రించడానికి కీబోర్డ్ షార్ట్‌కట్‌లు"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "రోజువారీ, వారపు, నెలవారీ గణాంకాలు"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
-msgstr ""
+msgstr "టైమర్ ఈవెంట్‌లపై అనుకూల ఆదేశాలు, CLI మరియు D-Bus ద్వారా స్క్రిప్టింగ్"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "డెస్క్‌టాప్‌తో మరింత లోతైన అనుసంధానం కోసం గ్నోమ్ షెల్ ఎక్స్‌టెన్షన్"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -87,12 +90,10 @@ msgid "Timer"
 msgstr "టైమర్"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
-#, fuzzy
 msgid "Daily stats"
 msgstr "రోజువారీ గణాంకాలు"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
-#, fuzzy
 msgid "Monthly stats"
 msgstr "నెలవారీ గణాంకాలు"
 
@@ -104,19 +105,16 @@ msgid "Preferences"
 msgstr "ప్రాధాన్యతలు"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
-#, fuzzy
 msgid "Screen overlay"
-msgstr "స్క్రీన్ ఓవర్లే"
+msgstr "విరామ స్క్రీన్"
 
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
-#, fuzzy
 msgid "Start or Stop"
 msgstr "ప్రారంభించు లేదా ఆపు"
 
 #: src/application.vala:213 src/application.vala:701
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
-#, fuzzy
 msgid "Start, Pause or Resume"
 msgstr "ప్రారంభించు, పాజ్ లేదా కొనసాగించు"
 
@@ -129,19 +127,19 @@ msgstr "ప్రారంభించు, పాజ్ లేదా కొన�
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:239
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Start Pomodoro"
-msgstr "పోమోడోరో ప్రారంభించండి"
+msgstr "పోమోడోరో ప్రారంభించు"
 
 #: src/application.vala:219
 msgid "Start break"
-msgstr ""
+msgstr "విరామం ప్రారంభించు"
 
 #: src/application.vala:222
 msgid "Start short break"
-msgstr ""
+msgstr "చిన్న విరామం ప్రారంభించు"
 
 #: src/application.vala:225
 msgid "Start long break"
-msgstr ""
+msgstr "పెద్ద విరామం ప్రారంభించు"
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
@@ -177,13 +175,12 @@ msgstr "దాటవేయి"
 
 #. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
 #: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
-#, fuzzy
 msgid "Rewind"
-msgstr "వెనక్కి తిప్పు"
+msgstr "వెనక్కి జరుపు"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
-msgstr ""
+msgstr "సెకన్లు"
 
 #: src/application.vala:246
 msgid "Extend current Pomodoro or break"
@@ -197,7 +194,7 @@ msgstr "రీసెట్"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr ""
+msgstr "టైమర్ స్థితిని ముద్రించండి"
 
 #: src/application.vala:257
 msgid "Show preferences"
@@ -213,80 +210,74 @@ msgstr "సంస్కరణ సమాచారాన్ని ముద్ర�
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr ""
+msgstr "టైమర్ ఎంపికలు:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
-msgstr ""
+msgstr "టైమర్‌ను నియంత్రించే ఎంపికలను చూపించండి"
 
 #: src/application.vala:326
 #, c-format
 msgid "Bugs may be reported at: %s"
-msgstr ""
+msgstr "బగ్‌లను ఇక్కడ నివేదించవచ్చు: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
-#, fuzzy
 msgid "Bring to Focus"
-msgstr "ముందుకి తీసుకురా"
+msgstr "ముందుకు తీసుకురా"
 
 #. TODO: use ngettext, pass first formatted number
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
-#, fuzzy, c-format
+#, c-format
 msgid "%s remaining"
 msgstr "%s మిగిలి ఉంది"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
-msgstr ""
+msgstr "చెల్లని వినియోగం. టైమర్‌ను నియంత్రించడానికి ఒకసారి ఒక ఫ్లాగ్ మాత్రమే ఇవ్వండి."
 
 #: src/core/action-manager.vala:113
-#, fuzzy, c-format
+#, c-format
 msgid "Custom action \"%s\" has failed"
-msgstr "అనుకూల చర్య \"%s\" విఫలమైంది"
+msgstr "అనుకూల చర్య “%s” విఫలమైంది"
 
 #: src/core/command.vala:379
-#, fuzzy
 msgid "Reached timeout"
 msgstr "సమయం ముగిసింది"
 
 #: src/core/command.vala:408
-#, fuzzy
 msgid "Failed to execute command"
 msgstr "ఆదేశాన్ని అమలు చేయడంలో విఫలమైంది"
 
 #: src/core/command.vala:491 src/core/command.vala:506
-#, fuzzy
 msgid "Command is empty"
 msgstr "ఆదేశం ఖాళీగా ఉంది"
 
 #: src/core/command.vala:510
-#, fuzzy
 msgid "Unclosed quotation mark"
 msgstr "ముగించని కొటేషన్ మార్క్"
 
 #: src/core/command.vala:515
-#, fuzzy
 msgid "Invalid command"
 msgstr "చెల్లని ఆదేశం"
 
 #: src/core/command.vala:540 src/core/expression.vala:859
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown variable \"%s\""
-msgstr "తెలియని వేరియబుల్ \"%s\""
+msgstr "తెలియని వేరియబుల్ “%s”"
 
 #: src/core/command.vala:546 src/core/expression.vala:236
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown format \"%s\""
-msgstr "తెలియని ఫార్మాట్ \"%s\""
+msgstr "తెలియని ఫార్మాట్ “%s”"
 
 #: src/core/command.vala:619
-#, fuzzy, c-format
+#, c-format
 msgid "Program \"%s\" not found"
-msgstr "ప్రోగ్రామ్ \"%s\" కనుగొనబడలేదు"
+msgstr "ప్రోగ్రామ్ “%s” కనుగొనబడలేదు"
 
 #: src/core/event.vala:180
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
@@ -294,7 +285,6 @@ msgid "Actions"
 msgstr "చర్యలు"
 
 #: src/core/event.vala:183
-#, fuzzy
 msgid "Countdown"
 msgstr "కౌంట్‌డౌన్"
 
@@ -305,22 +295,18 @@ msgstr "సెషన్"
 
 #. translators: Plural. List of events without a category.
 #: src/core/event.vala:190
-#, fuzzy
 msgid "Other"
 msgstr "ఇతర"
 
 #: src/core/event.vala:270
-#, fuzzy
 msgid "Started the timer"
 msgstr "టైమర్ ప్రారంభించబడింది"
 
 #: src/core/event.vala:278
-#, fuzzy
 msgid "Stopped the timer manually"
 msgstr "టైమర్ మాన్యువల్‌గా ఆపబడింది"
 
 #: src/core/event.vala:286
-#, fuzzy
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
@@ -329,25 +315,21 @@ msgstr ""
 "అవ్వదు."
 
 #: src/core/event.vala:294
-#, fuzzy
 msgid "The countdown has been manually resumed"
 msgstr "కౌంట్‌డౌన్ మాన్యువల్‌గా కొనసాగించబడింది"
 
 #: src/core/event.vala:302
-#, fuzzy
 msgid "Jumped to the next time-block before the countdown has finished"
-msgstr "కౌంట్‌డౌన్ ముగియకముందే తదుపరి సమయ విభాగానికి వెళ్లారు"
+msgstr "కౌంట్‌డౌన్ పూర్తికాకముందే తర్వాతి సమయ విభాగానికి దాటవేయబడింది"
 
 #. TODO change to "It pauses the timer retroactively"
 #. translators: It works by inserting a pause retroactively.
 #: src/core/event.vala:313
-#, fuzzy
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr "వెనక్కి తిప్పే చర్య ఉపయోగించబడింది. ఇది గతంలో ఒక పాజ్‌ని జోడిస్తుంది."
+msgstr "వెనక్కి జరిపే చర్య ఉపయోగించబడింది. ఇది గతంలో ఒక పాజ్‌ను జోడిస్తుంది."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:322
-#, fuzzy
 msgid "Manually cleared the session"
 msgstr "సెషన్ మాన్యువల్‌గా తొలగించబడింది"
 
@@ -360,6 +342,7 @@ msgid "Finished"
 msgstr "పూర్తయింది"
 
 #: src/core/event.vala:331
+# Review: Uses "ముగిసింది" (ended) instead of "పూర్తయింది" (finished); keep "Finished" distinct from "ended".
 #, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
@@ -368,70 +351,58 @@ msgstr "కౌంట్‌డౌన్ ముగిసింది. నిర్
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:339
-#, fuzzy
 msgid "Changed"
 msgstr "మారింది"
 
 #: src/core/event.vala:340
-#, fuzzy
 msgid "Triggered on any change related to the countdown"
 msgstr "కౌంట్‌డౌన్‌కు సంబంధించిన ఏవైనా మార్పులపైన ట్రిగ్గర్ చేయబడుతుంది"
 
 #. Session
 #: src/core/event.vala:348
-#, fuzzy
 msgid "Confirm Advancement"
-msgstr "పురోగతిని నిర్ధారించండి"
+msgstr "ముందుకు సాగడానికి నిర్ధారణ"
 
 #: src/core/event.vala:349
-#, fuzzy
 msgid "Manual confirmation is required to start the next time-block"
 msgstr "తదుపరి సమయ విభాగాన్ని ప్రారంభించడానికి మాన్యువల్ నిర్ధారణ అవసరం"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:357
-#, fuzzy
 msgid "Advanced"
-msgstr "ముందుకు వెళ్ళారు"
+msgstr "ముందుకు సాగింది"
 
 #: src/core/event.vala:358
-#, fuzzy
 msgid "Transitioned or skipped to the next time-block"
-msgstr "తదుపరి సమయ విభాగానికి మారారు లేదా దాటవేశారు"
+msgstr "తర్వాతి సమయ విభాగానికి మారింది లేదా దాటవేయబడింది"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:366
-#, fuzzy
 msgid "State Changed"
 msgstr "స్థితి మారింది"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:368
-#, fuzzy
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr "తదుపరి సమయ విభాగానికి మారినప్పుడు లేదా విరామం మళ్ళీ లేబుల్ చేయబడినప్పుడు"
+msgstr "తర్వాతి సమయ విభాగానికి లేదా విరామ రకం మారినప్పుడు"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:376
-#, fuzzy
 msgid "Rescheduled"
-msgstr "మళ్ళీ షెడ్యూల్ చేయబడింది"
+msgstr "ప్రణాళిక మారింది"
 
 #: src/core/event.vala:377
-#, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
 msgstr "షెడ్యూల్ చేయబడిన సమయ విభాగాలు మారినప్పుడు ట్రిగ్గర్ చేయబడుతుంది"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
 #: src/core/event.vala:385
-#, fuzzy
 msgid "Expired"
 msgstr "గడువు ముగిసింది"
 
 #: src/core/event.vala:386
-#, fuzzy
 msgid "Triggered when the session was reset after inactivity"
-msgstr "కార్యాచరణ లేకపోవడం వల్ల సెషన్ రీసెట్ కాబోతున్నప్పుడు ట్రిగ్గర్ చేయబడుతుంది"
+msgstr "కొంతసేపు ఏ కార్యకలాపం లేకపోవడంతో సెషన్ రీసెట్ అయినప్పుడు ట్రిగ్గర్ అవుతుంది"
 
 #: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -470,7 +441,6 @@ msgstr "పోమోడోరో ముగియబోతోంది"
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
-#, fuzzy
 msgid "Take a Break"
 msgstr "విరామం తీసుకోండి"
 
@@ -479,45 +449,38 @@ msgid "Break is about to end"
 msgstr "విరామం ముగియబోతోంది"
 
 #: src/core/notification-manager.vala:403
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 నిమిషం"
 
 #: src/core/notification-manager.vala:425
 msgid "Get ready…"
-msgstr "సిద్ధంగా ఉండండి..."
+msgstr "సిద్ధంగా ఉండండి…"
 
 #: src/core/notification-manager.vala:430
 #: src/core/notification-manager.vala:469
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "పోమోడోరో ముగిసింది!"
 
 #: src/core/notification-manager.vala:436
 #: src/core/notification-manager.vala:475
-#, fuzzy
 msgid "Break is over!"
 msgstr "విరామం ముగిసింది!"
 
 #: src/core/notification-manager.vala:485
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
-msgstr "పోమోడోరో ప్రారంభాన్ని ధృవీకరించండి..."
+msgstr "పోమోడోరో ప్రారంభాన్ని ధృవీకరించండి…"
 
 #: src/core/notification-manager.vala:490
-#, fuzzy
 msgid "Confirm the start of a break…"
-msgstr "విరామం ప్రారంభాన్ని ధృవీకరించండి..."
+msgstr "విరామం ప్రారంభాన్ని ధృవీకరించండి…"
 
 #: src/core/notification-manager.vala:495
-#, fuzzy
 msgid "Confirm the start of a short break…"
-msgstr "చిన్న విరామం ప్రారంభాన్ని ధృవీకరించండి..."
+msgstr "చిన్న విరామం ప్రారంభాన్ని ధృవీకరించండి…"
 
 #: src/core/notification-manager.vala:500
-#, fuzzy
 msgid "Confirm the start of a long break…"
-msgstr "పెద్ద విరామం ప్రారంభాన్ని ధృవీకరించండి..."
+msgstr "పెద్ద విరామం ప్రారంభాన్ని ధృవీకరించండి…"
 
 #: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
@@ -525,23 +488,19 @@ msgid "Skip Break"
 msgstr "విరామాన్ని దాటవేయి"
 
 #: src/core/sound-player.vala:101
-#, fuzzy
 msgid "Failed to initialize playback"
 msgstr "ప్లేబ్యాక్ ప్రారంభించడంలో విఫలమైంది"
 
 #: src/core/sounds.vala:112
-#, fuzzy
 msgid "File not found"
 msgstr "ఫైల్ కనుగొనబడలేదు"
 
 #: src/core/sounds.vala:116
-#, fuzzy
 msgid "File type not supported"
 msgstr "ఫైల్ రకానికి మద్దతు లేదు"
 
 #: src/core/state.vala:75
 #: src/ui/preferences/automation/action/condition-widget.ui:58
-#, fuzzy
 msgid "Stopped"
 msgstr "ఆపబడింది"
 
@@ -560,44 +519,42 @@ msgstr "పెద్ద విరామం"
 
 #. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
-#, fuzzy, c-format
+#, c-format
 msgid "%uh"
 msgstr "%u గం"
 
 #. translators: Short form for number of minutes. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:126
-#, fuzzy, c-format
+#, c-format
 msgid "%um"
 msgstr "%u ని"
 
 #: src/core/utils.vala:72
-#, fuzzy, c-format
+#, c-format
 msgid "%u hour"
 msgid_plural "%u hours"
 msgstr[0] "%u గంట"
 msgstr[1] "%u గంటలు"
 
 #: src/core/utils.vala:81
-#, fuzzy, c-format
+#, c-format
 msgid "%u minute"
 msgid_plural "%u minutes"
 msgstr[0] "%u నిమిషం"
 msgstr[1] "%u నిమిషాలు"
 
 #: src/core/utils.vala:90
-#, fuzzy, c-format
+#, c-format
 msgid "%u second"
 msgid_plural "%u seconds"
 msgstr[0] "%u సెకను"
 msgstr[1] "%u సెకన్లు"
 
 #: src/core/variables.vala:116
-#, fuzzy
 msgid "The exact time of the current event."
 msgstr "ప్రస్తుత ఈవెంట్ యొక్క ఖచ్చితమైన సమయం."
 
 #: src/core/variables.vala:121
-#, fuzzy
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
@@ -606,7 +563,6 @@ msgstr ""
 "<tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 
 #: src/core/variables.vala:126
-#, fuzzy
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
@@ -615,82 +571,69 @@ msgstr ""
 "tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 
 #: src/core/variables.vala:131
-#, fuzzy
 msgid "A flag indicating whether the countdown has begun."
 msgstr "కౌంట్‌డౌన్ ప్రారంభమైందో లేదో తెలిపే ఫ్లాగ్."
 
 #: src/core/variables.vala:136
-#, fuzzy
 msgid "A flag indicating whether the countdown is paused."
 msgstr "కౌంట్‌డౌన్ పాజ్ చేయబడిందో లేదో తెలిపే ఫ్లాగ్."
 
 #: src/core/variables.vala:141
+# Review: Uses "ముగిసిందో" (ended) instead of "పూర్తయిందో" (finished); keep "Finished" distinct from "ended".
 #, fuzzy
 msgid "A flag indicating whether the countdown has finished."
 msgstr "కౌంట్‌డౌన్ ముగిసిందో లేదో తెలిపే ఫ్లాగ్."
 
 #: src/core/variables.vala:146
-#, fuzzy
 msgid "A flag indicating whether the timer is actively counting down."
 msgstr "టైమర్ చురుకుగా కౌంట్‌డౌన్ చేస్తుందో లేదో తెలిపే ఫ్లాగ్."
 
 #: src/core/variables.vala:151
-#, fuzzy
 msgid "Duration of the current countdown."
 msgstr "ప్రస్తుత కౌంట్‌డౌన్ వ్యవధి."
 
 #. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
-#, fuzzy
 msgid "Discrepancy between elapsed time and the time passed."
-msgstr "గడిచిన సమయానికి మరియు గడిచిన అసలు సమయానికి మధ్య వ్యత్యాసం."
+msgstr "లెక్కించిన సమయానికి, నిజంగా గడిచిన సమయానికి మధ్య తేడా."
 
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
-#, fuzzy
 msgid "The amount of time spent on the countdown."
 msgstr "కౌంట్‌డౌన్‌లో గడిపిన సమయం."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
-#, fuzzy
 msgid "The amount of time left before the countdown ends."
 msgstr "కౌంట్‌డౌన్ ముగిసేలోపు మిగిలి ఉన్న సమయం."
 
 #: src/core/variables.vala:174
-#, fuzzy
 msgid "Time when the countdown has started."
 msgstr "కౌంట్‌డౌన్ ప్రారంభమైన సమయం."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
 #: src/plugins/gnome/preferences-window-extension.vala:172
-#, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "గ్నోమ్ షెల్ ఎక్స్‌టెన్షన్"
 
 #. translators: Consider "Get most out of the app"
 #: src/plugins/gnome/install-extension-dialog.ui:58
-#, fuzzy
 msgid "Get the best experience!"
-msgstr "ఉత్తమ అనుభవాన్ని పొందండి!"
+msgstr "యాప్‌ను పూర్తిస్థాయిలో వాడుకోండి!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:69
-#, fuzzy
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
-msgstr "అతుకులు లేని డెస్క్‌టాప్ అనుసంధానం కోసం <b>గ్నోమ్ షెల్ ఎక్స్‌టెన్షన్</b> ని ప్రారంభించండి"
+msgstr "అతుకులు లేని డెస్క్‌టాప్ అనుసంధానం కోసం <b>గ్నోమ్ షెల్ ఎక్స్‌టెన్షన్</b>‌ను ఎనేబుల్ చేయండి"
 
 #: src/plugins/gnome/install-extension-dialog.ui:96
-#, fuzzy
 msgid "Always within reach"
-msgstr "ఎల్లప్పుడూ అందుబాటులో"
+msgstr "టైమర్ ఎప్పుడూ అందుబాటులో"
 
 #: src/plugins/gnome/install-extension-dialog.ui:107
-#, fuzzy
 msgid "Control the timer directly from the top bar without opening the app"
 msgstr "యాప్ తెరవకుండానే నేరుగా టాప్ బార్ నుండి టైమర్‌ను నియంత్రించండి"
 
 #: src/plugins/gnome/install-extension-dialog.ui:133
-#, fuzzy
 msgid "Fewer distractions"
 msgstr "తక్కువ పరధ్యానం"
 
@@ -699,95 +642,83 @@ msgstr "తక్కువ పరధ్యానం"
 msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
-msgstr ""
+msgstr "టైమర్ నడుస్తున్నప్పుడు సిస్టమ్ నోటిఫికేషన్‌లను <b>ఫోకస్ టైమర్</b> నిశ్శబ్దం చేస్తుంది"
 
 #: src/plugins/gnome/install-extension-dialog.ui:172
-#, fuzzy
 msgid "Refined break reminders"
-msgstr "మెరుగైన విరామ రిమైండర్‌లు"
+msgstr "చక్కటి విరామ రిమైండర్‌లు"
 
 #: src/plugins/gnome/install-extension-dialog.ui:183
-#, fuzzy
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
-msgstr "విరామం తీసుకోవడాన్ని ఆహ్లాదకరంగా మార్చే సొగసైన ఫుల్-స్క్రీన్ ఓవర్లే"
+msgstr "విరామాలను మరింత ఆహ్లాదకరంగా మార్చే సొగసైన ఫుల్-స్క్రీన్ నోటిఫికేషన్"
 
 #. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
 #: src/plugins/gnome/install-extension-dialog.ui:197
-#, fuzzy
 msgid "Ready to try it?"
 msgstr "దీన్ని ప్రయత్నించడానికి సిద్ధంగా ఉన్నారా?"
 
 #: src/plugins/gnome/install-extension-dialog.ui:221
 #: src/plugins/gnome/install-extension-dialog.ui:254
-#, fuzzy
 msgid "_Install Extension"
-msgstr "ఎక్స్‌టెన్షన్‌ను ఇన్‌స్టాల్ చేయండి (_I)"
+msgstr "ఎక్స్‌టెన్షన్‌ను ఇన్‌స్టాల్ చేయి (_I)"
 
 #: src/plugins/gnome/install-extension-dialog.ui:231
 #: src/plugins/gnome/install-extension-dialog.ui:247
-#, fuzzy
 msgid "_Not Now"
 msgstr "ఇప్పుడు వద్దు (_N)"
 
 #: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
-#, fuzzy
 msgid "Something went wrong"
-msgstr "ఏదో తప్పు జరిగింది"
+msgstr "ఏదో పొరపాటు జరిగింది"
 
 #: src/plugins/gnome/install-extension-dialog.ui:366
-#, fuzzy
 msgid "Copy to clipboard"
-msgstr "క్లిప్‌బోర్డ్‌కు కాపీ చేయండి"
+msgstr "క్లిప్‌బోర్డ్‌కు కాపీ చేయి"
 
 #: src/plugins/gnome/install-extension-dialog.ui:385
 #: src/plugins/gnome/install-extension-dialog.ui:418
-#, fuzzy
 msgid "_Try Again"
-msgstr "మళ్ళీ ప్రయత్నించండి (_T)"
+msgstr "మళ్ళీ ప్రయత్నించు (_T)"
 
 #: src/plugins/gnome/install-extension-dialog.ui:395
 #: src/plugins/gnome/install-extension-dialog.ui:411
-#, fuzzy
 msgid "_Abort"
 msgstr "విరమించు (_A)"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
 #: src/plugins/gnome/preferences-window-extension.vala:392
-#, fuzzy
 msgid "Time-out reached"
 msgstr "సమయం ముగిసింది"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
 #: src/plugins/gnome/preferences-window-extension.vala:396
-#, fuzzy
 msgid "Installing extensions is not allowed"
 msgstr "ఎక్స్‌టెన్షన్‌లను ఇన్‌స్టాల్ చేయడం అనుమతించబడదు"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
 #: src/plugins/gnome/preferences-window-extension.vala:400
-#, fuzzy
 msgid "Failed to download the extension"
 msgstr "ఎక్స్‌టెన్షన్‌ను డౌన్‌లోడ్ చేయడంలో విఫలమైంది"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "ట్రే ఐకాన్"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "ఐకాన్"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "వచనం"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "చూపించే విధానం"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -795,19 +726,18 @@ msgstr ""
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
-#, fuzzy
 msgid "Screen Overlay"
-msgstr "స్క్రీన్ ఓవర్లే"
+msgstr "విరామ స్క్రీన్"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "మసక ప్రభావం"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "మూసివేసే సంజ్ఞ"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -816,80 +746,81 @@ msgstr "డెస్క్‌టాప్"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "ఇన్‌స్టాల్ చేయి"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "నవీకరించు"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "నవీకరణను పూర్తి చేయడానికి లాగ్ అవుట్ అవ్వండి"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
-msgstr ""
+msgstr "పాతబడింది"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "అంతరాయం కలిగించవద్దు"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "టైమర్ వాడుతున్నప్పుడు అత్యవసరం కాని నోటిఫికేషన్‌లను దాచు"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "విరామ స్క్రీన్ తెరిచి ఉంది"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "గ్నోమ్ ఎక్స్‌టెన్షన్‌ను ప్రయత్నించండి"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "వివరాలు"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "గ్నోమ్ ఎక్స్‌టెన్షన్ నిలిపివేయబడింది"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
-msgstr "ప్రారంభించు"
+msgstr "ఎనేబుల్ చేయి"
 
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "అమరికలను తెరువు"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"విరామ రిమైండర్‌లు తప్పకుండా అందాలంటే, “అంతరాయం కలిగించవద్దు” ఆన్‌లో ఉన్నప్పుడూ ఈ యాప్ నోటిఫికేషన్‌లను "
+"అనుమతించి, దాని నోటిఫికేషన్ చరిత్రను నిలిపివేయండి"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "మీడియా ప్లేబ్యాక్"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "మీడియాను స్వయంచాలకంగా పాజ్ చేయి"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "విరామాల్లో పాజ్ అవుతుంది, తర్వాతి పోమోడోరోలో కొనసాగుతుంది"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
-#, fuzzy
 msgid "Unused"
 msgstr "ఉపయోగించనిది"
 
@@ -897,7 +828,6 @@ msgstr "ఉపయోగించనిది"
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
 #: src/ui/main/timer/timer-view.vala:131
-#, fuzzy
 msgid "Finished!"
 msgstr "పూర్తయింది!"
 
@@ -905,7 +835,7 @@ msgstr "పూర్తయింది!"
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u / %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -919,29 +849,25 @@ msgstr "నిష్క్రమించు"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "ట్రే ఐకాన్‌ను చూపించు"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "విండోను మూసివేసినా యాప్ బ్యాక్‌గ్రౌండ్‌లో నడుస్తూనే ఉంటుంది"
 
 #: src/ui/log/log-window.ui:6
-#, fuzzy
 msgid "Log"
 msgstr "లాగ్"
 
 #: src/ui/log/log-window.ui:38
-#, fuzzy
 msgid "Empty Log"
 msgstr "ఖాళీ లాగ్"
 
 #: src/ui/log/log-window.ui:39
-#, fuzzy
 msgid "Entries will show up here once you start the timer"
 msgstr "మీరు టైమర్‌ను ప్రారంభించిన తర్వాత ఎంట్రీలు ఇక్కడ కనిపిస్తాయి"
 
 #: src/ui/log/log-window.ui:166
-#, fuzzy
 msgid "Context"
 msgstr "సందర్భం"
 
@@ -952,34 +878,31 @@ msgid "Command"
 msgstr "ఆదేశం"
 
 #: src/ui/log/log-window.ui:215
-#, fuzzy
 msgid "Output"
 msgstr "అవుట్‌పుట్"
 
 #: src/ui/log/log-window.ui:239
-#, fuzzy
 msgid "Error"
 msgstr "లోపం"
 
 #: src/ui/log/log-window.ui:268
-#, fuzzy
 msgid "Exit Code:"
 msgstr "ఎగ్జిట్ కోడ్:"
 
 #: src/ui/log/log-window.ui:279
-#, fuzzy
 msgid "Execution Time:"
 msgstr "అమలు సమయం:"
 
 #. translators: Replace this string with your names, one name per line.
 #: src/ui/main/dialogs/about-dialog.vala:30
 msgid "translator-credits"
-msgstr "Aryan Karamtoth <aryankmmiv@outlook.com>"
+msgstr ""
+"Aryan Karamtoth <aryankmmiv@outlook.com>\n"
+"Kamil Prusko <kamilprusko@gmail.com>"
 
 #: src/ui/main/dialogs/about-dialog.vala:36
-#, fuzzy
 msgid "Donate"
-msgstr "విరాళం ఇవ్వండి"
+msgstr "విరాళం ఇవ్వు"
 
 #: src/ui/main/stats/stats-day-page.ui:105
 #: src/ui/main/stats/stats-day-page.vala:88
@@ -987,7 +910,6 @@ msgstr "విరాళం ఇవ్వండి"
 #: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
 #: src/ui/main/stats/stats-week-page.vala:39
-#, fuzzy
 msgid "Breaks"
 msgstr "విరామాలు"
 
@@ -996,16 +918,14 @@ msgstr "విరామాలు"
 #: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
 #: src/ui/main/stats/stats-week-page.vala:44
-#, fuzzy
 msgid "Interruptions"
 msgstr "అంతరాయాలు"
 
 #: src/ui/main/stats/stats-day-page.ui:119
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
-#, fuzzy
 msgid "Break Ratio"
-msgstr "విరామ నిష్పత్తి"
+msgstr "విరామ శాతం"
 
 #: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
 #: src/ui/main/stats/widgets/stats-date-popover.ui:22
@@ -1023,31 +943,29 @@ msgid "Month"
 msgstr "నెల"
 
 #: src/ui/main/stats/stats-view.ui:39
-#, fuzzy
 msgid "Nothing to see here yet"
-msgstr "ఇక్కడ ఇంకా ఏమీ లేదు"
+msgstr "ఇక్కడ చూపించడానికి ఇంకా ఏమీ లేదు"
 
 #: src/ui/main/stats/stats-view.ui:40
-#, fuzzy
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "దీన్ని నింపడానికి కొన్ని పోమోడోరోలను పూర్తి చేయండి!"
+msgstr "కొన్ని పోమోడోరోలు పూర్తి చేస్తే ఇక్కడ వివరాలు కనిపిస్తాయి!"
 
 #: src/ui/main/stats/stats-view.vala:830
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
 msgstr[0] "%u రోజు దాటవేయబడింది"
 msgstr[1] "%u రోజులు దాటవేయబడ్డాయి"
 
 #: src/ui/main/stats/stats-view.vala:836
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
 msgstr[0] "%u వారం దాటవేయబడింది"
 msgstr[1] "%u వారాలు దాటవేయబడ్డాయి"
 
 #: src/ui/main/stats/stats-view.vala:842
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
 msgstr[0] "%u నెల దాటవేయబడింది"
@@ -1066,15 +984,15 @@ msgid "This week"
 msgstr "ఈ వారం"
 
 #: src/ui/main/stats/stats-view.vala:1086
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u"
 msgstr "వారం %u"
 
 #. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u of %u"
-msgstr "%u లో వారం %u"
+msgstr "%2$u లో %1$uవ వారం"
 
 #: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
 #: src/ui/main/timer/menus.ui:22
@@ -1090,45 +1008,41 @@ msgid "_Long Break"
 msgstr "పెద్ద విరామం (_L)"
 
 #: src/ui/main/timer/menus.ui:26
-#, fuzzy
 msgid "_Break"
 msgstr "విరామం (_B)"
 
 #: src/ui/main/timer/timer-view.ui:24
-#, fuzzy
 msgid "Open screen overlay"
-msgstr "స్క్రీన్ ఓవర్లేను తెరువు"
+msgstr "విరామ స్క్రీన్‌ను తెరువు"
 
 #: src/ui/main/timer/timer-view.vala:301
-#, fuzzy
 msgid "Session has expired"
-msgstr "సెషన్ ముగిసింది"
+msgstr "సెషన్ గడువు ముగిసింది"
 
 #: src/ui/main/timer/widgets/session-progress-bar.vala:1496
-#, fuzzy, c-format
+#, c-format
 msgid "Long break due in <b>%s</b>"
 msgstr "పెద్ద విరామం ఇంకో <b>%s</b> లో"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:25
-#, fuzzy
 msgid "Rewind one minute"
-msgstr "ఒక నిమిషం వెనక్కి తిప్పు"
+msgstr "ఒక నిమిషం వెనక్కి జరుపు"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "విరామాన్ని దాటవేయి"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
-msgstr ""
+msgstr "కాంపాక్ట్ మోడ్ (_C)"
 
 #: src/ui/main/window.ui:14
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "కాంపాక్ట్ మోడ్‌ను వదిలేయి (_C)"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "విరామ స్క్రీన్ (_S)"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
@@ -1136,57 +1050,57 @@ msgstr "ప్రాధాన్యతలు (_P)"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "ఫోకస్ టైమర్ గురించి (_A)"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
 msgstr "నిష్క్రమించు (_Q)"
 
 #: src/ui/main/window.ui:75
-#, fuzzy
 msgid "Primary Menu"
 msgstr "ప్రధాన మెనూ"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "టైమర్‌ను నడవనివ్వాలా?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
-msgstr ""
+msgstr "దీన్ని బ్యాక్‌గ్రౌండ్‌లో నడవనివ్వవచ్చు. నోటిఫికేషన్‌లు, కీబోర్డ్ షార్ట్‌కట్‌లు అప్పటికీ పనిచేస్తాయి."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "బ్యాక్‌గ్రౌండ్‌లో నడుపు"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "విండోను మినిమైజ్ చేయి"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "బ్యాక్‌గ్రౌండ్‌లో నడవలేదు"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"ఫోకస్ టైమర్‌కు బ్యాక్‌గ్రౌండ్‌లో నడిచే అనుమతి లేదు. దీన్ని మార్చడానికి, సిస్టమ్ అమరికల్లో యాప్ అనుమతులను చూడండి."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "రద్దు"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "శబ్దాలు ఆన్ చేయబడ్డాయి"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "శబ్దాలు ఆఫ్ చేయబడ్డాయి"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
@@ -1194,55 +1108,50 @@ msgstr "ఇది విరామం తీసుకోవలసిన సమయ
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
-#, fuzzy
 msgid "Main Window"
 msgstr "ప్రధాన విండో"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "శైలి"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "సిస్టమ్‌ను అనుసరించు"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "లేత"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "ముదురు"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "కాంపాక్ట్ మోడ్‌లో తెరువు"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
 #: src/ui/preferences/automation/action/condition-widget.vala:119
-#, fuzzy
 msgid "Started"
 msgstr "ప్రారంభించబడింది"
 
 #. translators: Whether the timer is paused, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:16
 #: src/ui/preferences/automation/action/condition-widget.vala:121
-#, fuzzy
 msgid "Paused"
-msgstr "నిలిపివేయబడింది"
+msgstr "పాజ్ చేయబడింది"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:26
-#, fuzzy
 msgid "Edit Custom Action"
-msgstr "అనుకూల చర్యను సవరించండి"
+msgstr "అనుకూల చర్యను సవరించు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:39
 msgid "_Cancel"
 msgstr "రద్దు (_C)"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:46
-#, fuzzy
 msgid "_Save"
 msgstr "సేవ్ చేయి (_S)"
 
@@ -1251,194 +1160,161 @@ msgid "Name"
 msgstr "పేరు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:76
-#, fuzzy
 msgid "Trigger"
 msgstr "ట్రిగ్గర్"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:80
-#, fuzzy
 msgid "Event"
 msgstr "ఈవెంట్"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
-#, fuzzy
 msgid "Execute a command after an event"
 msgstr "ఈవెంట్ తర్వాత ఆదేశాన్ని అమలు చేయండి"
 
 #. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
 #: src/ui/preferences/automation/action/action-edit-window.ui:175
-#, fuzzy
 msgid "Condition"
 msgstr "షరతు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
-#, fuzzy
 msgid "Ensure execution of a second command once condition is no longer met"
 msgstr "షరతు నెరవేరకపోతే రెండో ఆదేశాన్ని అమలు చేసేలా చూడు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
-#, fuzzy
 msgid "Events"
 msgstr "ఈవెంట్‌లు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:125
-#, fuzzy
 msgid "Add _Event"
 msgstr "ఈవెంట్ జోడించు (_E)"
 
 #. translators: Filter (verb)
 #: src/ui/preferences/automation/action/action-edit-window.ui:140
-#, fuzzy
 msgid "_Filter"
 msgstr "ఫిల్టర్ (_F)"
 
 #. translators: Filter (noun)
 #: src/ui/preferences/automation/action/action-edit-window.ui:160
-#, fuzzy
 msgid "Filter"
 msgstr "ఫిల్టర్"
 
 #. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
-#, fuzzy
 msgid "Shell Command"
 msgstr "షెల్ ఆదేశం"
 
 #. translators: Shell commands group heading
 #: src/ui/preferences/automation/action/action-edit-window.ui:203
-#, fuzzy
 msgid "Commands"
 msgstr "ఆదేశాలు"
 
 #. translators: Shell command ran when the condition becomes true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:209
-#, fuzzy
 msgid "Condition Met Command"
 msgstr "షరతు నెరవేరినప్పటి ఆదేశం"
 
 #. translators: Shell command ran when the condition stops being true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:216
-#, fuzzy
 msgid "Condition Not Met Command"
 msgstr "షరతు నెరవేరనప్పటి ఆదేశం"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:227
-#, fuzzy
 msgid "Working Directory"
 msgstr "వర్కింగ్ డైరెక్టరీ"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:242
-#, fuzzy
 msgid "Use Subshell"
-msgstr "సబ్-షెల్ ఉపయోగించండి"
+msgstr "సబ్-షెల్ వాడు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:243
-#, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
 msgstr "ప్రోగ్రామ్‌ను sh -c '' వంటి సబ్-షెల్ నుండి నడపండి"
 
 #. translators: Toggle for passing JSON when running a shell command
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
-#, fuzzy
 msgid "Pass Input Data"
-msgstr "ఇన్‌పుట్ డేటాను పంపండి"
+msgstr "ఇన్‌పుట్ డేటాను పంపు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:250
-#, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
 msgstr "వేరియబుల్స్ పంపే బదులు మీరు JSON ఆబ్జెక్ట్‌ను ప్రాసెస్ చేయవచ్చు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:255
-#, fuzzy
 msgid "Wait For Completion"
 msgstr "పూర్తయ్యే వరకు వేచి ఉండు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:256
-#, fuzzy
 msgid "Block execution of other commands until the command completes"
 msgstr "ఆదేశం పూర్తయ్యే వరకు ఇతర ఆదేశాలను అమలు చేయకుండా ఆపు"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:266
-#, fuzzy
 msgid "_Delete Action"
 msgstr "చర్యను తొలగించు (_D)"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:230
-#, fuzzy
 msgid "No events specified yet."
 msgstr "ఇంకా ఏ ఈవెంట్‌లు పేర్కొనబడలేదు."
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:248
-#, fuzzy
 msgid "Add Custom Action"
-msgstr "అనుకూల చర్యను జోడించండి"
+msgstr "అనుకూల చర్యను జోడించు"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:249
-#, fuzzy
 msgid "_Add"
 msgstr "జోడించు (_A)"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:438
-#, fuzzy
 msgid "Select Working Directory"
 msgstr "వర్కింగ్ డైరెక్టరీని ఎంచుకోండి"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:440
 #: src/ui/preferences/sounds/sound-chooser-window.vala:251
 msgid "_Select"
-msgstr "ఎంచుకోండి (_S)"
+msgstr "ఎంచుకో (_S)"
 
 #: src/ui/preferences/automation/action/action-listboxrow.vala:67
-#, fuzzy
 msgid "Untitled action"
 msgstr "పేరులేని చర్య"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:28
-#, fuzzy
 msgid "Add Condition"
 msgstr "షరతు జోడించు"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:45
-#, fuzzy
 msgid "Add Group"
 msgstr "సమూహాన్ని జోడించు"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:345
 msgid "AND"
-msgstr "మరియు (AND)"
+msgstr "మరియు"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:347
 msgid "OR"
-msgstr "లేదా (OR)"
+msgstr "లేదా"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
-#, fuzzy
 msgid "Is"
-msgstr "అవును"
+msgstr "ఇదే"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
-#, fuzzy
 msgid "Is Not"
-msgstr "కాదు"
+msgstr "ఇది కాదు"
 
 #. translators: Comparison operator for numbers.
 #: src/ui/preferences/automation/action/condition-widget.ui:42
-#, fuzzy
 msgid "Equals"
 msgstr "సమానం"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:43
-#, fuzzy
 msgid "Greater Than"
 msgstr "కంటే ఎక్కువ"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:44
-#, fuzzy
 msgid "Less Than"
 msgstr "కంటే తక్కువ"
 
@@ -1451,25 +1327,21 @@ msgid "No"
 msgstr "కాదు"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:98
-#, fuzzy
 msgid "Minutes"
 msgstr "నిమిషాలు"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:99
-#, fuzzy
 msgid "Seconds"
 msgstr "సెకన్లు"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:100
-#, fuzzy
 msgid "Hours"
 msgstr "గంటలు"
 
 #. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
-#, fuzzy
 msgid "Select Field…"
-msgstr "ఫీల్డ్‌ని ఎంచుకోండి..."
+msgstr "ఫీల్డ్‌ని ఎంచుకోండి…"
 
 #. translators: Session state / phase (pomodoro, break, stopped).
 #: src/ui/preferences/automation/action/condition-widget.vala:117
@@ -1478,24 +1350,20 @@ msgstr "స్థితి"
 
 #. translators: Whether the timer is running, followed by Yes/No.
 #: src/ui/preferences/automation/action/condition-widget.vala:123
-#, fuzzy
 msgid "Running"
 msgstr "నడుస్తోంది"
 
 #. translators: Timer duration, followed by a value.
 #: src/ui/preferences/automation/action/condition-widget.vala:127
-#, fuzzy
 msgid "Duration"
 msgstr "వ్యవధి"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:19
 #: src/ui/preferences/automation/action/variable-popover.ui:161
-#, fuzzy
 msgid "Insert Variable"
-msgstr "వేరియబుల్‌ను చొప్పించండి"
+msgstr "వేరియబుల్‌ను చొప్పించు"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:132
-#, fuzzy
 msgid "Format"
 msgstr "ఫార్మాట్"
 
@@ -1504,7 +1372,7 @@ msgstr "ఫార్మాట్"
 #: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "ఆదేశాలను నడపడానికి అదనపు అనుమతులు అవసరం"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
@@ -1512,65 +1380,64 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"అనుకూల చర్యలు షెల్ ఆదేశాలను నడుపుతాయి, అందుకు Flatpak శాండ్‌బాక్స్ వెలుపల యాక్సెస్ అవసరం. మీ "
+"ఆదేశాలు మీకు అర్థమై, ఫోకస్ టైమర్‌ను విశ్వసిస్తేనే ఈ అనుమతి ఇవ్వండి — దీనితో ఏ ఆదేశమైనా అమలు చేయవచ్చు."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"<a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
+"a>లో, <b>Session Bus</b> విభాగం కింద దీన్ని జోడించండి:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
-msgstr ""
+msgstr "లేదా టెర్మినల్ ద్వారా:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "మార్పు అమల్లోకి రావడానికి ఫోకస్ టైమర్‌ను పునఃప్రారంభించండి."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "కాపీ అయింది"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
-#, fuzzy
 msgid "_Log"
 msgstr "లాగ్ (_L)"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:15
-#, fuzzy
 msgid "Show execution log"
 msgstr "ఎగ్జిక్యూషన్ లాగ్‌ను చూపించు"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:28
-#, fuzzy
 msgid "Learn More"
-msgstr "మరింత తెలుసుకోండి"
+msgstr "మరింత తెలుసుకో"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
-msgstr ""
+msgstr "టైమర్ ఈవెంట్‌లు లేదా షరతులపై షెల్ ఆదేశాలను స్వయంచాలకంగా నడపండి"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "స్వయంచాలక ప్రారంభం"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "లాగిన్ అయినప్పుడు యాప్‌ను స్వయంచాలకంగా ప్రారంభించు"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
-msgstr ""
+msgstr "యాప్ బ్యాక్‌గ్రౌండ్‌లో ప్రారంభమవుతుంది. ట్రే ఐకాన్, కీబోర్డ్ షార్ట్‌కట్‌లను వాడవచ్చు."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
-#, fuzzy
 msgid "Disabled"
 msgstr "నిలిపివేయబడింది"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
-#, fuzzy
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
@@ -1580,62 +1447,53 @@ msgstr ""
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
-#, fuzzy
 msgid "Open app settings for editing global shortcuts"
-msgstr "గ్లోబల్ షార్ట్‌కట్‌లను సవరించడానికి యాప్ సెట్టింగ్‌లను తెరవండి"
+msgstr "గ్లోబల్ షార్ట్‌కట్‌లను సవరించడానికి యాప్ అమరికలను తెరవండి"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
-#, fuzzy
 msgid "_Edit"
 msgstr "సవరించు (_E)"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
-#, fuzzy
 msgid "Rewind One Minute"
-msgstr "ఒక నిమిషం వెనక్కి తిప్పు"
+msgstr "ఒక నిమిషం వెనక్కి జరుపు"
 
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
-#, fuzzy
 msgid "Announcements"
-msgstr "ప్రకటనలు"
+msgstr "ముందస్తు సూచనలు"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "ముగియబోయే ముందు నోటిఫికేషన్"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "ఎంత ముందుగా తెలపాలి"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "కంప్యూటర్ ముందు నుండి లేవడానికి సహాయపడే ఫుల్-స్క్రీన్ నోటిఫికేషన్"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
-#, fuzzy
 msgid "Lock Delay"
 msgstr "లాక్ ఆలస్యం"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
-#, fuzzy
 msgid "Period of inactivity to lock the screen"
 msgstr "స్క్రీన్ లాక్ చేయడానికి కావాల్సిన నిశ్చల సమయం"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
-#, fuzzy
 msgid "Reopen Delay"
 msgstr "తిరిగి తెరిచే ఆలస్యం"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
-#, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
-msgstr "ఓవర్లే తీసివేసిన తర్వాత తిరిగి తెరవడానికి కావాల్సిన నిశ్చల సమయం"
+msgstr "విరామ స్క్రీన్‌ను మూసివేసిన తర్వాత మళ్ళీ తెరవడానికి కావాల్సిన నిశ్చల సమయం"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
-#, fuzzy
 msgid "Never"
 msgstr "ఎప్పుడూ వద్దు"
 
@@ -1644,53 +1502,45 @@ msgid "Notifications"
 msgstr "నోటిఫికేషన్‌లు"
 
 #: src/ui/preferences/preferences-window.vala:44
-#, fuzzy
 msgid "Sounds"
 msgstr "శబ్దాలు"
 
 #: src/ui/preferences/preferences-window.vala:51
-#, fuzzy
 msgid "Appearance"
 msgstr "కనిపించే తీరు"
 
 #: src/ui/preferences/preferences-window.vala:58
-#, fuzzy
 msgid "Keyboard Shortcuts"
 msgstr "కీబోర్డ్ షార్ట్‌కట్‌లు"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "అనుసంధానాలు"
 
 #: src/ui/preferences/preferences-window.vala:78
-#, fuzzy
 msgid "Automation"
 msgstr "ఆటోమేషన్"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
-#, fuzzy
 msgid "Alert Sounds"
 msgstr "అలర్ట్ శబ్దాలు"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
-#, fuzzy
 msgid "Pomodoro Finished Sound"
 msgstr "పోమోడోరో పూర్తయిన శబ్దం"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
-#, fuzzy
 msgid "Break Finished Sound"
 msgstr "విరామం పూర్తయిన శబ్దం"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
-#, fuzzy
 msgid "Background Sound"
 msgstr "నేపథ్య శబ్దం"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:20
 msgid "Bell"
-msgstr "గంట (Bell)"
+msgstr "గంట"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:21
 msgid "Loud Bell"
@@ -1702,15 +1552,14 @@ msgstr "గడియారం టిక్-టిక్"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "మెట్రోనోమ్"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "బ్రౌన్ నాయిస్"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
-#, fuzzy
 msgid "None"
 msgstr "ఏదీ లేదు"
 
@@ -1720,70 +1569,60 @@ msgstr "వాల్యూమ్:"
 
 #: src/ui/preferences/sounds/sound-chooser-window.vala:249
 msgid "Select Custom Sound"
-msgstr "అనుకూల ధ్వనిని ఎంచుకోండి"
+msgstr "అనుకూల శబ్దాన్ని ఎంచుకోండి"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
-#, fuzzy
 msgid "Pomodoro Duration"
 msgstr "పోమోడోరో వ్యవధి"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
-#, fuzzy
 msgid "Short Break Duration"
 msgstr "చిన్న విరామ వ్యవధి"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:44
-#, fuzzy
 msgid "Long Break Duration"
 msgstr "పెద్ద విరామ వ్యవధి"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:56
-#, fuzzy
 msgid "Number of Cycles"
 msgstr "చక్రాల సంఖ్య"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:95
-#, fuzzy
 msgid "Behavior"
 msgstr "ప్రవర్తన"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "స్క్రీన్ లాక్ చేసినప్పుడు పాజ్ చేయి"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
-#, fuzzy
 msgid "Confirm Starting a Break"
-msgstr "విరామం ప్రారంభించే ముందు నిర్ధారించండి"
+msgstr "విరామం ప్రారంభించే ముందు నిర్ధారించు"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
-#, fuzzy
 msgid "Confirm Starting a Pomodoro"
-msgstr "పోమోడోరో ప్రారంభించే ముందు నిర్ధారించండి"
+msgstr "పోమోడోరో ప్రారంభించే ముందు నిర్ధారించు"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
-#, fuzzy, c-format
+#, c-format
 msgid "A single session will take <b>%s</b>"
 msgstr "ఒక సెషన్ <b>%s</b> సమయం తీసుకుంటుంది"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:123
-#, fuzzy, c-format
+#, c-format
 msgid "<b>%u%%</b> of the time will be allocated for breaks"
 msgstr "సమయంలో <b>%u%%</b> విరామాల కోసం కేటాయించబడుతుంది"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
-#, fuzzy
 msgid "Apply changes to ongoing Pomodoro?"
 msgstr "ప్రస్తుతం నడుస్తున్న పోమోడోరోకు మార్పులను వర్తింపజేయాలా?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
-#, fuzzy
 msgid "Apply changes to ongoing break?"
 msgstr "ప్రస్తుతం నడుస్తున్న విరామానికి మార్పులను వర్తింపజేయాలా?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
-#, fuzzy
 msgid "Apply"
 msgstr "వర్తింపజేయి"
 
