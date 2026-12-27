@@ -3,6 +3,7 @@ bn
 cs
 da
 de
+el
 en_GB
 es
 fi
@@ -35,6 +36,5 @@ zh_CN
 
 # Disabled translations due to coverage below 60%
 # ca
-# el
 # eo
 # he
