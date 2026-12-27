@@ -1,16 +1,17 @@
 # Tamil translation for focus-timer
-# Copyright (c) 2025 focus-timer contributors
+# Copyright (c) 2025 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Killersparrow1 <github.com/Killersparrow1>, 2025.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: focus-timer 1.0-alpha\n"
+"Project-Id-Version: focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 22:15+0100\n"
 "PO-Revision-Date: 2026-11-28 09:09+0000\n"
-"Last-Translator: Killersparrow1 <github.com/Killersparrow1>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/focus-timer/focus-"
 "timer/ta/>\n"
 "Language: ta\n"
@@ -24,17 +25,19 @@ msgstr ""
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:2
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:7 src/main.vala:36
 msgid "Focus Timer"
-msgstr ""
+msgstr "கவன நேரங்காட்டி"
 
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:3
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:8
 msgid "Work better with regular breaks"
-msgstr ""
+msgstr "சீரான இடைவேளைகளுடன் சிறப்பாகப் பணியாற்றுங்கள்"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.focustimerhq.FocusTimer.desktop.in.in:11
 msgid "pomodoro;timer;productivity;time tracker;time management;"
 msgstr ""
+"pomodoro;timer;focus;பொமோடோரோ;நேரங்காட்டி;கவனம்;உற்பத்தித்திறன்;நேரக் கண்காணிப்பு;நேர "
+"மேலாண்மை;"
 
 #. translators: App description shown in software centers. "Stays out of your way"
 #. and "asks for little interaction" mean that the app does not distract and needs
@@ -49,35 +52,39 @@ msgid ""
 "for a break. Short focus intervals make it easier to get started, and "
 "regular breaks keep your mind fresh throughout the day."
 msgstr ""
+"பின்னணியிலேயே இயங்கும் பொமோடோரோ நேரங்காட்டி. இதை அடிக்கடி கையாளத் தேவையில்லை. "
+"இடைவேளை நேரத்தில் கணினியை விட்டு எழுந்து செல்ல உதவுகிறது. குறுகிய கவன நேரங்கள் "
+"வேலையைத் தள்ளிப்போடாமல் தொடங்க வைக்கின்றன; சீரான இடைவேளைகள் சோர்வைக் குறைக்கின்றன."
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:19
 msgid "Features:"
-msgstr ""
+msgstr "வசதிகள்:"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:23
-#, fuzzy
 msgid "Screen overlay during breaks"
-msgstr "இடைவேளையின் போது திரை மேலடுக்கு"
+msgstr "இடைவேளையின் போது முழுத்திரை அறிவிப்பு"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr ""
+msgstr "அறிவிப்புப் பகுதிச் சின்னம்"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
-msgstr ""
+msgstr "நேரங்காட்டியைக் கட்டுப்படுத்த விசைப்பலகைக் குறுக்குவழிகள்"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:26
 msgid "Daily, weekly, and monthly statistics"
-msgstr ""
+msgstr "தினசரி, வாராந்திர, மாதாந்திரப் புள்ளிவிவரங்கள்"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:27
 msgid "Run custom commands on timer events, or script it via CLI and D-Bus"
 msgstr ""
+"நேரங்காட்டி நிகழ்வுகளின்போது தனிப்பயன் கட்டளைகளை இயக்கும் வசதி; CLI, D-Bus வழியாக "
+"நிரலாக்கம்"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:28
 msgid "GNOME Shell extension for deeper desktop integration"
-msgstr ""
+msgstr "டெஸ்க்டாப்புடன் ஆழமான ஒருங்கிணைப்புக்கு GNOME Shell நீட்டிப்பு"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:72
 #: src/plugins/sni/indicator-provider.vala:307 src/ui/main/window.ui:89
@@ -87,14 +94,12 @@ msgid "Timer"
 msgstr "நேரங்காட்டி"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:76
-#, fuzzy
 msgid "Daily stats"
-msgstr "தினசரி புள்ளிவிவரங்கள்"
+msgstr "தினசரிப் புள்ளிவிவரங்கள்"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:80
-#, fuzzy
 msgid "Monthly stats"
-msgstr "மாதாந்திர புள்ளிவிவரங்கள்"
+msgstr "மாதாந்திரப் புள்ளிவிவரங்கள்"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:84
 #: src/plugins/sni/indicator-provider.vala:303
@@ -104,21 +109,18 @@ msgid "Preferences"
 msgstr "விருப்பத்தேர்வுகள்"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:88
-#, fuzzy
 msgid "Screen overlay"
-msgstr "திரை மேலடுக்கு"
+msgstr "இடைவேளைத் திரை"
 
 #: src/application.vala:210 src/application.vala:698
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:60
-#, fuzzy
 msgid "Start or Stop"
 msgstr "தொடங்கு அல்லது நிறுத்து"
 
 #: src/application.vala:213 src/application.vala:701
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:65
-#, fuzzy
 msgid "Start, Pause or Resume"
-msgstr "தொடங்கு, இடைநிறுத்து அல்லது மீண்டும் தொடங்கு"
+msgstr "தொடங்கு, இடைநிறுத்து அல்லது தொடர்"
 
 #: src/application.vala:216 src/core/notification-manager.vala:393
 #: src/core/notification-manager.vala:486
@@ -133,15 +135,15 @@ msgstr "பொமோடோரோ தொடங்கு"
 
 #: src/application.vala:219
 msgid "Start break"
-msgstr ""
+msgstr "இடைவேளையைத் தொடங்கு"
 
 #: src/application.vala:222
 msgid "Start short break"
-msgstr ""
+msgstr "சிறு இடைவேளையைத் தொடங்கு"
 
 #: src/application.vala:225
 msgid "Start long break"
-msgstr ""
+msgstr "நீண்ட இடைவேளையைத் தொடங்கு"
 
 #. Actions
 #: src/application.vala:228 src/application.vala:703 src/core/event.vala:269
@@ -168,7 +170,7 @@ msgstr "இடைநிறுத்து"
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:97
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:88
 msgid "Resume"
-msgstr "மீண்டும் தொடங்கு"
+msgstr "தொடர்"
 
 #: src/application.vala:240 src/application.vala:711 src/core/event.vala:301
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:93
@@ -177,62 +179,55 @@ msgstr "தவிர்"
 
 #. translators: Rewind the timer. It's listed in the (Timer) "Actions" group.
 #: src/application.vala:243 src/application.vala:713 src/core/event.vala:310
-#, fuzzy
 msgid "Rewind"
-msgstr "பின்னோக்கிச் செல்"
+msgstr "பின்னகர்த்து"
 
 #: src/application.vala:244 src/application.vala:247
 msgid "SECONDS"
-msgstr ""
+msgstr "வினாடிகள்"
 
 #: src/application.vala:246
-#, fuzzy
 msgid "Extend current Pomodoro or break"
-msgstr "தற்போதைய பொமோடோரோ அல்லது இடைவேளையை நீட்டி"
+msgstr "நடப்புப் பொமோடோரோ அல்லது இடைவேளையை நீட்டி"
 
 #: src/application.vala:249 src/core/event.vala:320
 #: src/plugins/sni/indicator-provider.vala:271
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:39
-#, fuzzy
 msgid "Reset"
 msgstr "மீட்டமை"
 
 #: src/application.vala:253
 msgid "Print timer status"
-msgstr ""
+msgstr "நேரங்காட்டியின் நிலையை அச்சிடு"
 
 #: src/application.vala:257
-#, fuzzy
 msgid "Show preferences"
 msgstr "விருப்பத்தேர்வுகளைக் காட்டு"
 
 #: src/application.vala:261
-#, fuzzy
 msgid "Quit application"
 msgstr "செயலியை விட்டு வெளியேறு"
 
 #: src/application.vala:264
-#, fuzzy
 msgid "Print version information and exit"
 msgstr "பதிப்புத் தகவலை அச்சிட்டு வெளியேறு"
 
 #: src/application.vala:318
 msgid "Timer Options:"
-msgstr ""
+msgstr "நேரங்காட்டித் தெரிவுகள்:"
 
 #: src/application.vala:319
 msgid "Show options for controlling the timer"
-msgstr ""
+msgstr "நேரங்காட்டியைக் கட்டுப்படுத்துவதற்கான தெரிவுகளைக் காட்டு"
 
 #: src/application.vala:326
 #, c-format
 msgid "Bugs may be reported at: %s"
-msgstr ""
+msgstr "பிழைகளை இங்கு தெரிவிக்கலாம்: %s"
 
 #. translators: Raise the app's main window and give it keyboard focus.
 #: src/application.vala:715
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:111
-#, fuzzy
 msgid "Bring to Focus"
 msgstr "முன்னிலைக்குக் கொண்டுவா"
 
@@ -240,58 +235,54 @@ msgstr "முன்னிலைக்குக் கொண்டுவா"
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/application.vala:924 src/core/notification-manager.vala:135
 #: src/plugins/sni/indicator-provider.vala:25
-#, fuzzy, c-format
+#, c-format
 msgid "%s remaining"
 msgstr "இன்னும் %s உள்ளது"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
 msgstr ""
+"தவறான பயன்பாடு. நேரங்காட்டியைக் கட்டுப்படுத்த ஒரு நேரத்தில் ஒரு கொடியை மட்டும் வழங்குங்கள்."
 
 #: src/core/action-manager.vala:113
-#, fuzzy, c-format
+#, c-format
 msgid "Custom action \"%s\" has failed"
-msgstr "தனிப்பயன் செயல் \"%s\" தோல்வியுற்றது"
+msgstr "“%s” என்ற தனிப்பயன் செயல் தோல்வியடைந்தது"
 
 #: src/core/command.vala:379
-#, fuzzy
 msgid "Reached timeout"
 msgstr "நேர வரம்பை எட்டியது"
 
 #: src/core/command.vala:408
-#, fuzzy
 msgid "Failed to execute command"
 msgstr "கட்டளையை இயக்க முடியவில்லை"
 
 #: src/core/command.vala:491 src/core/command.vala:506
-#, fuzzy
 msgid "Command is empty"
 msgstr "கட்டளை காலியாக உள்ளது"
 
 #: src/core/command.vala:510
-#, fuzzy
 msgid "Unclosed quotation mark"
 msgstr "மூடப்படாத மேற்கோள் குறி"
 
 #: src/core/command.vala:515
-#, fuzzy
 msgid "Invalid command"
 msgstr "தவறான கட்டளை"
 
 #: src/core/command.vala:540 src/core/expression.vala:859
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown variable \"%s\""
-msgstr "தெரியாத மாறி \"%s\""
+msgstr "“%s” என்ற மாறி தெரியவில்லை"
 
 #: src/core/command.vala:546 src/core/expression.vala:236
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown format \"%s\""
-msgstr "தெரியாத வடிவம் \"%s\""
+msgstr "“%s” என்ற வடிவம் தெரியவில்லை"
 
 #: src/core/command.vala:619
-#, fuzzy, c-format
+#, c-format
 msgid "Program \"%s\" not found"
-msgstr "நிரல் \"%s\" காணப்படவில்லை"
+msgstr "“%s” என்ற நிரல் காணப்படவில்லை"
 
 #: src/core/event.vala:180
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:70
@@ -299,61 +290,52 @@ msgid "Actions"
 msgstr "செயல்கள்"
 
 #: src/core/event.vala:183
-#, fuzzy
 msgid "Countdown"
-msgstr "தலைகீழ் எண்ணுதல்"
+msgstr "கவுண்ட்டவுன்"
 
 #: src/core/event.vala:186
 #: src/ui/preferences/timer/preferences-panel-timer.ui:17
-#, fuzzy
 msgid "Session"
 msgstr "அமர்வு"
 
 #. translators: Plural. List of events without a category.
 #: src/core/event.vala:190
-#, fuzzy
 msgid "Other"
 msgstr "மற்றவை"
 
 #: src/core/event.vala:270
-#, fuzzy
 msgid "Started the timer"
 msgstr "நேரங்காட்டி தொடங்கப்பட்டது"
 
 #: src/core/event.vala:278
-#, fuzzy
 msgid "Stopped the timer manually"
 msgstr "நேரங்காட்டி கைமுறையாக நிறுத்தப்பட்டது"
 
 #: src/core/event.vala:286
-#, fuzzy
 msgid ""
 "The countdown has been manually paused. Not triggered when locking the "
 "screen or when suspending the system."
 msgstr ""
-"நேரங்காட்டி கைமுறையாக இடைநிறுத்தப்பட்டுள்ளது. திரை பூட்டப்படும்போதோ அல்லது கணினி "
-"உறக்கநிலைக்குச் செல்லும்போதோ இது நிகழாது."
+"கவுண்ட்டவுன் கைமுறையாக இடைநிறுத்தப்பட்டது. திரையைப் பூட்டும்போதோ கணினி உறக்கத்திற்குச் "
+"செல்லும்போதோ இது தூண்டப்படாது."
 
 #: src/core/event.vala:294
-#, fuzzy
 msgid "The countdown has been manually resumed"
-msgstr "நேரங்காட்டி கைமுறையாக மீண்டும் தொடங்கப்பட்டது"
+msgstr "கவுண்ட்டவுன் கைமுறையாகத் தொடரப்பட்டது"
 
 #: src/core/event.vala:302
-#, fuzzy
 msgid "Jumped to the next time-block before the countdown has finished"
-msgstr "நேரங்காட்டி முடிவதற்கு முன்பே அடுத்த நேரப் பகுதிக்குச் சென்றது"
+msgstr "கவுண்ட்டவுன் முடிவதற்கு முன்பே அடுத்த நேரக் கட்டத்திற்குத் தாவியது"
 
 #. TODO change to "It pauses the timer retroactively"
 #. translators: It works by inserting a pause retroactively.
 #: src/core/event.vala:313
-#, fuzzy
 msgid "The rewind action has been used. It adds a pause in the past."
-msgstr "பின்னோக்கிச் செல்லும் செயல் பயன்படுத்தப்பட்டது."
+msgstr ""
+"பின்னகர்த்தும் செயல் பயன்படுத்தப்பட்டது. இது கடந்த நேரத்தில் ஓர் இடைநிறுத்தத்தைச் சேர்க்கிறது."
 
 #. translators: Description of the Reset event: the user discarded the ongoing session.
 #: src/core/event.vala:322
-#, fuzzy
 msgid "Manually cleared the session"
 msgstr "அமர்வு கைமுறையாக அழிக்கப்பட்டது"
 
@@ -362,84 +344,71 @@ msgstr "அமர்வு கைமுறையாக அழிக்கப்�
 #: src/core/event.vala:330
 #: src/ui/preferences/automation/action/action-edit-window.ui:20
 #: src/ui/preferences/automation/action/condition-widget.vala:125
-#, fuzzy
 msgid "Finished"
 msgstr "முடிந்தது"
 
 #: src/core/event.vala:331
-#, fuzzy
 msgid ""
 "The countdown has finished. If waiting for confirmation, the duration of the "
 "time-block may still be altered."
 msgstr ""
-"நேரங்காட்டி முடிந்தது. உறுதிப்படுத்தலுக்காக காத்திருந்தால், நேர அளவை மாற்றியமைக்கலாம்."
+"கவுண்ட்டவுன் முடிந்தது. உறுதிப்படுத்தலுக்காகக் காத்திருந்தால், நேரக் கட்டத்தின் கால அளவு "
+"இன்னும் மாறலாம்."
 
 #. translators: Event name. Past tense of "change".
 #: src/core/event.vala:339
-#, fuzzy
 msgid "Changed"
 msgstr "மாற்றப்பட்டது"
 
 #: src/core/event.vala:340
-#, fuzzy
 msgid "Triggered on any change related to the countdown"
-msgstr "நேரங்காட்டி தொடர்பான ஏதேனும் மாற்றம் ஏற்படும்போது தூண்டப்படும்"
+msgstr "கவுண்ட்டவுன் தொடர்பான எந்த மாற்றத்தின்போதும் தூண்டப்படும்"
 
 #. Session
 #: src/core/event.vala:348
-#, fuzzy
 msgid "Confirm Advancement"
-msgstr "முன்னேற்றத்தை உறுதிப்படுத்து"
+msgstr "அடுத்த கட்டத்தை உறுதிப்படுத்து"
 
 #: src/core/event.vala:349
-#, fuzzy
 msgid "Manual confirmation is required to start the next time-block"
-msgstr "அடுத்த நேரப் பகுதியைத் தொடங்க கைமுறை உறுதிப்படுத்தல் தேவை"
+msgstr "அடுத்த நேரக் கட்டத்தைத் தொடங்கக் கைமுறை உறுதிப்படுத்தல் தேவை"
 
 #. translators: Event name. Past tense of "advance". The timer moved on to the next time-block.
 #: src/core/event.vala:357
-#, fuzzy
 msgid "Advanced"
-msgstr "முன்னேறியது"
+msgstr "அடுத்த கட்டத்திற்குச் சென்றது"
 
 #: src/core/event.vala:358
-#, fuzzy
 msgid "Transitioned or skipped to the next time-block"
-msgstr "அடுத்த நேரப் பகுதிக்கு மாறியது அல்லது தவிர்ந்தது"
+msgstr "அடுத்த நேரக் கட்டத்திற்கு மாறியது அல்லது தவிர்த்துச் சென்றது"
 
 #. translators: Event name. Session transitioned to a new state (pomodoro, break, stopped).
 #: src/core/event.vala:366
-#, fuzzy
 msgid "State Changed"
-msgstr "நிலை மாற்றப்பட்டது"
+msgstr "நிலை மாறியது"
 
 #. translators: Break type change: a short break turns into a long break, or the reverse.
 #: src/core/event.vala:368
-#, fuzzy
 msgid "Transitioned to the next time-block or when a break type changed"
-msgstr "அடுத்த நேரப் பகுதிக்கு மாறியது"
+msgstr "அடுத்த நேரக் கட்டத்திற்கு மாறியது அல்லது இடைவேளையின் வகை மாறியது"
 
 #. translators: Event name. The planned sequence of pomodoros and breaks changed. Think "change of plan".
 #: src/core/event.vala:376
-#, fuzzy
 msgid "Rescheduled"
-msgstr "மறுஅட்டவணை செய்யப்பட்டது"
+msgstr "திட்டம் மாறியது"
 
 #: src/core/event.vala:377
-#, fuzzy
 msgid "Triggered when scheduled time-blocks have changed"
-msgstr "திட்டமிடப்பட்ட நேரப் பகுதிகள் மாறும்போது தூண்டப்படும்"
+msgstr "திட்டமிடப்பட்ட நேரக் கட்டங்கள் மாறும்போது தூண்டப்படும்"
 
 #. translators: Event name. Use a form that works as a label (noun or participle).
 #: src/core/event.vala:385
-#, fuzzy
 msgid "Expired"
 msgstr "காலாவதியானது"
 
 #: src/core/event.vala:386
-#, fuzzy
 msgid "Triggered when the session was reset after inactivity"
-msgstr "செயல்பாடின்மை காரணமாக அமர்வு மீளமைக்கப்படும்போது தூண்டப்படும்"
+msgstr "செயல்பாடின்மையால் அமர்வு மீட்டமைக்கப்படும்போது தூண்டப்படும்"
 
 #: src/core/notification-manager.vala:314 src/core/state.vala:78
 #: src/plugins/sni/indicator-provider.vala:274
@@ -457,15 +426,15 @@ msgstr "பொமோடோரோ"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
-msgstr "ஓர் இடைவெளி எடு"
+msgstr "ஓர் இடைவேளை எடு"
 
 #: src/core/notification-manager.vala:322
 msgid "Take a short break"
-msgstr "ஒரு சிறு இடைவெளி எடு"
+msgstr "ஒரு சிறு இடைவேளை எடு"
 
 #: src/core/notification-manager.vala:326
 msgid "Take a long break"
-msgstr "ஒரு நீண்ட இடைவெளி எடு"
+msgstr "ஒரு நீண்ட இடைவேளை எடு"
 
 #: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
@@ -478,94 +447,81 @@ msgstr "பொமோடோரோ விரைவில் முடிவடை�
 #: src/plugins/sni/indicator-provider.vala:372
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
-#, fuzzy
 msgid "Take a Break"
-msgstr "ஓர் இடைவெளி எடு"
+msgstr "ஓர் இடைவேளை எடு"
 
 #: src/core/notification-manager.vala:392
 msgid "Break is about to end"
-msgstr "இடைவெளி விரைவில் முடிவடைகிறது"
+msgstr "இடைவேளை விரைவில் முடிவடைகிறது"
 
 #: src/core/notification-manager.vala:403
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 நிமிடம்"
 
 #: src/core/notification-manager.vala:425
 msgid "Get ready…"
-msgstr "தயாராகுங்கள்..."
+msgstr "தயாராகுங்கள்…"
 
 #: src/core/notification-manager.vala:430
 #: src/core/notification-manager.vala:469
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "பொமோடோரோ முடிந்தது!"
 
 #: src/core/notification-manager.vala:436
 #: src/core/notification-manager.vala:475
-#, fuzzy
 msgid "Break is over!"
-msgstr "இடைவெளி முடிந்தது!"
+msgstr "இடைவேளை முடிந்தது!"
 
 #: src/core/notification-manager.vala:485
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
 msgstr "பொமோடோரோ தொடங்குவதை உறுதிப்படுத்துங்கள்…"
 
 #: src/core/notification-manager.vala:490
-#, fuzzy
 msgid "Confirm the start of a break…"
-msgstr "இடைவெளி தொடங்குவதை உறுதிப்படுத்துங்கள்…"
+msgstr "இடைவேளை தொடங்குவதை உறுதிப்படுத்துங்கள்…"
 
 #: src/core/notification-manager.vala:495
-#, fuzzy
 msgid "Confirm the start of a short break…"
-msgstr "சிறு இடைவெளி தொடங்குவதை உறுதிப்படுத்துங்கள்…"
+msgstr "சிறு இடைவேளை தொடங்குவதை உறுதிப்படுத்துங்கள்…"
 
 #: src/core/notification-manager.vala:500
-#, fuzzy
 msgid "Confirm the start of a long break…"
-msgstr "நீண்ட இடைவெளி தொடங்குவதை உறுதிப்படுத்துங்கள்…"
+msgstr "நீண்ட இடைவேளை தொடங்குவதை உறுதிப்படுத்துங்கள்…"
 
 #: src/core/notification-manager.vala:513
 #: src/plugins/sni/indicator-provider.vala:369
 msgid "Skip Break"
-msgstr "இடைவெளியைத் தவிர்"
+msgstr "இடைவேளையைத் தவிர்"
 
 #: src/core/sound-player.vala:101
-#, fuzzy
 msgid "Failed to initialize playback"
-msgstr "ஒலியைத் தொடங்குவதில் தோல்வி"
+msgstr "ஒலியை இயக்கத் தயார்செய்ய முடியவில்லை"
 
 #: src/core/sounds.vala:112
-#, fuzzy
 msgid "File not found"
 msgstr "கோப்பு காணப்படவில்லை"
 
 #: src/core/sounds.vala:116
-#, fuzzy
 msgid "File type not supported"
-msgstr "கோப்பு வகை ஆதரிக்கப்படவில்லை"
+msgstr "கோப்பு வகைக்கு ஆதரவில்லை"
 
 #: src/core/state.vala:75
 #: src/ui/preferences/automation/action/condition-widget.ui:58
-#, fuzzy
 msgid "Stopped"
 msgstr "நிறுத்தப்பட்டது"
 
 #: src/core/state.vala:81 src/plugins/sni/indicator-provider.vala:277
 #: src/ui/preferences/automation/action/condition-widget.ui:57
-#, fuzzy
 msgid "Break"
-msgstr "இடைவெளி"
+msgstr "இடைவேளை"
 
 #: src/core/state.vala:84 src/plugins/sni/indicator-provider.vala:275
 msgid "Short Break"
-msgstr "சிறு இடைவெளி"
+msgstr "சிறு இடைவேளை"
 
 #: src/core/state.vala:87 src/plugins/sni/indicator-provider.vala:276
 msgid "Long Break"
-msgstr "நீண்ட இடைவெளி"
+msgstr "நீண்ட இடைவேளை"
 
 #. translators: Short form for number of hours. Use your language's standard unit abbreviation, but prefer using single character.
 #: src/core/timestamp.vala:117
@@ -587,7 +543,7 @@ msgstr[0] "%u மணிநேரம்"
 msgstr[1] "%u மணிநேரங்கள்"
 
 #: src/core/utils.vala:81
-#, fuzzy, c-format
+#, c-format
 msgid "%u minute"
 msgid_plural "%u minutes"
 msgstr[0] "%u நிமிடம்"
@@ -601,101 +557,87 @@ msgstr[0] "%u வினாடி"
 msgstr[1] "%u வினாடிகள்"
 
 #: src/core/variables.vala:116
-#, fuzzy
 msgid "The exact time of the current event."
-msgstr "தற்போதைய நிகழ்வின் துல்லியமான நேரம்."
+msgstr "நடப்பு நிகழ்வின் துல்லியமான நேரம்."
 
 #: src/core/variables.vala:121
-#, fuzzy
 msgid ""
 "The current phase of the Pomodoro cycle. Possible values: <tt>stopped</tt>, "
 "<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
-msgstr "பொமோடோரோ சுழற்சியின் தற்போதைய நிலை."
+msgstr ""
+"பொமோடோரோ சுழற்சியின் தற்போதைய கட்டம். சாத்தியமான மதிப்புகள்: <tt>stopped</tt>, "
+"<tt>pomodoro</tt>, <tt>break</tt>, <tt>short-break</tt>, <tt>long-break</tt>."
 
 #: src/core/variables.vala:126
-#, fuzzy
 msgid ""
 "Status of the current time-block. Possible values: <tt>scheduled</tt>, "
 "<tt>in-progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
-msgstr "தற்போதைய நேரப் பகுதியின் நிலை."
+msgstr ""
+"நடப்பு நேரக் கட்டத்தின் நிலை. சாத்தியமான மதிப்புகள்: <tt>scheduled</tt>, <tt>in-"
+"progress</tt>, <tt>completed</tt>, <tt>uncompleted</tt>."
 
 #: src/core/variables.vala:131
-#, fuzzy
 msgid "A flag indicating whether the countdown has begun."
-msgstr "நேரங்காட்டி தொடங்கியுள்ளதைக் குறிக்கும் குறியீடு."
+msgstr "கவுண்ட்டவுன் தொடங்கிவிட்டதா என்பதைக் குறிக்கும் கொடி."
 
 #: src/core/variables.vala:136
-#, fuzzy
 msgid "A flag indicating whether the countdown is paused."
-msgstr "நேரங்காட்டி இடைநிறுத்தப்பட்டுள்ளதைக் குறிக்கும் குறியீடு."
+msgstr "கவுண்ட்டவுன் இடைநிறுத்தப்பட்டுள்ளதா என்பதைக் குறிக்கும் கொடி."
 
 #: src/core/variables.vala:141
-#, fuzzy
 msgid "A flag indicating whether the countdown has finished."
-msgstr "நேரங்காட்டி முடிந்துவிட்டதைக் குறிக்கும் குறியீடு."
+msgstr "கவுண்ட்டவுன் முடிந்துவிட்டதா என்பதைக் குறிக்கும் கொடி."
 
 #: src/core/variables.vala:146
-#, fuzzy
 msgid "A flag indicating whether the timer is actively counting down."
-msgstr "நேரங்காட்டி ஓடிக்கொண்டிருப்பதைக் குறிக்கும் குறியீடு."
+msgstr "நேரங்காட்டி தற்போது கீழ்நோக்கி எண்ணுகிறதா என்பதைக் குறிக்கும் கொடி."
 
 #: src/core/variables.vala:151
-#, fuzzy
 msgid "Duration of the current countdown."
-msgstr "தற்போதைய நேரங்காட்டியின் கால அளவு."
+msgstr "நடப்புக் கவுண்ட்டவுனின் கால அளவு."
 
 #. translators: Time difference between displayed value on the timer and real time. Think of it as a lost time.
 #: src/core/variables.vala:157
-#, fuzzy
 msgid "Discrepancy between elapsed time and the time passed."
-msgstr "கடந்த நேரத்திற்கும் உண்மையான நேரத்திற்கும் இடையிலான வேறுபாடு."
+msgstr "கழிந்ததாகக் கணக்கிடப்பட்ட நேரத்திற்கும் உண்மையில் கடந்த நேரத்திற்கும் உள்ள வேறுபாடு."
 
 #. translators: Time since the start of countdown
 #: src/core/variables.vala:163
-#, fuzzy
 msgid "The amount of time spent on the countdown."
-msgstr "நேரங்காட்டியில் செலவிடப்பட்ட நேரம்."
+msgstr "கவுண்ட்டவுனில் செலவான நேரம்."
 
 #. translators: Displayed timer value.
 #: src/core/variables.vala:169
-#, fuzzy
 msgid "The amount of time left before the countdown ends."
-msgstr "நேரங்காட்டி முடிவதற்கு முன் மீதமுள்ள நேரம்."
+msgstr "கவுண்ட்டவுன் முடிய மீதமுள்ள நேரம்."
 
 #: src/core/variables.vala:174
-#, fuzzy
 msgid "Time when the countdown has started."
-msgstr "நேரங்காட்டி தொடங்கிய நேரம்."
+msgstr "கவுண்ட்டவுன் தொடங்கிய நேரம்."
 
 #: src/plugins/gnome/install-extension-dialog.ui:6
 #: src/plugins/gnome/preferences-window-extension.vala:172
-#, fuzzy
 msgid "GNOME Shell Extension"
 msgstr "GNOME Shell நீட்டிப்பு"
 
 #. translators: Consider "Get most out of the app"
 #: src/plugins/gnome/install-extension-dialog.ui:58
-#, fuzzy
 msgid "Get the best experience!"
-msgstr "சிறந்த அனுபவத்தைப் பெறுங்கள்!"
+msgstr "செயலியை முழுமையாகப் பயன்படுத்துங்கள்!"
 
 #: src/plugins/gnome/install-extension-dialog.ui:69
-#, fuzzy
 msgid "Enable <b>GNOME Shell extension</b> for seamless desktop integration"
-msgstr "டெஸ்க்டாப் ஒருங்கிணைப்பிற்கு <b>GNOME Shell நீட்டிப்பை</b> செயல்படுத்தவும்"
+msgstr "டெஸ்க்டாப்புடன் தடையற்ற ஒருங்கிணைப்புக்கு <b>GNOME Shell நீட்டிப்பை</b> இயக்குங்கள்"
 
 #: src/plugins/gnome/install-extension-dialog.ui:96
-#, fuzzy
 msgid "Always within reach"
-msgstr "எப்போதும் அணுகும் தூரத்தில்"
+msgstr "எப்போதும் கைவசம்"
 
 #: src/plugins/gnome/install-extension-dialog.ui:107
-#, fuzzy
 msgid "Control the timer directly from the top bar without opening the app"
-msgstr "செயலியைத் திறக்காமல் மேல் பட்டியில் இருந்தே நேரங்காட்டியை நிர்வகிக்கவும்"
+msgstr "செயலியைத் திறக்காமலே மேல் பட்டியிலிருந்து நேரங்காட்டியைக் கட்டுப்படுத்துங்கள்"
 
 #: src/plugins/gnome/install-extension-dialog.ui:133
-#, fuzzy
 msgid "Fewer distractions"
 msgstr "குறைவான கவனச்சிதறல்கள்"
 
@@ -705,94 +647,84 @@ msgid ""
 "Let <b>Focus Timer</b> silence system notifications while the timer is "
 "running"
 msgstr ""
+"நேரங்காட்டி பயன்பாட்டில் இருக்கும்போது கணினி அறிவிப்புகளை <b>கவன நேரங்காட்டி</b> "
+"அமைதிப்படுத்தட்டும்"
 
 #: src/plugins/gnome/install-extension-dialog.ui:172
-#, fuzzy
 msgid "Refined break reminders"
-msgstr "நேர்த்தியான இடைவெளி நினைவூட்டல்கள்"
+msgstr "நேர்த்தியான இடைவேளை நினைவூட்டல்கள்"
 
 #: src/plugins/gnome/install-extension-dialog.ui:183
-#, fuzzy
 msgid ""
 "Elegant full-screen overlay that makes taking breaks a more pleasant "
 "experience"
-msgstr "இடைவெளி எடுப்பதை இனிமையான அனுபவமாக்கும் முழுத்திரை மேலடுக்கு"
+msgstr "இடைவேளை எடுப்பதை இனிமையாக்கும் அழகிய முழுத்திரை அறிவிப்பு"
 
 #. translators: "It" refers to GNOME Shell extension. Consider "Want to try it?".
 #: src/plugins/gnome/install-extension-dialog.ui:197
-#, fuzzy
 msgid "Ready to try it?"
-msgstr "முயற்சி செய்யத் தயாரா?"
+msgstr "முயன்று பார்க்கலாமா?"
 
 #: src/plugins/gnome/install-extension-dialog.ui:221
 #: src/plugins/gnome/install-extension-dialog.ui:254
-#, fuzzy
 msgid "_Install Extension"
 msgstr "நீட்டிப்பை நிறுவு (_I)"
 
 #: src/plugins/gnome/install-extension-dialog.ui:231
 #: src/plugins/gnome/install-extension-dialog.ui:247
-#, fuzzy
 msgid "_Not Now"
 msgstr "இப்போது வேண்டாம் (_N)"
 
 #: src/plugins/gnome/install-extension-dialog.ui:319
 #: src/plugins/gnome/preferences-window-extension.vala:404
-#, fuzzy
 msgid "Something went wrong"
-msgstr "ஏதோ தவறு நடந்துவிட்டது"
+msgstr "ஏதோ தவறு நேர்ந்தது"
 
 #: src/plugins/gnome/install-extension-dialog.ui:366
-#, fuzzy
 msgid "Copy to clipboard"
-msgstr "நகலெடு"
+msgstr "இடைநிலைப்பலகைக்கு நகலெடு"
 
 #: src/plugins/gnome/install-extension-dialog.ui:385
 #: src/plugins/gnome/install-extension-dialog.ui:418
-#, fuzzy
 msgid "_Try Again"
-msgstr "மீண்டும் முயற்சி செய் (_T)"
+msgstr "மீண்டும் முயல் (_T)"
 
 #: src/plugins/gnome/install-extension-dialog.ui:395
 #: src/plugins/gnome/install-extension-dialog.ui:411
-#, fuzzy
 msgid "_Abort"
 msgstr "கைவிடு (_A)"
 
 #: src/plugins/gnome/install-extension-dialog.vala:85
 #: src/plugins/gnome/preferences-window-extension.vala:392
-#, fuzzy
 msgid "Time-out reached"
-msgstr "கால அளவு முடிந்தது"
+msgstr "நேர வரம்பு முடிந்தது"
 
 #: src/plugins/gnome/install-extension-dialog.vala:90
 #: src/plugins/gnome/preferences-window-extension.vala:396
-#, fuzzy
 msgid "Installing extensions is not allowed"
 msgstr "நீட்டிப்புகளை நிறுவ அனுமதி இல்லை"
 
 #: src/plugins/gnome/install-extension-dialog.vala:95
 #: src/plugins/gnome/preferences-window-extension.vala:400
-#, fuzzy
 msgid "Failed to download the extension"
-msgstr "நீட்டிப்பைத் தரவிறக்க முடியவில்லை"
+msgstr "நீட்டிப்பைப் பதிவிறக்க முடியவில்லை"
 
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr ""
+msgstr "அறிவிப்புப் பகுதிச் சின்னம்"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
-msgstr ""
+msgstr "சின்னம்"
 
 #: src/plugins/gnome/preferences-window-extension.vala:64
 msgid "Text"
-msgstr ""
+msgstr "உரை"
 
 #: src/plugins/gnome/preferences-window-extension.vala:71
 msgid "Display As"
-msgstr ""
+msgstr "காட்டும் முறை"
 
 #. translators: Full-screen notification during breaks.
 #: src/plugins/gnome/preferences-window-extension.vala:82
@@ -800,19 +732,18 @@ msgstr ""
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:41
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:36
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:40
-#, fuzzy
 msgid "Screen Overlay"
-msgstr "திரை மேலடுக்கு"
+msgstr "இடைவேளைத் திரை"
 
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr ""
+msgstr "மங்கலாக்கும் விளைவு"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "மூடுவதற்கான சைகை"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -821,49 +752,49 @@ msgstr "டெஸ்க்டாப்"
 
 #: src/plugins/gnome/preferences-window-extension.vala:132
 msgid "Install"
-msgstr ""
+msgstr "நிறுவு"
 
 #. translators: verb
 #: src/plugins/gnome/preferences-window-extension.vala:137
 msgid "Update"
-msgstr ""
+msgstr "புதுப்பி"
 
 #: src/plugins/gnome/preferences-window-extension.vala:140
 msgid "Log out to finish the update"
-msgstr ""
+msgstr "புதுப்பிப்பை முடிக்க வெளியேறி மீண்டும் உள்நுழையுங்கள்"
 
 #. translators: Status of the GNOME Shell extension: installed extension is not compatible with the current Shell version.
 #: src/plugins/gnome/preferences-window-extension.vala:159
 msgid "Outdated"
-msgstr ""
+msgstr "காலாவதியான பதிப்பு"
 
 #. translators: Name of the GNOME Shell feature. Use the same term as GNOME's own translation.
 #: src/plugins/gnome/preferences-window-extension.vala:179
 #: src/plugins/kde/preferences-window-extension.vala:85
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "தொந்தரவு செய்ய வேண்டாம்"
 
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "நேரங்காட்டியைப் பயன்படுத்தும்போது முக்கியமற்ற அறிவிப்புகளை மறை"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59
 msgid "Screen overlay is open"
-msgstr ""
+msgstr "இடைவேளைத் திரை திறந்துள்ளது"
 
 #: src/plugins/gnome/window-extension.vala:38
 msgid "Try the GNOME extension"
-msgstr ""
+msgstr "GNOME நீட்டிப்பை முயன்று பாருங்கள்"
 
 #: src/plugins/gnome/window-extension.vala:39
 msgid "Details"
-msgstr ""
+msgstr "விவரங்கள்"
 
 #: src/plugins/gnome/window-extension.vala:75
 msgid "GNOME extension is disabled"
-msgstr ""
+msgstr "GNOME நீட்டிப்பு முடக்கப்பட்டுள்ளது"
 
 #: src/plugins/gnome/window-extension.vala:76
 msgid "Enable"
@@ -872,37 +803,37 @@ msgstr "இயக்கு"
 #. translators: abbreviate it to just "Settings" if it gets too long
 #: src/plugins/kde/preferences-window-extension.vala:30
 msgid "Open Settings"
-msgstr ""
+msgstr "அமைப்புகளைத் திற"
 
 #: src/plugins/kde/preferences-window-extension.vala:55
 msgid ""
 "For reliable break reminders, allow this app's notifications during Do Not "
 "Disturb and disable its notification history"
 msgstr ""
+"இடைவேளை நினைவூட்டல்கள் தவறாமல் கிடைக்க, “தொந்தரவு செய்ய வேண்டாம்” பயன்முறையிலும் "
+"இச்செயலியின் அறிவிப்புகளை அனுமதித்து, அதன் அறிவிப்பு வரலாற்றை முடக்குங்கள்"
 
 #: src/plugins/mpris/preferences-window-extension.vala:32
 msgid "Media Playback"
-msgstr ""
+msgstr "ஊடக இயக்கம்"
 
 #: src/plugins/mpris/preferences-window-extension.vala:36
 msgid "Auto-Pause Media"
-msgstr ""
+msgstr "ஊடகத்தைத் தானாக இடைநிறுத்து"
 
 #: src/plugins/mpris/preferences-window-extension.vala:37
 msgid "Pauses during breaks, resumes at the next Pomodoro"
-msgstr ""
+msgstr "இடைவேளையில் இடைநிறுத்தப்பட்டு, அடுத்த பொமோடோரோவில் தொடரும்"
 
 #. translators: A placeholder for a keyboard shortcut that is no longer in use.
 #: src/plugins/portal/global-shortcuts-provider.vala:373
-#, fuzzy
 msgid "Unused"
-msgstr "பயன்படுத்தப்படாதது"
+msgstr "பயன்பாட்டில் இல்லை"
 
 #. translators: The countdown of the current time-block has ended
 #: src/plugins/sni/indicator-provider.vala:35
 #: src/ui/main/timer/compact-timer-view.vala:73
 #: src/ui/main/timer/timer-view.vala:131
-#, fuzzy
 msgid "Finished!"
 msgstr "முடிந்தது!"
 
@@ -910,7 +841,7 @@ msgstr "முடிந்தது!"
 #: src/plugins/sni/indicator-provider.vala:43
 #, c-format
 msgid "%u of %u"
-msgstr ""
+msgstr "%u / %u"
 
 #: src/plugins/sni/indicator-provider.vala:304
 #: src/plugins/sni/indicator-provider.vala:308 src/ui/main/window.ui:106
@@ -924,29 +855,25 @@ msgstr "வெளியேறு"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr ""
+msgstr "அறிவிப்புப் பகுதிச் சின்னத்தைக் காட்டு"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
-msgstr ""
+msgstr "சாளரத்தை மூடினாலும் செயலி பின்னணியில் தொடர்ந்து இயங்கும்"
 
 #: src/ui/log/log-window.ui:6
-#, fuzzy
 msgid "Log"
 msgstr "பதிவு"
 
 #: src/ui/log/log-window.ui:38
-#, fuzzy
 msgid "Empty Log"
-msgstr "வெற்றுப் பதிவு"
+msgstr "பதிவு காலியாக உள்ளது"
 
 #: src/ui/log/log-window.ui:39
-#, fuzzy
 msgid "Entries will show up here once you start the timer"
-msgstr "நீங்கள் நேரங்காட்டியைத் தொடங்கியதும் பதிவுகள் இங்கே தோன்றும்"
+msgstr "நேரங்காட்டியைத் தொடங்கியதும் பதிவுகள் இங்கே தோன்றும்"
 
 #: src/ui/log/log-window.ui:166
-#, fuzzy
 msgid "Context"
 msgstr "சூழல்"
 
@@ -957,34 +884,31 @@ msgid "Command"
 msgstr "கட்டளை"
 
 #: src/ui/log/log-window.ui:215
-#, fuzzy
 msgid "Output"
 msgstr "வெளியீடு"
 
 #: src/ui/log/log-window.ui:239
-#, fuzzy
 msgid "Error"
 msgstr "பிழை"
 
 #: src/ui/log/log-window.ui:268
-#, fuzzy
 msgid "Exit Code:"
-msgstr "வெளியேறும் குறியீடு:"
+msgstr "வெளியேற்றக் குறியீடு:"
 
 #: src/ui/log/log-window.ui:279
-#, fuzzy
 msgid "Execution Time:"
-msgstr "இயக்க நேரம்:"
+msgstr "இயங்கிய நேரம்:"
 
 #. translators: Replace this string with your names, one name per line.
 #: src/ui/main/dialogs/about-dialog.vala:30
 msgid "translator-credits"
-msgstr "Killersparrow1 https://github.com/Killersparrow1 2025"
+msgstr ""
+"Killersparrow1 https://github.com/Killersparrow1\n"
+"Kamil Prusko <kamilprusko@gmail.com>"
 
 #: src/ui/main/dialogs/about-dialog.vala:36
-#, fuzzy
 msgid "Donate"
-msgstr "நன்கொடை அளிக்கவும்"
+msgstr "நன்கொடை அளி"
 
 #: src/ui/main/stats/stats-day-page.ui:105
 #: src/ui/main/stats/stats-day-page.vala:88
@@ -992,25 +916,22 @@ msgstr "நன்கொடை அளிக்கவும்"
 #: src/ui/main/stats/stats-month-page.vala:41
 #: src/ui/main/stats/stats-week-page.ui:46
 #: src/ui/main/stats/stats-week-page.vala:39
-#, fuzzy
 msgid "Breaks"
-msgstr "இடைவெளிகள்"
+msgstr "இடைவேளைகள்"
 
 #: src/ui/main/stats/stats-day-page.ui:112
 #: src/ui/main/stats/stats-month-page.ui:49
 #: src/ui/main/stats/stats-month-page.vala:46
 #: src/ui/main/stats/stats-week-page.ui:53
 #: src/ui/main/stats/stats-week-page.vala:44
-#, fuzzy
 msgid "Interruptions"
 msgstr "குறுக்கீடுகள்"
 
 #: src/ui/main/stats/stats-day-page.ui:119
 #: src/ui/main/stats/stats-month-page.ui:56
 #: src/ui/main/stats/stats-week-page.ui:60
-#, fuzzy
 msgid "Break Ratio"
-msgstr "இடைவெளி விகிதம்"
+msgstr "இடைவேளை விகிதம்"
 
 #: src/ui/main/stats/stats-view.ui:8 src/ui/main/stats/stats-view.vala:59
 #: src/ui/main/stats/widgets/stats-date-popover.ui:22
@@ -1028,228 +949,218 @@ msgid "Month"
 msgstr "மாதம்"
 
 #: src/ui/main/stats/stats-view.ui:39
-#, fuzzy
 msgid "Nothing to see here yet"
-msgstr "இங்கே பார்ப்பதற்கு இன்னும் எதுவும் இல்லை"
+msgstr "இங்கே இன்னும் எதுவும் இல்லை"
 
 #: src/ui/main/stats/stats-view.ui:40
-#, fuzzy
 msgid "Finish a few Pomodoros to fill this up!"
-msgstr "இதைப் பூர்த்தி செய்ய சில பொமோடோரோக்களை முடிக்கவும்!"
+msgstr "இதை நிரப்பச் சில பொமோடோரோக்களை முடியுங்கள்!"
 
 #: src/ui/main/stats/stats-view.vala:830
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u day"
 msgid_plural "Skipped %u days"
-msgstr[0] "%u நாள் தவிர்ந்தது"
-msgstr[1] "%u நாட்கள் தவிர்ந்தன"
+msgstr[0] "%u நாள் விடுபட்டது"
+msgstr[1] "%u நாட்கள் விடுபட்டன"
 
 #: src/ui/main/stats/stats-view.vala:836
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u week"
 msgid_plural "Skipped %u weeks"
-msgstr[0] "%u வாரம் தவிர்ந்தது"
-msgstr[1] "%u வாரங்கள் தவிர்ந்தன"
+msgstr[0] "%u வாரம் விடுபட்டது"
+msgstr[1] "%u வாரங்கள் விடுபட்டன"
 
 #: src/ui/main/stats/stats-view.vala:842
-#, fuzzy, c-format
+#, c-format
 msgid "Skipped %u month"
 msgid_plural "Skipped %u months"
-msgstr[0] "%u மாதம் தவிர்ந்தது"
-msgstr[1] "%u மாதங்கள் தவிர்ந்தன"
+msgstr[0] "%u மாதம் விடுபட்டது"
+msgstr[1] "%u மாதங்கள் விடுபட்டன"
 
 #: src/ui/main/stats/stats-view.vala:1040
 msgid "Today"
 msgstr "இன்று"
 
 #: src/ui/main/stats/stats-view.vala:1045
-#, fuzzy
 msgid "Yesterday"
 msgstr "நேற்று"
 
 #: src/ui/main/stats/stats-view.vala:1066
-#, fuzzy
 msgid "This week"
 msgstr "இந்த வாரம்"
 
 #: src/ui/main/stats/stats-view.vala:1086
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u"
 msgstr "வாரம் %u"
 
 #. translators: Placeholders are for the week number and a year.
 #: src/ui/main/stats/stats-view.vala:1088
-#, fuzzy, c-format
+#, c-format
 msgid "Week %u of %u"
-msgstr "%u-ல் %u வாரம்"
+msgstr "%2$u-இன் %1$u-ஆம் வாரம்"
 
 #: src/ui/main/timer/compact-timer-view.ui:8 src/ui/main/timer/menus.ui:6
 #: src/ui/main/timer/menus.ui:22
 msgid "_Pomodoro"
-msgstr "_பொமோடோரோ"
+msgstr "பொமோடோரோ (_P)"
 
 #: src/ui/main/timer/compact-timer-view.ui:13 src/ui/main/timer/menus.ui:10
 msgid "_Short Break"
-msgstr "_சிறு இடைவெளி"
+msgstr "சிறு இடைவேளை (_S)"
 
 #: src/ui/main/timer/compact-timer-view.ui:18 src/ui/main/timer/menus.ui:14
 msgid "_Long Break"
-msgstr "_நீண்ட இடைவெளி"
+msgstr "நீண்ட இடைவேளை (_L)"
 
 #: src/ui/main/timer/menus.ui:26
-#, fuzzy
 msgid "_Break"
-msgstr "இடைவெளி (_B)"
+msgstr "இடைவேளை (_B)"
 
 #: src/ui/main/timer/timer-view.ui:24
-#, fuzzy
 msgid "Open screen overlay"
-msgstr "திரை மேலடுக்கைத் திற"
+msgstr "இடைவேளைத் திரையைத் திற"
 
 #: src/ui/main/timer/timer-view.vala:301
-#, fuzzy
 msgid "Session has expired"
 msgstr "அமர்வு காலாவதியானது"
 
 #: src/ui/main/timer/widgets/session-progress-bar.vala:1496
-#, fuzzy, c-format
+#, c-format
 msgid "Long break due in <b>%s</b>"
-msgstr "இன்னும் <b>%s</b>-ல் நீண்ட இடைவெளி வரும்"
+msgstr "நீண்ட இடைவேளைக்கு இன்னும் <b>%s</b>"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.ui:25
-#, fuzzy
 msgid "Rewind one minute"
-msgstr "ஒரு நிமிடம் பின்னோக்கிச் செல்"
+msgstr "ஒரு நிமிடம் பின்னகர்த்து"
 
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:240
 msgid "Skip break"
-msgstr ""
+msgstr "இடைவேளையைத் தவிர்"
 
 #: src/ui/main/window.ui:8
 msgid "_Compact Mode"
-msgstr ""
+msgstr "சுருக்கப் பயன்முறை (_C)"
 
 #: src/ui/main/window.ui:14
 msgid "Leave _Compact Mode"
-msgstr ""
+msgstr "சுருக்கப் பயன்முறையை விட்டு வெளியேறு (_C)"
 
 #: src/ui/main/window.ui:22
 msgid "_Screen Overlay"
-msgstr ""
+msgstr "இடைவேளைத் திரை (_O)"
 
 #: src/ui/main/window.ui:28
 msgid "_Preferences"
-msgstr "_விருப்பத்தேர்வுகள்"
+msgstr "விருப்பத்தேர்வுகள் (_R)"
 
 #: src/ui/main/window.ui:32
 msgid "_About Focus Timer"
-msgstr ""
+msgstr "கவன நேரங்காட்டி பற்றி (_A)"
 
 #: src/ui/main/window.ui:38
 msgid "_Quit"
-msgstr "_வெளியேறு"
+msgstr "வெளியேறு (_Q)"
 
 #: src/ui/main/window.ui:75
-#, fuzzy
 msgid "Primary Menu"
-msgstr "முன்மை மெனு"
+msgstr "முதன்மைப் பட்டி"
 
 #: src/ui/main/window.vala:350
 msgid "Keep Timer Running?"
-msgstr ""
+msgstr "நேரங்காட்டியைத் தொடர்ந்து இயக்கவா?"
 
 #: src/ui/main/window.vala:351
 msgid ""
 "You can keep it running in the background. Notifications and keyboard "
 "shortcuts will still work."
 msgstr ""
+"இதைப் பின்னணியில் தொடர்ந்து இயக்கலாம். அறிவிப்புகளும் விசைப்பலகைக் குறுக்குவழிகளும் "
+"தொடர்ந்து வேலை செய்யும்."
 
 #. translators: Keep the app running in background.
 #: src/ui/main/window.vala:360
 msgid "Run in Background"
-msgstr ""
+msgstr "பின்னணியில் இயக்கு"
 
 #: src/ui/main/window.vala:365
 msgid "Minimize Window"
-msgstr ""
+msgstr "சாளரத்தைச் சிறிதாக்கு"
 
 #: src/ui/main/window.vala:404
 msgid "Can’t Run in Background"
-msgstr ""
+msgstr "பின்னணியில் இயங்க முடியாது"
 
 #: src/ui/main/window.vala:405
 msgid ""
 "Focus Timer isn’t allowed to run in the background. To change this, check "
 "the app’s permissions in the system settings."
 msgstr ""
+"கவன நேரங்காட்டி பின்னணியில் இயங்க அனுமதி இல்லை. இதை மாற்ற, கணினி அமைப்புகளில் "
+"செயலியின் அனுமதிகளைப் பாருங்கள்."
 
 #: src/ui/main/window.vala:409
 msgid "Cancel"
-msgstr ""
+msgstr "ரத்துசெய்"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned on"
-msgstr ""
+msgstr "ஒலிகள் இயக்கப்பட்டன"
 
 #: src/ui/main/window.vala:502
 msgid "Sounds turned off"
-msgstr ""
+msgstr "ஒலிகள் அணைக்கப்பட்டன"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
-msgstr "இடைவெளி எடுக்க வேண்டிய நேரம்"
+msgstr "இடைவேளை எடுக்க வேண்டிய நேரம்"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107
-#, fuzzy
 msgid "Main Window"
 msgstr "முதன்மைச் சாளரம்"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:20
 msgid "Style"
-msgstr ""
+msgstr "பாணி"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:24
 msgid "Follow System"
-msgstr ""
+msgstr "கணினியைப் பின்பற்று"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:25
 msgid "Light"
-msgstr ""
+msgstr "வெளிர்"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:26
 msgid "Dark"
-msgstr ""
+msgstr "அடர்"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:34
 msgid "Open in Compact Mode"
-msgstr ""
+msgstr "சுருக்கப் பயன்முறையில் திற"
 
 #. translators: Whether the timer is started, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:12
 #: src/ui/preferences/automation/action/condition-widget.vala:119
-#, fuzzy
 msgid "Started"
 msgstr "தொடங்கியது"
 
 #. translators: Whether the timer is paused, followed by Yes/No.
 #: src/ui/preferences/automation/action/action-edit-window.ui:16
 #: src/ui/preferences/automation/action/condition-widget.vala:121
-#, fuzzy
 msgid "Paused"
 msgstr "இடைநிறுத்தப்பட்டது"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:26
-#, fuzzy
 msgid "Edit Custom Action"
 msgstr "தனிப்பயன் செயலைத் திருத்து"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:39
 msgid "_Cancel"
-msgstr "_ரத்துசெய்"
+msgstr "ரத்துசெய் (_C)"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:46
-#, fuzzy
 msgid "_Save"
 msgstr "சேமி (_S)"
 
@@ -1258,191 +1169,163 @@ msgid "Name"
 msgstr "பெயர்"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:76
-#, fuzzy
 msgid "Trigger"
 msgstr "தூண்டுதல்"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:80
-#, fuzzy
 msgid "Event"
 msgstr "நிகழ்வு"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:81
-#, fuzzy
 msgid "Execute a command after an event"
-msgstr "ஒரு நிகழ்விற்குப் பிறகு கட்டளையை இயக்கு"
+msgstr "ஒரு நிகழ்வுக்குப் பிறகு கட்டளையை இயக்கு"
 
 #. translators: User-defined rule
 #: src/ui/preferences/automation/action/action-edit-window.ui:96
 #: src/ui/preferences/automation/action/action-edit-window.ui:175
-#, fuzzy
 msgid "Condition"
 msgstr "நிபந்தனை"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:97
-#, fuzzy
 msgid "Ensure execution of a second command once condition is no longer met"
-msgstr "நிபந்தனை பூர்த்தியாகாதபோது இரண்டாவது கட்டளையை இயக்குவதை உறுதிசெய்க"
+msgstr "நிபந்தனை பொருந்தாமல் போனதும் இரண்டாவது கட்டளையும் இயங்குவதை உறுதிசெய்"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:114
-#, fuzzy
 msgid "Events"
 msgstr "நிகழ்வுகள்"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:125
-#, fuzzy
 msgid "Add _Event"
 msgstr "நிகழ்வைச் சேர் (_E)"
 
 #. translators: Filter (verb)
 #: src/ui/preferences/automation/action/action-edit-window.ui:140
-#, fuzzy
 msgid "_Filter"
-msgstr "வடிகட்டி (_F)"
+msgstr "வடிகட்டு (_F)"
 
 #. translators: Filter (noun)
 #: src/ui/preferences/automation/action/action-edit-window.ui:160
-#, fuzzy
 msgid "Filter"
 msgstr "வடிகட்டி"
 
 #. translators: A toggle for running the command using shell syntax or to run as a program
 #: src/ui/preferences/automation/action/action-edit-window.ui:194
-#, fuzzy
 msgid "Shell Command"
 msgstr "ஷெல் கட்டளை"
 
 #. translators: Shell commands group heading
 #: src/ui/preferences/automation/action/action-edit-window.ui:203
-#, fuzzy
 msgid "Commands"
 msgstr "கட்டளைகள்"
 
 #. translators: Shell command ran when the condition becomes true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:209
-#, fuzzy
 msgid "Condition Met Command"
-msgstr "நிபந்தனை பூர்த்தியானதும் இயங்கும் கட்டளை"
+msgstr "நிபந்தனை பொருந்தும்போது இயங்கும் கட்டளை"
 
 #. translators: Shell command ran when the condition stops being true.
 #: src/ui/preferences/automation/action/action-edit-window.ui:216
-#, fuzzy
 msgid "Condition Not Met Command"
-msgstr "நிபந்தனை பூர்த்தியாகாதபோது இயங்கும் கட்டளை"
+msgstr "நிபந்தனை பொருந்தாமல் போகும்போது இயங்கும் கட்டளை"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:227
-#, fuzzy
 msgid "Working Directory"
-msgstr "வேலை செய்யும் அடைவு"
+msgstr "பணி அடைவு"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:242
-#, fuzzy
 msgid "Use Subshell"
-msgstr "Subshell பயன்படுத்தவும்"
+msgstr "துணை ஷெல்லைப் பயன்படுத்து"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:243
-#, fuzzy
 msgid "Run the program from a subshell such as sh -c ''"
-msgstr "sh -c '' போன்ற subshell மூலம் நிரலை இயக்கு"
+msgstr "sh -c '' போன்ற துணை ஷெல் வழியாக நிரலை இயக்கு"
 
 #. translators: Toggle for passing JSON when running a shell command
 #: src/ui/preferences/automation/action/action-edit-window.ui:249
-#, fuzzy
 msgid "Pass Input Data"
-msgstr "உள்ளீட்டுத் தரவை வழங்கவும்"
+msgstr "உள்ளீட்டுத் தரவை அனுப்பு"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:250
-#, fuzzy
 msgid "Instead of passing variables you can process a JSON object"
-msgstr "மாறிகளுக்குப் பதில் நீங்கள் JSON பொருளைப் பயன்படுத்தலாம்"
+msgstr "மாறிகளை அனுப்புவதற்குப் பதிலாக JSON பொருளைச் செயலாக்கலாம்"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:255
-#, fuzzy
 msgid "Wait For Completion"
-msgstr "முடிவடையும் வரை காத்திருக்கவும்"
+msgstr "முடியும்வரை காத்திரு"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:256
-#, fuzzy
 msgid "Block execution of other commands until the command completes"
-msgstr "இந்தக் கட்டளை முடியும் வரை பிற கட்டளைகளைத் தடைசெய்யவும்"
+msgstr "இக்கட்டளை முடியும்வரை பிற கட்டளைகள் இயங்குவதைத் தடு"
 
 #: src/ui/preferences/automation/action/action-edit-window.ui:266
-#, fuzzy
 msgid "_Delete Action"
 msgstr "செயலை நீக்கு (_D)"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:230
-#, fuzzy
 msgid "No events specified yet."
 msgstr "இன்னும் நிகழ்வுகள் எதுவும் குறிப்பிடப்படவில்லை."
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:248
-#, fuzzy
 msgid "Add Custom Action"
 msgstr "தனிப்பயன் செயலைச் சேர்"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:249
-#, fuzzy
 msgid "_Add"
 msgstr "சேர் (_A)"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:438
-#, fuzzy
 msgid "Select Working Directory"
-msgstr "வேலை செய்யும் அடைவைத் தேர்ந்தெடு"
+msgstr "பணி அடைவைத் தேர்ந்தெடு"
 
 #: src/ui/preferences/automation/action/action-edit-window.vala:440
 #: src/ui/preferences/sounds/sound-chooser-window.vala:251
 msgid "_Select"
-msgstr "_தேர்ந்தெடு"
+msgstr "தேர்ந்தெடு (_S)"
 
 #: src/ui/preferences/automation/action/action-listboxrow.vala:67
-#, fuzzy
 msgid "Untitled action"
 msgstr "தலைப்பில்லாத செயல்"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:28
-#, fuzzy
 msgid "Add Condition"
 msgstr "நிபந்தனையைச் சேர்"
 
 #: src/ui/preferences/automation/action/condition-group-widget.ui:45
-#, fuzzy
 msgid "Add Group"
 msgstr "குழுவைச் சேர்"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:345
 msgid "AND"
-msgstr "AND"
+msgstr "மற்றும்"
 
 #. translators: Logical operator joining conditions. Short, shown uppercase.
 #: src/ui/preferences/automation/action/condition-group-widget.vala:347
 msgid "OR"
-msgstr "OR"
+msgstr "அல்லது"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:27
 msgid "Is"
-msgstr "Is"
+msgstr "ஆகும்"
 
 #. translators: Comparison operator for enums.
 #: src/ui/preferences/automation/action/condition-widget.ui:29
 msgid "Is Not"
-msgstr "Is Not"
+msgstr "அல்ல"
 
 #. translators: Comparison operator for numbers.
 #: src/ui/preferences/automation/action/condition-widget.ui:42
 msgid "Equals"
-msgstr "Equals"
+msgstr "சமம்"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:43
 msgid "Greater Than"
-msgstr "Greater Than"
+msgstr "விட அதிகம்"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:44
 msgid "Less Than"
-msgstr "Less Than"
+msgstr "விட குறைவு"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:70
 msgid "Yes"
@@ -1453,23 +1336,19 @@ msgid "No"
 msgstr "இல்லை"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:98
-#, fuzzy
 msgid "Minutes"
 msgstr "நிமிடங்கள்"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:99
-#, fuzzy
 msgid "Seconds"
 msgstr "வினாடிகள்"
 
 #: src/ui/preferences/automation/action/condition-widget.ui:100
-#, fuzzy
 msgid "Hours"
-msgstr "மணிநேரம்"
+msgstr "மணிநேரங்கள்"
 
 #. translators: Placeholder label for defining a condition.
 #: src/ui/preferences/automation/action/condition-widget.vala:115
-#, fuzzy
 msgid "Select Field…"
 msgstr "புலத்தைத் தேர்ந்தெடு…"
 
@@ -1480,24 +1359,20 @@ msgstr "நிலை"
 
 #. translators: Whether the timer is running, followed by Yes/No.
 #: src/ui/preferences/automation/action/condition-widget.vala:123
-#, fuzzy
 msgid "Running"
-msgstr "ஓடிக்கொண்டிருக்கிறது"
+msgstr "இயங்குகிறது"
 
 #. translators: Timer duration, followed by a value.
 #: src/ui/preferences/automation/action/condition-widget.vala:127
-#, fuzzy
 msgid "Duration"
 msgstr "கால அளவு"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:19
 #: src/ui/preferences/automation/action/variable-popover.ui:161
-#, fuzzy
 msgid "Insert Variable"
 msgstr "மாறியைச் செருகு"
 
 #: src/ui/preferences/automation/action/variable-popover.ui:132
-#, fuzzy
 msgid "Format"
 msgstr "வடிவம்"
 
@@ -1506,7 +1381,7 @@ msgstr "வடிவம்"
 #: src/ui/preferences/automation/permissions-dialog.ui:31
 #: src/ui/preferences/automation/preferences-panel-automation.ui:27
 msgid "Extra permissions needed to run commands"
-msgstr ""
+msgstr "கட்டளைகளை இயக்கக் கூடுதல் அனுமதிகள் தேவை"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:42
 msgid ""
@@ -1514,179 +1389,166 @@ msgid ""
 "sandbox. Grant this only if you understand your commands and trust Focus "
 "Timer — it allows arbitrary command execution."
 msgstr ""
+"தனிப்பயன் செயல்கள் ஷெல் கட்டளைகளை இயக்குவதால், Flatpak மணல்தொட்டிக்கு (sandbox) வெளியே "
+"அணுகல் தேவை. உங்கள் கட்டளைகளைப் புரிந்துகொண்டு, கவன நேரங்காட்டியை நம்பினால் மட்டுமே "
+"அனுமதியுங்கள்; இது எந்தக் கட்டளையையும் இயக்க வழிவகுக்கும்."
 
 #: src/ui/preferences/automation/permissions-dialog.ui:53
 msgid ""
 "In <a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</"
 "a>, under <b>Session Bus</b> section, add:"
 msgstr ""
+"<a href=\"https://flathub.org/apps/com.github.tchx84.Flatseal\">Flatseal</a> "
+"செயலியில், <b>Session Bus</b> பிரிவில் இதைச் சேருங்கள்:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:91
 msgid "or via terminal:"
-msgstr ""
+msgstr "அல்லது முனையம் வழியாக:"
 
 #: src/ui/preferences/automation/permissions-dialog.ui:128
 msgid "Restart Focus Timer for the change to take effect."
-msgstr ""
+msgstr "மாற்றம் நடைமுறைக்கு வரக் கவன நேரங்காட்டியை மீண்டும் தொடங்குங்கள்."
 
 #: src/ui/preferences/automation/permissions-dialog.vala:34
 msgid "Copied"
-msgstr ""
+msgstr "நகலெடுக்கப்பட்டது"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:13
-#, fuzzy
 msgid "_Log"
 msgstr "பதிவு (_L)"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:15
-#, fuzzy
 msgid "Show execution log"
 msgstr "இயக்கப் பதிவைக் காட்டு"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:28
-#, fuzzy
 msgid "Learn More"
-msgstr "மேலும் அறிய"
+msgstr "மேலும் அறிக"
 
 #: src/ui/preferences/automation/preferences-panel-automation.ui:36
 msgid "Run shell commands automatically on timer events or conditions"
-msgstr ""
+msgstr "நேரங்காட்டி நிகழ்வுகள் அல்லது நிபந்தனைகளின்போது ஷெல் கட்டளைகளைத் தானாக இயக்கு"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:19
 msgid "Autostart"
-msgstr ""
+msgstr "தானியங்கித் தொடக்கம்"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:20
 msgid "Automatically launch the app when you log in"
-msgstr ""
+msgstr "உள்நுழையும்போது செயலியைத் தானாகத் தொடங்கு"
 
 #: src/ui/preferences/integrations/preferences-panel-integrations.ui:25
 msgid ""
 "The app will start in the background. You'll be able to use the tray icon "
 "and keyboard shortcuts."
 msgstr ""
+"செயலி பின்னணியில் தொடங்கும். அறிவிப்புப் பகுதிச் சின்னத்தையும் விசைப்பலகைக் "
+"குறுக்குவழிகளையும் பயன்படுத்தலாம்."
 
 #: src/ui/preferences/keyboard-shortcuts/accelerator-row.vala:48
-#, fuzzy
 msgid "Disabled"
 msgstr "முடக்கப்பட்டது"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:21
-#, fuzzy
 msgid ""
 "Global shortcuts let you control the app even when it’s not on screen. They "
 "work as long as the app is running in the background."
-msgstr "செயலி திரையில் இல்லாதபோதும் அதை நிர்வகிக்க உலகளாவிய குறுக்குவழிகள் உதவுகின்றன."
+msgstr ""
+"செயலி திரையில் தெரியாதபோதும் உலகளாவிய குறுக்குவழிகளால் அதைக் கட்டுப்படுத்தலாம். செயலி "
+"பின்னணியில் இயங்கும்வரை அவை வேலை செய்யும்."
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:24
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:40
-#, fuzzy
 msgid "Open app settings for editing global shortcuts"
-msgstr "உலகளாவிய குறுக்குவழிகளைத் திருத்த அமைப்புகளைத் திறக்கவும்"
+msgstr "உலகளாவிய குறுக்குவழிகளைத் திருத்தச் செயலியின் அமைப்புகளைத் திற"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:29
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:45
-#, fuzzy
 msgid "_Edit"
 msgstr "திருத்து (_E)"
 
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:98
-#, fuzzy
 msgid "Rewind One Minute"
-msgstr "ஒரு நிமிடம் பின்னோக்கிச் செல்"
+msgstr "ஒரு நிமிடம் பின்னகர்த்து"
 
 #. translators: Settings group for heads-up notifications that a pomodoro or break is about to start or end. No association with a warning or and ad.
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:18
-#, fuzzy
 msgid "Announcements"
-msgstr "அறிவிப்புகள்"
+msgstr "முன்னறிவிப்புகள்"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:21
 msgid "About to End Notification"
-msgstr ""
+msgstr "முடியப்போவதற்கான அறிவிப்பு"
 
 #. translators: Duration setting: how long before the end the notification is shown. Think "lead time".
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:27
 msgid "Early Notice"
-msgstr ""
+msgstr "முன்னறிவிப்பு நேரம்"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:37
 msgid "Full-screen notification to help you step away from the computer"
-msgstr ""
+msgstr "கணினியை விட்டு எழுந்து செல்ல உதவும் முழுத்திரை அறிவிப்பு"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:45
-#, fuzzy
 msgid "Lock Delay"
-msgstr "பூட்டு தாமதம்"
+msgstr "பூட்டுவதற்கு முந்தைய தாமதம்"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:46
-#, fuzzy
 msgid "Period of inactivity to lock the screen"
-msgstr "திரையைப் பூட்ட வேண்டிய செயல்பாடற்ற காலம்"
+msgstr "இவ்வளவு நேரம் செயல்பாடு இல்லையெனில் திரை பூட்டப்படும்"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:51
-#, fuzzy
 msgid "Reopen Delay"
-msgstr "மறுதிறப்பு தாமதம்"
+msgstr "மீண்டும் திறப்பதற்கான தாமதம்"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.ui:52
-#, fuzzy
 msgid "Period of inactivity to reopen the overlay after it gets dismissed"
-msgstr "மேலடுக்கு நீக்கப்பட்ட பிறகு அதை மீண்டும் திறப்பதற்கான கால அளவு"
+msgstr "திரையை மூடிய பிறகு, இவ்வளவு நேரம் செயல்பாடு இல்லையெனில் அது மீண்டும் திறக்கும்"
 
 #: src/ui/preferences/notifications/preferences-panel-notifications.vala:108
-#, fuzzy
 msgid "Never"
-msgstr "ஒருபோதும் வேண்டாம்"
+msgstr "ஒருபோதும் இல்லை"
 
 #: src/ui/preferences/preferences-window.vala:37
 msgid "Notifications"
 msgstr "அறிவிப்புகள்"
 
 #: src/ui/preferences/preferences-window.vala:44
-#, fuzzy
 msgid "Sounds"
 msgstr "ஒலிகள்"
 
 #: src/ui/preferences/preferences-window.vala:51
-#, fuzzy
 msgid "Appearance"
 msgstr "தோற்றம்"
 
 #: src/ui/preferences/preferences-window.vala:58
-#, fuzzy
 msgid "Keyboard Shortcuts"
-msgstr "விசைப்பலகை குறுக்குவழி"
+msgstr "விசைப்பலகைக் குறுக்குவழிகள்"
 
 #: src/ui/preferences/preferences-window.vala:71
 msgid "Integrations"
-msgstr ""
+msgstr "ஒருங்கிணைப்புகள்"
 
 #: src/ui/preferences/preferences-window.vala:78
-#, fuzzy
 msgid "Automation"
 msgstr "தானியக்கம்"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:21
-#, fuzzy
 msgid "Alert Sounds"
 msgstr "எச்சரிக்கை ஒலிகள்"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:24
-#, fuzzy
 msgid "Pomodoro Finished Sound"
-msgstr "பொமோடோரோ முடிந்ததற்கான ஒலி"
+msgstr "பொமோடோரோ முடிவு ஒலி"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:49
-#, fuzzy
 msgid "Break Finished Sound"
-msgstr "இடைவெளி முடிந்ததற்கான ஒலி"
+msgstr "இடைவேளை முடிவு ஒலி"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:76
 #: src/ui/preferences/sounds/preferences-panel-sounds.ui:79
-#, fuzzy
 msgid "Background Sound"
-msgstr "இடிக்கும் ஒலி"
+msgstr "பின்னணி ஒலி"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:20
 msgid "Bell"
@@ -1702,15 +1564,14 @@ msgstr "கடிகார இடித்தல்"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:25
 msgid "Metronome"
-msgstr ""
+msgstr "தாளமானி"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:26
 msgid "Brown Noise"
-msgstr ""
+msgstr "பழுப்பு இரைச்சல்"
 
 #: src/ui/preferences/sounds/preferences-panel-sounds.vala:71
 #: src/ui/preferences/sounds/sound-chooser-window.ui:25
-#, fuzzy
 msgid "None"
 msgstr "எதுவுமில்லை"
 
@@ -1723,75 +1584,64 @@ msgid "Select Custom Sound"
 msgstr "தனிப்பயன் ஒலியைத் தேர்ந்தெடு"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:20
-#, fuzzy
 msgid "Pomodoro Duration"
-msgstr "பொமோடோரோ நேரம்"
+msgstr "பொமோடோரோ கால அளவு"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:32
-#, fuzzy
 msgid "Short Break Duration"
-msgstr "சிறு இடைவெளி நேரம்"
+msgstr "சிறு இடைவேளையின் கால அளவு"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:44
-#, fuzzy
 msgid "Long Break Duration"
-msgstr "நீண்ட இடைவெளி நேரம்"
+msgstr "நீண்ட இடைவேளையின் கால அளவு"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:56
-#, fuzzy
 msgid "Number of Cycles"
 msgstr "சுழற்சிகளின் எண்ணிக்கை"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:95
-#, fuzzy
 msgid "Behavior"
-msgstr "நடத்தை"
+msgstr "செயல்பாட்டு முறை"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:98
 msgid "Pause When Locking the Screen"
-msgstr ""
+msgstr "திரையைப் பூட்டும்போது இடைநிறுத்து"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:103
-#, fuzzy
 msgid "Confirm Starting a Break"
-msgstr "இடைவெளி தொடங்குவதை உறுதிப்படுத்து"
+msgstr "இடைவேளை தொடங்கும் முன் உறுதிப்படுத்து"
 
 #: src/ui/preferences/timer/preferences-panel-timer.ui:108
-#, fuzzy
 msgid "Confirm Starting a Pomodoro"
-msgstr "பொமோடோரோ தொடங்கு"
+msgstr "பொமோடோரோ தொடங்கும் முன் உறுதிப்படுத்து"
 
 #. translators: time formatted as text: "5 minutes 30 seconds"
 #: src/ui/preferences/timer/preferences-panel-timer.vala:122
-#, fuzzy, c-format
+#, c-format
 msgid "A single session will take <b>%s</b>"
-msgstr "ஒரு அமர்வு <b>%s</b> எடுக்கும்"
+msgstr "ஓர் அமர்வின் மொத்த நேரம்: <b>%s</b>"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:123
-#, fuzzy, c-format
+#, c-format
 msgid "<b>%u%%</b> of the time will be allocated for breaks"
-msgstr "நேரத்தில் <b>%u%%</b> இடைவெளிகளுக்காக ஒதுக்கப்படும்"
+msgstr "மொத்த நேரத்தில் <b>%u%%</b> இடைவேளைகளுக்கு ஒதுக்கப்படும்"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:170
-#, fuzzy
 msgid "Apply changes to ongoing Pomodoro?"
-msgstr "நடந்து கொண்டிருக்கும் பொமோடோரோவில் மாற்றங்களைப் பயன்படுத்தவா?"
+msgstr "நடப்புப் பொமோடோரோவுக்கு மாற்றங்களைப் பயன்படுத்தவா?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:171
-#, fuzzy
 msgid "Apply changes to ongoing break?"
-msgstr "நடந்து கொண்டிருக்கும் இடைவெளியில் மாற்றங்களைப் பயன்படுத்தவா?"
+msgstr "நடப்பு இடைவேளைக்கு மாற்றங்களைப் பயன்படுத்தவா?"
 
 #: src/ui/preferences/timer/preferences-panel-timer.vala:173
-#, fuzzy
 msgid "Apply"
 msgstr "பயன்படுத்து"
 
 #: src/ui/preferences/widgets/preferences-sidebar.vala:73
-#, fuzzy
 msgctxt "accessibility"
 msgid "Sidebar"
-msgstr "பக்கவாட்டுப் பட்டை"
+msgstr "பக்கப்பட்டி"
 
 #, fuzzy
 #~ msgid "Key features:"
