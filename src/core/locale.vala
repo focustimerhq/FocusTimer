@@ -8,8 +8,9 @@
 namespace Ft.Locale
 {
     #if HAVE_ALTMON
-    [CCode (cheader_filename = "langinfo.h", cprefix = "", has_type_id = false)]
-    private enum NLItem {
+    // langinfo.h exposes ALTMON_* only when _GNU_SOURCE is defined.
+    [CCode (cheader_filename = "langinfo.h", cname = "nl_item", cprefix = "", has_type_id = false)]
+    private extern enum NLItem {
 	    ALTMON_1,
 	    ALTMON_2,
 	    ALTMON_3,
@@ -23,7 +24,7 @@ namespace Ft.Locale
 	    ALTMON_11,
 	    ALTMON_12;
 
-	    [CCode (cheader_filename = "langinfo.h", cname = "nl_langinfo")]
+	    [CCode (cheader_filename = "langinfo.h", cname = "nl_langinfo", feature_test_macro = "_GNU_SOURCE")]
 	    public extern unowned string to_string ();
     }
 

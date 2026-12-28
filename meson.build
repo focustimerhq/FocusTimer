@@ -47,6 +47,8 @@ foreach h : check_headers
   cc.has_header(h, required: true)
 endforeach
 
+have_altmon = cc.has_header_symbol('langinfo.h', 'ALTMON_1', args: '-D_GNU_SOURCE')
+
 add_project_arguments(
   [
     '-DGETTEXT_PACKAGE="' + meson.project_name() + '"',
@@ -80,10 +82,6 @@ add_project_arguments(
   language: 'c',
 )
 
-# Enable GNU-specific extensions to get access to additional locale-related
-# functionality beyond what's available in the standard POSIX.
-add_project_arguments('-D_GNU_SOURCE', language: 'c')
-
 add_project_arguments(
   [
     '--vapidir', meson.current_source_dir(),
@@ -92,6 +90,10 @@ add_project_arguments(
   ],
   language: 'vala',
 )
+
+if have_altmon
+  add_project_arguments(['-D', 'HAVE_ALTMON'], language: 'vala')
+endif
 
 if gtk_x11_dep.found()
   add_project_arguments(['-D', 'HAVE_GDK_X11'], language: 'vala')
@@ -187,7 +189,7 @@ conf.set_quoted(
 )
 conf.set(
   'HAVE_ALTMON',
-  cc.has_header_symbol('langinfo.h', 'ALTMON_1', args: '-D_GNU_SOURCE')
+  have_altmon
 )
 
 configure_file(
