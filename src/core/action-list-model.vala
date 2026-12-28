@@ -50,7 +50,7 @@ namespace Ft
             var uuids = this.settings.get_strv ("actions");
             var unique_uuids = new GLib.GenericSet<string> (GLib.str_hash, GLib.str_equal);
 
-            this.uuids.resize (0);
+            this.uuids = {};
             this._n_items = 0;
 
             foreach (var uuid in uuids)

@@ -168,7 +168,7 @@ namespace Ft
             if (this._levels == 0)
             {
                 if (this.level_radii.length > 0) {
-                    this.level_radii.resize (0);
+                    this.level_radii = {};
                 }
 
                 return;
@@ -183,7 +183,7 @@ namespace Ft
             var max_radius = (1.0 - (double) BUBBLE_SPACING) * (double) this.bubble_size * 0.5;
 
             if (this.level_radii.length != levels) {
-                this.level_radii.resize (levels);
+                this.level_radii = new float[levels];
             }
 
             for (var level = 0; level < levels; level++)

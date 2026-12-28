@@ -215,7 +215,7 @@ namespace Tests
             assert_true (session_manager.current_session == session_1);
             assert_null (session_manager.current_time_block);
             assert_cmpstrv (signals, {"enter-session"});
-            signals.resize (0);
+            signals = {};
 
             // Set non-empty session. Expect current-time-block to become null.
             session_manager.current_session = session_2;
@@ -232,7 +232,7 @@ namespace Tests
             );
             assert_false (timer.is_started ());
             assert_false (timer.is_running ());
-            signals.resize (0);
+            signals = {};
 
             // Set current-session with same session. Expect to it to be ignored.
             session_manager.current_session = session_manager.current_session;
@@ -250,7 +250,7 @@ namespace Tests
             );
             assert_false (timer.is_started ());
             assert_false (timer.is_running ());
-            signals.resize (0);
+            signals = {};
         }
 
         public void test_set_current_session__while_entering_session ()
@@ -507,7 +507,7 @@ namespace Tests
             });
             assert_cmpint (notify_current_session_emitted, GLib.CompareOperator.EQ, 1);
             assert_cmpint (notify_current_time_block_emitted, GLib.CompareOperator.EQ, 1);
-            signals.resize (0);
+            signals = {};
             notify_current_time_block_emitted = 0;
             notify_current_session_emitted = 0;
 
@@ -516,7 +516,7 @@ namespace Tests
             assert_cmpstrv (signals, {});
             assert_cmpint (notify_current_time_block_emitted, GLib.CompareOperator.EQ, 0);
             assert_cmpint (notify_current_session_emitted, GLib.CompareOperator.EQ, 0);
-            signals.resize (0);
+            signals = {};
             notify_current_time_block_emitted = 0;
             notify_current_session_emitted = 0;
 
@@ -530,7 +530,7 @@ namespace Tests
             });
             assert_cmpint (notify_current_time_block_emitted, GLib.CompareOperator.EQ, 1);
             assert_cmpint (notify_current_session_emitted, GLib.CompareOperator.EQ, 0);
-            signals.resize (0);
+            signals = {};
             notify_current_time_block_emitted = 0;
             notify_current_session_emitted = 0;
 
@@ -546,7 +546,7 @@ namespace Tests
             });
             assert_cmpint (notify_current_time_block_emitted, GLib.CompareOperator.EQ, 1);
             assert_cmpint (notify_current_session_emitted, GLib.CompareOperator.EQ, 1);
-            signals.resize (0);
+            signals = {};
             notify_current_time_block_emitted = 0;
             notify_current_session_emitted = 0;
 
@@ -559,7 +559,7 @@ namespace Tests
             });
             assert_cmpint (notify_current_time_block_emitted, GLib.CompareOperator.EQ, 1);
             assert_cmpint (notify_current_session_emitted, GLib.CompareOperator.EQ, 0);
-            signals.resize (0);
+            signals = {};
             notify_current_time_block_emitted = 0;
             notify_current_session_emitted = 0;
         }
