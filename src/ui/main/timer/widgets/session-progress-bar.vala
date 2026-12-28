@@ -1171,30 +1171,33 @@ namespace Ft
         /*
          * Weights animation
          */
+        private void animate_segment_weight (Segment segment)
+        {
+            var weight = segment.cycle != null
+                    ? (float) segment.cycle.get_weight ()
+                    : segment.weight;
+
+            if (weight == segment.weight) {
+                return;
+            }
+
+            var animation_target = new Adw.CallbackAnimationTarget (
+                (value) => {
+                    segment.weight = (float) value;
+
+                    this.update_segments_span ();
+                });
+
+            segment.animate_weight (segment.weight, weight, animation_target);
+        }
+
         private void animate_weights ()
         {
-            var segment = (Segment?) this.get_first_child ();
+            unowned var segment = (Segment?) this.get_first_child ();
 
-            // Find the first segment whose weight differs from its current span.
-            // Assume that only one segment may be animated at a time.
             while (segment != null)
             {
-                var weight = segment.cycle != null
-                        ? (float) segment.cycle.get_weight ()
-                        : segment.weight;
-
-                if (weight != segment.weight)
-                {
-                    var animation_target = new Adw.CallbackAnimationTarget (
-                        (value) => {
-                            segment.weight = (float) value;
-
-                            this.update_segments_span ();
-                        });
-
-                    segment.animate_weight (segment.weight, weight, animation_target);
-                    break;
-                }
+                this.animate_segment_weight (segment);
 
                 segment = (Segment?) segment.get_next_sibling ();
             }
