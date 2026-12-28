@@ -60,6 +60,25 @@ namespace Ft.Locale
     #endif
 
     private GLib.DateWeekday first_day_of_week = GLib.DateWeekday.BAD_WEEKDAY;
+    private uint week_1stweek = 0U;
+
+
+    /**
+     * Set the process locale and drop cached locale values.
+     */
+    public unowned string? set_locale (string? locale)
+    {
+        unowned string? result = GLib.Intl.setlocale (
+                GLib.LocaleCategory.ALL, locale);
+
+        if (result != null)
+        {
+            first_day_of_week = GLib.DateWeekday.BAD_WEEKDAY;
+            week_1stweek = 0U;
+        }
+
+        return result;
+    }
 
 
     /**
@@ -116,6 +135,39 @@ namespace Ft.Locale
         }
 
         return first_day_of_week;
+    }
+
+
+    /**
+     * Return the January day that falls in week 1 of the year.
+     *
+     * This is `_NL_TIME_WEEK_1STWEEK` from the locale: 4 for ISO 8601
+     * (week 1 contains the first Thursday) and 1 when week 1 contains
+     * 1 January.
+     */
+    public uint get_week_1stweek ()
+    {
+        if (week_1stweek == 0U)
+        {
+            unowned string week_1stweek_str = Posix.NLTime.WEEK_1STWEEK.to_string ();
+            var value = 4U;
+
+            if (week_1stweek_str != null && week_1stweek_str.length > 0)
+            {
+                var week_byte = (uint8) week_1stweek_str[0];
+
+                if (week_byte >= 1 && week_byte <= 7) {
+                    value = (uint) week_byte;
+                }
+                else {
+                    GLib.warning ("Unexpected _NL_TIME_WEEK_1STWEEK byte value: %u", week_byte);
+                }
+            }
+
+            week_1stweek = value;
+        }
+
+        return week_1stweek;
     }
 
 

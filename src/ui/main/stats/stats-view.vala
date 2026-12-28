@@ -1066,23 +1066,12 @@ namespace Ft
                         title = _("This week");
                     }
                     else {
-                        var first_day_of_week = Ft.Locale.get_first_day_of_week ();
-                        var first_week_date = GLib.Date ();
-                        first_week_date.set_dmy (1, 1, week_end_date.get_year ());
+                        GLib.DateYear week_numbering_year;
+                        var week_number = Ft.DateUtils.get_week_number (
+                                week_start_date, out week_numbering_year);
+                        var year = (uint) week_numbering_year;
 
-                        var week_number_offset = 1U - (
-                                first_day_of_week == GLib.DateWeekday.MONDAY
-                                    ? first_week_date.get_monday_week_of_year ()
-                                    : first_week_date.get_sunday_week_of_year ()
-                                );
-                        var week_number = week_number_offset + (
-                                first_day_of_week == GLib.DateWeekday.MONDAY
-                                    ? week_end_date.get_monday_week_of_year ()
-                                    : week_end_date.get_sunday_week_of_year ()
-                                );
-                        var year = (uint) week_end_date.get_year ();
-
-                        title = week_end_date.get_year () == today.get_year ()
+                        title = year == (uint) today.get_year ()
                                 ? _("Week %u").printf (week_number)
                                 // translators: Placeholders are for the week number and a year.
                                 : _("Week %u of %u").printf (week_number, year);

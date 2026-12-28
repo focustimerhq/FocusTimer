@@ -123,16 +123,7 @@ namespace Ft
 
         private void update_bubble_chart_labels ()
         {
-            var year_start_date = GLib.Date ();
-            year_start_date.set_dmy (1, 1, this.date.get_year ());
-
             var date = this.display_start_date.copy ();
-            var first_day_of_week = Ft.Locale.get_first_day_of_week ();
-            var week_number_offset = 1U - (
-                    first_day_of_week == GLib.DateWeekday.MONDAY
-                        ? year_start_date.get_monday_week_of_year ()
-                        : year_start_date.get_sunday_week_of_year ()
-                    );
             var row = 0;
             var column = 0;
 
@@ -153,14 +144,7 @@ namespace Ft
 
                 if (column == 0)
                 {
-                    var week_end_date = date.copy ();
-                    week_end_date.add_days (6U);
-
-                    var week_number = (
-                        first_day_of_week == GLib.DateWeekday.MONDAY
-                            ? week_end_date.get_monday_week_of_year ()
-                            : week_end_date.get_sunday_week_of_year ()
-                        ) + week_number_offset;
+                    var week_number = Ft.DateUtils.get_week_number (date, null);
 
                     this.bubble_chart.set_row_label (row, @"$(week_number)");
                 }

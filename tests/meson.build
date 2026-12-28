@@ -22,6 +22,7 @@ test_names = [
   'time-block',
   'timer',
   'timestamp',
+  'date-utils',
   'timezone-history',
   'scheduler',
   'session',

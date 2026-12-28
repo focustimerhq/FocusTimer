@@ -285,26 +285,13 @@ namespace Ft
             var week_end_date = week_start_date.copy ();
             week_end_date.add_days (6U);
 
-            var year_start_date = GLib.Date ();
-            year_start_date.set_dmy (1, 1, this._display_year);
-
             var is_min_date_valid = this._min_date.valid ();
             var is_max_date_valid = this._max_date.valid ();
-            var first_day_of_week = Ft.Locale.get_first_day_of_week ();
-            var week_number_offset = 1U - (
-                    first_day_of_week == GLib.DateWeekday.MONDAY
-                        ? year_start_date.get_monday_week_of_year ()
-                        : year_start_date.get_sunday_week_of_year ()
-                    );
             var row = 0;
 
             while (week_start_date.compare (this.display_end_date) <= 0)
             {
-                var week_number = (
-                        first_day_of_week == GLib.DateWeekday.MONDAY
-                            ? week_end_date.get_monday_week_of_year ()
-                            : week_end_date.get_sunday_week_of_year ()
-                        ) + week_number_offset;
+                var week_number = Ft.DateUtils.get_week_number (week_start_date, null);
                 var button = this.create_week_button (week_start_date, week_number);
                 button.sensitive =
                         (!is_min_date_valid || this._min_date.compare (week_end_date) <= 0) &&

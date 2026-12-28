@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2025 focus-timer contributors
+ * Copyright (c) 2025 - 2026 focus-timer contributors
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -22,8 +22,7 @@ namespace Ft.DateUtils
     public string format_date (GLib.Date date,
                                string    format)
     {
-        // Avoid using `GLib.Date.strftime`, as it doesn't handle encodings
-        // properly.
+        // Avoid using `GLib.Date.strftime`, as it doesn't handle encodings properly.
         var datetime = new GLib.DateTime.local (
                 date.get_year (),
                 date.get_month (),
@@ -93,6 +92,91 @@ namespace Ft.DateUtils
         else {
             return 0U;
         }
+    }
+
+
+    private GLib.Date get_start_of_week (GLib.Date        date,
+                                         GLib.DateWeekday first_day_of_week)
+    {
+        var start = date.copy ();
+        var offset = (int) start.get_weekday () - (int) first_day_of_week;
+
+        if (offset < 0) {
+            offset += 7;
+        }
+
+        start.subtract_days ((uint) offset);
+
+        return start;
+    }
+
+
+    private GLib.Date get_first_week_start (GLib.DateYear    year,
+                                            GLib.DateWeekday first_day_of_week,
+                                            uint             week_1stweek)
+    {
+        var date = GLib.Date ();
+        date.set_dmy ((GLib.DateDay) week_1stweek, GLib.DateMonth.JANUARY, year);
+
+        return get_start_of_week (date, first_day_of_week);
+    }
+
+
+    private void get_week_info (GLib.Date         date,
+                                GLib.DateWeekday  first_day_of_week,
+                                uint              week_1stweek,
+                                out uint          week_number,
+                                out GLib.DateYear week_numbering_year)
+    {
+        var week_start = get_start_of_week (date, first_day_of_week);
+        var year = date.get_year ();
+        var first_week_start = get_first_week_start (year, first_day_of_week, week_1stweek);
+
+        if (week_start.compare (first_week_start) < 0)
+        {
+            year--;
+            first_week_start = get_first_week_start (year, first_day_of_week, week_1stweek);
+        }
+        else
+        {
+            var next_first_week_start = get_first_week_start (
+                    (GLib.DateYear) (year + 1), first_day_of_week, week_1stweek);
+
+            if (week_start.compare (next_first_week_start) >= 0)
+            {
+                year++;
+                first_week_start = next_first_week_start;
+            }
+        }
+
+        week_number = 1U + (uint) (first_week_start.days_between (week_start) / 7);
+        week_numbering_year = year;
+    }
+
+
+    /**
+     * Return the locale week number for the given date.
+     *
+     * The first day of the week and the first-week rule come from the locale.
+     * For ISO 8601 locales: week 1 is the week that contains the first
+     * Thursday of the year.
+     *
+     * `week_numbering_year` is the year that owns that week. Around New Year
+     * this can differ from the calendar year. For example, in ISO 8601 locales
+     * 1–3 January 2027 belong to week 53 of 2026.
+     */
+    public uint get_week_number (GLib.Date         date,
+                                 out GLib.DateYear week_numbering_year)
+    {
+        uint week_number;
+
+        get_week_info (date,
+                       Locale.get_first_day_of_week (),
+                       Locale.get_week_1stweek (),
+                       out week_number,
+                       out week_numbering_year);
+
+        return week_number;
     }
 
 
