@@ -98,7 +98,7 @@ If you decide to uninstall it. Run: `sudo ninja -C build uninstall`.
 
 We welcome contributions! Please refer to [CONTRIBUTING.md](CONTRIBUTING.md) for details on setting up your development environment, coding guidelines, and translation instructions.
 
-## Donations <span>❤️</span>
+## Donations ❤️
 
 Thanks for using Focus Timer! If you'd like to support its development, head over to [Ko-Fi](https://ko-fi.com/kamilprusko), [GitHub Sponsors](https://github.com/sponsors/kamilprusko), [Liberapay](https://liberapay.com/kamilprusko), or [PayPal](https://www.paypal.me/kamilprusko).
 
