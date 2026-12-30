@@ -1,3 +1,22 @@
+2026-12-30  Kamil Prusko  <kamilprusko@gmail.com>
+	Release version 1.1.8
+
+	Fixed:
+
+	* Stopped counting never-started Pomodoros as completed when they expire (Artur Trofimov)
+	* Preserved gaps between time-blocks when restoring a session (Artur Trofimov)
+	* Corrected nominative/genitive forms of month names
+	* Corrected week numbers for ISO 8601 system locales
+	* Resolved compiler warnings
+
+	Translations:
+
+	* Added Vietnamese, Thai, Bengali, Hindi, Punjabi, Turkish,
+	  Ukrainian, Romanian, Danish and Arabic translations
+	* Updated Swedish translation (Daniel Nylander)
+	* Updated Tamil, Telugu, Greek, Norwegian, Korean, Spanish, German,
+	  Brazilian Portuguese, French translations
+
 2026-12-19  Kamil Prusko  <kamilprusko@gmail.com>
 	Release version 1.1.7
 
