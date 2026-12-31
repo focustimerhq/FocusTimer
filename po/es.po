@@ -62,7 +62,7 @@ msgstr "Aviso a pantalla completa durante los descansos"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:24
 msgid "System tray icon"
-msgstr "Icono en la bandeja del sistema"
+msgstr "Icono de la bandeja del sistema"
 
 #: data/io.github.focustimerhq.FocusTimer.metainfo.xml.in:25
 msgid "Keyboard shortcuts to control the timer"
@@ -231,7 +231,7 @@ msgstr "Traer al frente"
 #: src/plugins/sni/indicator-provider.vala:25
 #, c-format
 msgid "%s remaining"
-msgstr "Tiempo restante: %s"
+msgstr "Quedan %s"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
@@ -694,7 +694,7 @@ msgstr "No se ha podido descargar la extensión"
 #: src/plugins/gnome/preferences-window-extension.vala:56
 #: src/plugins/sni/preferences-window-extension.vala:41
 msgid "Tray Icon"
-msgstr "Icono en la bandeja"
+msgstr "Icono de la bandeja"
 
 #: src/plugins/gnome/preferences-window-extension.vala:63
 msgid "Icon"
@@ -725,7 +725,7 @@ msgstr "Efecto de desenfoque"
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr "Gesto para cerrar"
+msgstr "Gesto para descartar"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -835,7 +835,7 @@ msgstr "Salir"
 
 #: src/plugins/sni/preferences-window-extension.vala:45
 msgid "Show Tray Icon"
-msgstr "Mostrar icono en la bandeja"
+msgstr "Mostrar icono de la bandeja"
 
 #: src/plugins/sni/preferences-window-extension.vala:46
 msgid "Closing the window keeps the app running in the background"
@@ -1090,7 +1090,7 @@ msgstr "Sonidos desactivados"
 
 #: src/ui/overlays/screen-overlay.ui:64
 msgid "It's time to take a break"
-msgstr "Es hora de descansar"
+msgstr "¡Es hora de descansar!"
 
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:17
 #: src/ui/preferences/keyboard-shortcuts/preferences-panel-keyboard-shortcuts.ui:107

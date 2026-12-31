@@ -435,15 +435,15 @@ msgstr "Pomodoro"
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:243
 #: src/ui/main/timer/widgets/timer-control-buttons.vala:323
 msgid "Take a break"
-msgstr "Faire une pause"
+msgstr "Faites une pause"
 
 #: src/core/notification-manager.vala:322
 msgid "Take a short break"
-msgstr "Faire une pause courte"
+msgstr "Faites une pause courte"
 
 #: src/core/notification-manager.vala:326
 msgid "Take a long break"
-msgstr "Faire une pause longue"
+msgstr "Faites une pause longue"
 
 #: src/core/notification-manager.vala:385
 msgid "Pomodoro is about to end"
@@ -457,7 +457,7 @@ msgstr "Le pomodoro se termine bientôt"
 #: src/plugins/sni/indicator-provider.vala:435
 #: src/ui/overlays/screen-overlay.ui:5
 msgid "Take a Break"
-msgstr "Faites une pause"
+msgstr "Faire une pause"
 
 #: src/core/notification-manager.vala:392
 msgid "Break is about to end"

@@ -242,7 +242,7 @@ msgstr "Trazer para a frente"
 #: src/plugins/sni/indicator-provider.vala:25
 #, c-format
 msgid "%s remaining"
-msgstr "Tempo restante: %s"
+msgstr "%s restante"
 
 #: src/application.vala:969
 msgid "Invalid use. Pass one flag for controlling the timer at a time."
@@ -749,7 +749,7 @@ msgstr "Efeito de desfoque"
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
 msgid "Dismiss Gesture"
-msgstr "Gesto para dispensar"
+msgstr "Gesto para descartar"
 
 #: src/plugins/gnome/preferences-window-extension.vala:129
 #: src/plugins/kde/preferences-window-extension.vala:81
@@ -783,7 +783,7 @@ msgstr "Não perturbe"
 #: src/plugins/gnome/preferences-window-extension.vala:180
 #: src/plugins/kde/preferences-window-extension.vala:86
 msgid "Hide non-critical notifications while using the timer"
-msgstr "Ocultar notificações não críticas enquanto o temporizador está em uso"
+msgstr "Ocultar notificações não críticas enquanto o temporizador estiver em uso"
 
 #: src/plugins/gnome/screen-overlay-provider.vala:81
 #: src/ui/screen-overlay-provider.vala:59

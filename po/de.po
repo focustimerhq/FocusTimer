@@ -745,7 +745,7 @@ msgstr "Pausenbildschirm"
 #: src/plugins/gnome/preferences-window-extension.vala:91
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:44
 msgid "Blur Effect"
-msgstr "Weichzeichnereffekt"
+msgstr "Unschärfeeffekt"
 
 #: src/plugins/gnome/preferences-window-extension.vala:99
 #: src/ui/preferences/appearance/preferences-panel-appearance.ui:49
