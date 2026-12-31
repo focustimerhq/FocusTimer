@@ -17,6 +17,7 @@ test_names = [
   'expression-parser',
   'provider-set',
   'provided-object',
+  'idle-monitor',
   'background-manager',
   'cycle',
   'time-block',
